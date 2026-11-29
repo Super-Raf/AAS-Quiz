@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Kuis & Kisi-Kisi ASAS 16 Mapel — Kelas X</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-inner">
+            <div>
+                <h1>Portal Latihan ASAS — 16 Mata Pelajaran</h1>
+                <p class="subtitle">Latihan terintegrasi langsung dengan indikator kisi-kisi resmi (PG, PG Kompleks, &amp; Benar-Salah)</p>
+            </div>
+            <div class="global-stats">
+                <div class="g-stat">
+                    <span>Mapel Aktif</span>
+                    <strong id="global-loaded-count">0 / 16</strong>
+                </div>
+                <div class="g-stat">
+                    <span>Total Terjawab</span>
+                    <strong id="global-answered-count">0</strong>
+                </div>
+                <button class="btn-outline-sm" onclick="resetAllProgress()" title="Hapus riwayat skor">Reset Skor</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <!-- TAMPILAN 1: BERANDA 16 MATA PELAJARAN -->
+        <section id="home-view">
+            <div class="filter-bar">
+                <button class="cat-btn active" onclick="filterSubjects('ALL', this)">Semua (16)</button>
+                <button class="cat-btn" onclick="filterSubjects('IPA_MTK', this)">MIPA (4)</button>
+                <button class="cat-btn" onclick="filterSubjects('BAHASA', this)">Bahasa (3)</button>
+                <button class="cat-btn" onclick="filterSubjects('IPS_PPKN', this)">IPS &amp; Pancasila (5)</button>
+                <button class="cat-btn" onclick="filterSubjects('PAI', this)">PAI (4)</button>
+            </div>
+            <div id="subjects-grid" class="subjects-grid"></div>
+        </section>
+
+        <!-- TAMPILAN 2: RUANG BELAJAR & KUIS PER MAPEL -->
+        <section id="workspace-view" class="hidden">
+            <div class="workspace-topbar">
+                <button class="back-btn" onclick="backToHome()">← Daftar 16 Mapel</button>
+                <div class="subject-heading">
+                    <span id="ws-code-badge" class="code-pill">FIS</span>
+                    <div>
+                        <h2 id="ws-title">Fisika</h2>
+                        <p id="ws-meta">23 Indikator Kisi-Kisi</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mode-tabs">
+                <button id="tab-quiz" class="mode-tab active" onclick="switchWorkspaceTab('quiz')">🎯 Arena Kuis Per Kisi-Kisi</button>
+                <button id="tab-kisikisi" class="mode-tab" onclick="switchWorkspaceTab('kisikisi')">📋 Daftar Lengkap Kisi-Kisi</button>
+            </div>
+
+            <!-- SUB-TAB A: KUIS INTERAKTIF -->
+            <div id="panel-quiz">
+                <div class="quiz-controls">
+                    <div class="ctrl-group">
+                        <label for="filter-type">Bentuk Soal</label>
+                        <select id="filter-type" onchange="resetShuffleAndLoad()">
+                            <option value="ALL">Semua Bentuk (PG, PGK, B-S)</option>
+                            <option value="PG">Pilihan Ganda (PG)</option>
+                            <option value="PGK">Pilihan Ganda Kompleks (PGK)</option>
+                            <option value="BS">Benar / Salah Majemuk (B-S)</option>
+                        </select>
+                    </div>
+                    <div class="ctrl-group">
+                        <label for="filter-indicator">Pilih Nomor Indikator</label>
+                        <select id="filter-indicator" onchange="loadSpecificQuestion()">
+                            <option value="ALL">Acak Semua Indikator (Anti-Ulang)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="scoreboard">
+                    <div class="score-card">
+                        <span>Sisa Soal di Kantong</span>
+                        <strong id="sb-remaining">0</strong>
+                    </div>
+                    <div class="score-card">
+                        <span>Benar</span>
+                        <strong id="sb-correct" class="text-success">0</strong>
+                    </div>
+                    <div class="score-card">
+                        <span>Salah</span>
+                        <strong id="sb-wrong" class="text-danger">0</strong>
+                    </div>
+                    <div class="score-card">
+                        <span>Akurasi Mapel</span>
+                        <strong id="sb-acc">0%</strong>
+                    </div>
+                </div>
+
+                <div id="question-box" class="question-card"></div>
+            </div>
+
+            <!-- SUB-TAB B: TABEL KISI-KISI LENGKAP -->
+            <div id="panel-kisikisi" class="hidden">
+                <div class="kisi-table-wrap">
+                    <table class="kisi-table">
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Topik / Materi</th>
+                                <th>Indikator Soal Resmi</th>
+                                <th>Level</th>
+                                <th>Bentuk</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="kisi-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Registry Bank Soal -->
+    <script>
+        window.QUIZ_BANK = {};
+    </script>
+    <!-- Kloter 1: IPA & Matematika (Aktif) -->
+    <script src="bank_ipa_mtk.js"></script>
+    <!-- Kloter 2-4: Tambahkan file berikut setelah dikirim pada giliran berikutnya -->
+    <script src="bank_bahasa.js" onerror="console.info('bank_bahasa.js belum ditambahkan')"></script>
+    <script src="bank_ips.js" onerror="console.info('bank_ips.js belum ditambahkan')"></script>
+    <script src="bank_pai.js" onerror="console.info('bank_pai.js belum ditambahkan')"></script>
+    <!-- Mesin Utama -->
+    <script src="app.js"></script>
+</body>
+</html>
