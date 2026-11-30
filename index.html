@@ -1,137 +1,349 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="obsidian">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portal Kuis & Kisi-Kisi ASAS 16 Mapel — Kelas X</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>ASAS Mastery Studio v2.2 — Bank Soal Literasi Kelas X (16 Mapel)</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans (UI), Newsreader (Wacana), JetBrains Mono (Kode & Kisi-Kisi) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- MathJax 3 untuk Render Rumus Fisika, Kimia & Matematika -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']]
+            },
+            svg: { fontCache: 'global' }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+
+    <link rel="stylesheet" href="style.css?v=2.2">
 </head>
 <body>
-    <header class="app-header">
-        <div class="header-inner">
-            <div>
-                <h1>Portal Latihan ASAS — 16 Mata Pelajaran</h1>
-                <p class="subtitle">Latihan terintegrasi langsung dengan indikator kisi-kisi resmi (PG, PG Kompleks, &amp; Benar-Salah)</p>
+    <!-- Top Command Navigation Bar -->
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <div class="brand" id="brand-home" role="button" tabindex="0" title="Kembali ke Beranda">
+                <div class="brand-logo">
+                    <span>X</span>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">ASAS Mastery Studio</span>
+                    <span class="brand-sub">v2.2 • 100% Kisi-Kisi Resmi</span>
+                </div>
             </div>
-            <div class="global-stats">
-                <div class="g-stat">
-                    <span>Mapel Aktif</span>
-                    <strong id="global-loaded-count">0 / 16</strong>
+
+            <div class="topbar-controls">
+                <div class="stat-pill" title="Progres Keseluruhan 16 Mata Pelajaran">
+                    <span class="pulse-dot"></span>
+                    <span id="global-progress-text">0 / 482 Selesai</span>
                 </div>
-                <div class="g-stat">
-                    <span>Total Terjawab</span>
-                    <strong id="global-answered-count">0</strong>
+
+                <!-- Pengatur Ukuran Font Bacaan -->
+                <div class="font-control-group" role="group" aria-label="Ukuran Teks Soal">
+                    <button type="button" class="icon-btn" id="btn-font-dec" title="Perkecil Teks">A-</button>
+                    <button type="button" class="icon-btn" id="btn-font-reset" title="Ukuran Normal">A</button>
+                    <button type="button" class="icon-btn" id="btn-font-inc" title="Perbesar Teks">A+</button>
                 </div>
-                <button class="btn-outline-sm" onclick="resetAllProgress()" title="Hapus riwayat skor">Reset Skor</button>
+
+                <!-- Tombol Ganti Tema: Obsidian Dark vs Warm Paper Light -->
+                <button type="button" class="theme-toggle-btn" id="btn-theme-toggle" title="Ganti Mode Tampilan">
+                    <span id="theme-icon">☀️</span>
+                    <span id="theme-label">Mode Kertas</span>
+                </button>
             </div>
         </div>
     </header>
 
-    <main class="main-container">
-        <!-- TAMPILAN 1: BERANDA 16 MATA PELAJARAN -->
-        <section id="home-view">
-            <div class="filter-bar">
-                <button class="cat-btn active" onclick="filterSubjects('ALL', this)">Semua (16)</button>
-                <button class="cat-btn" onclick="filterSubjects('IPA_MTK', this)">MIPA (4)</button>
-                <button class="cat-btn" onclick="filterSubjects('BAHASA', this)">Bahasa (3)</button>
-                <button class="cat-btn" onclick="filterSubjects('IPS_PPKN', this)">IPS &amp; Pancasila (5)</button>
-                <button class="cat-btn" onclick="filterSubjects('PAI', this)">PAI (4)</button>
+    <main class="container main-content">
+        <!-- =========================================================
+             VIEW 1: DASHBOARD PEMILIHAN MATA PELAJARAN
+             ========================================================= -->
+        <section id="dashboard-view" class="view-section active">
+            <div class="hero-banner">
+                <div class="hero-copy">
+                    <div class="hero-badge">STANDAR HOTS • 100% SESUAI KISI-KISI</div>
+                    <h1>Latihan Terukur 16 Mata Pelajaran Kelas X</h1>
+                    <p>
+                        Setiap butir soal dilengkapi indikator kisi-kisi resmi di sebelah nomor soal, analisis kasus literasi, dan evaluasi pembahasan mendalam. Targetkan akurasi awal <strong>&ge; 60%</strong> untuk mengukur kesiapan asesmen.
+                    </p>
+                </div>
+
+                <div class="hero-metrics">
+                    <div class="metric-card">
+                        <span class="metric-label">Total Indikator</span>
+                        <strong class="metric-value" id="metric-total">482</strong>
+                        <span class="metric-foot">16 Mapel Semester 1</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-label">Terjawab Benar</span>
+                        <strong class="metric-value text-emerald" id="metric-correct">0</strong>
+                        <span class="metric-foot" id="metric-attempted">Dari 0 percobaan</span>
+                    </div>
+                    <div class="metric-card">
+                        <span class="metric-label">Akurasi Global</span>
+                        <strong class="metric-value text-amber" id="metric-accuracy">0%</strong>
+                        <span class="metric-foot">Benchmark: 60%</span>
+                    </div>
+                </div>
             </div>
-            <div id="subjects-grid" class="subjects-grid"></div>
+
+            <!-- Filter Cluster & Pencarian Mapel -->
+            <div class="filter-toolbar">
+                <div class="category-tabs" id="category-tabs">
+                    <button type="button" class="tab-btn active" data-category="ALL">Semua Mapel (16)</button>
+                    <button type="button" class="tab-btn" data-category="SAINTEK">Saintek &amp; Mtk (4)</button>
+                    <button type="button" class="tab-btn" data-category="IPS">Sosial &amp; Pancasila (5)</button>
+                    <button type="button" class="tab-btn" data-category="BAHASA">Bahasa &amp; Sastra (3)</button>
+                    <button type="button" class="tab-btn" data-category="PAI">Rumpun PAI (4)</button>
+                </div>
+
+                <div class="search-box">
+                    <span class="search-icon">&#128269;</span>
+                    <input type="text" id="search-subject" placeholder="Cari mata pelajaran (misal: Kimia, Fisika)..." autocomplete="off">
+                </div>
+            </div>
+
+            <!-- Grid Kartu 16 Mata Pelajaran -->
+            <div class="subject-grid" id="subject-grid">
+                <!-- Dirender dinamis oleh app.js -->
+            </div>
         </section>
 
-        <!-- TAMPILAN 2: RUANG BELAJAR & KUIS PER MAPEL -->
-        <section id="workspace-view" class="hidden">
-            <div class="workspace-topbar">
-                <button class="back-btn" onclick="backToHome()">← Daftar 16 Mapel</button>
-                <div class="subject-heading">
-                    <span id="ws-code-badge" class="code-pill">FIS</span>
-                    <div>
-                        <h2 id="ws-title">Fisika</h2>
-                        <p id="ws-meta">23 Indikator Kisi-Kisi</p>
+        <!-- =========================================================
+             VIEW 2: ARENA PENGERJAAN SOAL (SPLIT-PANE READER)
+             ========================================================= -->
+        <section id="quiz-view" class="view-section hidden">
+            <!-- Header Kontrol Ujian -->
+            <div class="quiz-header-bar">
+                <div class="quiz-header-left">
+                    <button type="button" class="btn-ghost" id="btn-back-dashboard">
+                        &larr; Daftar Mapel
+                    </button>
+                    <div class="quiz-subject-meta">
+                        <span class="subject-code-pill" id="quiz-subject-code">FIS</span>
+                        <h2 id="quiz-subject-title">Fisika</h2>
+                    </div>
+                </div>
+
+                <div class="quiz-header-right">
+                    <div class="mode-switch-pill" id="quiz-filter-mode">
+                        <button type="button" class="mini-pill active" data-mode="all">Semua Soal</button>
+                        <button type="button" class="mini-pill" data-mode="unanswered">Belum Dijawab</button>
+                        <button type="button" class="mini-pill" data-mode="wrong">Salah Saja</button>
+                    </div>
+                    <div class="timer-pill" id="quiz-timer" title="Durasi Sesi Latihan">00:00</div>
+                    <button type="button" class="btn-outline-danger" id="btn-reset-subject" title="Ulangi Progres Mapel Ini">
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+            <!-- Bar Progres Nomor Soal -->
+            <div class="progress-track">
+                <div class="progress-fill" id="quiz-progress-bar" style="width: 0%;"></div>
+            </div>
+
+            <!-- Workspace Utama: Wacana Literasi (Kiri) + Soal & Kisi-Kisi (Kanan) -->
+            <div class="quiz-workspace" id="quiz-workspace">
+                <!-- Panel Kiri: Stimulus Wacana & Indikator Kisi-Kisi -->
+                <article class="stimulus-pane" id="stimulus-pane">
+                    <div class="pane-header">
+                        <span class="pane-tag">WACANA &amp; DATA SOAL</span>
+                        <span class="indicator-chip" id="question-indicator-badge" title="Kode Soal">FIS-1</span>
+                    </div>
+
+                    <div class="indicator-callout" id="question-indicator-text">
+                        Indikator kisi-kisi akan tampil di sini.
+                    </div>
+
+                    <div class="stimulus-body" id="question-stimulus">
+                        <!-- Isi bacaan, tabel data, atau kutipan kasus -->
+                    </div>
+                </article>
+
+                <!-- Panel Kanan: Nomor, Level, Kisi-Kisi Resmi, Pertanyaan, & Opsi -->
+                <div class="interaction-pane">
+                    <div class="question-meta-row" id="question-meta-row">
+                        <div class="q-meta-left">
+                            <span class="q-number-badge" id="question-number-label">Soal 1 dari 23</span>
+                            <span class="badge-level" id="question-level-badge">C2</span>
+                            <span class="badge-type" id="question-type-badge">Pilihan Ganda</span>
+                        </div>
+                        <div class="badge-kisi" id="question-inline-kisi" title="Indikator Kisi-Kisi Resmi">
+                            <strong>Kisi-Kisi:</strong> <span id="question-inline-kisi-text">-</span>
+                        </div>
+                    </div>
+
+                    <div class="question-stem" id="question-text">
+                        Pertanyaan soal akan tampil di sini...
+                    </div>
+
+                    <!-- Instruksi Khusus PG Kompleks / Benar-Salah -->
+                    <div class="question-instruction hidden" id="question-instruction"></div>
+
+                    <!-- Container Pilihan Jawaban (PG / PGX / BS) -->
+                    <div class="options-container" id="options-container">
+                        <!-- Dirender dinamis oleh app.js -->
+                    </div>
+
+                    <!-- Tombol Aksi Utama -->
+                    <div class="quiz-action-bar">
+                        <button type="button" class="btn-secondary" id="btn-prev-question">
+                            &larr; Sebelumnya
+                        </button>
+
+                        <div class="action-center-group">
+                            <button type="button" class="btn-flag" id="btn-flag-question">
+                                &#9873; Ragu-ragu
+                            </button>
+                            <button type="button" class="btn-primary" id="btn-check-answer">
+                                Kunci &amp; Cek Jawaban
+                            </button>
+                        </div>
+
+                        <button type="button" class="btn-secondary" id="btn-next-question">
+                            Selanjutnya &rarr;
+                        </button>
+                    </div>
+
+                    <!-- Panel Pembahasan & Audit Eliminasi Opsi -->
+                    <div class="explanation-card hidden" id="explanation-box">
+                        <div class="explanation-header" id="explanation-status">
+                            <!-- Status Benar / Salah -->
+                        </div>
+                        <div class="explanation-body" id="explanation-text">
+                            <!-- Penjelasan detail -->
+                        </div>
                     </div>
                 </div>
             </div>
 
-            <div class="mode-tabs">
-                <button id="tab-quiz" class="mode-tab active" onclick="switchWorkspaceTab('quiz')">🎯 Arena Kuis Per Kisi-Kisi</button>
-                <button id="tab-kisikisi" class="mode-tab" onclick="switchWorkspaceTab('kisikisi')">📋 Daftar Lengkap Kisi-Kisi</button>
-            </div>
-
-            <!-- SUB-TAB A: KUIS INTERAKTIF -->
-            <div id="panel-quiz">
-                <div class="quiz-controls">
-                    <div class="ctrl-group">
-                        <label for="filter-type">Bentuk Soal</label>
-                        <select id="filter-type" onchange="resetShuffleAndLoad()">
-                            <option value="ALL">Semua Bentuk (PG, PGK, B-S)</option>
-                            <option value="PG">Pilihan Ganda (PG)</option>
-                            <option value="PGK">Pilihan Ganda Kompleks (PGK)</option>
-                            <option value="BS">Benar / Salah Majemuk (B-S)</option>
-                        </select>
-                    </div>
-                    <div class="ctrl-group">
-                        <label for="filter-indicator">Pilih Nomor Indikator</label>
-                        <select id="filter-indicator" onchange="loadSpecificQuestion()">
-                            <option value="ALL">Acak Semua Indikator (Anti-Ulang)</option>
-                        </select>
+            <!-- Navigasi Nomor Soal (Lompat Cepat) -->
+            <div class="navigator-panel">
+                <div class="navigator-header">
+                    <span>Navigasi Nomor Soal</span>
+                    <div class="legend-group">
+                        <span class="legend-item"><i class="dot dot-current"></i> Aktif</span>
+                        <span class="legend-item"><i class="dot dot-correct"></i> Benar</span>
+                        <span class="legend-item"><i class="dot dot-wrong"></i> Salah</span>
+                        <span class="legend-item"><i class="dot dot-flag"></i> Ragu</span>
                     </div>
                 </div>
+                <div class="question-nav-grid" id="question-nav-grid">
+                    <!-- Kotak nomor 1..N -->
+                </div>
+            </div>
+        </section>
 
-                <div class="scoreboard">
-                    <div class="score-card">
-                        <span>Sisa Soal di Kantong</span>
-                        <strong id="sb-remaining">0</strong>
+        <!-- =========================================================
+             VIEW 3: RINGKASAN HASIL & ANALISIS KOGNITIF
+             ========================================================= -->
+        <section id="result-view" class="view-section hidden">
+            <div class="result-card">
+                <div class="result-badge" id="result-tier-badge">DIAGNOSTIK AKHIR SESI</div>
+                <h2 id="result-subject-name">Hasil Latihan Mata Pelajaran</h2>
+                <p class="result-subtitle" id="result-feedback-text">
+                    Evaluasi capaian terhadap standar kelulusan soal HOTS kelas X.
+                </p>
+
+                <div class="result-score-grid">
+                    <div class="score-box">
+                        <span>Skor Akhir</span>
+                        <strong id="result-score-percent">0%</strong>
                     </div>
-                    <div class="score-card">
+                    <div class="score-box">
                         <span>Benar</span>
-                        <strong id="sb-correct" class="text-success">0</strong>
+                        <strong class="text-emerald" id="result-correct-count">0</strong>
                     </div>
-                    <div class="score-card">
+                    <div class="score-box">
                         <span>Salah</span>
-                        <strong id="sb-wrong" class="text-danger">0</strong>
+                        <strong class="text-rose" id="result-wrong-count">0</strong>
                     </div>
-                    <div class="score-card">
-                        <span>Akurasi Mapel</span>
-                        <strong id="sb-acc">0%</strong>
+                    <div class="score-box">
+                        <span>Waktu</span>
+                        <strong id="result-time-spent">00:00</strong>
                     </div>
                 </div>
 
-                <div id="question-box" class="question-card"></div>
-            </div>
-
-            <!-- SUB-TAB B: TABEL KISI-KISI LENGKAP -->
-            <div id="panel-kisikisi" class="hidden">
-                <div class="kisi-table-wrap">
-                    <table class="kisi-table">
-                        <thead>
-                            <tr>
-                                <th>No.</th>
-                                <th>Topik / Materi</th>
-                                <th>Indikator Soal Resmi</th>
-                                <th>Level</th>
-                                <th>Bentuk</th>
-                                <th>Aksi</th>
-                            </tr>
-                        </thead>
-                        <tbody id="kisi-tbody"></tbody>
-                    </table>
+                <div class="result-actions">
+                    <button type="button" class="btn-secondary" id="btn-review-wrong">
+                        Bedah Ulang Soal Salah
+                    </button>
+                    <button type="button" class="btn-primary" id="btn-finish-to-home">
+                        Kembali ke Daftar Mapel
+                    </button>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Registry Bank Soal -->
+    <!-- Inisialisasi Global Bank Soal & Kontrol Tema/Font Instan -->
     <script>
-        window.QUIZ_BANK = {};
+        window.QUIZ_BANK = window.QUIZ_BANK || {};
+
+        (function initAppearance() {
+            const root = document.documentElement;
+            const savedTheme = localStorage.getItem('asas_theme') || 'obsidian';
+            const savedFont = parseInt(localStorage.getItem('asas_font_scale') || '100', 10);
+
+            root.setAttribute('data-theme', savedTheme);
+            root.style.setProperty('--reading-scale', savedFont + '%');
+
+            window.addEventListener('DOMContentLoaded', () => {
+                const themeBtn = document.getElementById('btn-theme-toggle');
+                const themeIcon = document.getElementById('theme-icon');
+                const themeLabel = document.getElementById('theme-label');
+
+                function syncThemeButton(theme) {
+                    if (!themeIcon || !themeLabel) return;
+                    if (theme === 'paper') {
+                        themeIcon.textContent = '🌙';
+                        themeLabel.textContent = 'Mode Obsidian';
+                    } else {
+                        themeIcon.textContent = '☀️';
+                        themeLabel.textContent = 'Mode Kertas';
+                    }
+                }
+
+                syncThemeButton(savedTheme);
+
+                if (themeBtn) {
+                    themeBtn.addEventListener('click', () => {
+                        const current = root.getAttribute('data-theme');
+                        const next = current === 'obsidian' ? 'paper' : 'obsidian';
+                        root.setAttribute('data-theme', next);
+                        localStorage.setItem('asas_theme', next);
+                        syncThemeButton(next);
+                    });
+                }
+
+                let currentScale = savedFont;
+                const applyScale = (val) => {
+                    currentScale = Math.min(125, Math.max(90, val));
+                    root.style.setProperty('--reading-scale', currentScale + '%');
+                    localStorage.setItem('asas_font_scale', String(currentScale));
+                };
+
+                document.getElementById('btn-font-dec')?.addEventListener('click', () => applyScale(currentScale - 5));
+                document.getElementById('btn-font-reset')?.addEventListener('click', () => applyScale(100));
+                document.getElementById('btn-font-inc')?.addEventListener('click', () => applyScale(currentScale + 5));
+            });
+        })();
     </script>
-    <!-- Kloter 1: IPA & Matematika (Aktif) -->
-    <script src="bank_ipa_mtk.js"></script>
-    <!-- Kloter 2-4: Tambahkan file berikut setelah dikirim pada giliran berikutnya -->
-    <script src="bank_bahasa.js" onerror="console.info('bank_bahasa.js belum ditambahkan')"></script>
-    <script src="bank_ips.js" onerror="console.info('bank_ips.js belum ditambahkan')"></script>
-    <script src="bank_pai.js" onerror="console.info('bank_pai.js belum ditambahkan')"></script>
-    <!-- Mesin Utama -->
-    <script src="app.js"></script>
+
+    <!-- 4 File Bank Soal Kisi-Kisi Lengkap (16 Mata Pelajaran) dengan Cache Buster -->
+    <script src="bank_ipa_mtk.js?v=2.2"></script>
+    <script src="bank_bahasa.js?v=2.2"></script>
+    <script src="bank_ips.js?v=2.2"></script>
+    <script src="bank_pai.js?v=2.2"></script>
+
+    <!-- Logika Utama Aplikasi -->
+    <script src="app.js?v=2.2"></script>
 </body>
 </html>
