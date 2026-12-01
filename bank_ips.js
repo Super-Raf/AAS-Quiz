@@ -2962,3 +2962,4 @@ window.QUIZ_BANK.SOS = [
     explanation: "Pernyataan 1 Benar. Pernyataan 2 Salah (identitas primordial/kelompok berjalan selaras dengan identitas nasional dalam masyarakat multikultural). Pernyataan 3 Benar. Pernyataan 4 Benar."
   }
 ];
+window.QUIZ_BANK.PPC = window.QUIZ_BANK.PPN;

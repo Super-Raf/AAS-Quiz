@@ -2915,3 +2915,6 @@ window.QUIZ_BANK.SKI = [
     "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 3 Benar. Pernyataan 4 Salah karena masa kekhalifahan Abu Bakar r.a. berlangsung sekitar dua tahun lebih (11–13 H) dan beliau wafat serta dimakamkan di Madinah."
   }
 ];
+
+window.QUIZ_BANK.FQH = window.QUIZ_BANK.FIQ;
+window.QUIZ_BANK.AQH = window.QUIZ_BANK.QUR;
