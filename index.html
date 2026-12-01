@@ -22,12 +22,8 @@
     </script>
     <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 
-    <link rel="stylesheet" href="style.css?v=2.2">
+    <link rel="stylesheet" href="style.css?v=2.3">
 </head>
-<script src="bank_ipa.js"></script>
-<script src="bank_ips.js"></script>
-<script src="bank_bahasa.js"></script>
-<script src="app.js"></script>
 <body>
     <!-- Top Command Navigation Bar -->
     <header class="topbar">
@@ -123,7 +119,6 @@
              VIEW 2: ARENA PENGERJAAN SOAL (SPLIT-PANE READER)
              ========================================================= -->
         <section id="quiz-view" class="view-section hidden">
-            <!-- Header Kontrol Ujian -->
             <div class="quiz-header-bar">
                 <div class="quiz-header-left">
                     <button type="button" class="btn-ghost" id="btn-back-dashboard">
@@ -148,14 +143,11 @@
                 </div>
             </div>
 
-            <!-- Bar Progres Nomor Soal -->
             <div class="progress-track">
                 <div class="progress-fill" id="quiz-progress-bar" style="width: 0%;"></div>
             </div>
 
-            <!-- Workspace Utama: Wacana Literasi (Kiri) + Soal & Kisi-Kisi (Kanan) -->
             <div class="quiz-workspace" id="quiz-workspace">
-                <!-- Panel Kiri: Stimulus Wacana & Indikator Kisi-Kisi -->
                 <article class="stimulus-pane" id="stimulus-pane">
                     <div class="pane-header">
                         <span class="pane-tag">WACANA &amp; DATA SOAL</span>
@@ -166,12 +158,9 @@
                         Indikator kisi-kisi akan tampil di sini.
                     </div>
 
-                    <div class="stimulus-body" id="question-stimulus">
-                        <!-- Isi bacaan, tabel data, atau kutipan kasus -->
-                    </div>
+                    <div class="stimulus-body" id="question-stimulus"></div>
                 </article>
 
-                <!-- Panel Kanan: Nomor, Level, Kisi-Kisi Resmi, Pertanyaan, & Opsi -->
                 <div class="interaction-pane">
                     <div class="question-meta-row" id="question-meta-row">
                         <div class="q-meta-left">
@@ -188,15 +177,10 @@
                         Pertanyaan soal akan tampil di sini...
                     </div>
 
-                    <!-- Instruksi Khusus PG Kompleks / Benar-Salah -->
                     <div class="question-instruction hidden" id="question-instruction"></div>
 
-                    <!-- Container Pilihan Jawaban (PG / PGX / BS) -->
-                    <div class="options-container" id="options-container">
-                        <!-- Dirender dinamis oleh app.js -->
-                    </div>
+                    <div class="options-container" id="options-container"></div>
 
-                    <!-- Tombol Aksi Utama -->
                     <div class="quiz-action-bar">
                         <button type="button" class="btn-secondary" id="btn-prev-question">
                             &larr; Sebelumnya
@@ -216,19 +200,13 @@
                         </button>
                     </div>
 
-                    <!-- Panel Pembahasan & Audit Eliminasi Opsi -->
                     <div class="explanation-card hidden" id="explanation-box">
-                        <div class="explanation-header" id="explanation-status">
-                            <!-- Status Benar / Salah -->
-                        </div>
-                        <div class="explanation-body" id="explanation-text">
-                            <!-- Penjelasan detail -->
-                        </div>
+                        <div class="explanation-header" id="explanation-status"></div>
+                        <div class="explanation-body" id="explanation-text"></div>
                     </div>
                 </div>
             </div>
 
-            <!-- Navigasi Nomor Soal (Lompat Cepat) -->
             <div class="navigator-panel">
                 <div class="navigator-header">
                     <span>Navigasi Nomor Soal</span>
@@ -239,9 +217,7 @@
                         <span class="legend-item"><i class="dot dot-flag"></i> Ragu</span>
                     </div>
                 </div>
-                <div class="question-nav-grid" id="question-nav-grid">
-                    <!-- Kotak nomor 1..N -->
-                </div>
+                <div class="question-nav-grid" id="question-nav-grid"></div>
             </div>
         </section>
 
@@ -341,13 +317,14 @@
         })();
     </script>
 
-    <!-- 4 File Bank Soal Kisi-Kisi Lengkap (16 Mata Pelajaran) dengan Cache Buster -->
-    <script src="bank_ipa_mtk.js?v=2.2"></script>
-    <script src="bank_bahasa.js?v=2.2"></script>
-    <script src="bank_ips.js?v=2.2"></script>
-    <script src="bank_pai.js?v=2.2"></script>
+    <!-- 4 File Bank Soal Kisi-Kisi Lengkap (16 Mata Pelajaran) -->
+    <!-- Pastikan nama file di bawah ini SAMA PERSIS dengan nama file di GitHub -->
+    <script src="bank_ipa_mtk.js?v=2.3"></script>
+    <script src="bank_bahasa.js?v=2.3"></script>
+    <script src="bank_ips.js?v=2.3"></script>
+    <script src="bank_agama.js?v=2.3"></script>
 
-    <!-- Logika Utama Aplikasi -->
-    <script src="app.js?v=2.2"></script>
+    <!-- Logika Utama Aplikasi (Wajib Paling Bawah) -->
+    <script src="app.js?v=2.3"></script>
 </body>
 </html>
