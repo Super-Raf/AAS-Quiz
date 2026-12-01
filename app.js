@@ -79,7 +79,22 @@
         }
         return state.progress[code];
     }
-
+function seededShuffle(array, seedStr) {
+        const arr = [...array];
+        let hash = 2166136261;
+        for (let i = 0; i < seedStr.length; i++) {
+            hash ^= seedStr.charCodeAt(i);
+            hash = Math.imul(hash, 16777619);
+        }
+        for (let i = arr.length - 1; i > 0; i--) {
+            hash ^= hash << 13;
+            hash ^= hash >>> 17;
+            hash ^= hash << 5;
+            const j = (hash >>> 0) % (i + 1);
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+    }
     function normalizeQuestion(rawQ, subjectCode, idx) {
         const qId = rawQ.id || `${subjectCode}-${idx + 1}`;
         const rawType = String(rawQ.type || 'PG').toUpperCase();
