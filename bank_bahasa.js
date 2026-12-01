@@ -1,1284 +1,1751 @@
-window.QUIZ_BANK.BIN = [
+/* ==========================================================================
+   ASAS MASTERY STUDIO v2.2 — BANK SOAL BAHASA (BAGIAN 1: IND — 30 SOAL)
+   Mencakup: Teks LHO, Teks Anekdot, Hikayat, EYD V, & Kalimat Efektif
+   ========================================================================== */
+
+window.QUIZ_BANK = window.QUIZ_BANK || {};
+
+/* ==========================================================================
+   1. BAHASA INDONESIA (IND) — 30 INDIKATOR RESMI
+   ========================================================================== */
+window.QUIZ_BANK.IND = [
     {
-        id: 'BIN-1', no: 1, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L3', type: 'PG',
-        indicator: 'Disajikan sebuah teks Observasi, murid mampu menentukan inti pokok dalam laporan hasil Observasi dengan benar.',
-        stimulus: 'Mangrove merupakan ekosistem hutan pantai yang tumbuh di wilayah pasang surut air laut dan muara sungai berlumpur. Akar napas dan akar tunjang pada pohon mangrove berfungsi menahan abrasi gelombang laut, menyaring polutan perairan, serta menjadi habitat pemijahan berbagai jenis ikan, udang, dan kepiting.',
-        question: 'Inti pokok yang dibahas dalam kutipan teks laporan hasil observasi tersebut adalah ....',
+        id: "IND-1",
+        no: 1,
+        topic: "Teks Laporan Hasil Observasi (LHO): Tujuan & Sifat Objektif",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan kutipan teks laporan hasil observasi mengenai ekosistem hutan bakau, peserta didik dapat menentukan karakteristik utama teks LHO sebagai teks faktual dan objektif.",
+        stimulus: "<p>Hutan mangrove atau hutan bakau merupakan ekosistem hutan yang tumbuh di zona pasang surut garis pantai tropis dan subtropis. Berdasarkan data Kementerian Lingkungan Hidup dan Kehutanan, Indonesia memiliki sekitar $3,36\\text{ juta hektare}$ kawasan mangrove yang berfungsi meredam gelombang abrasi serta menyerap karbon hingga empat kali lebih banyak dibandingkan hutan hujan tropis daratan.</p>",
+        question: "Ciri kebahasaan dan isi yang membuktikan bahwa kutipan tersebut merupakan bagian dari <strong>teks laporan hasil observasi (LHO)</strong> adalah ....",
         options: [
-            'Cara membudidayakan kepiting bakau di muara sungai',
-            'Pengertian ekosistem mangrove beserta fungsi ekologis perakarannya',
-            'Dampak kerusakan hutan pantai akibat pencemaran limbah industri',
-            'Jenis-jenis ikan yang hidup di perairan laut dalam',
-            'Perbedaan antara akar napas dan akar serabut pada tumbuhan darat'
+            "Menggunakan alur cerita imajinatif dengan tokoh binatang yang dapat berbicara layaknya manusia",
+            "Menyajikan informasi faktual berdasarkan pengamatan dan data ilmiah secara objektif tanpa opini emosional penulis",
+            "Bertujuan membujuk pembaca agar membeli bibit pohon bakau dari perusahaan tertentu",
+            "Memuat sindiran tajam yang dibalut kelucuan terhadap kebijakan tata ruang pesisir",
+            "Mengisahkan pengalaman pribadi penulis saat berlibur di pantai bersama keluarganya"
         ],
-        answer: 1,
-        explanation: 'Kalimat pertama mendefinisikan mangrove, sedangkan kalimat kedua menjelaskan fungsi akar mangrove (menahan abrasi, menyaring polutan, dan habitat biota).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Teks LHO disusun berdasarkan fakta empiris hasil pengamatan dan kajian ilmiah yang disajikan secara objektif, netral, dan sistematis.<br><strong>Audit Pengecoh:</strong> Opsi A adalah fabel/hikayat; Opsi C adalah teks persuasi/iklan; Opsi D adalah teks anekdot; Opsi E adalah teks narasi/rekon pribadi."
     },
     {
-        id: 'BIN-2', no: 2, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah teks Observasi, murid mampu memahami dan menentukan ciri kutipan teks laporan hasil Observasi dengan benar.',
-        stimulus: 'Komodo (Varanus komodoensis) adalah spesies kadal terbesar di dunia yang hidup endemik di Pulau Komodo, Rinca, Flores, dan Gili Motang. Panjang tubuh komodo dewasa rata-rata mencapai 2 hingga 3 meter dengan berat sekitar 70 kilogram.',
-        question: 'Ciri utama teks laporan hasil observasi yang tampak jelas pada kutipan tersebut adalah ....',
+        id: "IND-2",
+        no: 2,
+        topic: "Struktur Teks Laporan Hasil Observasi",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan tiga paragraf acak dari teks LHO tentang kunang-kunang, peserta didik dapat mengidentifikasi bagian pernyataan umum, deskripsi bagian, dan deskripsi manfaat.",
+        stimulus: "<p>Cermati kutipan berikut: <em>Bioluminesensi pada kunang-kunang (Lampyridae) dihasilkan oleh reaksi kimia antara senyawa luciferin, enzim luciferase, adenosin trifosfat (ATP), dan oksigen di dalam organ fotofor pada bagian bawah abdomen. Cahaya dingin yang dipancarkan umumnya berwarna kuning kehijauan dengan panjang gelombang $510 - 670\\text{ nanometer}$ dan berfungsi sebagai sinyal komunikasi untuk menarik pasangan sekaligus peringatan bagi predator.</em></p>",
+        question: "Dalam struktur teks laporan hasil observasi, kutipan paragraf tersebut tepat ditempatkan pada bagian ....",
         options: [
-            'Mengandung unsur humor dan sindiran halus terhadap pengelola wisata',
-            'Bersifat objektif, faktual, dan menyajikan data ilmiah hasil pengamatan',
-            'Memuat rangkaian peristiwa kronologis disertai konflik antartokoh',
-            'Menggunakan majas hiperbola dan kalimat ajakan persuasif',
-            'Menonjolkan sudut pandang perasaan pribadi penulis'
+            "Pernyataan umum (definisi klasifikasi awal)",
+            "Deskripsi bagian (perincian mekanisme organ dan ciri fisik objek)",
+            "Koda dan orientasi tokoh",
+            "Abstraksi dan krisis peristiwa",
+            "Argumentasi sanggahan debat"
         ],
-        answer: 1,
-        explanation: 'Teks LHO dicirikan oleh penyampaian fakta objektif, pencantuman nama ilmiah (Varanus komodoensis), serta data ukuran yang terukur tanpa opini pribadi.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Paragraf tersebut memerinci bagian tubuh spesifik (organ fotofor pada abdomen) beserta mekanisme kerja bioluminesensi secara detail sehingga termasuk <strong>deskripsi bagian</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A hanya berisi klasifikasi umum; Opsi C dan D adalah struktur anekdot/cerpen."
     },
     {
-        id: 'BIN-3', no: 3, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah teks Observasi, murid mampu memahami dan menentukan struktur kutipan teks laporan hasil Observasi dengan benar.',
-        stimulus: 'Kunang-kunang adalah serangga bersayap dari famili Lampyridae yang mampu memancarkan cahaya dingin dari bagian bawah abdomennya. Cahaya tersebut dihasilkan melalui reaksi bioluminesensi yang melibatkan senyawa lusiferin dan enzim lusiferase.',
-        question: 'Kutipan tersebut termasuk bagian struktur teks laporan hasil observasi berupa ....',
+        id: "IND-3",
+        no: 3,
+        topic: "Kalimat Definisi dan Kalimat Deskripsi dalam Teks LHO",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan beberapa kalimat dari teks laporan hasil observasi, peserta didik dapat membedakan kalimat definisi yang menggunakan verba relasional dengan kalimat deskripsi.",
+        stimulus: "<p>Perhatikan kalimat-kalimat berikut dalam teks LHO tentang anggrek bulan: (1) Anggrek bulan (<em>Phalaenopsis amabilis</em>) adalah salah satu tanaman hias epifit yang ditetapkan sebagai Puspa Pesona Indonesia; (2) Tanaman ini menempel pada batang pohon inang tanpa mengambil sari makanan dari inangnya; (3) Kelopak bunganya berwarna putih bersih dengan bagian bibir bunga bersemu kuning keemasan; (4) Akar anggrek bulan berbentuk silindris berdaging dan dilapisi jaringan velamen untuk menyerap kelembapan udara.</p>",
+        question: "Kalimat yang tergolong sebagai <strong>kalimat definisi</strong> dalam kutipan teks LHO tersebut ditunjukkan oleh nomor ....",
         options: [
-            'Deskripsi bagian',
-            'Pernyataan umum (klasifikasi)',
-            'Deskripsi manfaat',
-            'Simpulan akhir',
-            'Orientasi peristiwa'
+            "1",
+            "2",
+            "3",
+            "4",
+            "2 dan 4"
         ],
-        answer: 1,
-        explanation: 'Pernyataan umum berisi definisi, klasifikasi ilmiah (famili Lampyridae), dan gambaran umum objek yang diobservasi.'
+        answer: "A",
+        explanation: "<strong>Analisis Kunci (A):</strong> Kalimat (1) menggunakan verba kopulatif/relasional <strong><em>adalah</em></strong> untuk mendefinisikan pengertian serta klasifikasi umum <em>Phalaenopsis amabilis</em>. Kalimat (2), (3), dan (4) merinci ciri fisik dan cara hidup sehingga termasuk <strong>kalimat deskripsi</strong>.<br><strong>Audit Pengecoh:</strong> Opsi B, C, D, dan E merupakan rincian deskriptif objek."
     },
     {
-        id: 'BIN-4', no: 4, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah teks Observasi, murid mampu menentukan kaidah kebahasaan berupa kalimat deskripsi dengan benar.',
-        stimulus: '(1) Terumbu karang merupakan ekosistem bawah laut yang dibangun oleh koloni hewan karang penghasil kalsium karbonat. (2) Polip karang memiliki tubuh lunak berbentuk silinder dengan tentakel-tentakel kecil di sekeliling mulutnya. (3) Selain memperindah dasar laut, terumbu karang melindungi garis pantai dari hempasan ombak. (4) Pelestarian terumbu karang perlu dilakukan secara berkelanjutan.',
-        question: 'Kalimat deskripsi yang menggambarkan rincian bagian fisik objek ditunjukkan oleh kalimat nomor ....',
-        options: ['(1)', '(2)', '(3)', '(4)', '(1) dan (4)'],
-        answer: 1,
-        explanation: 'Kalimat (1) adalah kalimat definisi, kalimat (3) menjelaskan manfaat, dan kalimat (2) adalah kalimat deskripsi karena merinci bentuk serta bagian tubuh polip karang.'
-    },
-    {
-        id: 'BIN-5', no: 5, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L3', type: 'PG',
-        indicator: 'Disajikan sebuah teks Observasi, murid mampu menentukan makna kata pada kutipan teks dengan benar.',
-        stimulus: 'Beberapa spesies anggrek hutan bersifat epifit, yakni menempel pada batang pohon inang untuk memperoleh cahaya matahari tanpa menyerap sari makanan dari pohon yang ditumpanginya.',
-        question: 'Makna istilah "epifit" dalam kutipan teks tersebut adalah ....',
+        id: "IND-4",
+        no: 4,
+        topic: "Kaidah Kebahasaan Teks LHO: Frasa Nomina & Afiksasi",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan paragraf teks LHO bertema keanekaragaman hayati, peserta didik dapat mengidentifikasi kata berimbuhan (nomina turunan) dan istilah teknis bidang biologi.",
+        stimulus: "<p>Proses <strong>penyerbukan</strong> pada tanaman kopi umumnya dibantu oleh serangga lebah madu maupun hembusan angin. Keberhasilan proses tersebut sangat memengaruhi tingkat <strong>produktivitas</strong> buah kopi yang dihasilkan pada setiap musim panen.</p>",
+        question: "Makna imbuhan gabungan <em>pe-an</em> pada kata <strong>penyerbukan</strong> dalam konteks kalimat tersebut adalah ....",
         options: [
-            'Tumbuhan parasit yang mengambil seluruh nutrisi dari batang inangnya',
-            'Tumbuhan yang menumpang hidup pada tumbuhan lain tanpa merugikan inangnya',
-            'Tumbuhan air yang mengapung bebas di permukaan rawa',
-            'Tumbuhan yang hidup dari sisa-sisa pelapukan kayu mati',
-            'Tumbuhan yang mampu bertahan hidup di wilayah gurun kering'
+            "Menyatakan tempat berlangsungnya suatu kegiatan",
+            "Menyatakan proses, cara, atau perbuatan menyebarkan serbuk sari ke kepala putik",
+            "Menyatakan kumpulan benda sejenis dalam jumlah banyak",
+            "Menyatakan alat yang digunakan untuk memanen biji kopi",
+            "Menyatakan pelaku yang melakukan pekerjaan pertanian"
         ],
-        answer: 1,
-        explanation: 'Epifit berasal dari bahasa Yunani (epi = di atas, phyton = tumbuhan), yakni tumbuhan yang menempel pada tumbuhan lain hanya sebagai tempat bertumpu tanpa menjadi parasit.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Konfiks <em>pe(N)-an</em> pada kata dasar <em>serbuk</em> membentuk nomina abstrak yang bermakna <strong>proses atau peristiwa</strong> jatuhnya serbuk sari ke kepala putik.<br><strong>Audit Pengecoh:</strong> Opsi A merujuk makna tempat (seperti <em>perkantoran</em>); Opsi C, D, dan E tidak sesuai konteks."
     },
     {
-        id: 'BIN-6', no: 6, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah teks Observasi, murid mampu memahami dan menentukan struktur berdasarkan kutipan dengan benar.',
-        stimulus: 'Dalam bidang industri pangan, rumput laut jenis Eucheuma cottonii diolah menjadi karaginan yang berfungsi sebagai bahan pengental alami pada es krim, jeli, dan produk susu. Sementara itu, di bidang farmasi, ekstraknya dimanfaatkan sebagai bahan kapsul obat.',
-        question: 'Struktur teks laporan hasil observasi yang tampak pada kutipan di atas adalah ....',
+        id: "IND-5",
+        no: 5,
+        topic: "Menyunting Ketidakpaduan Informasi dalam Teks LHO",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan satu paragraf teks LHO yang menyisipkan satu kalimat opini subjektif penulis, peserta didik dapat mengidentifikasi kalimat sumbang yang harus diperbaiki.",
+        stimulus: "<p>(1) Komodo (<em>Varanus komodoensis</em>) merupakan spesies kadal terbesar di dunia yang hidup endemik di Pulau Komodo, Rinca, Flores, dan Gili Motang. (2) Panjang tubuh komodo dewasa dapat mencapai $3\\text{ meter}$ dengan bobot sekitar $70\\text{ kilogram}$. (3) Menurut saya, wajah reptil raksasa ini terlihat sangat menyeramkan sehingga wisatawan sebaiknya tidak usah berkunjung ke sana. (4) Air liur komodo mengandung berbagai bakteri patogen serta kelenjar bisa yang membantu melumpuhkan mangsanya.</p>",
+        question: "Kalimat yang tidak sesuai dengan kaidah objektivitas teks laporan hasil observasi sehingga perlu dihilangkan atau disunting adalah kalimat nomor ....",
         options: [
-            'Pernyataan umum',
-            'Deskripsi bagian',
-            'Deskripsi manfaat',
-            'Klasifikasi umum',
-            'Abstraksi'
+            "1",
+            "2",
+            "3",
+            "4",
+            "1 dan 4"
         ],
-        answer: 2,
-        explanation: 'Kutipan tersebut memaparkan kegunaan dan nilai guna rumput laut dalam industri pangan dan farmasi, sehingga merupakan bagian Deskripsi Manfaat.'
+        answer: "C",
+        explanation: "<strong>Analisis Kunci (C):</strong> Kalimat (3) memuat frasa penilaian subjektif (<em>Menurut saya, sangat menyeramkan</em>) dan ajakan emosional yang melanggar prinsip objektivitas teks LHO.<br><strong>Audit Pengecoh:</strong> Kalimat (1), (2), dan (4) berisi fakta ilmiah yang terukur."
     },
     {
-        id: 'BIN-7', no: 7, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah teks Observasi, murid mampu menentukan ide pokok laporan hasil observasi dengan benar.',
-        stimulus: 'Kelelawar memiliki kemampuan ekolokasi yang sangat presisi untuk bernavigasi dalam kegelapan malam. Hewan mamalia ini memancarkan gelombang ultrasonik berfrekuensi tinggi melalui mulut atau hidungnya, lalu menangkap kembali pantulan gelombang tersebut menggunakan telinganya yang peka untuk mengetahui jarak dan ukuran mangsa.',
-        question: 'Ide pokok paragraf laporan hasil observasi di atas adalah ....',
+        id: "IND-6",
+        no: 6,
+        topic: "Teks Anekdot: Hakikat, Tujuan & Makna Tersirat",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan teks anekdot bertema layanan publik atau lingkungan, peserta didik dapat menyimpulkan kritik sosial yang disampaikan secara tersirat oleh penulis.",
+        stimulus: "<p>Di sebuah halte bus yang dipenuhi asap knalpot hitam pekat, seorang warga bertanya kepada petugas kebersihan kota, &ldquo;Pak, mengapa papan imbauan <em>Jagalah Udara Bersih Kota Kita</em> dipasang tepat di sebelah cerobong bus tua yang sedang mogok itu?&rdquo; Petugas kebersihan menjawab santai, &ldquo;Supaya asapnya tahu aturan, Mas, kalau belum bisa dibaca ya minimal dihafalkan dulu oleh penumpang yang batuk-batuk.&rdquo;</p>",
+        question: "Kritik sosial tersirat yang hendak disampaikan melalui teks anekdot tersebut adalah ....",
         options: [
-            'Kelelawar merupakan satu-satunya mamalia yang dapat terbang',
-            'Mekanisme dan fungsi kemampuan ekolokasi pada kelelawar',
-            'Frekuensi gelombang ultrasonik di atas batas pendengaran manusia',
-            'Jenis-jenis serangga yang menjadi mangsa utama kelelawar malam',
-            'Bentuk daun telinga kelelawar yang lebar dan sensitif'
+            "Petugas kebersihan kota harus bertugas memperbaiki mesin bus yang mogok di jalan raya",
+            "Slogan dan imbauan menjaga kebersihan udara sering kali hanya menjadi pajangan tanpa disertai tindakan nyata penertiban kendaraan beremisi tinggi",
+            "Penumpang bus kota dilarang membaca papan pengumuman saat menunggu angkutan umum",
+            "Asap kendaraan bermotor dapat hilang dengan sendirinya apabila dipasang banyak spanduk",
+            "Masyarakat tidak perlu peduli terhadap pencemaran udara di kawasan perkotaan"
         ],
-        answer: 1,
-        explanation: 'Kalimat utama berada di awal paragraf (deduktif) yang membahas kemampuan ekolokasi kelelawar, lalu dijelaskan cara kerjanya pada kalimat berikutnya.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Anekdot menggunakan humor ironis untuk menyindir kesenjangan antara banyaknya slogan/spanduk kelestarian lingkungan dengan lemahnya tindakan konkret mengatasi sumber polusi.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menafsirkan dialog secara harfiah dan keliru."
     },
     {
-        id: 'BIN-8', no: 8, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L5', type: 'PG',
-        indicator: 'Disajikan sebuah kutipan teks observasi, murid mampu memahami permasalahan dengan benar.',
-        stimulus: 'Hasil pemantauan kualitas air Sungai Brantas bagian hilir menunjukkan peningkatan kadar mikroplastik dan limbah detergen rumah tangga sebesar 35% dalam dua tahun terakhir. Kondisi ini menurunkan kadar oksigen terlarut dan menyebabkan berkurangnya populasi ikan endemik sungai.',
-        question: 'Permasalahan utama yang terungkap dalam kutipan laporan observasi tersebut adalah ....',
+        id: "IND-7",
+        no: 7,
+        topic: "Struktur Teks Anekdot (Abstraksi, Orientasi, Krisis, Reaksi, Koda)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kutipan bagian teks anekdot yang menampilkan puncak kejanggalan atau sindiran utama, peserta didik dapat menentukan bagian krisis dan reaksi.",
+        stimulus: "<p>Perhatikan potongan teks anekdot berikut: <em>Ketika sidang pemeriksaan kasus pencurian sandal jepit berlangsung, terdakwa terkejut mendengar tuntutan hukuman lima tahun penjara. Dengan polos ia bertanya kepada hakim, &ldquo;Yang Mulia, kalau mencuri satu sandal jepit dituntut lima tahun, kira-kira berapa menit hukuman untuk pejabat yang mencuri uang miliaran rupiah?&rdquo; Ruang sidang seketika hening dan hakim terdiam sambil membetulkan letak kacamatanya.</em></p>",
+        question: "Bagian struktur teks anekdot yang tampak pada pertanyaan mengejutkan terdakwa serta sikap hakim yang terdiam secara berturut-turut adalah ....",
         options: [
-            'Pembangunan bendungan baru menghambat aliran air ke hilir',
-            'Pencemaran mikroplastik dan limbah detergen menurunkan oksigen terlarut serta populasi ikan endemik',
-            'Penangkapan ikan secara berlebihan oleh nelayan tradisional',
-            'Pendangkalan dasar sungai akibat sedimentasi lumpur vulkanik',
-            'Kurangnya jenis ikan budi daya di sepanjang bantaran sungai'
+            "Abstraksi dan orientasi",
+            "Krisis (puncak masalah/sindiran) dan reaksi (tanggapan atas krisis)",
+            "Orientasi dan koda",
+            "Koda dan abstraksi",
+            "Tesis dan penegasan ulang"
         ],
-        answer: 1,
-        explanation: 'Masalah inti yang dilaporkan adalah naiknya mikroplastik dan detergen sebesar 35% yang berdampak langsung pada penurunan oksigen terlarut dan ikan endemik.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• <strong>Krisis</strong> merupakan bagian puncak peristiwa yang memunculkan kejanggalan, kelucuan, atau sindiran tajam.<br>• <strong>Reaksi</strong> merupakan tanggapan tokoh lain (hakim terdiam) terhadap krisis yang terjadi.<br><strong>Audit Pengecoh:</strong> Opsi A adalah pembuka cerita; Opsi C dan D menempatkan koda (penutup) di awal; Opsi E adalah struktur teks eksposisi."
     },
     {
-        id: 'BIN-9', no: 9, topic: 'Teks Anekdot', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah kutipan teks anekdot, murid mampu memahami dan menentukan fenomena sosial yang diulas dalam teks dengan benar.',
-        stimulus: 'Di sebuah ruang tunggu kantor pelayanan publik, seorang warga bertanya kepada petugas, "Pak, syarat mengurus surat keterangan tidak mampu apa saja?" Petugas menjawab santai, "Cukup bawa fotokopi KTP, KK, surat pengantar RT, dan biaya administrasi lima ratus ribu rupiah." Warga itu terdiam lalu berkata, "Kalau saya punya uang lima ratus ribu, saya tidak jadi mengurus surat tidak mampu, Pak."',
-        question: 'Fenomena sosial yang disoroti dalam kutipan teks anekdot tersebut adalah ....',
+        id: "IND-8",
+        no: 8,
+        topic: "Kaidah Kebahasaan Teks Anekdot: Kalimat Retoris & Majas Sindiran",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kutipan dialog anekdot, peserta didik dapat mengidentifikasi penggunaan kalimat retoris dan jenis majas sindiran (ironi, sinisme, sarkasme).",
+        stimulus: "<p>Melihat sungai di belakang kompleks perumahan dipenuhi tumpukan sampah plastik hingga airnya berwarna hitam pekat, seorang warga bergumam, &ldquo;Luar biasa bersih sekali sungai kita hari ini, saking bersihnya sampai-sampai ikan pun segan berenang dan memilih pindah ke akuarium.&rdquo;</p>",
+        question: "Majas sindiran yang digunakan dalam tuturan warga tersebut adalah ....",
         options: [
-            'Kesulitan warga dalam menggandakan dokumen kependudukan',
-            'Praktik pungutan liar atau biaya tidak wajar dalam layanan masyarakat tidak mampu',
-            'Ketidakpahaman warga terhadap alur birokrasi tingkat RT',
-            'Antrean panjang di kantor kelurahan pada jam istirahat',
-            'Kurangnya jumlah petugas administrasi di loket pelayanan'
+            "Majas hiperbola yang membesar-besarkan jumlah ikan di sungai",
+            "Majas ironi yang menyatakan pujian berkebalikan dengan kenyataan sebenarnya untuk menyindir secara halus",
+            "Majas personifikasi yang menyamakan sampah plastik dengan manusia",
+            "Majas metafora yang membandingkan sungai dengan lautan luas",
+            "Majas litotes yang merendahkan diri di hadapan lawan bicara"
         ],
-        answer: 1,
-        explanation: 'Ironi permintaan biaya Rp500.000 kepada warga yang mengurus surat keterangan tidak mampu menyindir praktik pungutan liar dalam pelayanan publik.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> <strong>Majas ironi</strong> mengungkapkan makna sindiran dengan memakai kata-kata pujian yang bertolak belakang dengan fakta lapangan (menyebut sungai kotor sebagai <em>luar biasa bersih</em>).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E bukan jenis majas sindiran yang sesuai dengan kutipan."
     },
     {
-        id: 'BIN-10', no: 10, topic: 'Teks Anekdot', level: 'L5', type: 'PG',
-        indicator: 'Disajikan sebuah kutipan teks Anekdot, peserta didik mampu memahami dan menentukan kritik yang diangkat dalam teks dengan benar.',
-        stimulus: 'Seorang pejabat berpidato berapi-api, "Kita harus mencintai produk dalam negeri dan hidup sederhana!" Selesai berpidato, ia langsung masuk ke mobil mewah impor keluaran terbaru sambil menenteng tas bermerek luar negeri.',
-        question: 'Kritik yang disampaikan penulis melalui kutipan anekdot tersebut ditujukan kepada ....',
+        id: "IND-9",
+        no: 9,
+        topic: "Mengubah Teks Anekdot Dialog Menjadi Narasi Prosa",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kutipan dialog langsung dalam teks anekdot, peserta didik dapat mengubahnya menjadi kalimat tidak langsung tanpa mengubah makna sindirannya.",
+        stimulus: "<p>Cermati kalimat langsung berikut: <em>Ketua panitia berkata kepada anggota rapat, &ldquo;Kita harus menghemat anggaran rapat hari ini dengan memesan konsumsi seharga sepuluh juta rupiah.&rdquo;</em></p>",
+        question: "Pengubahan kalimat langsung tersebut menjadi <strong>kalimat tidak langsung</strong> yang paling tepat sesuai kaidah tata bahasa Indonesia adalah ....",
         options: [
-            'Produsen otomotif luar negeri yang memasarkan mobil mewah',
-            'Perilaku pejabat yang tidak konsisten antara ucapan dan tindakannya (munafik)',
-            'Masyarakat yang gemar menonton pidato pejabat di televisi',
-            'Kualitas produk kerajinan lokal yang kalah bersaing',
-            'Pengawal pejabat yang membukakan pintu mobil mewah'
+            "Ketua panitia berkata kepada anggota rapat bahwa mereka harus menghemat anggaran rapat hari itu dengan memesan konsumsi seharga sepuluh juta rupiah.",
+            "Ketua panitia berkata kepada anggota rapat bahwa &ldquo;Kita harus menghemat anggaran rapat hari ini.&rdquo;",
+            "Ketua panitia mengatakan kepada anggota rapat, kita harus menghemat anggaran rapat hari ini.",
+            "Bahwa kita harus menghemat anggaran rapat hari itu, kata ketua panitia kepada anggota rapat.",
+            "Ketua panitia berkata kepada anggota rapat agar kami memesan konsumsi seharga sepuluh juta rupiah."
         ],
-        answer: 1,
-        explanation: 'Anekdot tersebut mengkritik ketidaksesuaian antara retorika ajakan hidup sederhana/cinta produk lokal dengan gaya hidup mewah pejabat itu sendiri.'
+        answer: "A",
+        explanation: "<strong>Analisis Kunci (A):</strong> Pengubahan kalimat langsung ke tidak langsung menghilangkan tanda petik ganda, menggunakan kata penghubung <em>bahwa</em>, serta menyesuaikan kata ganti orang (<em>kita</em> $\\rightarrow$ <em>mereka</em>) dan penunjuk waktu (<em>hari ini</em> $\\rightarrow$ <em>hari itu</em>).<br><strong>Audit Pengecoh:</strong> Opsi B masih memakai tanda petik; Opsi C, D, dan E tidak menyesuaikan pronomina dan struktur baku."
     },
     {
-        id: 'BIN-11', no: 11, topic: 'Teks Anekdot', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah teks Anekdot, murid mampu memahami dan menentukan pesan yang ingin disampaikan penulis dalam teks dengan benar.',
-        stimulus: 'Dua orang sahabat berdiskusi soal sampah banjir. "Setiap hujan deras, sungai kita selalu meluap." Temannya menjawab, "Wajar saja, lha wong sungai kita dijadikan tempat pembuangan kasur, kulkas, dan plastik raksasa. Sungai cuma mengembalikan titipan warga ke rumah masing-masing."',
-        question: 'Pesan moral yang ingin disampaikan penulis melalui anekdot tersebut adalah ....',
+        id: "IND-10",
+        no: 10,
+        topic: "Teks Hikayat: Karakteristik Sastra Melayu Klasik",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan kutipan teks hikayat klasik Nusantara, peserta didik dapat mengidentifikasi karakteristik utama hikayat seperti kemustahilan, kesaktian tokoh, istanasentris, dan kosakata arkais.",
+        stimulus: "<p><em>Syahdan, maka tersebutlah perkataan seorang raja besar di negeri Antah Berantah yang terlalu amat adil lagi bijaksana. Adapun permaisuri baginda tiada berputra juga, lalu bertapalah baginda di atas puncak gunung selama empat puluh hari empat puluh malam. Maka turunlah seorang dewa dari kayangan menyerahkan sebiji delima sakti; barang siapa memakannya niscaya beroleh putra yang gagah perkasa lagi sakti mandraguna.</em></p>",
+        question: "Karakteristik khas hikayat yang paling menonjol dalam kutipan sastra Melayu klasik tersebut adalah ....",
         options: [
-            'Pemerintah harus membangun tanggul sungai yang lebih tinggi setiap tahun',
-            'Masyarakat hendaknya menjaga kebersihan sungai dan tidak membuang sampah sembarangan agar tidak terjadi banjir',
-            'Warga perlu menyimpan barang bekas di dalam rumah saat musim hujan',
-            'Banjir merupakan fenomena alam murni yang tidak berkaitan dengan perilaku manusia',
-            'Sungai harus dikeruk setiap hari oleh petugas kebersihan'
+            "Latar belakang kehidupan buruh pabrik modern dan penggunaan istilah teknologi digital",
+            "Berlatar kehidupan istana kerajaan (istanasentris), mengandung unsur kemustahilan dan kesaktian, serta menggunakan kata arkais seperti <em>syahdan</em>",
+            "Menggunakan sudut pandang orang pertama akuan dalam catatan harian perjalanan",
+            "Memuat data statistik kependudukan hasil sensus pemerintah kolonial",
+            "Mengkritik kebijakan ekonomi pasar bebas melalui percakapan komedi singkat"
         ],
-        answer: 1,
-        explanation: 'Ungkapan "sungai mengembalikan titipan warga" menyadarkan pembaca bahwa banjir merupakan akibat dari kebiasaan membuang sampah ke sungai.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Ciri utama hikayat meliputi <strong>istanasentris</strong> (berpusat pada raja dan keluarga istana), <strong>kemustahilan/kesaktian</strong> (delima sakti dari kayangan), <strong>anonim</strong>, dan penggunaan <strong>kata penghubung arkais</strong> (<em>syahdan, alkisah, hatta, arkian</em>).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E merupakan ciri karya sastra modern atau teks nonsastra."
     },
     {
-        id: 'BIN-12', no: 12, topic: 'Teks Anekdot', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah teks anekdot, murid mampu menentukan topik dalam kutipan teks dengan benar.',
-        stimulus: 'Saat ujian berlangsung, Budi sibuk melirik kertas jawaban teman sebangkunya. Pengawas ujian menegur, "Budi, kenapa menengok ke kanan terus?" Budi menjawab polos, "Saya sedang memastikan jawaban teman saya tidak salah, Bu, supaya nilai kelas kita rata-rata bagus."',
-        question: 'Topik utama yang dibahas dalam kutipan teks anekdot tersebut adalah ....',
+        id: "IND-11",
+        no: 11,
+        topic: "Makna Kata Arkais dalam Teks Hikayat",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat hikayat yang mengandung kata-kata arkais (alkisah, hatta, titah, mahligai, upeti), peserta didik dapat menentukan makna leksikal kata arkais sesuai konteks.",
+        stimulus: "<p><em><strong>Hatta</strong> setelah beberapa lamanya baginda bersemayam di atas singgasana, maka datanglah utusan dari negeri seberang mempersembahkan <strong>upeti</strong> berupa emas urai dan kain sutra kepada baginda raja di dalam <strong>mahligai</strong> yang indah.</em></p>",
+        question: "Arti kata <strong>hatta</strong>, <strong>upeti</strong>, dan <strong>mahligai</strong> dalam kutipan hikayat tersebut secara berturut-turut adalah ....",
         options: [
-            'Solidaritas antarteman dalam belajar kelompok',
-            'Ketidakjujuran akademik (menyontek) saat ujian',
-            'Ketegasan pengawas dalam menyusun soal ujian',
-            'Sistem penilaian rata-rata rapor sekolah',
-            'Persaingan meraih peringkat pertama di kelas'
+            "Tiba-tiba, hukuman penjara, dan kapal perang kerajaan",
+            "Lalu/maka (kata penghubung antarkalimat), persembahan wajib dari negeri taklukan kepada raja, dan ruang/istana tempat kediaman raja",
+            "Sekarang juga, pajak penghasilan bulanan, dan pasar tradisional",
+            "Dahulu kala, surat perjanjian damai, dan benteng pertahanan laut",
+            "Akhirnya, hadiah pernikahan, dan taman bunga kerajaan"
         ],
-        answer: 1,
-        explanation: 'Cerita berpusat pada perilaku menyontek saat ujian yang dibungkus alasan lucu oleh tokoh Budi.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Dalam kamus sastra Melayu klasik: <strong><em>hatta</em></strong> bermakna lalu/maka/selanjutnya; <strong><em>upeti</em></strong> bermakna uang atau barang persembahan kepada raja; <strong><em>mahligai</em></strong> bermakna bagian istana tempat kediaman raja atau putri raja.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak sesuai dengan makna leksikal arkais dalam KBBI."
     },
     {
-        id: 'BIN-13', no: 13, topic: 'Teks Anekdot & Eksposisi', level: 'L4', type: 'PG',
-        indicator: 'Disajikan sebuah kutipan teks Anekdot/Eksposisi, murid mampu menentukan struktur teks dengan benar.',
-        stimulus: 'Pada suatu pagi yang cerah di kantin sekolah, Dito dan Raka sedang membaca berita tentang maraknya hoaks di media sosial.',
-        question: 'Dalam struktur teks anekdot, kutipan kalimat pengenalan latar waktu, tempat, dan tokoh tersebut merupakan bagian ....',
-        options: ['Abstraksi', 'Orientasi', 'Krisis', 'Reaksi', 'Koda'],
-        answer: 1,
-        explanation: 'Orientasi adalah bagian awal cerita yang memperkenalkan latar tempat, waktu, dan tokoh yang terlibat dalam peristiwa.'
-    },
-    {
-        id: 'BIN-14', no: 14, topic: 'Teks Anekdot (Kaidah Kebahasaan)', level: 'L3', type: 'PG',
-        indicator: 'Disajikan teks Anekdot, murid mampu memahami dan menentukan konjungsi temporal pada kutipan teks tersebut dengan benar.',
-        stimulus: 'Mula-mula, terdakwa kasus korupsi itu tampak gagah memasuki ruang sidang. Kemudian, ketika hakim membacakan bukti rekaman transaksi, wajahnya mendadak pucat pasi. Akhirnya, ia tertunduk lesu tanpa sepatah kata pun.',
-        question: 'Konjungsi temporal (kata penghubung urutan waktu) yang digunakan dalam kutipan tersebut adalah ....',
+        id: "IND-12",
+        no: 12,
+        topic: "Nilai-Nilai Kehidupan dalam Hikayat",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kutipan peristiwa dalam hikayat tentang amanah, kejujuran, dan kepedulian terhadap rakyat miskin, peserta didik dapat mengidentifikasi nilai moral dan nilai sosial.",
+        stimulus: "<p><em>Meskipun telah menjadi perdana menteri yang berkuasa di negeri itu, Khoja Maimun tetap rendah hati, tidak pernah mengambil hak rakyat kecil barang sepeser pun, serta senantiasa menyisihkan sebagian hartanya untuk menyantuni fakir miskin dan anak yatim di seluruh penjuru negeri.</em></p>",
+        question: "Nilai kehidupan yang paling dominan diteladankan oleh tokoh Khoja Maimun dalam kutipan hikayat tersebut adalah ....",
         options: [
-            'Mula-mula, kemudian, akhirnya',
-            'Tetapi, melainkan, sedangkan',
-            'Karena, sebab, sehingga',
-            'Meskipun, walaupun, kendati',
-            'Yaitu, yakni, adalah'
+            "Nilai estetika keindahan arsitektur bangunan istana",
+            "Nilai moral (kejujuran dan kerendahan hati) serta nilai sosial (kepedulian membantu sesama)",
+            "Nilai politik perebutan kekuasaan melalui peperangan",
+            "Nilai budaya upacara pernikahan adat bangsawan",
+            "Nilai ekonomi perdagangan rempah lintas samudra"
         ],
-        answer: 0,
-        explanation: 'Konjungsi temporal menyatakan urutan waktu terjadinya peristiwa, yaitu mula-mula, kemudian, lalu, selanjutnya, dan akhirnya.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Sikap jujur, amanah, dan rendah hati mencerminkan <strong>nilai moral</strong>, sedangkan tindakan menyantuni fakir miskin mencerminkan <strong>nilai sosial</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak tergambar dalam kutipan."
     },
     {
-        id: 'BIN-15', no: 15, topic: 'Teks Anekdot (Struktur)', level: 'L3', type: 'PG',
-        indicator: 'Disajikan sebuah kutipan teks anekdot, murid mampu menentukan struktur anekdot tersebut dengan benar.',
-        stimulus: 'Hakim bertanya kepada pencuri sandal jepit, "Mengapa kamu mencuri sandal yang harganya hanya sepuluh ribu rupiah?" Pencuri itu menjawab, "Maaf Yang Mulia, saya takut kalau saya mencuri uang miliaran rupiah, hukumannya malah lebih ringan daripada mencuri sandal."',
-        question: 'Bagian struktur teks anekdot yang ditunjukkan oleh jawaban mengejutkan pencuri tersebut adalah ....',
-        options: ['Abstraksi', 'Orientasi', 'Krisis', 'Reaksi', 'Koda'],
-        answer: 2,
-        explanation: 'Krisis adalah bagian puncak masalah yang memuat hal unik, ganjil, lucu, sekaligus inti sindiran tajam dalam teks anekdot.'
-    },
-    {
-        id: 'BIN-16', no: 16, topic: 'Teks Anekdot (Konjungsi Temporal)', level: 'L3', type: 'PG',
-        indicator: 'Disajikan sebuah kutipan teks anekdot, murid mampu menentukan konjungsi temporal dengan benar.',
-        stimulus: '(1) Seorang pengendara motor menerobos lampu merah di perempatan jalan. (2) Sesaat setelah melintas, polisi lalu lintas menghentikannya. (3) Pengendara itu beralasan tidak melihat lampu merah karena silau. (4) Selanjutnya, polisi tersenyum dan meminta pengendara tersebut menepi untuk diberikan surat tilang.',
-        question: 'Kalimat yang mengandung konjungsi temporal penanda kelanjutan peristiwa ditunjukkan oleh nomor ....',
-        options: ['(1)', '(2)', '(3)', '(4)', '(1) dan (3)'],
-        answer: 3,
-        explanation: 'Kata "Selanjutnya" pada kalimat (4) merupakan konjungsi temporal yang menandai urutan kejadian berikutnya.'
-    },
-    {
-        id: 'BIN-17', no: 17, topic: 'Teks Hikayat (Nilai-nilai)', level: 'L5', type: 'PG',
-        indicator: 'Disajikan teks Hikayat, peserta didik mampu menentukan nilai agama pada kutipan teks dengan benar.',
-        stimulus: 'Maka setelah mendengar kabar negeri diserang musuh, Raja Indera Bangsawan pun segera mengambil air wudu, lalu menunaikan salat dua rakaat dan menengadahkan tangan memohon pertolongan serta perlindungan kepada Allah Swt. sebelum berangkat ke medan laga.',
-        question: 'Nilai agama yang terkandung dalam kutipan hikayat tersebut adalah ....',
+        id: "IND-13",
+        no: 13,
+        topic: "Gaya Bahasa (Majas) dalam Teks Hikayat",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kutipan kalimat hikayat yang menggunakan majas antonomasia, simile, dan hiperbola, peserta didik dapat menentukan jenis majas yang digunakan.",
+        stimulus: "<p>Perhatikan kutipan hikayat berikut: <em>&ldquo;Adapun wajah tuan putri itu bercahaya-cahaya bagai bulan purnama empat belas hari, dan tangisannya menggelegar membelah angkasa hingga menggetarkan tujuh lapis bumi.&rdquo;</em></p>",
+        question: "Dua jenis majas yang terdapat secara berurutan pada frasa <em>bagai bulan purnama empat belas hari</em> dan <em>menggelegar membelah angkasa hingga menggetarkan tujuh lapis bumi</em> adalah ....",
         options: [
-            'Keberanian seorang raja memimpin pasukan di garis depan',
-            'Ketaatan beribadah, bersuci, dan bertawakal memohon pertolongan kepada Tuhan sebelum bertindak',
-            'Kepatuhan rakyat terhadap titah pemimpin kerajaan',
-            'Kebijaksanaan raja dalam mengatur strategi perang',
-            'Kasih sayang seorang ayah kepada putra mahkota'
+            "Majas litotes dan majas ironi",
+            "Majas simile (perumpamaan langsung dengan kata pembanding <em>bagai</em>) dan majas hiperbola (pernyataan yang melebih-lebihkan)",
+            "Majas personifikasi dan majas metafora",
+            "Majas antonomasia dan majas eufemisme",
+            "Majas sinekdoke pars pro toto dan majas metonimia"
         ],
-        answer: 1,
-        explanation: 'Tindakan berwudu, salat, dan berdoa memohon pertolongan kepada Allah Swt. mencerminkan nilai religius/agama dalam karya sastra klasik.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata pembanding eksplisit <strong><em>bagai</em></strong> menandai <strong>majas simile</strong>, sedangkan ungkapan tangisan yang <em>membelah angkasa dan menggetarkan tujuh lapis bumi</em> merupakan <strong>majas hiperbola</strong> yang lazim ditemukan dalam hikayat.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E salah mengidentifikasi jenis majas."
     },
     {
-        id: 'BIN-18', no: 18, topic: 'Karakteristik Hikayat / Melayu Klasik', level: 'L5', type: 'PG',
-        indicator: 'Disajikan kutipan karya sastra Melayu klasik, peserta didik mampu menentukan karakteristik kutipan karya Melayu klasik dengan benar.',
-        stimulus: 'Hatta maka tersebutlah perkataan seorang raja di Negeri Antah Berantah yang terlalu amat sakti. Sekali ia menghentakkan kakinya ke bumi, maka keluarlah seekor burung garuda raksasa dari dalam awan yang dapat berbicara layaknya manusia.',
-        question: 'Karakteristik karya sastra Melayu klasik (hikayat) yang paling menonjol dalam kutipan tersebut adalah ....',
+        id: "IND-14",
+        no: 14,
+        topic: "Alih Wahana Hikayat ke Bentuk Cerita Pendek (Cerpen)",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan penggalan teks hikayat yang berlatar istana dan penuh kata arkais, peserta didik dapat menentukan langkah paling tepat dalam mengonversi hikayat menjadi cerpen modern tanpa menghilangkan amanatnya.",
+        stimulus: "<p>Seorang siswa ditugaskan mengadaptasi kisah <em>Hikayat Indera Bangsawan</em> menjadi cerita pendek modern yang mudah dipahami pembaca remaja masa kini dengan tetap mempertahankan nilai perjuangan dan kasih sayang persaudaraan.</p>",
+        question: "Langkah transformasi kebahasaan dan struktur cerita yang paling tepat dilakukan saat mengubah hikayat menjadi cerpen modern adalah ....",
         options: [
-            'Menggunakan bahasa Indonesia ragam jurnalistik modern dan nama pengarang yang jelas',
-            'Istanasentris, mengandung kemustahilan (kesaktian gaib), serta menggunakan kata arkais seperti "hatta" dan "maka"',
-            'Berlatar kehidupan masyarakat perkotaan modern yang realistis',
-            'Mengutamakan data statistik dan fakta empiris hasil observasi',
-            'Menggunakan alur mundur dengan sudut pandang orang pertama aku'
+            "Mempertahankan seluruh kata arkais seperti <em>syahdan</em> dan <em>arkian</em> serta menambahkan lebih banyak unsur kesaktian dewa",
+            "Mengubah bahasa Melayu klasik menjadi bahasa Indonesia modern yang komunikatif, menyesuaikan latar dan alur agar lebih logis, namun tetap menjaga tema serta amanat aslinya",
+            "Mengubah seluruh tokoh baik menjadi tokoh jahat agar amanat cerita bertolak belakang dengan hikayat",
+            "Menghapus konflik utama cerita sehingga cerpen hanya berisi daftar nama kerajaan",
+            "Menyalin naskah hikayat kata demi kata tanpa perubahan ejaan maupun struktur kalimat"
         ],
-        answer: 1,
-        explanation: 'Hikayat bercirikan istanasentris (berlatar kerajaan), kemustahilan/kesaktian tokoh (garuda bisa bicara), dan penggunaan kata penghubung arkais (hatta, maka, syahdan).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Alih wahana hikayat ke cerpen bertujuan mendekatkan cerita klasik kepada pembaca modern melalui pembaruan diksi (mengganti kosakata arkais), penyesuaian alur/latar agar lebih realistis, serta mempertahankan nilai luhur dan amanat cerita.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak memenuhi kaidah adaptasi cerpen modern."
     },
     {
-        id: 'BIN-19', no: 19, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'PGK',
-        indicator: 'Disajikan kutipan teks Laporan Hasil Observasi, peserta didik mampu memahami ciri fisik pada kutipan teks dengan benar.',
-        stimulus: 'Harimau sumatera (Panthera tigris sumatrae) merupakan subspesies harimau terkecil yang masih bertahan hidup. Bulunya berwarna jingga kemerahan tua dengan loreng hitam yang rapat dan sempit. Di sela-sela jari kakinya terdapat selaput tipis yang memudahkannya berenang cepat, serta terdapat surai lebat di sekitar pipi pada harimau jantan.',
-        question: 'Pilih semua pernyataan yang BENAR mengenai ciri fisik harimau sumatera berdasarkan kutipan tersebut!',
+        id: "IND-15",
+        no: 15,
+        topic: "Kaidah Ejaan (EYD V): Penulisan Huruf Kapital",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan beberapa kalimat yang memuat nama geografi, nama gelar yang diikuti nama orang, nama bangsa/bahasa, dan istilah jenis, peserta didik dapat menentukan penulisan huruf kapital yang baku.",
+        stimulus: "<p>Cermati penulisan huruf kapital pada lima kalimat berikut:</p>",
+        question: "Kalimat yang menggunakan <strong>huruf kapital</strong> secara tepat sesuai kaidah Ejaan Bahasa Indonesia yang Disempurnakan Edisi Kelima (EYD V) adalah ....",
         options: [
-            'Memiliki warna bulu jingga kemerahan tua dengan garis loreng hitam rapat',
-            'Memiliki selaput di antara jari kaki yang membantu kemampuan berenang',
-            'Harimau jantan memiliki surai lebat di bagian pipinya',
-            'Merupakan subspesies harimau bertubuh paling besar di benua Asia'
+            "Keluarga kami berwisata ke danau Toba dan mendaki gunung Semeru pada liburan akhir tahun.",
+            "Rombongan peneliti dari Universitas Gadjah Mada menyeberangi Selat Sunda menuju Provinsi Lampung.",
+            "Ibu membeli oleh-oleh Jeruk Bali, Kacang Bogor, dan Gula Jawa di pasar tradisional.",
+            "Dalam acara perpisahan sekolah, seluruh siswa menyanyikan lagu berbahasa inggris dan tari jawa.",
+            "Gubernur jawa timur meresmikan jembatan baru yang melintasi sungai Brantas kemarin pagi."
         ],
-        answers: [0, 1, 2],
-        explanation: 'Teks secara eksplisit menyebut bulu jingga kemerahan tua berloreng rapat, selaput jari kaki untuk berenang, dan surai pipi pada pejantan. Ia adalah subspesies TERKECIL (bukan terbesar).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Nama lembaga resmi (<em>Universitas Gadjah Mada</em>), nama unsur geografi yang diikuti nama diri (<em>Selat Sunda</em>), dan nama wilayah administratif (<em>Provinsi Lampung</em>) ditulis dengan huruf kapital.<br><strong>Audit Pengecoh:</strong> Opsi A salah (<em>danau Toba</em> dan <em>gunung Semeru</em> seharusnya kapital pada unsur geografinya); Opsi C salah (nama jenis <em>jeruk bali, kacang bogor, gula jawa</em> ditulis nonkapital); Opsi D salah (<em>Inggris</em> dan <em>Jawa</em> seharusnya kapital); Opsi E salah (<em>Gubernur Jawa Timur</em> dan <em>Sungai Brantas</em> seharusnya kapital)."
     },
     {
-        id: 'BIN-20', no: 20, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'PGK',
-        indicator: 'Disajikan kutipan teks Laporan Hasil Observasi, peserta didik mampu menentukan struktur dalam teks dengan benar.',
-        stimulus: 'Paragraf 1: Lidah buaya (Aloe vera) adalah spesies tumbuhan berdaging tebal dari genus Aloe yang berasal dari Jazirah Arab.<br>Paragraf 2: Daun lidah buaya berbentuk tombak memanjang, berwarna hijau keabuan dengan bintik putih, dan tepinya bergerigi duri lunak. Di dalam daun terdapat gel bening yang kaya air.<br>Paragraf 3: Gel lidah buaya banyak dimanfaatkan sebagai bahan pelembap kulit, penyembuh luka bakar ringan, serta campuran minuman kesehatan.',
-        question: 'Pilih semua pemetaan struktur teks LHO yang BENAR sesuai kutipan di atas!',
+        id: "IND-16",
+        no: 16,
+        topic: "Kaidah Ejaan (EYD V): Penulisan Kata Depan vs Awalan di-",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat kompleks yang mengandung preposisi penunjuk tempat (di, ke, dari) dan verba pasif berimbuhan (di-), peserta didik dapat membedakan penulisan dipisah dan dirangkai.",
+        stimulus: "<p>Perhatikan penggunaan bentuk <em>di</em> dan <em>ke</em> pada kalimat-kalimat berikut:</p>",
+        question: "Kalimat yang penulisan kata depan (<em>di, ke, dari</em>) dan imbuhan <em>di-</em>nya <strong>paling tepat</strong> sesuai kaidah EYD V adalah ....",
         options: [
-            'Paragraf 1 merupakan struktur Pernyataan Umum karena memuat definisi dan klasifikasi ilmiah',
-            'Paragraf 2 merupakan struktur Deskripsi Bagian karena merinci morfologi daun dan gel',
-            'Paragraf 3 merupakan struktur Deskripsi Manfaat karena menjelaskan kegunaan objek',
-            'Paragraf 2 merupakan struktur Koda yang berisi amanat penulis'
+            "Naskah kuno itu disimpan didalam lemari kaca dan dilarang keras di bawa keluar ruangan.",
+            "Naskah kuno itu disimpan di dalam lemari kaca dan dilarang keras dibawa keluar ruangan.",
+            "Naskah kuno itu di simpan di dalam lemari kaca dan di larang keras dibawa ke luar ruangan.",
+            "Semua peserta didik berkumpul diaula sekolah sebelum berangkat ketempat perkemahan.",
+            "Buku catatan yang tertinggal dimeja guru sudah di kembalikan kepada pemiliknya."
         ],
-        answers: [0, 1, 2],
-        explanation: 'Struktur lengkap LHO terdiri atas Pernyataan Umum (Paragraf 1), Deskripsi Bagian (Paragraf 2), dan Deskripsi Manfaat (Paragraf 3).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• <strong><em>di dalam</em></strong> adalah kata depan penunjuk tempat sehingga ditulis <strong>terpisah</strong>.<br>• <strong><em>disimpan</em></strong>, <strong><em>dilarang</em></strong>, dan <strong><em>dibawa</em></strong> adalah kata kerja pasif berimbuhan <em>di-</em> sehingga ditulis <strong>serangkai</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E mencampuradukkan penulisan kata depan dan prefiks <em>di-</em>."
     },
     {
-        id: 'BIN-21', no: 21, topic: 'Teks Hikayat (Konflik)', level: 'L5', type: 'PGK',
-        indicator: 'Disajikan kutipan teks Hikayat, peserta didik mampu menentukan konflik yang terjadi pada teks dengan benar.',
-        stimulus: 'Syahdan, Raja Kabir sangat berduka cita karena putrinya, Putri Kemala Sari, jatuh sakit keras dan tiada seorang pun tabib istana yang sanggup menyembuhkannya. Sementara itu, Patih Gajah Mada mendesak agar sayembara segera dibuka sebelum negeri tetangga memanfaatkan kelemahan istana untuk menyerang.',
-        question: 'Pilih semua bentuk konflik yang tergambar dalam kutipan hikayat tersebut!',
+        id: "IND-17",
+        no: 17,
+        topic: "Kaidah Ejaan (EYD V): Penulisan Huruf Miring",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat yang memuat judul buku, nama ilmiah spesies, dan istilah bahasa asing, peserta didik dapat menerapkan aturan penggunaan huruf miring.",
+        stimulus: "<p>Perhatikan lima kalimat berikut dalam karya tulis ilmiah siswa:</p>",
+        question: "Penggunaan <strong>huruf miring</strong> yang paling sesuai dengan kaidah EYD V terdapat pada kalimat ....",
         options: [
-            'Konflik batin Raja Kabir yang diliputi kesedihan mendalam akibat sakitnya sang putri',
-            'Konflik eksternal berupa ancaman serangan dari kerajaan tetangga saat istana dalam kondisi lemah',
-            'Ketidakberdayaan para tabib istana dalam menemukan obat penawar penyakit sang putri',
-            'Perselisihan antara Putri Kemala Sari dan ibundanya mengenai perjodohan'
+            "Siswa kelas sepuluh sedang membedah isi novel <em>Laskar Pelangi</em> dan mempelajari proses <em>fotosintesis</em> pada tumbuhan.",
+            "Dalam artikel jurnal tersebut dijelaskan mekanisme <em>urban heat island</em> serta karakteristik ekosistem pohon <em>Rhizophora mucronata</em>.",
+            "Pertemuan daring antar-anggota kelompok dilaksanakan melalui aplikasi <em>Zoom</em> pada pukul 19.30 <em>WIB</em>.",
+            "Kami membaca berita terkini mengenai perekonomian nasional di surat kabar <em>Kompas</em> pagi ini, lalu berdiskusi secara <em>online</em> di kantin.",
+            "Setiap warga negara wajib menjunjung tinggi semboyan <em>Bhinneka Tunggal Ika</em> dalam kehidupan sehari-hari."
         ],
-        answers: [0, 1, 2],
-        explanation: 'Kutipan memuat kesedihan raja (konflik batin), kegagalan tabib menyembuhkan penyakit, serta ancaman serangan negeri tetangga.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Huruf miring digunakan untuk menuliskan istilah bahasa asing yang belum diserap ke dalam bahasa Indonesia (<em>urban heat island</em>) dan nama ilmiah spesies (<em>Rhizophora mucronata</em>).<br><strong>Audit Pengecoh:</strong> Opsi A salah karena <em>fotosintesis</em> sudah kata serapan baku bahasa Indonesia; Opsi C salah karena nama aplikasi/merek (<em>Zoom</em>) dan singkatan baku (<em>WIB</em>) tidak dimiringkan; Opsi D menggunakan kata asing <em>online</em> padahal ada padanan baku <em>daring</em>."
     },
     {
-        id: 'BIN-22', no: 22, topic: 'Teks Anekdot / Hikayat (Nilai Moral)', level: 'L4', type: 'PGK',
-        indicator: 'Disajikan kutipan teks, murid mampu menentukan nilai moral pada teks dengan benar.',
-        stimulus: 'Meski ditawari sekantong keping emas oleh saudagar kaya agar bersedia mengubah kesaksiannya di hadapan hakim, pemuda miskin itu tetap teguh berkata, "Harta dapat habis dalam sehari, tetapi kejujuran adalah kehormatan yang tidak dapat dibeli dengan emas sepenuh negeri."',
-        question: 'Pilih semua nilai moral yang dapat dipetik dari kutipan teks tersebut!',
+        id: "IND-18",
+        no: 18,
+        topic: "Kata Baku dan Kata Tidak Baku Sesuai KBBI",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan pasangan kata serapan yang sering salah tulis dalam penulisan formal (analisis/analisa, sistem/sistim, risiko/resiko, praktik/praktek), peserta didik dapat menentukan bentuk kata baku.",
+        stimulus: "<p>Dalam penyusunan laporan penelitian ilmiah, peserta didik wajib menggunakan ragam bahasa Indonesia baku sesuai pedoman Kamus Besar Bahasa Indonesia (KBBI).</p>",
+        question: "Kelompok kata yang seluruhnya merupakan <strong>kata baku</strong> sesuai KBBI adalah ....",
         options: [
-            'Menjunjung tinggi kejujuran dan integritas di atas kepentingan materi',
-            'Keteguhan hati menolak suap demi menegakkan keadilan',
-            'Kehormatan diri jauh lebih berharga daripada kekayaan sesaat',
-            'Kebenaran boleh dikompromikan apabila imbalannya sangat besar'
+            "analisa, sistim, resiko, praktek, apotik",
+            "analisis, sistem, risiko, praktik, apotek",
+            "analisis, sistem, resiko, praktik, apotik",
+            "analisa, sistem, risiko, praktek, apotek",
+            "analisis, sistim, risiko, praktik, apotek"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Sikap pemuda menolak suap emas demi menjaga kesaksian jujur mencerminkan integritas, kejujuran, dan penolakan terhadap suap.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Bentuk baku menurut KBBI adalah <strong>analisis</strong> (bukan <em>analisa</em>), <strong>sistem</strong> (bukan <em>sistim</em>), <strong>risiko</strong> (bukan <em>resiko</em>), <strong>praktik</strong> (bukan <em>praktek</em>), dan <strong>apotek</strong> (bukan <em>apotik</em>).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E memuat bentuk tidak baku."
     },
     {
-        id: 'BIN-23', no: 23, topic: 'Teks Laporan Hasil Observasi (LHO)', level: 'L4', type: 'BS',
-        indicator: 'Disajikan teks Laporan Hasil Observasi, murid mampu menunjukkan pernyataan benar dan salah pada kutipan teks dengan benar.',
-        stimulus: 'Bambu merupakan tumbuhan berumpun dari famili Poaceae yang memiliki batang beruas-ruas dan berongga di bagian tengah. Pertumbuhan beberapa spesies bambu dapat mencapai 30 hingga 90 sentimeter per hari, menjadikannya salah satu tanaman dengan laju pertumbuhan tercepat di dunia.',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berdasarkan kutipan teks LHO tersebut!',
+        id: "IND-19",
+        no: 19,
+        topic: "Penggunaan Tanda Baca Koma dalam Kalimat Majemuk",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat majemuk bertingkat dengan anak kalimat mendahului induk kalimat serta penggunaan konjungsi antarkalimat, peserta didik dapat menempatkan tanda koma secara tepat.",
+        stimulus: "<p>Cermati lima kalimat majemuk berikut:</p>",
+        question: "Kalimat yang menggunakan <strong>tanda baca koma (,)</strong> secara tepat sesuai kaidah EYD V adalah ....",
+        options: [
+            "Meskipun hujan turun sangat deras sejak pagi hari seluruh peserta upacara tetap berbaris rapi di lapangan.",
+            "Meskipun hujan turun sangat deras sejak pagi hari, seluruh peserta upacara tetap berbaris rapi di lapangan.",
+            "Seluruh peserta upacara tetap berbaris rapi di lapangan, meskipun hujan turun sangat deras sejak pagi hari.",
+            "Oleh karena itu kita harus selalu menjaga kelestarian hutan lindung di daerah hulu sungai.",
+            "Penelitian ini memerlukan ketelitian tinggi, kesabaran dan kerja sama seluruh anggota tim."
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Tanda koma dipakai di belakang anak kalimat yang mendahului induk kalimat (<em>Meskipun hujan turun sangat deras sejak pagi hari, ...</em>).<br><strong>Audit Pengecoh:</strong> Opsi A menghilangkan tanda koma setelah anak kalimat; Opsi C tidak perlu koma karena induk kalimat di depan; Opsi D kurang koma setelah konjungsi antarkalimat <em>Oleh karena itu,</em>; Opsi E kurang koma sebelum kata <em>dan</em> pada perincian lebih dari dua unsur."
+    },
+    {
+        id: "IND-20",
+        no: 20,
+        topic: "Kalimat Efektif: Kehematan Kata (Menghindari Pleonasme)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat tidak efektif yang mengandung pengulangan kata bermakna jamak atau sinonim berlebihan, peserta didik dapat menyuntingnya menjadi kalimat efektif.",
+        stimulus: "<p>Perhatikan kalimat tidak efektif berikut: <em>Para hadirin sekalian dimohon agar supaya segera memasuki ruang aula utama karena acara seminar akan segera dimulai.</em></p>",
+        question: "Perbaikan kalimat tersebut agar menjadi <strong>kalimat efektif</strong> yang hemat dan tidak pleonastis adalah ....",
+        options: [
+            "Para hadirin dimohon agar segera memasuki ruang aula utama karena acara seminar akan segera dimulai.",
+            "Hadirin dimohon segera memasuki ruang aula utama karena acara seminar akan dimulai.",
+            "Hadirin sekalian dimohon supaya segera memasuki ruang aula utama karena acara seminar akan segera dimulai.",
+            "Para hadirin-hadirin dimohon segera memasuki ruang aula utama karena acara seminar akan segera dimulai.",
+            "Dimohon kepada para hadirin sekalian agar segera memasuki ruang aula utama."
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata <em>hadirin</em> sudah bermakna jamak sehingga tidak perlu didahului <em>para</em> atau diikuti <em>sekalian</em>; konjungsi ganda <em>agar supaya</em> cukup dipilih salah satu; dan kata <em>segera</em> cukup dipakai sekali.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E masih menyisakan bentuk pleonasme/pemborosan kata."
+    },
+    {
+        id: "IND-21",
+        no: 21,
+        topic: "Kalimat Efektif: Kelengkapan Unsur Subjek dan Predikat",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan kalimat panjang yang kehilangan subjek akibat penggunaan kata depan di awal kalimat, peserta didik dapat memperbaikinya menjadi kalimat berstruktur jelas.",
+        stimulus: "<p>Cermati kalimat berikut: <em>Dalam rapat koordinasi OSIS kemarin membahas rencana pelaksanaan bakti sosial di panti asuhan pada akhir bulan ini.</em></p>",
+        question: "Penyebab utama ketidakefektifan kalimat tersebut beserta cara perbaikannya yang paling tepat adalah ....",
+        options: [
+            "Kalimat tidak memiliki predikat; perbaikannya dengan menghapus kata <em>membahas</em>",
+            "Kalimat kehilangan unsur subjek karena diawali preposisi <em>Dalam</em>; perbaikannya dengan menghilangkan kata <em>Dalam</em> di awal kalimat atau mengubah <em>membahas</em> menjadi <em>dibahas</em>",
+            "Kalimat terlalu singkat; perbaikannya dengan menambahkan kata <em>adalah merupakan</em> sebelum kata <em>membahas</em>",
+            "Kalimat tidak memiliki objek; perbaikannya dengan memindahkan kata <em>kemarin</em> ke akhir kalimat",
+            "Kalimat sudah efektif sepenuhnya dan tidak memerlukan penyuntingan"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kehadiran preposisi <em>Dalam</em> membuat frasa <em>Dalam rapat koordinasi OSIS kemarin</em> berfungsi sebagai keterangan, sehingga verba aktif <em>membahas</em> kehilangan subjek. Menghapus kata <em>Dalam</em> menjadikan <em>Rapat koordinasi OSIS kemarin</em> sebagai subjek yang sah.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E salah mendiagnosis struktur sintaksis kalimat."
+    },
+    {
+        id: "IND-22",
+        no: 22,
+        topic: "Kalimat Efektif: Keparalelan (Kesejajaran Bentuk Kata)",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan kalimat perincian kegiatan dengan bentuk imbuhan verba dan nomina yang tidak sejajar, peserta didik dapat menyelaraskan kesejajaran bentuk kata.",
+        stimulus: "<p>Cermati kalimat berikut: <em>Tahapan dalam penelitian ilmiah meliputi pengumpulan data lapangan, menganalisis sampel di laboratorium, dan penyusunan laporan akhir penelitian.</em></p>",
+        question: "Perbaikan yang tepat agar kalimat tersebut memenuhi syarat <strong>keparalelan (kesejajaran bentuk)</strong> adalah ....",
+        options: [
+            "Mengubah kata <em>menganalisis</em> menjadi <em>penganalisisan</em> agar sejajar dengan nomina <em>pengumpulan</em> dan <em>penyusunan</em>",
+            "Mengubah kata <em>pengumpulan</em> menjadi <em>terkumpul</em>",
+            "Mengubah kata <em>penyusunan</em> menjadi <em>disusun</em>",
+            "Menghapus kata <em>meliputi</em> agar tidak perlu menyebutkan tahapan penelitian",
+            "Mengganti seluruh kata berimbuhan menjadi kata sifat"
+        ],
+        answer: "A",
+        explanation: "<strong>Analisis Kunci (A):</strong> Unsur perincian pertama (<em>pengumpulan</em>) dan ketiga (<em>penyusunan</em>) berbentuk nomina proses berkonfiks <em>pe(N)-an</em>, sehingga unsur kedua harus diselaraskan menjadi <strong><em>penganalisisan</em></strong>.<br><strong>Audit Pengecoh:</strong> Opsi B, C, D, dan E justru merusak kesejajaran bentuk."
+    },
+    {
+        id: "IND-23",
+        no: 23,
+        topic: "Kohesi dan Koherensi dalam Paragraf",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan paragraf eksposisi yang rumpang pada bagian konjungsi antarkalimat, peserta didik dapat melengkapinya dengan kata hubung yang menjaga kepaduan makna.",
+        stimulus: "<p>Pengelolaan sampah organik di lingkungan sekolah dapat dilakukan melalui pembuatan kompos dan budi daya maggot <em>Black Soldier Fly</em>. [....], pengelolaan sampah anorganik memerlukan pemilahan ketat berdasarkan jenis plastik, kertas, dan logam agar bernilai ekonomi di bank sampah.</p>",
+        question: "Konjungsi antarkalimat yang paling tepat untuk melengkapi bagian rumpang agar paragraf tersebut kohesif dan koheren adalah ....",
+        options: [
+            "Oleh sebab itu",
+            "Sementara itu",
+            "Dengan demikian",
+            "Lagipula",
+            "Akibatnya"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kalimat kedua membandingkan atau mengontraskan penanganan sampah anorganik terhadap sampah organik pada kalimat pertama, sehingga konjungsi antarkalimat pertentangan/perbandingan <strong><em>Sementara itu</em></strong> paling tepat digunakan.<br><strong>Audit Pengecoh:</strong> Opsi A, C, dan E menyatakan hubungan sebab-akibat; Opsi D adalah konjungsi penambahan informal."
+    },
+    {
+        id: "IND-24",
+        no: 24,
+        topic: "Menentukan Ide Pokok dan Simpulan Paragraf",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan paragraf deduktif mengenai literasi membaca remaja dan kemampuan berpikir kritis, peserta didik dapat merumuskan ide pokok dan simpulan yang tepat.",
+        stimulus: "<p>Kebiasaan membaca buku nonfiksi secara mendalam melatih kemampuan berpikir analitis dan memperkaya kosakata akademik pelajar. Saat membaca bacaan yang kompleks, otak menghubungkan informasi baru dengan pengetahuan yang telah tersimpan sebelumnya, mengevaluasi validitas argumen penulis, serta membangun kerangka pemecahan masalah secara sistematis.</p>",
+        question: "Ide pokok paragraf tersebut adalah ....",
+        options: [
+            "Buku fiksi lebih menghibur dibandingkan buku pelajaran sekolah",
+            "Manfaat kebiasaan membaca buku nonfiksi secara mendalam dalam melatih berpikir analitis dan memperkaya kosakata",
+            "Cara menyimpan informasi baru di dalam memori jangka pendek",
+            "Kesulitan pelajar dalam memahami kosakata ilmiah berbahasa asing",
+            "Jumlah buku yang wajib dibaca setiap minggu oleh siswa SMA"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kalimat utama berada di awal paragraf (deduktif) yang menegaskan manfaat utama membaca buku nonfiksi secara mendalam, lalu dijelaskan oleh kalimat-kalimat penjelas berikutnya.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak sesuai dengan gagasan utama paragraf."
+    },
+    {
+        id: "IND-25",
+        no: 25,
+        topic: "Membedakan Fakta dan Opini dalam Teks Informasi",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kutipan artikel populer yang memadukan data statistik dan pandangan penulis, peserta didik dapat memisahkan kalimat fakta dari kalimat opini.",
+        stimulus: "<p>(1) Berdasarkan data Badan Pusat Statistik tahun 2025, tingkat partisipasi kasar pendidikan menengah di Indonesia mengalami peningkatan dibandingkan tahun sebelumnya. (2) Pemerintah menyalurkan bantuan operasional sekolah ke seluruh provinsi untuk menunjang sarana pembelajaran. (3) Peningkatan kualitas literasi numerasi tampaknya akan menjadi tantangan terberat dunia pendidikan pada dekade mendatang. (4) Setiap kabupaten memiliki dinas pendidikan yang bertugas mengoordinasikan penyelenggaraan sekolah dasar dan menengah.</p>",
+        question: "Kalimat yang merupakan <strong>opini (pendapat/prediksi)</strong> dalam kutipan artikel tersebut ditunjukkan oleh nomor ....",
+        options: [
+            "1",
+            "2",
+            "3",
+            "4",
+            "1 dan 2"
+        ],
+        answer: "C",
+        explanation: "<strong>Analisis Kunci (C):</strong> Kalimat (3) mengandung kata penanda prediksi/subjektivitas (<em>tampaknya akan menjadi tantangan terberat</em>) yang belum terbukti sebagai kejadian faktual.<br><strong>Audit Pengecoh:</strong> Kalimat (1), (2), dan (4) merupakan fakta objektif yang dapat diverifikasi kebenarannya."
+    },
+    {
+        id: "IND-26",
+        no: 26,
+        topic: "Penulisan Kutipan Langsung dan Daftar Pustaka",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan identitas buku sumber referensi karya tulis ilmiah, peserta didik dapat menyusun format penulisan daftar pustaka yang baku.",
+        stimulus: "<p>Seorang siswa hendak mencantumkan buku referensi berikut ke dalam daftar pustaka laporan observasinya: Judul buku <em>Tata Bahasa Baku Bahasa Indonesia</em>, penulis Hasan Alwi dkk., tahun terbit $2017$, kota terbit Jakarta, penerbit Badan Pengembangan dan Pembinaan Bahasa.</p>",
+        question: "Penulisan daftar pustaka yang paling tepat sesuai kaidah penulisan karya ilmiah Indonesia adalah ....",
+        options: [
+            "Hasan Alwi, dkk. 2017. Tata Bahasa Baku Bahasa Indonesia. Jakarta: Badan Pengembangan dan Pembinaan Bahasa.",
+            "Alwi, Hasan, dkk. 2017. <em>Tata Bahasa Baku Bahasa Indonesia</em>. Jakarta: Badan Pengembangan dan Pembinaan Bahasa.",
+            "Alwi, Hasan, dkk. (2017). Tata Bahasa Baku Bahasa Indonesia. Badan Pengembangan dan Pembinaan Bahasa: Jakarta.",
+            "Alwi, Hasan dkk, 2017, <em>Tata Bahasa Baku Bahasa Indonesia</em>, Jakarta, Badan Pengembangan dan Pembinaan Bahasa.",
+            "Hasan, Alwi. 2017. <em>Tata Bahasa Baku Bahasa Indonesia</em>. Jakarta; Badan Pengembangan dan Pembinaan Bahasa."
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Urutan baku daftar pustaka (Na-Ta-Ju-Ko-Pen): Nama penulis dibalik (<em>Alwi, Hasan, dkk.</em>), tahun terbit, judul buku dicetak miring (<em>Tata Bahasa Baku Bahasa Indonesia</em>), kota terbit diikuti titik dua, lalu nama penerbit.<br><strong>Audit Pengecoh:</strong> Opsi A tidak membalik nama penulis dan tidak memiringkan judul; Opsi C menukar kota dan penerbit; Opsi D dan E salah tanda baca pemisah."
+    },
+    {
+        id: "IND-27",
+        no: 27,
+        topic: "Membandingkan Teks LHO, Teks Anekdot, dan Teks Hikayat",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan tiga cuplikan teks berbeda genre (LHO, anekdot, dan hikayat), peserta didik dapat membandingkan tujuan komunikatif dan struktur teks ketiganya.",
+        stimulus: "<p>Pada pembelajaran Bahasa Indonesia Kelas X Semester 1, peserta didik mempelajari tiga genre teks utama: Teks Laporan Hasil Observasi (LHO), Teks Anekdot, dan Teks Hikayat.</p>",
+        question: "Perbandingan tujuan komunikatif ketiga teks tersebut yang paling tepat adalah ....",
+        options: [
+            "Teks LHO bertujuan menyindir pejabat publik, teks anekdot bertujuan mendeskripsikan klasifikasi flora, dan teks hikayat bertujuan melaporkan hasil eksperimen kimia",
+            "Teks LHO bertujuan menyampaikan informasi faktual hasil pengamatan secara objektif, teks anekdot bertujuan menyampaikan kritik sosial melalui cerita singkat lucu, dan teks hikayat bertujuan menghibur sekaligus mewariskan nilai moral klasik",
+            "Ketiga teks tersebut sama-sama bersifat fiksi imajinatif dan selalu berakhir dengan peristiwa tragis",
+            "Teks LHO dan teks hikayat wajib disusun menggunakan dialog komedi antartokoh modern",
+            "Teks anekdot dan teks hikayat merupakan laporan penelitian ilmiah yang disusun setelah observasi lapangan"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Setiap genre teks memiliki fungsi sosial khas: LHO bersifat informatif-ilmiah, anekdot bersifat kritis-humoris, dan hikayat bersifat naratif klasik yang sarat nilai keteladanan.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menukar karakteristik genre teks."
+    },
+    {
+        id: "IND-28",
+        no: 28,
+        topic: "Analisis Multi-Konsep Teks LHO, Anekdot, dan Hikayat",
+        level: "C4",
+        type: "PGX",
+        indicator: "Diberikan lima pernyataan mengenai struktur dan kaidah kebahasaan teks LHO, anekdot, dan hikayat, peserta didik dapat memilih tiga pernyataan yang bernilai benar.",
+        stimulus: "<p>Dalam pendalaman materi tiga genre teks utama Bahasa Indonesia Kelas X Semester 1, disajikan lima pernyataan berikut:</p>",
+        question: "Pilih <strong>TIGA</strong> pernyataan yang bernilai benar!",
+        options: [
+            "Teks laporan hasil observasi tidak boleh memuat penilaian subjektif yang bersifat memihak dari penulis karena harus berlandaskan fakta terukur",
+            "Bagian <em>krisis</em> pada teks anekdot merupakan inti cerita yang memuat kejanggalan, kelucuan, atau sindiran tajam terhadap suatu fenomena sosial",
+            "Sifat <em>anonim</em> pada hikayat berarti nama pengarang asli karya sastra Melayu klasik tersebut umumnya tidak diketahui karena diwariskan secara lisan turun-temurun",
+            "Verba relasional seperti <em>adalah</em>, <em>ialah</em>, dan <em>merupakan</em> berfungsi menyatakan urutan waktu kronologis dalam teks anekdot",
+            "Semua kalimat dalam teks laporan hasil observasi wajib menggunakan majas hiperbola dan personifikasi"
+        ],
+        answers: ["A", "B", "C"],
+        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Objektivitas adalah syarat mutlak teks LHO.<br>• <strong>Opsi B Benar:</strong> Krisis adalah puncak kelucuan/sindiran anekdot.<br>• <strong>Opsi C Benar:</strong> Hikayat merupakan sastra lisan klasik yang bersifat komunal dan anonim.<br><strong>Audit Pengecoh:</strong> Opsi D salah karena urutan waktu menggunakan konjungsi temporal; Opsi E salah karena LHO menggunakan bahasa denotatif lugas."
+    },
+    {
+        id: "IND-29",
+        no: 29,
+        topic: "Analisis Multi-Konsep EYD V dan Kalimat Efektif",
+        level: "C4",
+        type: "PGX",
+        indicator: "Diberikan lima pernyataan mengenai kaidah ejaan EYD V, tanda baca, dan syarat kalimat efektif, peserta didik dapat memilih tiga pernyataan yang bernilai benar.",
+        stimulus: "<p>Perhatikan lima pernyataan kaidah tata bahasa Indonesia baku dan EYD V berikut:</p>",
+        question: "Pilih <strong>TIGA</strong> pernyataan yang bernilai benar!",
+        options: [
+            "Kata depan <em>di</em>, <em>ke</em>, dan <em>dari</em> ditulis terpisah dari kata yang mengikutinya apabila menunjukkan arah atau tempat, seperti pada frasa <em>di sekolah</em> dan <em>ke perpustakaan</em>",
+            "Gelaran akademik maupun keagamaan yang diikuti nama orang ditulis dengan huruf kapital pada awal setiap unsur gelar, misalnya <em>Prof. Dr. Ir. Soekarno</em> atau <em>K.H. Ahmad Dahlan</em>",
+            "Kalimat efektif mensyaratkan kesepadanan struktur (kejelasan subjek dan predikat), kehematan kata, kecermatan penalaran, serta keparalelan bentuk",
+            "Huruf kapital digunakan pada huruf pertama semua kata termasuk kata tugas seperti <em>di</em>, <em>ke</em>, <em>dari</em>, <em>dan</em>, serta <em>yang</em> di tengah judul buku",
+            "Tanda titik dipakai di belakang angka atau huruf dalam suatu bagan, ikhtisar, atau daftar apabila hanya ada satu perincian"
+        ],
+        answers: ["A", "B", "C"],
+        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Preposisi penunjuk tempat ditulis terpisah dari kata pengikutnya.<br>• <strong>Opsi B Benar:</strong> Gelar yang diikuti nama orang diawali huruf kapital.<br>• <strong>Opsi C Benar:</strong> Merupakan syarat utama kalimat efektif.<br><strong>Audit Pengecoh:</strong> Opsi D salah karena kata tugas di tengah judul tidak dikapitalkan; Opsi E salah karena tanda titik tidak dipakai di akhir judul tabel/bagan."
+    },
+    {
+        id: "IND-30",
+        no: 30,
+        topic: "Evaluasi Terpadu Bahasa Indonesia Kelas X Semester 1",
+        level: "C5",
+        type: "BS",
+        indicator: "Diberikan empat pernyataan analitis mengenai teks LHO, anekdot, hikayat, dan ejaan bahasa Indonesia, peserta didik dapat mengevaluasi nilai kebenarannya.",
+        stimulus: "<p>Evaluasi akhir semester mata pelajaran Bahasa Indonesia Kelas X memuat empat pernyataan verifikasi konsep di bawah ini.</p>",
+        question: "Tentukan nilai Benar (B) atau Salah (S) untuk setiap pernyataan Bahasa Indonesia berikut!",
         statements: [
-            { text: 'Bambu termasuk kelompok tumbuhan berumpun dalam famili Poaceae.', answer: true },
-            { text: 'Batang bambu bersifat padat penuh tanpa rongga di bagian tengahnya.', answer: false },
-            { text: 'Beberapa jenis bambu mampu tumbuh hingga 30–90 cm dalam sehari.', answer: true },
-            { text: 'Kutipan di atas menggunakan kalimat definisi dan data kuantitatif yang objektif.', answer: true }
+            { text: "Perbedaan mendasar antara teks laporan hasil observasi dan teks deskripsi terletak pada cakupan objeknya: LHO membahas objek secara umum dan klasifikatif ilmiah, sedangkan teks deskripsi melukiskan satu objek khusus secara individual dan impresif.", answer: true },
+            { text: "Teks anekdot yang baik menyampaikan kritik terhadap layanan publik dengan cara menghina fisik individu secara kasar tanpa pesan moral.", answer: false },
+            { text: "Dalam hikayat, alur berbingkai (cerita di dalam cerita) sering digunakan ketika seorang tokoh menceritakan kisah teladan lain untuk menasihati tokoh utama.", answer: true },
+            { text: "Penulisan bentuk terikat seperti <em>non-formal</em>, <em>pasca-panen</em>, dan <em>antar-kota</em> wajib selalu diberi tanda hubung meskipun diikuti kata dasar berhuruf kecil.", answer: false }
         ],
-        explanation: 'Teks menyebutkan batang bambu berongga di bagian tengah (sehingga pernyataan ke-2 Salah), sedangkan tiga pernyataan lainnya sesuai fakta teks.'
-    },
-    {
-        id: 'BIN-24', no: 24, topic: 'Teks Anekdot (Struktur)', level: 'L4', type: 'PGK',
-        indicator: 'Disajikan teks Anekdot, murid mampu memahami struktur kutipan teks dengan benar.',
-        stimulus: '(1) Suatu hari di sebuah seminar antikorupsi, seorang pembicara bertanya kepada peserta. (2) "Siapa di ruangan ini yang tidak pernah terlambat hadir rapat?" (3) Semua hadirin terdiam saling pandang, lalu seorang peserta di barisan belakang mengangkat tangan sambil berkata, "Saya tidak pernah terlambat, Pak, karena saya memang tidak pernah diundang rapat!" (4) Seluruh ruangan pun tertawa riuh.',
-        question: 'Pilih semua analisis struktur teks anekdot yang BENAR dari kutipan di atas!',
-        options: [
-            'Kalimat (1) merupakan bagian Orientasi karena memperkenalkan latar dan peristiwa awal',
-            'Kalimat (3) merupakan bagian Krisis karena memuat jawaban lucu sekaligus menyindir',
-            'Kalimat (4) merupakan bagian Reaksi karena menunjukkan respons tawa hadirin terhadap krisis',
-            'Kalimat (2) merupakan bagian Koda yang menutup keseluruhan cerita'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Kalimat (1) = Orientasi, kalimat (3) = Krisis (punchline lucu/sindiran), dan kalimat (4) = Reaksi (tanggapan atas krisis).'
-    },
-    {
-        id: 'BIN-25', no: 25, topic: 'Teks Laporan Hasil Observasi (Karakteristik & Fungsi)', level: 'L3', type: 'PGK',
-        indicator: 'Disajikan teks laporan Hasil Observasi, murid mampu memahami pernyataan yang benar mengenai karakteristik dan fungsi pada kutipan teks dengan benar.',
-        stimulus: 'Taman Nasional Baluran di Situbondo, Jawa Timur, dijuluki sebagai "Africa van Java" karena memiliki padang sabana luas yang dihuni banteng jawa, rusa timor, kerbau liar, dan burung merak hijau. Laporan hasil observasi kawasan ini disusun oleh tim peneliti untuk mendokumentasikan populasi satwa dan menyusun kebijakan konservasi.',
-        question: 'Pilih semua pernyataan yang BENAR mengenai karakteristik dan fungsi teks LHO berdasarkan ilustrasi tersebut!',
-        options: [
-            'Berfungsi sebagai sumber informasi ilmiah dan dasar pengambilan keputusan pelestarian',
-            'Disusun berdasarkan pengamatan langsung secara sistematis dan objektif',
-            'Menggunakan istilah khusus keilmuan serta klasifikasi objek secara rinci',
-            'Bertujuan menghibur pembaca melalui alur cerita rekaan (imajinatif)'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Teks LHO berfungsi menyampaikan informasi faktual sebagai dasar kebijakan/ilmu pengetahuan, bukan karya fiksi hiburan.'
-    },
-    {
-        id: 'BIN-26', no: 26, topic: 'Teks Anekdot (Struktur)', level: 'L3', type: 'PGK',
-        indicator: 'Disajikan teks Anekdot, murid mampu memahami struktur pada kutipan teks dengan benar.',
-        stimulus: 'Setelah mendengar jawaban cerdas tukang becak yang menyindir kemacetan akibat proyek galian jalan yang tak kunjung selesai, petugas dinas tata kota itu hanya mengangguk-angguk malu. Mereka pun berjanji segera mempercepat pengerjaan proyek tersebut sebelum musim hujan tiba.',
-        question: 'Pilih semua pernyataan yang BENAR mengenai struktur kutipan penutup anekdot tersebut!',
-        options: [
-            'Kalimat pertama menunjukkan bagian Reaksi berupa sikap malu petugas setelah mendapat sindiran',
-            'Kalimat kedua berfungsi sebagai Koda karena menandai perubahan sikap/penyelesaian akhir cerita',
-            'Kutipan tersebut berada pada bagian akhir struktur teks anekdot',
-            'Kutipan tersebut merupakan bagian Abstraksi yang membuka cerita'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Respons malu adalah Reaksi, sedangkan keputusan/perubahan sikap setelahnya adalah Koda di akhir cerita.'
-    },
-    {
-        id: 'BIN-27', no: 27, topic: 'Teks Anekdot (Unsur Sindiran & Kritik)', level: 'L3', type: 'PGK',
-        indicator: 'Disajikan teks Anekdot, murid mampu memahami unsur-unsur sindiran atau kritik sosial pada kutipan teks dengan benar.',
-        stimulus: 'Sebuah papan pengumuman besar di pinggir jalan bertuliskan: "Dilarang Membuang Sampah di Sini, Kecuali Anda Tidak Punya Rasa Malu." Anehnya, tepat di bawah papan tersebut justru menumpuk puluhan kantong plastik sampah.',
-        question: 'Pilih semua unsur sindiran dan kritik sosial yang terdapat dalam kutipan tersebut!',
-        options: [
-            'Sindiran ironis terhadap rendahnya kesadaran sebagian warga dalam menaati larangan membuang sampah',
-            'Kritik bahwa tulisan peringatan keras sekalipun tidak efektif tanpa disiplin dan kesadaran diri',
-            'Kontras (ironi) antara pesan moral pada papan pengumuman dengan kenyataan tumpukan sampah di bawahnya',
-            'Pujian atas keberhasilan warga menjaga kebersihan trotoar jalan'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Ironi terjadi ketika tulisan "kecuali tidak punya rasa malu" tetap dilanggar dengan menumpuk sampah tepat di bawah papan tersebut.'
-    },
-    {
-        id: 'BIN-28', no: 28, topic: 'Teks Anekdot (Analisis Benar-Salah)', level: 'L3', type: 'BS',
-        indicator: 'Disajikan teks Anekdot, murid mampu memahami pernyataan benar dan salah pada kolom kutipan teks dengan benar.',
-        stimulus: 'Seorang pembeli mengeluh kepada penjual buah, "Bang, katanya jeruk ini manis semua, kok yang saya makan asam sekali?" Penjual menjawab tenang, "Justru itu, Bu! Kalau manis semua nanti Ibu kena diabetes, jadi saya selipkan yang asam supaya sehat."',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan terkait teks anekdot di atas!',
-        statements: [
-            { text: 'Kelucuan teks muncul dari dalih cerdas namun tidak logis yang disampaikan penjual buah.', answer: true },
-            { text: 'Teks tersebut menyindir perilaku pedagang yang tidak jujur mengenai kualitas barang dagangannya.', answer: true },
-            { text: 'Struktur krisis terletak pada kalimat pertama saat pembeli menanyakan harga jeruk.', answer: false },
-            { text: 'Teks anekdot tersebut menggunakan kalimat langsung dalam bentuk dialog.', answer: true }
-        ],
-        explanation: 'Krisis terletak pada jawaban berkelit penjual tentang risiko diabetes, bukan pada pertanyaan awal pembeli.'
-    },
-    {
-        id: 'BIN-29', no: 29, topic: 'Teks Hikayat (Alur dan Karakter)', level: 'L4', type: 'PGK',
-        indicator: 'Disajikan teks Hikayat, murid mampu memahami pernyataan yang benar mengenai alur dan karakter pada kutipan teks dengan benar.',
-        stimulus: 'Maka Hang Tuah pun tiada gentar sedikit jua tatkala dikepung oleh tujuh puluh hulubalang musuh. Dengan keris Taming Sari di tangannya, ia melompat ke kiri dan ke kanan seraya berseru bahwa pantang bagi seorang hulubalang Melayu mengkhianati rajanya.',
-        question: 'Pilih semua pernyataan yang BENAR mengenai alur dan penokohan dalam kutipan hikayat tersebut!',
-        options: [
-            'Tokoh Hang Tuah digambarkan berwatak pemberani dan pantang menyerah menghadapi kepungan musuh',
-            'Tokoh memiliki karakter setia dan menjunjung tinggi pengabdian kepada raja',
-            'Alur cerita bergerak maju secara kronologis dari situasi terkepung menuju perlawanan tokoh',
-            'Tokoh digambarkan penakut dan segera melarikan diri meninggalkan medan pertempuran'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Hang Tuah ditampilkan berwatak berani ("tiada gentar"), setia kepada raja, dengan alur maju.'
-    },
-    {
-        id: 'BIN-30', no: 30, topic: 'Teks Hikayat (Analisis Benar-Salah)', level: 'L4', type: 'BS',
-        indicator: 'Disajikan teks Hikayat, murid mampu menentukan pernyataan benar dan salah pada kutipan teks dengan benar.',
-        stimulus: 'Alkisah pada zaman dahulu kala, hiduplah seorang saudagar bernama Khoja Maimun yang amat kaya raya lagi dermawan. Setiap hari Jumat, ia selalu membagikan sedekah kepada fakir miskin di seluruh negeri tanpa membeda-bedakan asal-usul mereka.',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berdasarkan kutipan hikayat di atas!',
-        statements: [
-            { text: 'Nilai sosial yang menonjol dalam kutipan tersebut adalah kedermawanan dan kepedulian kepada kaum fakir miskin.', answer: true },
-            { text: 'Penggunaan kata "alkisah" merupakan ciri kebahasaan khas sastra Melayu klasik.', answer: true },
-            { text: 'Tokoh Khoja Maimun digambarkan bersifat kikir dan enggan bergaul dengan rakyat kecil.', answer: false },
-            { text: 'Latar waktu pelaksanaan sedekah tokoh disebutkan secara jelas, yaitu setiap hari Jumat.', answer: true }
-        ],
-        explanation: 'Khoja Maimun bersifat dermawan (bukan kikir), gemar bersedekah setiap hari Jumat, dan cerita dibuka dengan kata arkais "alkisah".'
+        explanation: "<strong>Audit Pernyataan:</strong><br>• <strong>Pernyataan 1 (Benar):</strong> LHO bersifat universal-klasifikatif, sedangkan teks deskripsi bersifat spesifik-individual.<br>• <strong>Pernyataan 2 (Salah):</strong> Anekdot menyampaikan kritik secara cerdas dan santun melalui humor/ironi, bukan penghinaan personal.<br>• <strong>Pernyataan 3 (Benar):</strong> Alur berbingkai (seperti pada <em>Hikayat Bayan Budiman</em>) merupakan ciri khas struktur naratif hikayat.<br>• <strong>Pernyataan 4 (Salah):</strong> Bentuk terikat seperti <em>nonformal</em>, <em>pascapanen</em>, dan <em>antarkota</em> ditulis <strong>serangkai</strong> tanpa tanda hubung apabila diikuti kata dasar nonkapital (tanda hubung hanya dipakai jika diikuti kata berhuruf kapital, misalnya <em>non-Indonesia</em>)."
     }
 ];
 
-window.QUIZ_BANK.BIG = [
+window.QUIZ_BANK.BIN = window.QUIZ_BANK.IND;
+
+/* ==========================================================================
+   ASAS MASTERY STUDIO v2.2 — BANK SOAL BAHASA (BAGIAN 2: ING — 30 SOAL)
+   Mencakup: Descriptive, Recount, Narrative, Procedure Text, & Grammar
+   Tempelkan langsung di baris paling bawah bank_bahasa.js setelah IND-30
+   ========================================================================== */
+
+window.QUIZ_BANK = window.QUIZ_BANK || {};
+
+/* ==========================================================================
+   2. BAHASA INGGRIS (ING) — 30 INDIKATOR RESMI
+   ========================================================================== */
+window.QUIZ_BANK.ING = [
     {
-        id: 'BIG-1', no: 1, topic: 'Descriptive Text: Great Athlete', level: 'L2 (C3) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menemukan informasi yang dinyatakan secara eksplisit.',
-        stimulus: 'Veddriq Leonardo is an Indonesian speed climber born in Pontianak, West Kalimantan, on March 11, 1997. He gained worldwide recognition after winning the gold medal in the men’s speed climbing event at the 2024 Paris Olympics. Standing at 170 cm tall, Veddriq is admired for his explosive acceleration and remarkable focus on the 15-meter vertical wall.',
-        question: 'According to the text, what major achievement made Veddriq Leonardo gain worldwide recognition?',
+        id: "ING-1",
+        no: 1,
+        topic: "Descriptive Text: Social Function & Specific Identification",
+        level: "C2",
+        type: "PG",
+        indicator: "Given a descriptive text about a historical landmark in Indonesia, students can identify the primary communicative purpose of the text.",
+        stimulus: "<p>Standing majestically in the center of Simpang Lima Gumul, Kediri, the <strong>Simpang Lima Gumul Monument</strong> is an iconic landmark inspired by the Arc de Triomphe in Paris. Built to commemorate the prosperity of Kediri Regency, the 25-meter-tall structure features intricate relief carvings depicting the history, art, and cultural heritage of the ancient Kadiri Kingdom.</p>",
+        question: "What is the main communicative purpose of the text above?",
         options: [
-            'Winning a silver medal in bouldering at the Asian Games',
-            'Winning the gold medal in men’s speed climbing at the 2024 Paris Olympics',
-            'Becoming the tallest climber in West Kalimantan',
-            'Designing a new 15-meter climbing wall in Pontianak',
-            'Retiring from international competitions in 2024'
+            "To retell the author's unforgettable holiday experience in East Java",
+            "To describe the distinctive physical features and cultural significance of a specific landmark",
+            "To explain step-by-step instructions on how to construct a stone monument",
+            "To persuade local residents to demolish old historical buildings",
+            "To amuse readers with a fictional legend about a magical kingdom"
         ],
-        answer: 1,
-        explanation: 'Kalimat kedua menyatakan secara eksplisit: "He gained worldwide recognition after winning the gold medal in the men’s speed climbing event at the 2024 Paris Olympics."'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Teks di atas merupakan <strong>Descriptive Text</strong> yang berfungsi menggambarkan ciri fisik spesifik serta makna budaya dari suatu tempat tertentu (Monumen Simpang Lima Gumul).<br><strong>Audit Pengecoh:</strong> Opsi A adalah fungsi <em>Recount Text</em>; Opsi C adalah <em>Procedure Text</em>; Opsi D adalah <em>Hortatory Exposition</em>; Opsi E adalah <em>Narrative Text</em>."
     },
     {
-        id: 'BIG-2', no: 2, topic: 'Descriptive Text: Great Athlete', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menyimpulkan karakter tokoh.',
-        stimulus: 'Despite suffering two severe knee injuries early in her career, the badminton star refused to give up. She spent six hours daily in rehabilitation and modified her footwork technique so she could return to international tournaments stronger than before.',
-        question: 'Which adjectives best describe the athlete’s personality based on the passage?',
+        id: "ING-2",
+        no: 2,
+        topic: "Descriptive Text: Generic Structure (Identification & Description)",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a two-paragraph descriptive passage about an athlete, students can distinguish the Identification section from the Description section.",
+        stimulus: "<p><strong>Paragraph 1:</strong> Andrea Pirlo, widely admired by football fans as <em>Il Maestro</em>, is a legendary Italian football midfielder renowned for his extraordinary vision, calmness under pressure, and pinpoint passing accuracy.<br><strong>Paragraph 2:</strong> On the pitch, he rarely relies on physical speed; instead, he dictates the tempo of the game from a deep-lying playmaker role. With his signature long hair, calm expression, and effortless free-kick technique, he consistently turns defensive transitions into lethal attacking opportunities.</p>",
+        question: "How are the two paragraphs organized according to the generic structure of a descriptive text?",
         options: [
-            'Arrogant and careless',
-            'Resilient and determined',
-            'Hesitant and pessimistic',
-            'Impulsive and impatient',
-            'Boastful and dependent'
+            "Paragraph 1 serves as Orientation, while Paragraph 2 serves as Complication",
+            "Paragraph 1 introduces the subject (Identification), while Paragraph 2 details his playing style and attributes (Description)",
+            "Paragraph 1 states the Goal, while Paragraph 2 lists the required Materials",
+            "Paragraph 1 presents the Thesis, while Paragraph 2 provides Counter-arguments",
+            "Paragraph 1 summarizes the ending (Reorientation), while Paragraph 2 introduces the setting"
         ],
-        answer: 1,
-        explanation: 'Menolak menyerah setelah cedera parah dan berlatih rehabilitasi 6 jam sehari menunjukkan sifat tangguh (resilient) dan bertekad kuat (determined).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Struktur generik <strong>Descriptive Text</strong> terdiri atas <strong>Identification</strong> (pengenalan subjek/tokoh secara spesifik pada paragraf 1) dan <strong>Description</strong> (perincian karakter, penampilan, serta keahlian khas subjek pada paragraf 2).<br><strong>Audit Pengecoh:</strong> Opsi A (Narrative), Opsi C (Procedure), Opsi D (Analytical Exposition), dan Opsi E (Recount) merujuk pada genre teks lain."
     },
     {
-        id: 'BIG-3', no: 3, topic: 'Descriptive Text: Great Athlete', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menentukan bagian teks yang paling sesuai.',
-        stimulus: 'Paragraph 1 introduces Rizki Juniansyah as an Indonesian Olympic weightlifting champion.<br>Paragraph 2: "Rizki has a muscular build, broad shoulders, and a calm expression before every lift. On the platform, he grips the barbell tightly and executes his clean-and-jerk with extraordinary speed and balance."',
-        question: 'In the generic structure of a descriptive text, Paragraph 2 functions as the ....',
+        id: "ING-3",
+        no: 3,
+        topic: "Descriptive Text: Specific Adjectives & Noun Phrases",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a descriptive paragraph with a blank modifier, students can select the most accurate compound adjective and noun phrase to maintain vivid imagery.",
+        stimulus: "<p>Mount Kelud is an active stratovolcano located in East Java. After its 2014 eruption, the crater transformed into a dramatic rocky amphitheater surrounded by steep, [....] cliffs that attract geologists and hikers from across the archipelago.</p>",
+        question: "Which adjective phrase best completes the descriptive sentence above?",
         options: [
-            'Identification',
-            'Description (physical appearance and performance qualities)',
-            'Orientation',
-            'Complication',
-            'Reiteration'
+            "sun-drenched volcanic",
+            "carelessly swimming",
+            "deliciously fried",
+            "loudly whispering",
+            "transparently liquid"
         ],
-        answer: 1,
-        explanation: 'Paragraf 1 adalah Identification (pengenalan tokoh), sedangkan Paragraf 2 adalah Description yang merinci ciri fisik dan keahlian atlet.'
+        answer: "A",
+        explanation: "<strong>Analisis Kunci (A):</strong> Descriptive text menggunakan <em>vivid adjectives</em> yang selaras secara semantik dengan kata benda yang diterangkan (<em>cliffs</em> / tebing curam vulkanik yang bermandikan cahaya matahari = <em>sun-drenched volcanic cliffs</em>).<br><strong>Audit Pengecoh:</strong> Opsi B, C, D, dan E tidak berterima secara kolokasi maupun makna geologis."
     },
     {
-        id: 'BIG-4', no: 4, topic: 'Descriptive Text: Great Athlete', level: 'L2 (C3) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menyimpulkan makna, tujuan, atau pesan teks.',
-        stimulus: 'Beyond breaking world records on the running track, Eliud Kipchoge actively promotes environmental conservation and youth education in Kenya. He believes that true greatness is measured not only by medals, but also by how an athlete inspires positive change in society.',
-        question: 'What is the main message conveyed by the passage?',
+        id: "ING-4",
+        no: 4,
+        topic: "Descriptive Text: Language Features (Simple Present & Linking Verbs)",
+        level: "C3",
+        type: "PG",
+        indicator: "Given sentences describing a natural tourist destination, students can identify the dominant tense and relational verbs used in descriptive texts.",
+        stimulus: "<p>Raja Ampat <strong>consists</strong> of more than 1,500 small islands, cays, and shoals surrounding four main islands in Southwest Papua. Its crystal-clear turquoise waters <strong>harbor</strong> over 75 percent of the world's known coral species, making it the global epicenter of marine biodiversity.</p>",
+        question: "Why does the author use the Simple Present Tense (<em>consists</em>, <em>harbor</em>) throughout the passage?",
         options: [
-            'World records are the only goal of professional runners',
-            'A great athlete creates meaningful social impact beyond sporting trophies',
-            'Environmental conservation is more important than physical training',
-            'Only Kenyan runners can break marathon world records',
-            'Athletes should stop competing once they win a medal'
+            "Because the islands disappeared thousands of years ago",
+            "Because the text describes permanent geographical facts and general truths about the place",
+            "Because the events happened sequentially during a two-day trip last week",
+            "Because the author is giving direct commands to scuba divers",
+            "Because the coral reefs are purely imaginary objects in a fairy tale"
         ],
-        answer: 1,
-        explanation: 'Teks menekankan bahwa kehebatan sejati seorang atlet tidak hanya diukur dari medali, tetapi juga kontribusi sosial dan inspirasi bagi masyarakat.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Salah satu kaidah kebahasaan utama <strong>Descriptive Text</strong> adalah penggunaan <strong>Simple Present Tense</strong> karena mendeskripsikan fakta tetap, sifat permanen, dan kebenaran umum mengenai objek yang dideskripsikan.<br><strong>Audit Pengecoh:</strong> Opsi A dan C merujuk pada bentuk lampau (Simple Past); Opsi D merujuk pada kalimat imperatif."
     },
     {
-        id: 'BIG-5', no: 5, topic: 'Descriptive Text: Great Athlete', level: 'L1 (C2) CEFR A2', type: 'PG',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat mengelompokkan informasi berdasarkan kategori tertentu.',
-        stimulus: 'Megawati Hangestri Pertiwi is an Indonesian volleyball opposite spiker. She is 185 cm tall and known for her powerful jump serves. Outside the court, she enjoys listening to acoustic music, reading motivational books, and spending time with her family in Jember.',
-        question: 'Which of the following belongs to the category of Megawati’s off-court hobbies?',
+        id: "ING-5",
+        no: 5,
+        topic: "Descriptive Text: Reading Comprehension & Inference",
+        level: "C4",
+        type: "PG",
+        indicator: "Given a descriptive passage about an eco-friendly library building, students can infer the architectural advantage of the design.",
+        stimulus: "<p>The newly inaugurated municipal library is designed with expansive double-glazed north-facing windows, a rooftop rainwater harvesting system, and ventilated brick facades. During daytime hours, natural daylight illuminates almost every reading corner without generating excessive indoor heat, cutting artificial lighting and air-conditioning electricity consumption by nearly half.</p>",
+        question: "What can be inferred about the library's architectural design from the text?",
         options: [
-            'Performing powerful jump serves',
-            'Playing as an opposite spiker',
-            'Listening to acoustic music and reading motivational books',
-            'Measuring 185 cm in height',
-            'Competing in international volleyball leagues'
+            "It relies entirely on diesel generators during sunny afternoons",
+            "It integrates passive solar lighting and natural ventilation to achieve high energy efficiency",
+            "It prohibits visitors from reading books during the daytime",
+            "Its glass windows trap extreme heat so air conditioners must run at maximum capacity",
+            "It lacks any system for collecting or reusing rainwater"
         ],
-        answer: 2,
-        explanation: 'Aktivitas di luar lapangan (off-court hobbies) adalah mendengarkan musik akustik dan membaca buku motivasi.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Pencahayaan alami siang hari tanpa panas berlebih serta pemangkasan konsumsi listrik lampu dan AC hingga hampir separuh menunjukkan rancangan arsitektur hemat energi berbasis pencahayaan dan ventilasi alami.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E bertentangan langsung dengan informasi eksplisit dalam teks."
     },
     {
-        id: 'BIG-6', no: 6, topic: 'Descriptive Text: Great Athlete', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menyimpulkan hubungan sebab-akibat.',
-        stimulus: 'Because the sprinter strictly followed a high-protein nutrition plan and slept eight hours every night, her muscle recovery time shortened significantly, allowing her to maintain peak speed throughout the championship.',
-        question: 'What caused the sprinter to maintain her peak speed throughout the championship?',
+        id: "ING-6",
+        no: 6,
+        topic: "Descriptive Text: Vocabulary in Context (Synonym)",
+        level: "C3",
+        type: "PG",
+        indicator: "Given an academic descriptive sentence containing a target adjective, students can determine its closest synonym based on context.",
+        stimulus: "<p>Komodo dragons possess an <strong>acute</strong> sense of smell; using their forked tongues, they can detect carrion from up to four kilometers away when the wind blows favorably.</p>",
+        question: "The word <strong>acute</strong> in the sentence above is closest in meaning to ....",
         options: [
-            'She skipped evening training sessions before the race',
-            'Her disciplined nutrition plan and adequate sleep accelerated muscle recovery',
-            'The championship tracks were shorter than standard tracks',
-            'She competed against less experienced runners',
-            'She took energy supplements during the race'
+            "dull and weak",
+            "keen and highly sensitive",
+            "temporary and fragile",
+            "clumsy and slow",
+            "invisible and harmless"
         ],
-        answer: 1,
-        explanation: 'Konjungsi "Because" menjelaskan sebab (pola makan tinggi protein dan tidur 8 jam) yang mengakibatkan pemulihan otot cepat dan kecepatan puncak terjaga.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Dalam konteks indra penciuman (<em>sense of smell</em>) yang mampu mendeteksi mangsa dari jarak hingga 4 km, kata <strong>acute</strong> bermakna <strong>tajam / sangat peka (<em>keen and highly sensitive</em>)</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A adalah antonimnya; Opsi C, D, dan E tidak sesuai konteks."
     },
     {
-        id: 'BIG-7', no: 7, topic: 'Recount Text', level: 'L2 (C3) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks recount, peserta didik dapat menyusun urutan peristiwa atau kerangka isi teks.',
-        stimulus: 'Read the jumbled events of a school sports tournament:<br>1) Finally, our class lifted the trophy and celebrated together.<br>2) Last Saturday, our school held an annual inter-class futsal tournament.<br>3) In the second half, our captain scored two decisive goals.<br>4) During the first half, we trailed 0–1 against Class X-B.',
-        question: 'What is the most logical chronological order of the recount text?',
-        options: ['2 – 4 – 3 – 1', '2 – 3 – 4 – 1', '4 – 2 – 3 – 1', '1 – 2 – 4 – 3', '2 – 1 – 4 – 3'],
-        answer: 0,
-        explanation: 'Urutan kronologis recount: Orientasi (2: Sabtu lalu turnamen dimulai) → Kejadian babak pertama tertinggal 0–1 (4) → Babak kedua membalikkan keadaan (3) → Reorientasi/akhir mengangkat piala (1).'
-    },
-    {
-        id: 'BIG-8', no: 8, topic: 'Recount Text', level: 'L2 (C3) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks recount, peserta didik dapat memprediksi kejadian selanjutnya.',
-        stimulus: 'After hiking for four hours through muddy trails, our scout team finally reached the summit just before sunset. Dark clouds suddenly gathered overhead, thunder rumbled in the distance, and the temperature dropped rapidly.',
-        question: 'What did the scout team most likely do right after that moment?',
+        id: "ING-7",
+        no: 7,
+        topic: "Recount Text: Social Function & Generic Structure",
+        level: "C2",
+        type: "PG",
+        indicator: "Given a short personal/historical recount text, students can identify its social function and structural components.",
+        stimulus: "<p>Last month, our school's Youth Scientific Club (KIR) conducted a field observation at Manggis Village, Puncu District, to study local soil conditions. First, we interviewed village elders about historical land subsidence events. Next, we measured soil moisture and mapped terrain contours using GPS tools. Finally, we presented our preliminary findings to the local community. Although the trek was exhausting, the experience deepened our passion for environmental engineering.</p>",
+        question: "Which sentence in the passage represents the <strong>Reorientation</strong> part of the recount text?",
         options: [
-            'They went swimming in a nearby mountain river',
-            'They quickly set up their tents and put on raincoats to take shelter',
-            'They started a bonfire using wet leaves in the open field',
-            'They decided to stargaze under the clear night sky',
-            'They unpacked their summer picnic baskets'
+            "Last month, our school's Youth Scientific Club conducted a field observation at Manggis Village.",
+            "First, we interviewed village elders about historical land subsidence events.",
+            "Next, we measured soil moisture and mapped terrain contours using GPS tools.",
+            "Finally, we presented our preliminary findings to the local community.",
+            "Although the trek was exhausting, the experience deepened our passion for environmental engineering."
         ],
-        answer: 1,
-        explanation: 'Awan gelap, guntur, dan suhu turun drastis menandakan badai/hujan akan turun, sehingga langkah paling logis adalah segera mendirikan tenda dan memakai jas hujan.'
+        answer: "E",
+        explanation: "<strong>Analisis Kunci (E):</strong> Struktur <strong>Recount Text</strong> terdiri atas <strong>Orientation</strong> (kalimat 1), <strong>Series of Events</strong> (kalimat 2–4), dan <strong>Reorientation</strong> (kalimat 5, berisi kesan pribadi atau rangkuman penutup peristiwa).<br><strong>Audit Pengecoh:</strong> Opsi A adalah Orientation; Opsi B, C, dan D adalah rangkaian Events."
     },
     {
-        id: 'BIG-9', no: 9, topic: 'Recount Text', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks recount, peserta didik dapat menentukan informasi tambahan yang melengkapi teks.',
-        stimulus: 'Yesterday, I visited the National Science Museum with my classmates. First, we explored the renewable energy gallery and tested a miniature wind turbine. [ ... ] Finally, we attended a 3D planetarium show before returning to school.',
-        question: 'Which sentence best completes the missing part in the middle of the recount?',
+        id: "ING-8",
+        no: 8,
+        topic: "Recount Text: Historical Recount Analysis",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a historical recount passage about the 1945 Battle of Surabaya, students can identify the main cause of the escalation.",
+        stimulus: "<p>Following the arrival of Allied forces in Surabaya in late October 1945, tensions escalated rapidly after misunderstandings over disarmament terms. On October 30, Brigadier General A.W.S. Mallaby was killed during a skirmish near Jembatan Merah. Consequently, Major General Robert Mansergh issued an ultimatum demanding all Indonesian fighters surrender their weapons by 6:00 a.m. on November 10, 1945. Rather than submitting to colonial reoccupation, Surabaya's youth and militias rallied behind Bung Tomo to defend the city's independence.</p>",
+        question: "According to the historical recount, what directly triggered the British ultimatum on November 10, 1945?",
         options: [
-            'Next, we observed interactive robotics demonstrations in the adjacent hall.',
-            'Therefore, renewable energy will never be used in Indonesia.',
-            'Next week, we are going to visit the botanical garden instead.',
-            'In conclusion, museums are always boring for teenagers.',
-            'However, we had never left our classroom all morning.'
+            "The signing of a permanent peace treaty between Indonesia and the Allied forces",
+            "The death of Brigadier General A.W.S. Mallaby during a clash near Jembatan Merah",
+            "The voluntary surrender of all weapons by Indonesian militias in October",
+            "The withdrawal of all foreign troops from East Java in September 1945",
+            "Bung Tomo's radio broadcast announcing the end of the war"
         ],
-        answer: 0,
-        explanation: 'Kalimat yang tepat harus memakai past tense ("observed") dan penanda urutan ("Next") yang selaras dengan kunjungan museum.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata penghubung kausal <em>Consequently</em> menghubungkan terbunuhnya Brigjen Mallaby pada 30 Oktober dengan keluarnya ultimatum Mayor Jenderal Mansergh menjelang 10 November 1945.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E bertentangan dengan fakta teks."
     },
     {
-        id: 'BIG-10', no: 10, topic: 'Recount Text', level: 'L3 (C4) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks recount, peserta didik dapat menyimpulkan hubungan sebab-akibat.',
-        stimulus: 'Because I forgot to set my alarm the night before the regional chemistry olympiad, I woke up thirty minutes late and missed the first bus to the venue.',
-        question: 'What was the direct consequence of the writer forgetting to set the alarm?',
+        id: "ING-9",
+        no: 9,
+        topic: "Recount Text: Chronological Connectors & Sequence",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a recount narrative with missing time connectives, students can choose the appropriate sequence markers.",
+        stimulus: "<p>We arrived at the Chemistry Olympiad training camp early on Saturday morning. [....], the instructors distributed the laboratory safety guidelines and experimental kits. [....], we spent three hours performing titration and spectrophotometry analyses before submitting our lab reports at noon.</p>",
+        question: "Which pair of chronological connectors best fills the blanks?",
         options: [
-            'The olympiad committee postponed the exam for an hour',
-            'The writer woke up late and missed the first bus to the venue',
-            'The writer arrived two hours early at the competition hall',
-            'The bus driver waited in front of the writer’s house',
-            'The writer won first place without taking the test'
+            "However / Nevertheless",
+            "Initially / Subsequently",
+            "Although / Whereas",
+            "Unless / Otherwise",
+            "Meanwhile / Conversely"
         ],
-        answer: 1,
-        explanation: 'Akibat langsung dari lupa menyetel alarm adalah bangun terlambat 30 menit dan ketinggalan bus pertama.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Recount text menggunakan <em>chronological connectors</em> untuk mengurutkan kejadian secara runtut: <strong>Initially</strong> (pada awalnya) diikuti <strong>Subsequently</strong> (selanjutnya/kemudian).<br><strong>Audit Pengecoh:</strong> Opsi A, C, dan E menyatakan pertentangan; Opsi D menyatakan syarat."
     },
     {
-        id: 'BIG-11', no: 11, topic: 'Recount Text', level: 'L2 (C3) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks recount, peserta didik dapat memperkirakan isi lanjutan teks.',
-        stimulus: 'During our community service day, we cleaned the clogged drainage ditches along the neighborhood street and sorted plastic waste into recycling bins. By noon, the water flowed smoothly again and the street looked spotless. In the final paragraph, the writer will most likely write about ....',
-        question: 'What is the most appropriate content for the closing paragraph (reorientation)?',
+        id: "ING-10",
+        no: 10,
+        topic: "Recount Text: Irregular Past Verbs in Context",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a recount sentence describing a past event, students can select the accurate irregular past tense verb forms.",
+        stimulus: "<p>During yesterday's regional science fair, our team [....] a working prototype of an early warning sensor and [....] second place among forty participating high schools.</p>",
+        question: "Which verb pair correctly completes the recount sentence?",
         options: [
-            'A step-by-step recipe for making compost fertilizer',
-            'The writer’s personal reflection and pride in working together with neighbors',
-            'A list of scientific names of freshwater fish',
-            'Instructions on how to repair a broken motorcycle engine',
-            'An advertisement for buying plastic trash bags'
+            "bring / win",
+            "brought / won",
+            "brings / wins",
+            "bringing / winning",
+            "had bring / have won"
         ],
-        answer: 1,
-        explanation: 'Bagian penutup teks recount (Reorientation) berisi kesan, perasaan, atau refleksi penulis terhadap peristiwa yang baru dialami.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Penanda waktu lampau <em>During yesterday's regional science fair</em> menuntut bentuk <strong>Simple Past Tense (V2)</strong> dari kata kerja tak beraturan <em>bring &rarr; brought</em> dan <em>win &rarr; won</em>.<br><strong>Audit Pengecoh:</strong> Opsi A (V1), Opsi C (V-s), Opsi D (V-ing), dan Opsi E tidak gramatikal."
     },
     {
-        id: 'BIG-12', no: 12, topic: 'Recount Text', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks recount, peserta didik dapat menyimpulkan karakter tokoh.',
-        stimulus: 'When our team’s robot malfunctioned two minutes before the final round, Dani stayed calm, comforted his nervous teammates, and quickly reconnected the loose sensor wire with a screwdriver.',
-        question: 'Based on his actions in the text, Dani can be characterized as ....',
+        id: "ING-11",
+        no: 11,
+        topic: "Recount Text: Distinguishing Fact vs Personal Reflection",
+        level: "C4",
+        type: "PG",
+        indicator: "Given statements extracted from a biographical recount, students can identify which statement expresses subjective evaluation rather than a verifiable historical fact.",
+        stimulus: "<p>(1) B.J. Habibie earned his doctorate in aerospace engineering from RWTH Aachen University in Germany in 1965. (2) He later served as Indonesia's Minister of Research and Technology for twenty years. (3) His brilliance and unwavering dedication to technological self-reliance remain the most inspiring legacy for Indonesian youth. (4) In 1998, he was sworn in as the third President of the Republic of Indonesia.</p>",
+        question: "Which sentence represents the author's personal reflection or value judgment?",
         options: [
-            'Composed and resourceful under pressure',
-            'Reckless and easily discouraged',
-            'Selfish and uncooperative',
-            'Forgetful and careless',
-            'Shy and indecisive'
+            "Sentence 1",
+            "Sentence 2",
+            "Sentence 3",
+            "Sentence 4",
+            "Sentences 1 and 4"
         ],
-        answer: 0,
-        explanation: 'Tetap tenang (composed), menenangkan rekan, dan sigap memperbaiki kabel sensor (resourceful) di bawah tekanan waktu menunjukkan ketenangan dan kecakapan.'
+        answer: "C",
+        explanation: "<strong>Analisis Kunci (C):</strong> Kalimat (3) memuat penilaian subjektif penulis (<em>the most inspiring legacy</em>), sedangkan kalimat (1), (2), dan (4) adalah fakta biografis yang dapat diverifikasi tanggal dan jabatannya.<br><strong>Audit Pengecoh:</strong> Opsi A, B, D, dan E merujuk pada data faktual."
     },
     {
-        id: 'BIG-13', no: 13, topic: 'Procedure Text', level: 'L1 (C2) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat meringkas isi teks.',
-        stimulus: 'To prevent eye strain when studying on a laptop: (1) Position the screen at arm’s length and slightly below eye level. (2) Follow the 20-20-20 rule by looking at an object 20 feet away for 20 seconds every 20 minutes. (3) Adjust screen brightness to match room lighting.',
-        question: 'Which statement best summarizes the procedure text?',
+        id: "ING-12",
+        no: 12,
+        topic: "Recount Text: Pronoun Reference",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a short recount paragraph, students can accurately identify the antecedent of a pronoun.",
+        stimulus: "<p>When the heavy rain suddenly poured down during the outdoor photography session, the students quickly covered <strong>their</strong> cameras with waterproof jackets before rushing into the museum pavilion.</p>",
+        question: "What does the possessive pronoun <strong>their</strong> refer to?",
         options: [
-            'How to repair a flickering laptop monitor at home',
-            'Practical steps to protect your eyes from fatigue while using a laptop',
-            'Reasons why students should stop using computers for schoolwork',
-            'Ways to increase internet speed during online classes',
-            'A comparison between desktop monitors and smartphones'
+            "The heavy rain",
+            "The students",
+            "Waterproof jackets",
+            "The museum pavilion",
+            "The cameras"
         ],
-        answer: 1,
-        explanation: 'Ketiga langkah tersebut merangkum cara praktis mencegah kelelahan mata (eye strain) saat belajar menggunakan laptop.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata ganti kepemilikan jamak <strong>their</strong> merujuk kembali pada subjek pelaku jamak dalam klausa tersebut, yakni <strong>the students</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A (benda tunggal tak bernyawa), Opsi C, D, dan E tidak sesuai secara logika kepemilikan."
     },
     {
-        id: 'BIG-14', no: 14, topic: 'Procedure Text', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks prosedur dan poster, peserta didik dapat menggabungkan informasi dari dua sumber.',
-        stimulus: 'Procedure Text: "Wash hands thoroughly with soap and running water for at least 20 seconds before handling laboratory glassware."<br>Lab Safety Poster: "Always wear nitrile gloves and safety goggles after drying your hands completely."',
-        question: 'By combining both sources, what is the correct sequence before touching laboratory glassware?',
+        id: "ING-13",
+        no: 13,
+        topic: "Narrative Text: Generic Structure (Complication & Resolution)",
+        level: "C3",
+        type: "PG",
+        indicator: "Given an excerpt of a folktale or fantasy narrative, students can identify the structural stage where the main conflict reaches its turning point and gets resolved.",
+        stimulus: "<p>For months, the greedy merchant refused to share water from his deep well during the severe drought, leaving the villagers desperate. However, when a sudden landslide blocked his own storeroom and only the villagers came forward to rescue him, the merchant realized his folly, wept in gratitude, and opened the well to everyone in the valley.</p>",
+        question: "Which elements of Narrative Text structure are illustrated in the excerpt above?",
         options: [
-            'Put on nitrile gloves first, then wash them with soap for 20 seconds',
-            'Wash hands with soap for at least 20 seconds, dry them completely, then wear nitrile gloves and goggles',
-            'Wear safety goggles while washing glassware without soap',
-            'Dry hands with a towel without washing them first',
-            'Handle the glassware first and wash hands afterward'
+            "General Classification and Description",
+            "Complication (the merchant's selfishness during drought) followed by Resolution (his rescue and change of heart)",
+            "Goal and List of Ingredients",
+            "Thesis Statement and Recommendation",
+            "Abstract and Coda without any conflict"
         ],
-        answer: 1,
-        explanation: 'Penggabungan teks prosedur dan poster menghasilkan urutan: cuci tangan 20 detik → keringkan sepenuhnya → pakai sarung tangan nitril dan kacamata pelindung.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Konflik (<em>Complication</em>) muncul akibat keegoisan pedagang saat kekeringan, kemudian diselesaikan (<em>Resolution</em>) melalui peristiwa longsor yang menyadarkannya untuk membuka sumur bagi warga.<br><strong>Audit Pengecoh:</strong> Opsi A (Report/LHO), Opsi C (Procedure), Opsi D (Exposition), dan Opsi E keliru."
     },
     {
-        id: 'BIG-15', no: 15, topic: 'Procedure Text', level: 'L2 (C3) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menemukan informasi yang dinyatakan secara eksplisit.',
-        stimulus: 'How to Brew Green Tea Properly: Boil fresh filtered water and let it cool for 2 minutes until it reaches 80°C. Pour the water over one teaspoon of green tea leaves and steep for 2 to 3 minutes. Strain the leaves immediately to avoid bitterness.',
-        question: 'What should you do right after steeping the green tea leaves for 2 to 3 minutes?',
+        id: "ING-14",
+        no: 14,
+        topic: "Narrative Text: Moral Value & Theme",
+        level: "C4",
+        type: "PG",
+        indicator: "Given a short narrative fable about cooperation and humility, students can deduce the implicit moral lesson.",
+        stimulus: "<p>A proud oak tree mocked a slender reed growing beside the river for bending whenever the slightest breeze blew. That night, a ferocious storm swept across the valley. The rigid oak stood stiffly against the gale until its roots snapped and it crashed to the ground, whereas the flexible reed bowed low with the wind and stood upright again once the sky cleared.</p>",
+        question: "What is the primary moral lesson conveyed by the story?",
         options: [
-            'Boil the leaves again at 100°C',
-            'Strain the leaves immediately so the tea does not taste bitter',
-            'Add another two teaspoons of tea leaves',
-            'Leave the tea leaves in the cup for an hour',
-            'Put ice cubes before pouring hot water'
+            "Physical strength and stubbornness always defeat gentleness in every situation",
+            "Humility and adaptability allow us to survive hardships that break rigid pride",
+            "Trees should never grow near rivers because storms only strike riverbanks",
+            "Mocking weaker neighbors is the best way to gain respect in a community",
+            "Avoiding wind completely is the only way for plants to grow tall"
         ],
-        answer: 1,
-        explanation: 'Kalimat terakhir menyatakan secara eksplisit: "Strain the leaves immediately to avoid bitterness."'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Fabel <em>The Oak and the Reed</em> mengajarkan bahwa kerendahan hati dan kelenturan beradaptasi mampu menyelamatkan seseorang dalam badai kesulitan dibandingkan kesombongan yang kaku.<br><strong>Audit Pengecoh:</strong> Opsi A dan D bertentangan dengan amanat cerita; Opsi C dan E menafsirkan secara harfiah."
     },
     {
-        id: 'BIG-16', no: 16, topic: 'Procedure Text', level: 'L1 (C2) CEFR B1', type: 'PG',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menyimpulkan makna, tujuan, atau pesan teks.',
-        stimulus: 'How to Perform Basic CPR (Cardiopulmonary Resuscitation): Check responsiveness, call emergency services, place the heel of your hand on the center of the chest, and push hard and fast at a rate of 100–120 compressions per minute until medical help arrives.',
-        question: 'What is the communicative purpose of the text?',
+        id: "ING-15",
+        no: 15,
+        topic: "Narrative Text: Direct and Indirect Speech",
+        level: "C4",
+        type: "PG",
+        indicator: "Given a line of direct dialogue from a narrative story, students can convert it accurately into reported (indirect) speech.",
+        stimulus: "<p>Direct speech: <em>The old watchmaker said to the young apprentice, &ldquo;I have repaired this brass hourglass three times since yesterday.&rdquo;</em></p>",
+        question: "Which sentence correctly transforms the direct speech above into indirect speech?",
         options: [
-            'To entertain readers with a dramatic hospital story',
-            'To instruct readers on how to perform emergency chest compressions properly',
-            'To persuade readers to buy medical equipment',
-            'To describe the anatomy of the human heart in detail',
-            'To recount a paramedic’s daily work experience'
+            "The old watchmaker told the young apprentice that he has repaired that brass hourglass three times since yesterday.",
+            "The old watchmaker told the young apprentice that he had repaired that brass hourglass three times since the previous day.",
+            "The old watchmaker said the young apprentice that I had repaired this brass hourglass three times since yesterday.",
+            "The old watchmaker told the young apprentice if he repaired that brass hourglass three times since tomorrow.",
+            "The old watchmaker asked the young apprentice that he was repairing this brass hourglass."
         ],
-        answer: 1,
-        explanation: 'Tujuan komunikatif teks prosedur adalah memberi panduan langkah demi langkah melakukan suatu tindakan dengan benar.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Dalam <em>Indirect Speech</em> dengan reporting verb lampau (<em>said/told</em>):<br>• Pronomina <em>I &rarr; he</em>;<br>• Present Perfect <em>have repaired &rarr; Past Perfect had repaired</em>;<br>• Penunjuk dekat <em>this &rarr; that</em>, dan <em>yesterday &rarr; the previous day / the day before</em>.<br><strong>Audit Pengecoh:</strong> Opsi A tidak memundurkan tense maupun kata keterangan waktu; Opsi C, D, dan E salah struktur."
     },
     {
-        id: 'BIG-17', no: 17, topic: 'Procedure Text', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menyimpulkan makna, tujuan, atau pesan teks.',
-        stimulus: 'Before disconnecting an external hard drive from your computer, always click the "Safely Remove Hardware" icon and wait for the confirmation notification. Pulling out the cable abruptly while data is being written can corrupt your files permanently.',
-        question: 'What underlying warning does the author emphasize in this instruction?',
+        id: "ING-16",
+        no: 16,
+        topic: "Narrative Text: Past Continuous vs Simple Past",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a narrative sentence describing an ongoing background action interrupted by a sudden event, students can combine Past Continuous and Simple Past tenses.",
+        stimulus: "<p>While the young astronomer [....] the comet through his brass telescope, a brilliant meteor suddenly [....] across the northern horizon.</p>",
+        question: "Which verb forms correctly complete the narrative sentence?",
         options: [
-            'External hard drives never need to be ejected on modern laptops',
-            'Following proper ejection steps prevents permanent data corruption',
-            'Pulling out cables quickly saves electricity',
-            'Notifications on computers should always be turned off',
-            'Files cannot be saved on external drives'
+            "observed / was streaking",
+            "was observing / streaked",
+            "is observing / streaks",
+            "had observed / was streak",
+            "observes / streaked"
         ],
-        answer: 1,
-        explanation: 'Penulis menekankan pentingnya prosedur eject yang aman untuk mencegah kerusakan file permanen.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Aktivitas yang sedang berlangsung di masa lampau menggunakan <strong>Past Continuous (<em>was observing</em>)</strong>, sedangkan kejadian singkat yang menyela menggunakan <strong>Simple Past (<em>streaked</em>)</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A membalik kedua aspek waktu; Opsi C, D, dan E tidak sesuai keselarasan kala lampau."
     },
     {
-        id: 'BIG-18', no: 18, topic: 'Procedure Text', level: 'L3 (C4) CEFR B2', type: 'PG',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menentukan bagian teks yang paling sesuai.',
-        stimulus: 'Goal: How to Make Homemade Electrolyte Hydration Drink.<br>[Part X]: 500 ml of boiled water, 2 tablespoons of pure honey, 1/4 teaspoon of sea salt, and juice from half a fresh lemon.<br>Steps: Dissolve the salt and honey in warm water, add lemon juice, stir well, and chill.',
-        question: 'What is the appropriate heading for [Part X] in the procedure text structure?',
-        options: ['Materials / Ingredients', 'Complication', 'Orientation', 'Evaluation', 'Reorientation'],
-        answer: 0,
-        explanation: 'Daftar takaran bahan yang dibutuhkan sebelum langkah pembuatan dalam teks prosedur disebut Materials / Ingredients.'
-    },
-    {
-        id: 'BIG-19', no: 19, topic: 'Descriptive Text: Great Athlete', level: 'L3 (C4) CEFR B2', type: 'PGK',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat membedakan fakta dan opini.',
-        stimulus: '(1) Anthony Sinisuka Ginting won the bronze medal in men’s singles badminton at the 2020 Tokyo Olympics. (2) He is undoubtedly the most entertaining badminton player to watch in the world. (3) His signature deception shots often leave opponents off-balance. (4) Every badminton fan should imitate his playing style.',
-        question: 'Select all statements that represent FACTS rather than opinions!',
+        id: "ING-17",
+        no: 17,
+        topic: "Narrative Text: Characterization & Inference",
+        level: "C4",
+        type: "PG",
+        indicator: "Given a character's actions and decisions in a narrative passage, students can infer the character's dominant personality trait.",
+        stimulus: "<p>Even after discovering that the rival team had accidentally left their research notes in the briefing room, Maya sealed the folder without reading a single page and handed it straight to the competition committee before the final round began.</p>",
+        question: "Which adjective best describes Maya's character based on her actions?",
         options: [
-            'Statement (1): Anthony Sinisuka Ginting won an Olympic bronze medal at Tokyo 2020',
-            'Statement (3): His deception shots often leave opponents off-balance during matches',
-            'Statement (2): He is undoubtedly the most entertaining player in the world',
-            'Statement (4): Every fan should imitate his playing style'
+            "Deceitful and opportunistic",
+            "Honorable and principled",
+            "Careless and forgetful",
+            "Envious and vindictive",
+            "Indifferent and lazy"
         ],
-        answers: [0, 1],
-        explanation: 'Pernyataan (1) adalah fakta sejarah yang dapat diverifikasi dan (3) fakta teknis permainan, sedangkan (2) ("most entertaining") dan (4) ("should") adalah opini subjektif.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Menolak membaca catatan rahasia tim lawan dan segera mengembalikannya secara jujur membuktikan bahwa Maya berintegritas tinggi (<strong><em>honorable and principled</em></strong>).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E bertolak belakang dengan tindakan tokoh."
     },
     {
-        id: 'BIG-20', no: 20, topic: 'Descriptive Text: Great Athlete', level: 'L1 (C2) CEFR A2', type: 'PGK',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menemukan informasi yang dinyatakan secara eksplisit.',
-        stimulus: 'Aries Susanti Rahayu, nicknamed "Spiderwoman," is an Indonesian speed climber from Grobogan, Central Java. In 2019, she broke the women’s speed climbing world record in Xiamen, China, with a time of 6.995 seconds.',
-        question: 'Select all explicit facts stated in the text!',
+        id: "ING-18",
+        no: 18,
+        topic: "Narrative Text: Saying Verbs & Action Verbs",
+        level: "C2",
+        type: "PG",
+        indicator: "Given a narrative dialogue context showing urgency and fear, students can select the most expressive saying verb.",
+        stimulus: "<p>&ldquo;Look out! The wooden bridge is collapsing beneath the floodwater!&rdquo; [....] the scout to his companions across the riverbank.</p>",
+        question: "Which saying verb best conveys the speaker's urgency in the sentence above?",
         options: [
-            'Aries Susanti Rahayu is nicknamed "Spiderwoman"',
-            'She comes from Grobogan, Central Java',
-            'She set a world record of 6.995 seconds in Xiamen, China, in 2019',
-            'She retired from climbing right after the 2019 competition'
+            "whispered",
+            "shouted",
+            "yawned",
+            "hesitated",
+            "murmured"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Julukan Spiderwoman, asal daerah Grobogan Jawa Tengah, dan rekor 6,995 detik di Xiamen tahun 2019 semuanya tertulis jelas di dalam teks.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Seruan peringatan bahaya dari seberang sungai memerlukan verba tuturan lantang dan mendesak, yaitu <strong><em>shouted</em></strong> (berteriak).<br><strong>Audit Pengecoh:</strong> Opsi A (berbisik), Opsi C (menguap), Opsi D (ragu-ragu), dan Opsi E (bergumam pelan) tidak sesuai situasi darurat."
     },
     {
-        id: 'BIG-21', no: 21, topic: 'Recount Text', level: 'L2 (C3) CEFR B1', type: 'PGK',
-        indicator: 'Disajikan teks recount, peserta didik dapat menyimpulkan persamaan atau perbedaan.',
-        stimulus: 'Last month, our class held two fundraising events for disaster relief. On Friday, we organized a charity acoustic concert in the school hall, raising Rp3,500,000. On Sunday morning, we opened a pre-loved book bazaar at the city park, which raised Rp2,800,000.',
-        question: 'Select all accurate comparisons between the two fundraising events!',
+        id: "ING-19",
+        no: 19,
+        topic: "Procedure Text: Social Function & Generic Structure",
+        level: "C2",
+        type: "PG",
+        indicator: "Given a procedural guide on setting up a safe home chemistry workspace or digital backup, students can identify its structure (Goal, Materials/Requirements, Steps).",
+        stimulus: "<p><strong>How to Verify Online News Before Sharing</strong><br><strong>Tools Needed:</strong> Smartphone or computer, reliable internet connection, and access to fact-checking databases.<br><strong>Instructions:</strong><br>1. Check the credibility of the publishing domain and author credentials.<br>2. Cross-reference the headline with at least two reputable news outlets.<br>3. Inspect the publication date to ensure old events are not recycled out of context.<br>4. Perform a reverse image search if the post includes suspicious photos.</p>",
+        question: "What is the main purpose of the text above?",
         options: [
-            'Both events were held to raise funds for disaster relief',
-            'The charity concert raised more money than the pre-loved book bazaar',
-            'The two events took place at different locations and on different days',
-            'Both events were conducted indoors at the school hall'
+            "To entertain readers with a fictional story about a journalist",
+            "To provide sequential instructions on how to verify the accuracy of online information",
+            "To describe the physical components of a smartphone processor",
+            "To recount the history of the invention of the internet",
+            "To debate whether social media should be banned in schools"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Keduanya bertujuan menggalang dana bencana; konser menghasilkan lebih banyak (3,5 juta > 2,8 juta); lokasi dan harinya berbeda (aula sekolah Jumat vs taman kota Minggu).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Teks di atas adalah <strong>Procedure Text (Tips/Manual)</strong> yang bertujuan memandu pembaca melakukan suatu proses secara berurutan dan tepat.<br><strong>Audit Pengecoh:</strong> Opsi A (Narrative), Opsi C (Descriptive), Opsi D (Historical Recount), dan Opsi E (Discussion)."
     },
     {
-        id: 'BIG-22', no: 22, topic: 'Recount Text', level: 'L1 (C2) CEFR B1', type: 'PGK',
-        indicator: 'Disajikan teks recount, peserta didik dapat mengelompokkan informasi berdasarkan kategori tertentu.',
-        stimulus: 'During our school field trip to Yogyakarta, our teacher assigned two group leaders: Nadia managed the transportation tickets and hotel check-in, while Fajar documented the historical sites and interviewed local artisans.',
-        question: 'Select all tasks that belong to Fajar’s responsibilities!',
+        id: "ING-20",
+        no: 20,
+        topic: "Procedure Text: Imperative Verbs (Command Form)",
+        level: "C3",
+        type: "PG",
+        indicator: "Given incomplete procedural steps for a laboratory or kitchen activity, students can supply the correct base-form imperative verbs.",
+        stimulus: "<p><strong>Preparing a Standard Saline Solution:</strong><br>First, [....] 9 grams of pure sodium chloride on a digital balance. Next, [....] the salt into a clean volumetric flask and add distilled water until the total volume reaches 1,000 milliliters.</p>",
+        question: "Which pair of imperative verbs correctly completes the steps?",
         options: [
-            'Documenting the historical sites visited during the trip',
-            'Interviewing local artisans',
-            'Managing transportation tickets for the class',
-            'Handling hotel check-in procedures'
+            "weighing / transferring",
+            "weigh / transfer",
+            "weighed / transferred",
+            "to weigh / to transfer",
+            "weighs / transfers"
         ],
-        answers: [0, 1],
-        explanation: 'Teks menjelaskan Nadia mengurus tiket dan hotel, sedangkan Fajar mendokumentasikan situs sejarah dan mewawancarai perajin lokal.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kalimat instruksi dalam <strong>Procedure Text</strong> diawali dengan kata kerja bentuk dasar tanpa imbuhan (<strong>bare infinitive / imperative verb</strong>): <strong><em>weigh</em></strong> dan <strong><em>transfer</em></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A (gerund/participle), Opsi C (past), Opsi D (to-infinitive), dan Opsi E (singular present) tidak digunakan untuk kalimat perintah langsung."
     },
     {
-        id: 'BIG-23', no: 23, topic: 'Procedure Text', level: 'L3 (C5) CEFR B2', type: 'PGK',
-        indicator: 'Disajikan teks prosedur dan poster, peserta didik dapat menilai kecukupan dan kesesuaian informasi.',
-        stimulus: 'Poster: "Green Campus Waste Sorting Guide — Blue Bin: Clean Paper & Cardboard; Yellow Bin: Plastic Bottles & Cans; Green Bin: Organic Food Scraps."<br>Procedure Note: "Rinse empty plastic bottles before placing them into the Yellow Bin. Do not put greasy pizza boxes into the Blue Bin."',
-        question: 'Select all actions that COMPLY with both the poster and the procedure note!',
+        id: "ING-21",
+        no: 21,
+        topic: "Procedure Text: Cause-Effect & Purpose Clauses in Steps",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a safety instruction in a procedure manual, students can select the proper conjunction of purpose.",
+        stimulus: "<p>Always wear protective safety goggles and nitrile gloves when handling concentrated acid solutions [....] prevent accidental chemical splashes from injuring your eyes or skin.</p>",
+        question: "Which conjunction of purpose best completes the procedural safety rule?",
         options: [
-            'Rinsing an empty mineral water bottle and putting it into the Yellow Bin',
-            'Placing fruit peels and leftover rice into the Green Bin',
-            'Putting clean notebook paper into the Blue Bin',
-            'Throwing a greasy, oil-stained pizza box into the Blue Bin'
+            "in order to",
+            "even though",
+            "as if",
+            "despite the fact that",
+            "on the contrary"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Botol plastik bersih ke tempat kuning, sisa makanan organik ke hijau, kertas bersih ke biru. Kotak pizza berminyak dilarang masuk tempat biru.'
+        answer: "A",
+        explanation: "<strong>Analisis Kunci (A):</strong> Frasa <strong><em>in order to</em></strong> diikuti kata kerja dasar (<em>prevent</em>) menyatakan tujuan dilakukannya langkah keselamatan tersebut.<br><strong>Audit Pengecoh:</strong> Opsi B, D, dan E menyatakan pertentangan; Opsi C menyatakan pengandaian."
     },
     {
-        id: 'BIG-24', no: 24, topic: 'Procedure Text', level: 'L1 (C2) CEFR B1', type: 'PGK',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat mengelompokkan informasi berdasarkan kategori tertentu.',
-        stimulus: 'To build a simple water filtration bottle: Gather a 1.5-liter plastic bottle, coarse gravel, fine sand, activated charcoal, and cotton wool. First, cut the bottom of the bottle. Second, layer cotton wool at the neck, followed by charcoal, fine sand, and gravel. Finally, pour muddy water slowly from the top.',
-        question: 'Select all items that are categorized as FILTERING MATERIALS (not action steps)!',
+        id: "ING-22",
+        no: 22,
+        topic: "Procedure Text: Inference & Troubleshooting",
+        level: "C4",
+        type: "PG",
+        indicator: "Given a troubleshooting tip in a device user manual, students can determine the correct action if a specific symptom occurs.",
+        stimulus: "<p><strong>Portable Microscope Maintenance Guide:</strong><br>Clean optical lenses exclusively with microfiber lens paper moistened with a drop of lens-cleaning fluid. Never use rough tissue paper or household glass cleaner, as abrasive fibers and ammonia coatings will permanently scratch the anti-reflective lens surface. Store the microscope in a dry cabinet with silica gel packs to prevent fungal growth on the optics.</p>",
+        question: "What would most likely happen if a user wipes the microscope lens with ordinary dry tissue paper?",
         options: [
-            'Activated charcoal',
-            'Fine sand and coarse gravel',
-            'Cotton wool',
-            'Cutting the bottom of the bottle'
+            "The magnification power of the lens will double automatically",
+            "The delicate anti-reflective coating on the lens will become permanently scratched",
+            "Fungal spores will immediately disappear from the storage cabinet",
+            "The microscope battery will recharge faster during observation",
+            "The image brightness will improve without needing a light source"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Arang aktif, pasir halus, kerikil kasar, dan kapas adalah bahan penyaring (materials), sedangkan memotong botol adalah langkah kerja (step).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Teks secara jelas menyebutkan bahwa serat kasar pada tisu biasa dapat menggores lapisan antireflektif lensa secara permanen (<em>permanently scratch the anti-reflective lens surface</em>).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak berdasar pada teks."
     },
     {
-        id: 'BIG-25', no: 25, topic: 'Procedure Text', level: 'L2 (C3) CEFR B1', type: 'PGK',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menyimpulkan hubungan sebab-akibat.',
-        stimulus: 'When baking bread, dissolve yeast in lukewarm water (around 38°C) rather than boiling water. Boiling water will kill the live yeast cells, causing the dough to remain flat and dense instead of rising.',
-        question: 'Select all valid cause-and-effect conclusions from the text!',
+        id: "ING-23",
+        no: 23,
+        topic: "Procedure Text: Adverbials of Manner & Precision",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a procedural instruction requiring careful execution, students can identify the appropriate adverb of manner.",
+        stimulus: "<p>Pour the hot agar mixture [....] into the sterilized petri dishes so that no air bubbles form on the surface of the culture medium.</p>",
+        question: "Which adverb of manner best completes the instruction?",
         options: [
-            'Using boiling water kills the yeast cells',
-            'Dead yeast cells result in flat and dense bread dough',
-            'Lukewarm water (around 38°C) keeps yeast active so the dough can rise',
-            'Boiling water makes bread dough rise twice as fast'
+            "gently and steadily",
+            "recklessly and loudly",
+            "angrily and hastily",
+            "accidentally and roughly",
+            "noisily and violently"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Air mendidih mematikan ragi sehingga adonan bantat/tidak mengembang, sedangkan air hangat kuku menjaga ragi tetap aktif.'
+        answer: "A",
+        explanation: "<strong>Analisis Kunci (A):</strong> Untuk mencegah terbentuknya gelembung udara saat menuang medium agar, penuangan harus dilakukan secara perlahan dan stabil (<strong><em>gently and steadily</em></strong>).<br><strong>Audit Pengecoh:</strong> Opsi B, C, D, dan E justru memicu percikan dan gelembung udara."
     },
     {
-        id: 'BIG-26', no: 26, topic: 'Procedure Text', level: 'L3 (C4) CEFR B2', type: 'PGK',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menentukan informasi tambahan yang melengkapi teks.',
-        stimulus: 'How to Create a Strong Password: (1) Use at least 12 characters combining uppercase letters, lowercase letters, numbers, and symbols. (2) Avoid using your birth date or full name. (3) Enable two-factor authentication (2FA) on your account.',
-        question: 'Select all additional tips that logically fit and strengthen this security procedure!',
+        id: "ING-24",
+        no: 24,
+        topic: "Grammar: Present Perfect Tense vs Simple Past Tense",
+        level: "C3",
+        type: "PG",
+        indicator: "Given a dialogue contrasting a completed past action at a specific time with an experience continuing up to the present, students can apply Simple Past and Present Perfect accurately.",
+        stimulus: "<p><strong>Rina:</strong> &ldquo;Have you finished coding the interactive quiz application yet?&rdquo;<br><strong>Dimas:</strong> &ldquo;Yes! I [....] the final module last night, and I [....] three full practice tests on it since this morning.&rdquo;</p>",
+        question: "Which pair of verb forms correctly completes Dimas's response?",
         options: [
-            'Use a unique password for each important email or banking account',
-            'Store your passwords in an encrypted password manager rather than on a public sticky note',
-            'Share your password with all classmates so they can help you log in',
-            'Change your password immediately if you suspect unauthorized login activity'
+            "have completed / ran",
+            "completed / have run",
+            "complete / am running",
+            "was completing / had run",
+            "had completed / run"
         ],
-        answers: [0, 1, 3],
-        explanation: 'Memakai password unik per akun, menyimpannya di password manager terenkripsi, dan menggantinya saat ada aktivitas mencurigakan memperkuat prosedur keamanan.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• Klausa pertama memiliki penanda waktu lampau spesifik (<em>last night</em>) sehingga wajib memakai <strong>Simple Past (<em>completed</em>)</strong>.<br>• Klausa kedua memiliki penanda durasi dari lampau hingga sekarang (<em>since this morning</em>) sehingga memakai <strong>Present Perfect (<em>have run</em>)</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A membalik aturan kedua tense; Opsi C, D, dan E tidak sesuai penanda waktunya."
     },
     {
-        id: 'BIG-27', no: 27, topic: 'Procedure Text', level: 'L1 (C2) CEFR A2', type: 'PGK',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menemukan informasi yang dinyatakan secara eksplisit.',
-        stimulus: 'Emergency Fire Extinguisher Guide (PASS Method): P – Pull the safety pin at the top. A – Aim the nozzle at the base of the fire. S – Squeeze the handle slowly. S – Sweep the nozzle from side to side until the fire is out.',
-        question: 'Select all explicit instructions mentioned in the PASS method!',
+        id: "ING-25",
+        no: 25,
+        topic: "Grammar: Degrees of Comparison",
+        level: "C3",
+        type: "PG",
+        indicator: "Given comparative data on three renewable energy technologies, students can form accurate comparative and superlative adjective structures.",
+        stimulus: "<p>Among the three prototype solar cells tested in the physics lab, Cell C achieved an energy conversion efficiency of 24.5%, making it significantly [....] than Cell A (17.2%) and the [....] model in the entire experiment.</p>",
+        question: "Which pair of comparative and superlative forms correctly completes the sentence?",
         options: [
-            'Pull the safety pin located at the top',
-            'Aim the nozzle directly at the base of the fire',
-            'Sweep the nozzle from side to side',
-            'Aim the nozzle at the highest tip of the smoke'
+            "efficient / more efficient",
+            "more efficient / most efficient",
+            "most efficient / more efficient",
+            "efficienter / efficientest",
+            "as efficient / less efficient"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Teks menginstruksikan menarik pin pengaman, mengarahkan nosel ke dasar api (base of the fire), menekan tuas, dan menyapu dari sisi ke sisi.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata sifat bersuku kata tiga (<em>efficient</em>) membentuk tingkat komparatif dengan <strong><em>more efficient</em></strong> (diikuti <em>than</em>) dan tingkat superlatif dengan <strong><em>most efficient</em></strong> (didahului <em>the</em>).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E melanggar kaidah morfologi perbandingan kata sifat."
     },
     {
-        id: 'BIG-28', no: 28, topic: 'Descriptive Text: Great Athlete', level: 'L3 (C5) CEFR B1', type: 'BS',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menilai kemungkinan peristiwa terjadi dalam kehidupan nyata.',
-        stimulus: 'During marathon training, a professional runner gradually increases weekly mileage by 10%, wears cushioned running shoes, and undergoes regular medical check-ups.',
-        question: 'Determine whether each statement is True or False based on real-life plausibility!',
+        id: "ING-26",
+        no: 26,
+        topic: "Grammar: Passive Voice in Academic & Factual Contexts",
+        level: "C4",
+        type: "PG",
+        indicator: "Given an active factual sentence about scientific discovery or cultural preservation, students can transform it into a grammatically accurate passive voice sentence.",
+        stimulus: "<p>Active sentence: <em>Local artisans in Kediri weave traditional ikat Bandar fabric using manual wooden looms.</em></p>",
+        question: "Which sentence is the most accurate passive voice transformation of the sentence above?",
+        options: [
+            "Traditional ikat Bandar fabric was woven by local artisans in Kediri using manual wooden looms.",
+            "Traditional ikat Bandar fabric is woven by local artisans in Kediri using manual wooden looms.",
+            "Traditional ikat Bandar fabric is weaving by local artisans in Kediri using manual wooden looms.",
+            "Traditional ikat Bandar fabric has been weaved by local artisans in Kediri using manual wooden looms.",
+            "Manual wooden looms are woven by traditional ikat Bandar fabric in Kediri."
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kalimat aktif menggunakan <strong>Simple Present Tense (<em>weave</em>)</strong>, sehingga bentuk pasifnya menggunakan pola <strong><em>is/am/are + Past Participle (V3)</em></strong> &rarr; <strong><em>is woven</em></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A berbentuk lampau (<em>was woven</em>); Opsi C aktif progresif; Opsi D salah bentuk V3 (<em>weaved</em>); Opsi E menukar subjek dan alat."
+    },
+    {
+        id: "ING-27",
+        no: 27,
+        topic: "Grammar: Modal Auxiliaries & Logical Deduction",
+        level: "C3",
+        type: "PG",
+        indicator: "Given contextual clues about weather conditions or academic rules, students can select the appropriate modal auxiliary verb.",
+        stimulus: "<p>The dark cumulonimbus clouds are gathering rapidly over the mountain peak, and the wind has suddenly turned cold. You [....] pack a raincoat before starting the hike, or you will get soaked.</p>",
+        question: "Which modal auxiliary best expresses strong advice in this situation?",
+        options: [
+            "had better",
+            "might not",
+            "used to",
+            "could barely",
+            "need not"
+        ],
+        answer: "A",
+        explanation: "<strong>Analisis Kunci (A):</strong> Ungkapan modal <strong><em>had better</em></strong> (+ bare infinitive <em>pack</em>) digunakan untuk memberikan saran kuat atau peringatan atas konsekuensi negatif yang akan terjadi jika tidak dilakukan.<br><strong>Audit Pengecoh:</strong> Opsi B, C, D, dan E tidak menyatakan saran mendesak."
+    },
+    {
+        id: "ING-28",
+        no: 28,
+        topic: "Multi-Concept Analysis: Descriptive, Recount, Narrative & Procedure Texts",
+        level: "C4",
+        type: "PGX",
+        indicator: "Given five statements about the social functions, generic structures, and language features of Grade 10 English text genres, students can identify three accurate statements.",
+        stimulus: "<p>Review the following five statements regarding the four major text genres studied in Grade 10 English Semester 1:</p>",
+        question: "Select <strong>THREE</strong> statements that are grammatically and conceptually accurate!",
+        options: [
+            "A Descriptive Text focuses on describing a particular person, place, or thing in detail rather than generalizing an entire biological species",
+            "A Recount Text typically uses Simple Past Tense, action verbs, and chronological time connectives to retell past events in sequence",
+            "A Procedure Text relies heavily on imperative verbs and sequential adverbs to guide readers toward achieving a specific goal safely",
+            "A Narrative Text never contains any conflict or problem because its sole purpose is to list historical dates",
+            "Simple Future Tense is the primary tense used throughout a Historical Recount about ancient kingdoms"
+        ],
+        answers: ["A", "B", "C"],
+        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Descriptive text menggambarkan objek spesifik/individual (berbeda dari Report text yang mengklasifikasikan kelas umum).<br>• <strong>Opsi B Benar:</strong> Recount text menggunakan Simple Past Tense dan penanda urutan waktu kronologis.<br>• <strong>Opsi C Benar:</strong> Procedure text menggunakan kalimat perintah (<em>imperatives</em>) dan urutan langkah.<br><strong>Audit Pengecoh:</strong> Opsi D salah karena konflik (<em>Complication</em>) adalah inti Narrative Text; Opsi E salah karena Historical Recount memakai Simple Past Tense."
+    },
+    {
+        id: "ING-29",
+        no: 29,
+        topic: "Multi-Concept Analysis: English Grammar & Tense Usage",
+        level: "C4",
+        type: "PGX",
+        indicator: "Given five English sentences testing tense consistency, passive construction, and subject-verb agreement, students can select three grammatically correct sentences.",
+        stimulus: "<p>Examine the grammatical accuracy of the following five English sentences:</p>",
+        question: "Select <strong>THREE</strong> sentences that are grammatically correct!",
+        options: [
+            "Neither the teacher nor the students were aware of the sudden schedule change yesterday afternoon.",
+            "Every participant in the national chemistry competition receives a certificate of achievement.",
+            "By the time the rescue team reached the base camp, the hikers had already found shelter inside a cabin.",
+            "She has lived in Kota Kediri since five years ago and speaks Javanese fluent.",
+            "The laboratory equipments was calibrated by the senior technician last Monday."
+        ],
+        answers: ["A", "B", "C"],
+        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Pada korelatif <em>Neither ... nor ...</em>, verba mengikuti subjek terdekat (<em>the students</em> jamak &rarr; <em>were</em>).<br>• <strong>Opsi B Benar:</strong> Subjek tunggal <em>Every participant</em> berpasangan dengan verba tunggal <em>receives</em>.<br>• <strong>Opsi C Benar:</strong> Past Perfect (<em>had already found</em>) tepat dipakai untuk peristiwa yang lebih dulu selesai sebelum peristiwa lampau lain (<em>reached</em>).<br><strong>Audit Pengecoh:</strong> Opsi D salah penggunaan <em>since five years ago</em> (seharusnya <em>for five years</em>) dan kata keterangan <em>fluently</em>; Opsi E salah karena <em>equipment</em> adalah <em>uncountable noun</em> (tanpa <em>-s</em>)."
+    },
+    {
+        id: "ING-30",
+        no: 30,
+        topic: "Comprehensive Evaluation: Grade 10 Semester 1 English",
+        level: "C5",
+        type: "BS",
+        indicator: "Given four analytical statements covering text genres, reported speech, and reading comprehension strategies, students can evaluate whether each statement is True or False.",
+        stimulus: "<p>Evaluate the four statements below for the final Grade 10 Semester 1 English assessment.</p>",
+        question: "Determine whether each statement is True (Benar) or False (Salah)!",
         statements: [
-            { text: 'Gradually increasing training distance helps prevent sudden muscle and joint injuries in real life.', answer: true },
-            { text: 'A human runner can realistically complete a 42.195 km full marathon in under 10 minutes without any vehicle.', answer: false },
-            { text: 'Wearing proper cushioned shoes reduces impact stress on a runner’s knees.', answer: true },
-            { text: 'Regular medical check-ups help monitor an athlete’s heart rate and hydration levels.', answer: true }
+            { text: "In a Narrative Text, the Coda is an optional closing section that explicitly states the moral lesson or reflection learned from the story.", answer: true },
+            { text: "When transforming a direct question into indirect speech, the word order changes back to a normal statement order without using a question mark.", answer: true },
+            { text: "Scanning is a reading technique used to grasp the overall general idea of a passage, whereas skimming is used to locate a specific date or number.", answer: false },
+            { text: "In a Procedure Text, changing the order of critical chemical or mechanical steps rarely affects the final outcome or safety of the process.", answer: false }
         ],
-        explanation: 'Menyelesaikan maraton 42 km di bawah 10 menit mustahil secara fisik bagi manusia; tiga pernyataan lainnya realistis dan sesuai ilmu olahraga.'
-    },
-    {
-        id: 'BIG-29', no: 29, topic: 'Descriptive Text: Great Athlete', level: 'L3 (C5) CEFR B1', type: 'BS',
-        indicator: 'Disajikan teks deskriptif, peserta didik dapat menanggapi isi teks.',
-        stimulus: 'Greysia Polii and Apriyani Rahayu made history by winning Indonesia’s first-ever Olympic gold medal in women’s doubles badminton at Tokyo 2020 through seamless communication and mutual trust on the court.',
-        question: 'Evaluate the following responses to the passage as True or False!',
-        statements: [
-            { text: 'Their victory proves that strong teamwork and trust are crucial in doubles sports.', answer: true },
-            { text: 'Young athletes can learn the importance of communication from Greysia and Apriyani’s partnership.', answer: true },
-            { text: 'Individual skill alone without coordination is enough to win Olympic doubles gold.', answer: false },
-            { text: 'Their achievement marked a historic milestone for Indonesian women’s doubles badminton.', answer: true }
-        ],
-        explanation: 'Kemenangan ganda putri tersebut menunjukkan pentingnya komunikasi dan saling percaya, bukan kemampuan individu semata.'
-    },
-    {
-        id: 'BIG-30', no: 30, topic: 'Recount Text', level: 'L3 (C5) CEFR B2', type: 'BS',
-        indicator: 'Disajikan teks recount, peserta didik dapat menilai kecukupan dan kesesuaian informasi.',
-        stimulus: 'Last Sunday, our biology club conducted a water quality survey at three points along the river. We recorded pH levels (ranging from 6.8 to 7.4) and water temperature (26°C), then submitted the report to our teacher.',
-        question: 'Determine whether each evaluation of the text’s information is True or False!',
-        statements: [
-            { text: 'The text provides specific quantitative data regarding pH levels and water temperature.', answer: true },
-            { text: 'The text mentions the exact names of every fish species found in the river.', answer: false },
-            { text: 'The time of the activity ("Last Sunday") and the participants ("biology club") are clearly stated.', answer: true },
-            { text: 'The information is sufficient to know that the river water pH was close to neutral.', answer: true }
-        ],
-        explanation: 'Teks mencantumkan pH 6,8–7,4 (mendekati netral), suhu 26°C, waktu, dan pelaku, tetapi tidak menyebutkan daftar nama spesies ikan.'
-    },
-    {
-        id: 'BIG-31', no: 31, topic: 'Recount Text', level: 'L2 (C3) CEFR B1', type: 'BS',
-        indicator: 'Disajikan teks recount, peserta didik dapat menemukan informasi yang dinyatakan secara eksplisit.',
-        stimulus: 'In November 2026, our school debate team traveled by train from Kediri to Surabaya to compete in the East Java Championship. Although we lost in the semifinal round, we gained valuable public speaking experience.',
-        question: 'Determine whether each statement is True or False based on explicit facts in the text!',
-        statements: [
-            { text: 'The debate team traveled from Kediri to Surabaya by train.', answer: true },
-            { text: 'The competition took place in November 2026.', answer: true },
-            { text: 'The team won the championship trophy in the final match.', answer: false },
-            { text: 'The team gained valuable public speaking experience from the tournament.', answer: true }
-        ],
-        explanation: 'Teks secara eksplisit menyebut tim kalah di babak semifinal ("lost in the semifinal round"), sehingga pernyataan menang trofi di final adalah False.'
-    },
-    {
-        id: 'BIG-32', no: 32, topic: 'Procedure Text', level: 'L3 (C5) CEFR B2', type: 'BS',
-        indicator: 'Disajikan teks prosedur dan poster, peserta didik dapat membedakan fakta dan opini.',
-        stimulus: 'Poster: "Save Energy at Home: Unplug chargers when not in use. Standby appliances can account for up to 10% of household electricity bills."<br>Note: "Turning off unused lights is the easiest and smartest habit anyone can adopt."',
-        question: 'Determine whether each classification of Fact vs. Opinion is True or False!',
-        statements: [
-            { text: '"Standby appliances can account for up to 10% of household electricity bills" is a verifiable FACT.', answer: true },
-            { text: '"Turning off unused lights is the easiest and smartest habit" is an OPINION because of the subjective words "easiest and smartest".', answer: true },
-            { text: 'Both sentences in the stimulus are purely statistical facts without any value judgment.', answer: false },
-            { text: 'Unplugging unused chargers is an actionable instruction given in the poster.', answer: true }
-        ],
-        explanation: 'Angka 10% adalah fakta terukur, sedangkan kata sifat "easiest and smartest" mencerminkan penilaian/opini penulis.'
-    },
-    {
-        id: 'BIG-33', no: 33, topic: 'Procedure Text', level: 'L3 (C4) CEFR B1', type: 'BS',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menyimpulkan persamaan atau perbedaan.',
-        stimulus: 'Method A (Boiling Water): Heat water to 100°C for at least 1 minute to kill bacteria and viruses, though it does not remove dissolved heavy metals.<br>Method B (Reverse Osmosis Filter): Uses a semi-permeable membrane to remove dissolved salts and heavy metals without heating.',
-        question: 'Determine whether each comparison between Method A and Method B is True or False!',
-        statements: [
-            { text: 'Both methods are used to improve water safety for human consumption.', answer: true },
-            { text: 'Method A relies on high heat (100°C), whereas Method B operates without heating.', answer: true },
-            { text: 'Method A is more effective than Method B at removing dissolved heavy metals.', answer: false },
-            { text: 'Method B uses a semi-permeable membrane to filter contaminants.', answer: true }
-        ],
-        explanation: 'Perebusan (Method A) tidak menghilangkan logam berat terlarut, sedangkan Reverse Osmosis (Method B) mampu menyaring garam terlarut dan logam berat.'
-    },
-    {
-        id: 'BIG-34', no: 34, topic: 'Procedure Text', level: 'L3 (C5) CEFR B1', type: 'BS',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menilai kemungkinan peristiwa terjadi dalam kehidupan nyata.',
-        stimulus: 'First-Aid Procedure for Minor Nosebleeds: Sit upright and lean slightly forward. Pinch the soft part of your nose just below the bony bridge for 10 minutes while breathing through your mouth.',
-        question: 'Determine whether each statement about this first-aid procedure is True or False in real life!',
-        statements: [
-            { text: 'Leaning slightly forward prevents blood from flowing down the back of the throat.', answer: true },
-            { text: 'Tilting the head far backward is recommended because it stops bleeding instantly.', answer: false },
-            { text: 'Pinching the soft part of the nose applies direct pressure to help blood clot.', answer: true },
-            { text: 'Breathing through the mouth allows you to stay calm while pinching your nose.', answer: true }
-        ],
-        explanation: 'Dalam pertolongan pertama mimisan di dunia nyata, kepala harus condong ke depan (bukan mendongak ke belakang) agar darah tidak tertelan ke tenggorokan.'
-    },
-    {
-        id: 'BIG-35', no: 35, topic: 'Procedure Text', level: 'L3 (C5) CEFR B2', type: 'BS',
-        indicator: 'Disajikan teks prosedur, peserta didik dapat menanggapi isi teks.',
-        stimulus: 'Digital Literacy Guide: Before sharing a viral news link on group chats, verify the date of publication, check whether reputable news outlets report the same event, and read beyond the clickbait headline.',
-        question: 'Evaluate the following responses to the Digital Literacy Guide as True or False!',
-        statements: [
-            { text: 'Checking the publication date helps prevent recirculating old news as if it happened today.', answer: true },
-            { text: 'Reading only the headline is sufficient before forwarding breaking news to family groups.', answer: false },
-            { text: 'Cross-checking with reputable news outlets reduces the spread of misinformation.', answer: true },
-            { text: 'The guide encourages critical thinking and responsible digital citizenship.', answer: true }
-        ],
-        explanation: 'Membaca hanya judul (clickbait) tanpa memeriksa isi dan sumber tepercaya justru memicu penyebaran hoaks.'
+        explanation: "<strong>Audit Pernyataan:</strong><br>• <strong>Pernyataan 1 (Benar):</strong> Coda dalam struktur Narrative Text bersifat opsional dan memuat pesan moral atau perubahan karakter tokoh.<br>• <strong>Pernyataan 2 (Benar):</strong> Kalimat tanya tidak langsung (<em>indirect question</em>) menggunakan susunan afirmatif (<em>Subject + Verb</em>) dan diakhiri tanda titik.<br>• <strong>Pernyataan 3 (Salah):</strong> Terbalik — <strong>Skimming</strong> bertujuan menangkap ide pokok/gambaran umum secara cepat, sedangkan <strong>Scanning</strong> bertujuan mencari informasi spesifik (angka, tanggal, nama).<br>• <strong>Pernyataan 4 (Salah):</strong> Urutan langkah dalam Procedure Text bersifat krusial demi keberhasilan hasil dan keselamatan kerja."
     }
 ];
 
-window.QUIZ_BANK.BAR = [
+window.QUIZ_BANK.ENG = window.QUIZ_BANK.ING;
+
+/* ==========================================================================
+   ASAS MASTERY STUDIO v2.2 — BANK SOAL BAHASA (BAGIAN 3: ARB — 30 SOAL PENUTUP)
+   Mencakup: Isim-Fi'il-Harf, Mudzakkar-Muannats, Mufrad-Mutsanna-Jamak,
+   Dhamir, Isim Isyarah, Adad Ma'dud, & Qira'ah / Hiwar Semester 1
+   Tempelkan langsung di baris paling bawah bank_bahasa.js setelah ING-30
+   ========================================================================== */
+
+window.QUIZ_BANK = window.QUIZ_BANK || {};
+
+/* ==========================================================================
+   3. BAHASA ARAB (ARB) — 30 INDIKATOR RESMI
+   ========================================================================== */
+window.QUIZ_BANK.ARB = [
     {
-        id: 'BAR-1', no: 1, topic: 'التَّعَارُفُ (Perkenalan) — Arti Kosakata', level: 'L1', type: 'PG',
-        indicator: 'Tema التعارف: Peserta didik dapat menentukan arti kosakata terkait perkenalan dengan tepat.',
-        question: 'Arti dari ungkapan «بِطَاقَةٌ شَخْصِيَّةٌ» dalam tema التَّعَارُفُ (Perkenalan) adalah ....',
+        id: "ARB-1",
+        no: 1,
+        topic: "Pembagian Kata dalam Bahasa Arab (Al-Kalimah: Isim, Fi'il, Harf)",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan kalimat lengkap berbahasa Arab bertema kehidupan madrasah, peserta didik dapat mengklasifikasikan unsur Isim (kata benda), Fi'il (kata kerja), dan Harf (kata tugas).",
+        stimulus: "<p>Perhatikan kalimat bahasa Arab berikut:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.25em;\">يَذْهَبُ الطَّالِبُ إِلَى الْمَدْرَسَةِ صَبَاحًا</span><br>(<em>Yadzhabu ath-thalibu ilal-madrasati shabahan</em> — Siswa itu pergi ke sekolah pada pagi hari).</p>",
+        question: "Klasifikasi jenis kata (<em>Al-Kalimah</em>) untuk kata <span dir=\"rtl\" lang=\"ar\">يَذْهَبُ</span>, <span dir=\"rtl\" lang=\"ar\">الطَّالِبُ</span>, dan <span dir=\"rtl\" lang=\"ar\">إِلَى</span> secara berturut-turut adalah ....",
         options: [
-            'Kartu identitas / kartu pelajar',
-            'Jadwal pelajaran sekolah',
-            'Perpustakaan madrasah',
-            'Alamat rumah tinggal',
-            'Hobi dan cita-cita'
+            "Isim (kata benda), Fi'il (kata kerja), dan Harf (kata tugas)",
+            "Fi'il (kata kerja), Isim (kata benda), dan Harf (kata tugas)",
+            "Harf (kata tugas), Isim (kata benda), dan Fi'il (kata kerja)",
+            "Fi'il (kata kerja), Harf (kata tugas), dan Isim (kata benda)",
+            "Isim (kata benda), Harf (kata tugas), dan Fi'il (kata kerja)"
         ],
-        answer: 0,
-        explanation: '«بِطَاقَةٌ شَخْصِيَّةٌ» (bithāqatun syakhshiyyatun) berarti kartu identitas diri / kartu tanda pengenal.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• <span dir=\"rtl\" lang=\"ar\">يَذْهَبُ</span> (sedang/akan pergi) menunjukkan perbuatan yang terikat waktu sehingga termasuk <strong>Fi'il (kata kerja)</strong>.<br>• <span dir=\"rtl\" lang=\"ar\">الطَّالِبُ</span> (siswa) diawali alif-lam (<span dir=\"rtl\" lang=\"ar\">ال</span>) dan merujuk pada entitas orang sehingga termasuk <strong>Isim (kata benda)</strong>.<br>• <span dir=\"rtl\" lang=\"ar\">إِلَى</span> (ke) adalah kata depan (<em>harf jar</em>) yang maknanya sempurna jika bersanding dengan kata lain sehingga termasuk <strong>Harf</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menukar urutan ketiga kategori kata."
     },
     {
-        id: 'BAR-2', no: 2, topic: 'التَّعَارُفُ (Perkenalan) — Kalimat Rumpang', level: 'L2', type: 'PG',
-        indicator: 'Tema التعارف: Peserta didik dapat melengkapi kalimat rumpang dalam dialog perkenalan dengan tepat.',
-        stimulus: 'فَارِسٌ : السَّلَامُ عَلَيْكُمْ، أَنَا فَارِسٌ. مَا ... يَا أَخِي؟<br>رَافَا : وَعَلَيْكُمُ السَّلَامُ، اسْمِي رَافَا.',
-        question: 'Kata yang paling tepat untuk melengkapi bagian rumpang pada percakapan di atas adalah ....',
-        options: ['عُنْوَانُكَ', 'اسْمُكَ', 'مِهْنَتُكَ', 'هَوَايَتُكَ', 'عُمْرُكَ'],
-        answer: 1,
-        explanation: 'Jawaban «اسْمِي رَافَا» (Namaku Rafa) merespons pertanyaan «مَا اسْمُكَ؟» (Siapa namamu?).'
-    },
-    {
-        id: 'BAR-3', no: 3, topic: 'التَّعَارُفُ (Perkenalan) — Ungkapan Tersirat', level: 'L3', type: 'PG',
-        indicator: 'Tema التعارف: Peserta didik dapat menyimpulkan informasi/ungkapan tersirat dari teks perkenalan.',
-        stimulus: 'اسْمِي أَحْمَدُ، تَخَرَّجْتُ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ الْإِسْلَامِيَّةِ بِكِدِيرِي، وَالْآنَ أَتَعَلَّمُ فِي الصَّفِّ الْعَاشِرِ بِالْمَدْرَسَةِ الثَّانَوِيَّةِ الْإِسْلَامِيَّةِ الْحُكُومِيَّةِ الثَّانِيَةِ كِدِيرِي.',
-        question: 'Informasi tersirat yang dapat disimpulkan dari pernyataan Ahmad di atas adalah ....',
+        id: "ARB-2",
+        no: 2,
+        topic: "Tanda-Tanda Pengenal Isim ('Alamatul Ismi)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan empat kata berbahasa Arab dengan variasi awalan dan akhiran harakat, peserta didik dapat menentukan tanda pengenal Isim (tanwin, alif-lam, harf jar).",
+        stimulus: "<p>Dalam kaidah ilmu Nahwu dasar, sebuah kata dikenali sebagai <strong>Isim</strong> apabila memiliki salah satu tanda pengenal seperti menerima akhiran <em>tanwin</em>, diawali <em>alif-lam</em> (<span dir=\"rtl\" lang=\"ar\">ال</span>), didahului <em>harf jar</em>, atau berharakat akhir <em>kasrah</em>.</p>",
+        question: "Kata berikut yang terbukti sebagai <strong>Isim</strong> karena diawali sekaligus oleh <em>harf jar</em> dan <em>alif-lam</em> adalah ....",
         options: [
-            'Ahmad merupakan siswa baru kelas X di MAN 2 Kota Kediri yang baru lulus dari MTs/SMP',
-            'Ahmad adalah seorang guru bahasa Arab di madrasah tsanawiyah',
-            'Ahmad sudah lulus dari jenjang Madrasah Aliyah tahun lalu',
-            'Ahmad berasal dari luar pulau dan tinggal di asrama',
-            'Ahmad tidak melanjutkan pendidikan setelah lulus MTs'
+            "<span dir=\"rtl\" lang=\"ar\">يَكْتُبُ الدَّرْسَ</span> (<em>yaktubu ad-darsa</em>)",
+            "<span dir=\"rtl\" lang=\"ar\">فِي الْمَكْتَبَةِ</span> (<em>fil-maktabati</em> — di dalam perpustakaan)",
+            "<span dir=\"rtl\" lang=\"ar\">قَرَأَ الْكِتَابَ</span> (<em>qara'a al-kitaba</em>)",
+            "<span dir=\"rtl\" lang=\"ar\">اُكْتُبْ بِالْقَلَمِ</span> (<em>uktub bil-qalami</em> — kata <span dir=\"rtl\" lang=\"ar\">اُكْتُبْ</span>)",
+            "<span dir=\"rtl\" lang=\"ar\">سَافَرَ أَمْسِ</span> (<em>safara amsi</em> — kata <span dir=\"rtl\" lang=\"ar\">سَافَرَ</span>)"
         ],
-        answer: 0,
-        explanation: '«تَخَرَّجْتُ فِي الْمُتَوَسِّطَةِ... وَالْآنَ فِي الصَّفِّ الْعَاشِرِ» menunjukkan Ahmad baru saja lulus SMP/MTs dan kini menjadi siswa kelas X di MAN 2 Kediri.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata <span dir=\"rtl\" lang=\"ar\">الْمَكْتَبَةِ</span> didahului oleh <em>harf jar</em> <span dir=\"rtl\" lang=\"ar\">فِي</span> dan diawali <em>alif-lam</em> (<span dir=\"rtl\" lang=\"ar\">ال</span>) serta berakhiran kasrah, yang merupakan tanda khas <strong>Isim</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A (<em>yaktubu</em> = fi'il mudhari'), Opsi C (<em>qara'a</em> = fi'il madhi), Opsi D (<em>uktub</em> = fi'il amr), dan Opsi E (<em>safara</em> = fi'il madhi)."
     },
     {
-        id: 'BAR-4', no: 4, topic: 'التَّعَارُفُ (Perkenalan) — Ungkapan Tersurat', level: 'L2', type: 'PG',
-        indicator: 'Tema التعارف: Peserta didik dapat menemukan informasi/ungkapan tersurat dalam teks perkenalan.',
-        stimulus: 'هٰذِهِ صَدِيقَتِي، اسْمُهَا عَائِشَةُ. هِيَ طَالِبَةٌ نَشِيطَةٌ، وَتَسْكُنُ فِي شَارِعِ سُوبْرَابْتُو رَقْمُ ٥٨ كِدِيرِي.',
-        question: 'Berdasarkan teks di atas, di manakah alamat tempat tinggal Aisyah?',
+        id: "ARB-3",
+        no: 3,
+        topic: "Klasifikasi Fi'il Berdasarkan Waktu (Madhi, Mudhari', Amr)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan tiga bentuk kata kerja dari akar kata yang sama (menulis/membaca), peserta didik dapat membedakan Fi'il Madhi, Fi'il Mudhari', dan Fi'il Amr.",
+        stimulus: "<p>Perhatikan perubahan bentuk kata kerja dari akar kata <span dir=\"rtl\" lang=\"ar\">ك - ت - ب</span> (menulis) berikut:<br>(1) <span dir=\"rtl\" lang=\"ar\">كَتَبَ</span> (<em>kataba</em> — telah menulis)<br>(2) <span dir=\"rtl\" lang=\"ar\">يَكْتُبُ</span> (<em>yaktubu</em> — sedang/akan menulis)<br>(3) <span dir=\"rtl\" lang=\"ar\">اُكْتُبْ</span> (<em>uktub</em> — tulislah!)</p>",
+        question: "Klasifikasi jenis kata kerja (<em>Fi'il</em>) nomor 1, 2, dan 3 secara berturut-turut adalah ....",
         options: [
-            'Jalan Suprapto nomor 58 Kediri',
-            'Jalan Ahmad Yani nomor 45 Kediri',
-            'Jalan Diponegoro nomor 85 Kediri',
-            'Di dalam asrama putri madrasah',
-            'Di dekat stasiun kereta api Kediri'
+            "Fi'il Mudhari', Fi'il Madhi, dan Fi'il Amr",
+            "Fi'il Madhi (lampau), Fi'il Mudhari' (sekarang/akan datang), dan Fi'il Amr (perintah)",
+            "Fi'il Amr (perintah), Fi'il Mudhari' (sekarang), dan Fi'il Madhi (lampau)",
+            "Isim Fa'il, Isim Maf'ul, dan Masdar",
+            "Fi'il Madhi, Harf Jar, dan Isim Zaman"
         ],
-        answer: 0,
-        explanation: 'Teks secara tersurat menyebut: «تَسْكُنُ فِي شَارِعِ سُوبْرَابْتُو رَقْمُ ٥٨ كِدِيرِي» (tinggal di Jalan Suprapto nomor 58 Kediri).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• <strong>Fi'il Madhi (<span dir=\"rtl\" lang=\"ar\">كَتَبَ</span>)</strong>: kata kerja bentuk lampau.<br>• <strong>Fi'il Mudhari' (<span dir=\"rtl\" lang=\"ar\">يَكْتُبُ</span>)</strong>: kata kerja masa kini atau akan datang (diawali huruf mudhara'ah <span dir=\"rtl\" lang=\"ar\">أ - ن - ي - ت</span>).<br>• <strong>Fi'il Amr (<span dir=\"rtl\" lang=\"ar\">اُكْتُبْ</span>)</strong>: kata kerja perintah.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menukar urutan pembagian fi'il."
     },
     {
-        id: 'BAR-5', no: 5, topic: 'الضَّمِيرُ (Kata Ganti) — Dhamir yang Tepat', level: 'L2', type: 'PG',
-        indicator: 'Tema الضمير: Peserta didik dapat menentukan dhamir (kata ganti) yang tepat sesuai konteks kalimat.',
-        stimulus: 'فَاطِمَةُ وَزَيْنَبُ طَالِبَتَانِ مُجْتَهِدَتَانِ. ... تَذْهَبَانِ إِلَى الْمَدْرَسَةِ صَبَاحًا بَاكِرًا.',
-        question: 'Dhamir munfashil yang tepat untuk mengisi titik-titik pada kalimat di atas adalah ....',
-        options: ['هُوَ', 'هِيَ', 'هُمَا', 'هُمْ', 'هُنَّ'],
-        answer: 2,
-        explanation: 'Fatimah dan Zainab adalah dua orang perempuan (mutsanna mu’annats), maka kata gantinya adalah «هُمَا» (mereka berdua).'
-    },
-    {
-        id: 'BAR-6', no: 6, topic: 'الضَّمِيرُ (Kata Ganti) — Isim Sesuai Dhamir', level: 'L2', type: 'PG',
-        indicator: 'Tema الضمير: Peserta didik dapat menentukan isim (kata benda/sifat) yang sesuai dengan dhamir.',
-        question: 'Kalimat yang memiliki kesesuaian antara dhamir dan khabar (isim)-nya secara tepat adalah ....',
+        id: "ARB-4",
+        no: 4,
+        topic: "Isim Mudzakkar (Maskulin) dan Isim Mu'annats (Feminin)",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan daftar kosakata benda di dalam kelas, peserta didik dapat membedakan Isim Mudzakkar dan Isim Mu'annats yang ditandai ta' marbuthah.",
+        stimulus: "<p>Dalam pelajaran kosakata peralatan kelas (<span dir=\"rtl\" lang=\"ar\">الْأَدَوَاتُ الْمَدْرَسِيَّةُ</span>), terdapat kata-kata berikut: (1) <span dir=\"rtl\" lang=\"ar\">سَبُّورَةٌ</span> (papan tulis), (2) <span dir=\"rtl\" lang=\"ar\">قَلَمٌ</span> (pena), (3) <span dir=\"rtl\" lang=\"ar\">مِسْطَرَةٌ</span> (penggaris), dan (4) <span dir=\"rtl\" lang=\"ar\">كِتَابٌ</span> (buku).</p>",
+        question: "Pasangan kata yang tergolong sebagai <strong>Isim Mu'annats</strong> (berjenis feminin yang ditandai huruf <em>ta' marbuthah</em> <span dir=\"rtl\" lang=\"ar\">ة</span>) ditunjukkan oleh nomor ....",
         options: [
-            'أَنْتِ طَالِبٌ مَاهِرٌ',
-            'نَحْنُ طُلَّابٌ مُجْتَهِدُونَ',
-            'هُوَ طَالِبَةٌ ذَكِيَّةٌ',
-            'أَنْتُمْ مُدَرِّسٌ جَدِيدٌ',
-            'هِيَ تِلْمِيذٌ نَشِيطٌ'
+            "1 dan 2",
+            "1 dan 3",
+            "2 dan 3",
+            "2 dan 4",
+            "3 dan 4"
         ],
-        answer: 1,
-        explanation: '«نَحْنُ» (kami/jamak) berpasangan dengan bentuk jamak «طُلَّابٌ مُجْتَهِدُونَ» (para siswa yang rajin). Pilihan lain tidak cocok gender atau jumlahnya.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata <span dir=\"rtl\" lang=\"ar\">سَبُّورَةٌ</span> (papan tulis) dan <span dir=\"rtl\" lang=\"ar\">مِسْطَرَةٌ</span> (penggaris) diakhiri huruf <strong><em>ta' marbuthah</em> (<span dir=\"rtl\" lang=\"ar\">ة</span>)</strong> yang merupakan ciri umum <strong>Isim Mu'annats</strong>. Sedangkan <span dir=\"rtl\" lang=\"ar\">قَلَمٌ</span> dan <span dir=\"rtl\" lang=\"ar\">كِتَابٌ</span> adalah <strong>Isim Mudzakkar</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E mencampurkan kata mudzakkar dan mu'annats."
     },
     {
-        id: 'BAR-7', no: 7, topic: 'أَدَوَاتُ الِاسْتِفْهَامِ (Kata Tanya)', level: 'L2', type: 'PG',
-        indicator: 'Tema أدوات الاستفهام: Peserta didik dapat menentukan kata tanya yang tepat sesuai jawaban.',
-        stimulus: 'السُّؤَالُ : ... تَسْكُنُ يَا سَلْمَانُ؟<br>الْجَوَابُ : أَسْكُنُ فِي قَرْيَةِ مَانْجِيس كِدِيرِي.',
-        question: 'Kata tanya (أَدَاةُ الِاسْتِفْهَامِ) yang tepat untuk melengkapi pertanyaan di atas adalah ....',
-        options: ['مَتَى', 'أَيْنَ', 'كَيْفَ', 'كَمْ', 'مَنْ'],
-        answer: 1,
-        explanation: 'Jawaban menunjukkan keterangan tempat tinggal, sehingga kata tanya yang tepat adalah «أَيْنَ» (di mana).'
-    },
-    {
-        id: 'BAR-8', no: 8, topic: 'أَدَوَاتُ الِاسْتِفْهَامِ (Kalimat Tanya)', level: 'L2', type: 'PG',
-        indicator: 'Tema أدوات الاستفهام: Peserta didik dapat menentukan kalimat tanya yang tepat berdasarkan pernyataan.',
-        stimulus: 'الْجَوَابُ : أَذْهَبُ إِلَى الْمَدْرَسَةِ بِالدَّرَّاجَةِ النَّارِيَّةِ.',
-        question: 'Kalimat tanya yang paling tepat untuk jawaban di atas adalah ....',
+        id: "ARB-5",
+        no: 5,
+        topic: "Perubahan Bilangan Isim: Mufrad, Mutsanna, dan Jamak",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan bentuk tunggal (Mufrad) dari kata siswa dan siswi, peserta didik dapat mengubahnya menjadi bentuk ganda (Mutsanna) dengan tambahan alif-nun atau ya-nun.",
+        stimulus: "<p>Kata tunggal (<em>Mufrad</em>) untuk seorang siswa laki-laki adalah <span dir=\"rtl\" lang=\"ar\">طَالِبٌ</span> (<em>thalibun</em>), sedangkan untuk seorang siswi perempuan adalah <span dir=\"rtl\" lang=\"ar\">طَالِبَةٌ</span> (<em>thalibatun</em>).</p>",
+        question: "Bentuk ganda (<em>Mutsanna</em> — bermakna dua orang) dalam keadaan rafa' (berakhiran <span dir=\"rtl\" lang=\"ar\">انِ</span>) untuk kedua kata tersebut secara berturut-turut adalah ....",
         options: [
-            'مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟',
-            'كَيْفَ تَذْهَبُ إِلَى الْمَدْرَسَةِ؟',
-            'أَيْنَ تَذْهَبُ صَبَاحًا؟',
-            'لِمَاذَا تَذْهَبُ إِلَى الْمَدْرَسَةِ؟',
-            'هَلْ تَذْهَبُ إِلَى الْمَدْرَسَةِ؟'
+            "<span dir=\"rtl\" lang=\"ar\">طُلَّابٌ</span> dan <span dir=\"rtl\" lang=\"ar\">طَالِبَاتٌ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">طَالِبَانِ</span> dan <span dir=\"rtl\" lang=\"ar\">طَالِبَتَانِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">طَالِبُونَ</span> dan <span dir=\"rtl\" lang=\"ar\">طَالِبَتَيْنِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">مُدَرِّسَانِ</span> dan <span dir=\"rtl\" lang=\"ar\">مُدَرِّسَتَانِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">طَالِبٌ</span> dan <span dir=\"rtl\" lang=\"ar\">طَالِبَتَانِ</span>"
         ],
-        answer: 1,
-        explanation: 'Jawaban menjelaskan cara/sarana transportasi («بِالدَّرَّاجَةِ النَّارِيَّةِ» = dengan sepeda motor), sehingga ditanyakan dengan «كَيْفَ» (bagaimana).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Pembentukan <strong>Isim Mutsanna</strong> (bermakna dua) dilakukan dengan menambahkan akhiran <strong><span dir=\"rtl\" lang=\"ar\">انِ</span> (-ani)</strong> pada bentuk mufradnya: <span dir=\"rtl\" lang=\"ar\">طَالِبٌ &rarr; طَالِبَانِ</span> dan <span dir=\"rtl\" lang=\"ar\">طَالِبَةٌ &rarr; طَالِبَتَانِ</span> (<em>ta' marbuthah</em> berubah menjadi <em>ta' maftuhah</em>).<br><strong>Audit Pengecoh:</strong> Opsi A adalah bentuk jamak taksir dan jamak mu'annats salim; Opsi C mencampur jamak mudzakkar salim."
     },
     {
-        id: 'BAR-9', no: 9, topic: 'الْحِكْمَةُ (Kata Mutiara) — Melengkapi Quote', level: 'L2', type: 'PG',
-        indicator: 'Tema الحكمة: Peserta didik dapat melengkapi kata mutiara (mahfuzhat) dengan tepat.',
-        question: 'Lanjutan kata mutiara yang tepat: «مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ ...» adalah ....',
-        options: ['حَصَدَ', 'نَجَحَ', 'كَسِلَ', 'رَجَعَ', 'سَكَتَ'],
-        answer: 0,
-        explanation: 'Pepatah Arab masyhur: «مَنْ جَدَّ وَجَدَ، وَمَنْ زَرَعَ حَصَدَ» (Barang siapa bersungguh-sungguh pasti mendapat, dan barang siapa menanam pasti menuai).'
-    },
-    {
-        id: 'BAR-10', no: 10, topic: 'الْبَيْتُ وَالْأُسْرَةُ (Rumah & Keluarga) — Tema', level: 'L3', type: 'PG',
-        indicator: 'Tema الأسرة والبيت: Peserta didik dapat menyimpulkan tema utama dari paragraf yang disajikan.',
-        stimulus: 'فِي بَيْتِي غُرَفٌ كَثِيرَةٌ، مِنْهَا غُرْفَةُ الْجُلُوسِ لِاسْتِقْبَالِ الضُّيُوفِ، وَغُرْفَةُ الطَّعَامِ، وَغُرْفَةُ النَّوْمِ، وَالْمَطْبَخُ، وَالْحَمَّامُ. نُحَافِظُ عَلَى نَظَافَةِ الْبَيْتِ كُلَّ يَوْمٍ.',
-        question: 'Tema yang paling sesuai untuk paragraf bahasa Arab di atas adalah ....',
+        id: "ARB-6",
+        no: 6,
+        topic: "Jamak Mudzakkar Salim, Jamak Mu'annats Salim, dan Jamak Taksir",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan tiga bentuk kata jamak dalam bahasa Arab, peserta didik dapat membedakan pola jamak beraturan (salim) dan jamak tak beraturan (taksir).",
+        stimulus: "<p>Perhatikan tiga kata benda jamak (bermakna lebih dari dua) berikut:<br>(1) <span dir=\"rtl\" lang=\"ar\">مُدَرِّسُونَ</span> (<em>mudarrisuna</em> — para guru laki-laki)<br>(2) <span dir=\"rtl\" lang=\"ar\">مُدَرِّسَاتٌ</span> (<em>mudarrisatun</em> — para guru perempuan)<br>(3) <span dir=\"rtl\" lang=\"ar\">كُتُبٌ</span> (<em>kutubun</em> — buku-buku, dari mufrad <span dir=\"rtl\" lang=\"ar\">كِتَابٌ</span>)</p>",
+        question: "Jenis kata jamak untuk nomor 1, 2, dan 3 secara berturut-turut adalah ....",
         options: [
-            'أَقْسَامُ الْبَيْتِ وَغُرَفُهُ (Bagian-bagian dan ruangan rumah)',
-            'الْمَرَافِقُ الْعَامَّةُ فِي الْمَدْرَسَةِ (Fasilitas umum di sekolah)',
-            'أَنْوَاعُ الْمَأْكُولَاتِ وَالْمَشْرُوبَاتِ (Jenis makanan dan minuman)',
-            'أَعْضَاءُ الْأُسْرَةِ وَمِهَنُهُمْ (Anggota keluarga dan profesinya)',
-            'الْهَوَايَاتُ الْمُفَضَّلَةُ (Hobi-hobi favorit)'
+            "Jamak Taksir, Jamak Mudzakkar Salim, dan Jamak Mu'annats Salim",
+            "Jamak Mudzakkar Salim, Jamak Mu'annats Salim, dan Jamak Taksir",
+            "Jamak Mu'annats Salim, Jamak Taksir, dan Jamak Mudzakkar Salim",
+            "Isim Mutsanna, Jamak Mudzakkar Salim, dan Isim Mufrad",
+            "Jamak Taksir, Isim Mutsanna, dan Jamak Mu'annats Salim"
         ],
-        answer: 0,
-        explanation: 'Teks merinci ruang tamu, ruang makan, kamar tidur, dapur, dan kamar mandi yang merupakan bagian-bagian rumah (أَقْسَامُ الْبَيْتِ).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• <strong>Jamak Mudzakkar Salim</strong> berakhiran <span dir=\"rtl\" lang=\"ar\">ونَ / ينَ</span> (<span dir=\"rtl\" lang=\"ar\">مُدَرِّسُونَ</span>).<br>• <strong>Jamak Mu'annats Salim</strong> berakhiran <span dir=\"rtl\" lang=\"ar\">اتٌ / اتٍ</span> (<span dir=\"rtl\" lang=\"ar\">مُدَرِّسَاتٌ</span>).<br>• <strong>Jamak Taksir</strong> mengalami perubahan struktur huruf dari bentuk mufradnya (<span dir=\"rtl\" lang=\"ar\">كِتَابٌ &rarr; كُتُبٌ</span>).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menukar klasifikasi bentuk jamak."
     },
     {
-        id: 'BAR-11', no: 11, topic: 'الْحِكْمَةُ (Kata Mutiara) — Menyimpulkan Quote', level: 'L3', type: 'PG',
-        indicator: 'Tema الحكمة: Peserta didik dapat menyimpulkan makna dan pesan dari kata mutiara.',
-        stimulus: '«الْوَقْتُ كَالسَّيْفِ، فَإِنْ لَمْ تَقْطَعْهُ قَطَعَكَ»',
-        question: 'Kesimpulan makna yang terkandung dalam mahfuzhat di atas adalah ....',
+        id: "ARB-7",
+        no: 7,
+        topic: "Dhamir Munfashil (Kata Ganti Orang Terpisah)",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan kalimat perkenalan diri dan teman (At-Ta'aruf), peserta didik dapat melengkapi subjek kalimat dengan Dhamir Munfashil yang tepat.",
+        stimulus: "<p>Lengkapilah kalimat perkenalan berikut:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">اسْمِي فَاطِمَةُ، [....] طَالِبَةٌ فِي الصَّفِّ الْعَاشِرِ، وَهٰذَا أَخِي أَحْمَدُ، [....] طَالِبٌ مُجْتَهِدٌ.</span><br>(Namaku Fatimah, [....] siswi di kelas sepuluh, dan ini saudaraku Ahmad, [....] siswa yang rajin).</p>",
+        question: "Pasangan <strong>Dhamir Munfashil</strong> yang paling tepat untuk mengisi kedua bagian rumpang tersebut secara berturut-turut adalah ....",
         options: [
-            'Waktu sangat berharga dan tegas seperti pedang; jika tidak dimanfaatkan dengan baik, ia akan merugikan kita',
-            'Setiap pelajar wajib berlatih olahraga pedang di waktu luang',
-            'Waktu dapat diputar kembali apabila kita mengalami kegagalan',
-            'Menunda-nunda pekerjaan adalah cara terbaik menghemat tenaga',
-            'Pedang lebih tajam daripada ilmu pengetahuan'
+            "<span dir=\"rtl\" lang=\"ar\">أَنْتَ</span> (kamu lk.) dan <span dir=\"rtl\" lang=\"ar\">هِيَ</span> (dia pr.)",
+            "<span dir=\"rtl\" lang=\"ar\">أَنَا</span> (saya) dan <span dir=\"rtl\" lang=\"ar\">هُوَ</span> (dia lk.)",
+            "<span dir=\"rtl\" lang=\"ar\">نَحْنُ</span> (kami) dan <span dir=\"rtl\" lang=\"ar\">هُمْ</span> (mereka lk.)",
+            "<span dir=\"rtl\" lang=\"ar\">هُوَ</span> (dia lk.) dan <span dir=\"rtl\" lang=\"ar\">أَنَا</span> (saya)",
+            "<span dir=\"rtl\" lang=\"ar\">أَنْتِ</span> (kamu pr.) dan <span dir=\"rtl\" lang=\"ar\">هِيَ</span> (dia pr.)"
         ],
-        answer: 0,
-        explanation: 'Mahfuzhat tersebut mengingatkan agar kita disiplin menghargai dan mengisi waktu dengan hal bermanfaat sebelum waktu berlalu sia-sia.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Karena pembicara memperkenalkan dirinya sendiri (<em>Ismi Fatimah</em>), dhamir pertama adalah <strong><span dir=\"rtl\" lang=\"ar\">أَنَا</span> (saya)</strong>; sedangkan untuk merujuk pada saudara laki-lakinya (<em>Ahmad</em>), dhamir kedua adalah <strong><span dir=\"rtl\" lang=\"ar\">هُوَ</span> (dia laki-laki tunggal)</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak sesuai dengan persona dan jenis kelamin (mudzakkar/mu'annats)."
     },
     {
-        id: 'BAR-12', no: 12, topic: 'الْعِبَارَاتُ الِاتِّصَالِيَّةُ — Ungkapan Minta Maaf', level: 'L2', type: 'PG',
-        indicator: 'Tema العبارات الاتصالية: Peserta didik dapat menentukan ungkapan permintaan maaf yang tepat.',
-        stimulus: 'تَأَخَّرَ خَالِدٌ عَنْ حُضُورِ الدَّرْسِ، فَقَالَ لِلْأُسْتَاذِ : «... يَا أُسْتَاذُ، تَأَخَّرْتُ بِسَبَبِ الزِّحَامِ.»',
-        question: 'Ungkapan permintaan maaf yang tepat untuk melengkapi ucapan Khalid adalah ....',
-        options: ['عَفْوًا / آسِفٌ', 'شُكْرًا جَزِيلًا', 'مَعَ السَّلَامَةِ', 'أَهْلًا وَسَهْلًا', 'صَبَاحَ الْخَيْرِ'],
-        answer: 0,
-        explanation: '«عَفْوًا» atau «آسِفٌ» digunakan untuk menyatakan permohonan maaf saat melakukan kekeliruan atau terlambat.'
-    },
-    {
-        id: 'BAR-13', no: 13, topic: 'الْمُذَكَّرُ وَالْمُؤَنَّثُ (Gender Isim)', level: 'L2', type: 'PG',
-        indicator: 'Tema المذكر والمؤنث: Peserta didik dapat mengklasifikasikan kata benda mudzakkar dan mu’annats.',
-        question: 'Kelompok kosakata yang seluruhnya termasuk kategori ISIM MU’ANNATS (مُؤَنَّثٌ) adalah ....',
+        id: "ARB-8",
+        no: 8,
+        topic: "Dhamir Muttashil (Kata Ganti Kepemilikan Bersambung)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kata benda yang disandarkan pada kata ganti kepemilikan (milikku, milikmu lk., milikmu pr., miliknya lk.), peserta didik dapat menentukan bentuk Dhamir Muttashil yang benar.",
+        stimulus: "<p>Kata dasar untuk <em>sekolah</em> adalah <span dir=\"rtl\" lang=\"ar\">مَدْرَسَةٌ</span> (<em>madrasatun</em>). Ketika disambungkan dengan kata ganti kepemilikan (<em>Dhamir Muttashil</em>), huruf <em>ta' marbuthah</em> (<span dir=\"rtl\" lang=\"ar\">ة</span>) berubah menjadi <em>ta' maftuhah</em> (<span dir=\"rtl\" lang=\"ar\">ت</span>).</p>",
+        question: "Bentuk yang tepat untuk menyatakan <strong>sekolahku</strong>, <strong>sekolahmu (laki-laki)</strong>, dan <strong>sekolahnya (perempuan)</strong> secara berturut-turut adalah ....",
         options: [
-            'مَدْرَسَةٌ – سَبُّورَةٌ – مِسْطَرَةٌ – حَقِيبَةٌ',
-            'كِتَابٌ – قَلَمٌ – مَكْتَبٌ – كُرْسِيٌّ',
-            'بَابٌ – نَافِذَةٌ – جِدَارٌ – سَقْفٌ',
-            'أُسْتَاذٌ – طَالِبٌ – مُدِيرٌ – بَوَّابٌ',
-            'مَسْجِدٌ – مَلْعَبٌ – مَطْبَخٌ – حَمَّامٌ'
+            "<span dir=\"rtl\" lang=\"ar\">مَدْرَسَتُكَ - مَدْرَسَتِي - مَدْرَسَتُهُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">مَدْرَسَتِي - مَدْرَسَتُكَ - مَدْرَسَتُهَا</span>",
+            "<span dir=\"rtl\" lang=\"ar\">مَدْرَسَتُهَا - مَدْرَسَتُكِ - مَدْرَسَتُنَا</span>",
+            "<span dir=\"rtl\" lang=\"ar\">مَدْرَسَتِي - مَدْرَسَتُكِ - مَدْرَسَتُهُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">مَدْرَسَتُنَا - مَدْرَسَتُهُمْ - مَدْرَسَتُكَ</span>"
         ],
-        answer: 0,
-        explanation: 'Keempat kata pada opsi A (مَدْرَسَةٌ, سَبُّورَةٌ, مِسْطَرَةٌ, حَقِيبَةٌ) diakhiri tanda ta marbuthah (ـة) yang merupakan ciri isim mu’annats.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• Milikku (<span dir=\"rtl\" lang=\"ar\">أَنَا</span>) memakai ya' mutakallim <span dir=\"rtl\" lang=\"ar\">ـِي &rarr; مَدْرَسَتِي</span>.<br>• Milikmu laki-laki (<span dir=\"rtl\" lang=\"ar\">أَنْتَ</span>) memakai kaf fathah <span dir=\"rtl\" lang=\"ar\">ـكَ &rarr; مَدْرَسَتُكَ</span>.<br>• Miliknya perempuan (<span dir=\"rtl\" lang=\"ar\">هِيَ</span>) memakai ha-alif <span dir=\"rtl\" lang=\"ar\">ـهَا &rarr; مَدْرَسَتُهَا</span>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menukar akhiran dhamir."
     },
     {
-        id: 'BAR-14', no: 14, topic: 'حُرُوفُ الْجَرِّ — Huruf Jar yang Tepat', level: 'L2', type: 'PG',
-        indicator: 'Tema حروف الجر: Peserta didik dapat menentukan huruf jar yang tepat untuk melengkapi kalimat.',
-        stimulus: 'يَضَعُ الطَّالِبُ الْكُتُبَ وَالْأَقْلَامَ ... الْحَقِيبَةِ قَبْلَ الذَّهَابِ إِلَى الْمَدْرَسَةِ.',
-        question: 'Huruf jar yang paling tepat untuk melengkapi kalimat di atas adalah ....',
-        options: ['فِي', 'عَنْ', 'مِنْ', 'إِلَى', 'عَلَى'],
-        answer: 0,
-        explanation: 'Meletakkan buku dan pena DI DALAM tas menggunakan huruf jar «فِي» (di dalam).'
-    },
-    {
-        id: 'BAR-15', no: 15, topic: 'حُرُوفُ الْجَرِّ — Kalimat Idiom dengan Huruf Jar', level: 'L3', type: 'PG',
-        indicator: 'Tema حروف الجر: Peserta didik dapat menentukan pasangan fi’il/idiom dengan huruf jar yang tepat.',
-        stimulus: 'يَبْحَثُ التِّلْمِيذُ ... الْمَعْلُومَاتِ الْعِلْمِيَّةِ فِي مَكْتَبَةِ الْمَدْرَسَةِ.',
-        question: 'Huruf jar pasangan kata kerja «يَبْحَثُ» yang bermakna "mencari" adalah ....',
-        options: ['عَنْ', 'إِلَى', 'عَلَى', 'مِنْ', 'بِ'],
-        answer: 0,
-        explanation: 'Kata kerja «بَحَثَ – يَبْحَثُ» apabila dirangkai dengan huruf jar «عَنْ» (يَبْحَثُ عَنْ) bermakna "mencari".'
-    },
-    {
-        id: 'BAR-16', no: 16, topic: 'حُرُوفُ الْجَرِّ — Isim Majrur yang Tepat', level: 'L3', type: 'PGK',
-        indicator: 'Tema حروف الجر: Peserta didik dapat menentukan bentuk isim majrur (harakat kasrah) yang tepat setelah huruf jar.',
-        question: 'Pilih semua kalimat yang memiliki penulisan harakat ISIM MAJRUR (kasrah setelah huruf jar) yang BENAR!',
+        id: "ARB-9",
+        no: 9,
+        topic: "Isim Isyarah (Kata Tunjuk Dekat dan Jauh)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan dua objek berbeda gender (satu mudzakkar dan satu mu'annats) pada jarak dekat dan jauh, peserta didik dapat memilih Isim Isyarah yang sesuai.",
+        stimulus: "<p>Lengkapilah kalimat berikut dengan kata tunjuk yang tepat:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">[....] مَسْجِدٌ كَبِيرٌ، وَ [....] مَكْتَبَةٌ وَاسِعَةٌ.</span><br>([....] adalah masjid yang besar, dan [....] adalah perpustakaan yang luas).</p>",
+        question: "Pasangan <strong>Isim Isyarah</strong> (kata tunjuk jarak dekat) yang tepat untuk melengkapi kedua kalimat tersebut adalah ....",
         options: [
-            'يَجْلِسُ الْأُسْتَاذُ عَلَى الْكُرْسِيِّ',
-            'خَرَجَ الطُّلَّابُ مِنَ الْفَصْلِ',
-            'نُصَلِّي الظُّهْرَ فِي الْمَسْجِدِ',
-            'يَكْتُبُ التِّلْمِيذُ الدَّرْسَ بِالْقَلَمُ'
+            "<span dir=\"rtl\" lang=\"ar\">هٰذِهِ</span> dan <span dir=\"rtl\" lang=\"ar\">هٰذَا</span>",
+            "<span dir=\"rtl\" lang=\"ar\">هٰذَا</span> (ini lk.) dan <span dir=\"rtl\" lang=\"ar\">هٰذِهِ</span> (ini pr.)",
+            "<span dir=\"rtl\" lang=\"ar\">تِلْكَ</span> (itu pr.) dan <span dir=\"rtl\" lang=\"ar\">ذٰلِكَ</span> (itu lk.)",
+            "<span dir=\"rtl\" lang=\"ar\">هٰؤُلَاءِ</span> dan <span dir=\"rtl\" lang=\"ar\">أُولٰئِكَ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">هٰذَانِ</span> dan <span dir=\"rtl\" lang=\"ar\">هَاتَانِ</span>"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Isim setelah huruf jar (عَلَى, مِنَ, فِي, بِـ) wajib majrur (berharakat kasrah untuk isim mufrad): الْكُرْسِيِّ, الْفَصْلِ, الْمَسْجِدِ. Pilihan keempat salah karena الْقَلَمُ berharakat dhammah (seharusnya بِالْقَلَمِ).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata <span dir=\"rtl\" lang=\"ar\">مَسْجِدٌ</span> berjenis <strong>Mudzakkar</strong> sehingga menggunakan <strong><span dir=\"rtl\" lang=\"ar\">هٰذَا</span></strong> (untuk jauh: <span dir=\"rtl\" lang=\"ar\">ذٰلِكَ</span>), sedangkan kata <span dir=\"rtl\" lang=\"ar\">مَكْتَبَةٌ</span> berjenis <strong>Mu'annats</strong> sehingga menggunakan <strong><span dir=\"rtl\" lang=\"ar\">هٰذِهِ</span></strong> (untuk jauh: <span dir=\"rtl\" lang=\"ar\">تِلْكَ</span>).<br><strong>Audit Pengecoh:</strong> Opsi A membalik gender; Opsi C adalah kata tunjuk jauh terbalik gender; Opsi D untuk jamak berakal; Opsi E untuk mutsanna."
     },
     {
-        id: 'BAR-17', no: 17, topic: 'حُرُوفُ الْعَطْفِ (Kata Sambung)', level: 'L3', type: 'PGK',
-        indicator: 'Tema حروف العطف: Peserta didik dapat menentukan fungsi dan penggunaan huruf athf yang tepat.',
-        question: 'Pilih semua kalimat yang menggunakan HURUF ATHF (و، ف، ثم، أو) secara tepat sesuai maknanya!',
+        id: "ARB-10",
+        no: 10,
+        topic: "Huruf Jar (Preposisi) dan Pengaruh I'rab Kasrah",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat yang memuat huruf jar (فِي, عَلَى, إِلَى, مِنْ, بِـ), peserta didik dapat menentukan harakat akhir yang tepat bagi isim yang terletak sesudahnya.",
+        stimulus: "<p>Perhatikan kalimat berikut:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">يَضَعُ الْمُدَرِّسُ الْحَقِيبَةَ عَلَى [....]</span><br>(Guru meletakkan tas itu di atas [....]).</p>",
+        question: "Bentuk penulisan dan harakat akhir yang benar untuk kata <em>meja</em> (<span dir=\"rtl\" lang=\"ar\">الْمَكْتَب</span>) setelah huruf jar <span dir=\"rtl\" lang=\"ar\">عَلَى</span> adalah ....",
         options: [
-            'دَخَلَ الْأُسْتَاذُ الْفَصْلَ فَـسَلَّمَ عَلَى الطُّلَّابِ (فَـ bermakna urutan langsung tanpa jeda lama)',
-            'نَتَعَلَّمُ الْكِيمِيَاءَ وَالْفِيزِيَاءَ فِي الْمَعْمَلِ (وَ bermakna penggabungan/dan)',
-            'هَلْ تُفَضِّلُ الشَّايَ أَوِ الْقَهْوَةَ؟ (أَوْ bermakna pilihan/atau)',
-            'أَكَلْتُ الْفُطُورَ ثُمَّ ذَهَبْتُ إِلَى الْمَدْرَسَةِ (ثُمَّ bermakna penafian/bukan)'
+            "<span dir=\"rtl\" lang=\"ar\">الْمَكْتَبُ</span> (berharakat dhammah)",
+            "<span dir=\"rtl\" lang=\"ar\">الْمَكْتَبَ</span> (berharakat fathah)",
+            "<span dir=\"rtl\" lang=\"ar\">الْمَكْتَبِ</span> (berharakat kasrah karena majrur)",
+            "<span dir=\"rtl\" lang=\"ar\">الْمَكْتَبْ</span> (berharakat sukun)",
+            "<span dir=\"rtl\" lang=\"ar\">مَكْتَبًا</span> (berharakat fathatain)"
         ],
-        answers: [0, 1, 2],
-        explanation: '«وَ» = dan, «فَـ» = lalu (segera), «أَوْ» = atau. Sedangkan «ثُمَّ» bermakna "kemudian" (urutan dengan jeda waktu), bukan penafian.'
+        answer: "C",
+        explanation: "<strong>Analisis Kunci (C):</strong> Setiap <em>Isim Mufrad</em> yang didahului oleh <strong>Huruf Jar</strong> (seperti <span dir=\"rtl\" lang=\"ar\">فِي, عَلَى, إِلَى, مِنْ, عَنْ, بِـ, لِـ</span>) wajib berkeadaan <em>majrur</em> dengan tanda utama harakat <strong>kasrah (<span dir=\"rtl\" lang=\"ar\">ـِ</span>)</strong> pada huruf akhirnya: <strong><span dir=\"rtl\" lang=\"ar\">الْمَكْتَبِ</span></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A (rafa'/dhammah), Opsi B (nashab/fathah), Opsi D (jazm/sukun), dan Opsi E tidak sesuai kaidah jar."
     },
     {
-        id: 'BAR-18', no: 18, topic: 'الظَّرْفُ (Keterangan Tempat & Waktu)', level: 'L3', type: 'PGK',
-        indicator: 'Tema الظرف: Peserta didik dapat menentukan dharf makan/zaman yang tepat dalam kalimat.',
-        question: 'Pilih semua kalimat yang menggunakan DHARF (أَمَامَ، وَرَاءَ، فَوْقَ، تَحْتَ، صَبَاحًا) secara BENAR!',
+        id: "ARB-11",
+        no: 11,
+        topic: "Kesesuaian Fi'il Mudhari' dengan Dhamir Subjek (Tashrif Lughawi)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat aktivitas harian (Al-A'mal Al-Yaumiyyah) dengan subjek orang pertama tunggal, jamak, dan orang ketiga tunggal, peserta didik dapat menentukan awalan huruf mudhara'ah yang tepat.",
+        stimulus: "<p>Perhatikan kalimat rutinitas harian berikut:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">أَنَا [....] الْقُرْآنَ بَعْدَ صَلَاةِ الْفَجْرِ، وَنَحْنُ [....] إِلَى الْمَدْرَسَةِ مَعًا.</span><br>(Saya [....] Al-Qur'an setelah salat Subuh, dan kami [....] ke sekolah bersama-sama).</p>",
+        question: "Pasangan kata kerja <strong>Fi'il Mudhari'</strong> yang tepat untuk subjek <span dir=\"rtl\" lang=\"ar\">أَنَا</span> (saya) dan <span dir=\"rtl\" lang=\"ar\">نَحْنُ</span> (kami) secara berturut-turut adalah ....",
         options: [
-            'تَقَعُ السَّبُّورَةُ أَمَامَ الْفَصْلِ (Papan tulis terletak di depan kelas)',
-            'الْمِصْبَاحُ مُعَلَّقٌ فَوْقَ السَّقْفِ (Lampu tergantung di atas langit-langit)',
-            'يَسْتَيْقِظُ رَافَا مِنَ النَّوْمِ صَبَاحًا بَاكِرًا (Rafa bangun tidur pagi-pagi sekali)',
-            'الْحِذَاءُ مَوْضُوعٌ فَوْقَ السَّرِيرِ تَحْتَ السَّمَاءِ (Sepatu diletakkan di atas ranjang untuk tidur)'
+            "<span dir=\"rtl\" lang=\"ar\">يَقْرَأُ</span> dan <span dir=\"rtl\" lang=\"ar\">تَذْهَبُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">أَقْرَأُ</span> dan <span dir=\"rtl\" lang=\"ar\">نَذْهَبُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">نَقْرَأُ</span> dan <span dir=\"rtl\" lang=\"ar\">أَذْهَبُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">تَقْرَأُ</span> dan <span dir=\"rtl\" lang=\"ar\">يَذْهَبُونَ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">قَرَأْتُ</span> dan <span dir=\"rtl\" lang=\"ar\">ذَهَبْنَا</span>"
         ],
-        answers: [0, 1, 2],
-        explanation: '«أَمَامَ» (di depan), «فَوْقَ» (di atas), dan «صَبَاحًا» (pada pagi hari) digunakan tepat secara makna dan i’rab nashab.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• Subjek <strong><span dir=\"rtl\" lang=\"ar\">أَنَا</span></strong> (saya) diawali huruf hamzah <span dir=\"rtl\" lang=\"ar\">أَ &rarr; أَقْرَأُ</span>.<br>• Subjek <strong><span dir=\"rtl\" lang=\"ar\">نَحْنُ</span></strong> (kami) diawali huruf nun <span dir=\"rtl\" lang=\"ar\">نَ &rarr; نَذْهَبُ</span>.<br><strong>Audit Pengecoh:</strong> Opsi A untuk <span dir=\"rtl\" lang=\"ar\">هُوَ</span> dan <span dir=\"rtl\" lang=\"ar\">هِيَ/أَنْتَ</span>; Opsi C terbalik; Opsi E adalah bentuk lampau (Fi'il Madhi)."
     },
     {
-        id: 'BAR-19', no: 19, topic: 'فِي الْمَدْرَسَةِ (Di Sekolah) — Sinonim Kata', level: 'L2', type: 'PGK',
-        indicator: 'Tema في المدرسة: Peserta didik dapat menentukan sinonim (مُرَادِفٌ) kosakata seputar sekolah.',
-        question: 'Pilih semua pasangan kosakata bahasa Arab yang merupakan SINONIM (مُرَادِفٌ / sama arti)!',
+        id: "ARB-12",
+        no: 12,
+        topic: "Keterangan Waktu (Zharaf Zaman) dan Ungkapan Jam (As-Sa'ah)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan ungkapan waktu dalam bahasa Arab (pukul 06.30 dan pukul 07.15), peserta didik dapat menerjemahkan dan menentukan struktur bilangan bertingkat jam yang tepat.",
+        stimulus: "<p>Siswa bangun tidur pada pukul enam lebih tiga puluh menit (<span dir=\"rtl\" lang=\"ar\">السَّاعَةِ السَّادِسَةِ وَالنِّصْفِ</span>) dan tiba di gerbang sekolah pada pukul tujuh lebih lima belas menit.</p>",
+        question: "Ungkapan bahasa Arab yang paling tepat untuk menyatakan <strong>pukul tujuh lebih lima belas menit (07.15)</strong> adalah ....",
         options: [
-            'طَالِبٌ = تِلْمِيذٌ (Siswa / murid)',
-            'مُدَرِّسٌ = أُسْتَاذٌ (Guru / pengajar)',
-            'حُجْرَةٌ = غُرْفَةٌ (Ruangan / kamar)',
-            'كَبِيرٌ = صَغِيرٌ (Besar = kecil)'
+            "<span dir=\"rtl\" lang=\"ar\">السَّاعَةِ السَّابِعَةِ إِلَّا الرُّبْعِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">السَّاعَةِ السَّابِعَةِ وَالرُّبْعِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">السَّاعَةِ السَّابِعَةِ وَالنِّصْفِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">السَّاعَةِ الثَّامِنَةِ تَمَامًا</span>",
+            "<span dir=\"rtl\" lang=\"ar\">السَّاعَةِ السَّادِسَةِ وَالرُّبْعِ</span>"
         ],
-        answers: [0, 1, 2],
-        explanation: 'طَالِبٌ = تِلْمِيذٌ (siswa), مُدَرِّسٌ = أُسْتَاذٌ (guru), dan حُجْرَةٌ = غُرْفَةٌ (ruangan) adalah sinonim. Sedangkan كَبِيرٌ >< صَغِيرٌ adalah antonim (ضِدٌّ).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Dalam ungkapan waktu bahasa Arab: <span dir=\"rtl\" lang=\"ar\">السَّابِعَة</span> = tujuh, <span dir=\"rtl\" lang=\"ar\">وَ</span> = lebih, dan <span dir=\"rtl\" lang=\"ar\">الرُّبْع</span> = seperempat (15 menit). Jadi 07.15 adalah <strong><span dir=\"rtl\" lang=\"ar\">السَّاعَةِ السَّابِعَةِ وَالرُّبْعِ</span></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A menggunakan <span dir=\"rtl\" lang=\"ar\">إِلَّا</span> (kurang 15 menit = 06.45); Opsi C berarti 07.30; Opsi D berarti 08.00 tepat; Opsi E berarti 06.15."
     },
     {
-        id: 'BAR-20', no: 20, topic: 'فِي الْمَدْرَسَةِ — Fasilitas Madrasah', level: 'L2', type: 'PGK',
-        indicator: 'Tema في المدرسة: Peserta didik dapat mengidentifikasi fasilitas madrasah beserta fungsinya.',
-        question: 'Pilih semua pasangan fasilitas madrasah dan fungsinya yang BENAR!',
+        id: "ARB-13",
+        no: 13,
+        topic: "Struktur Jumlah Ismiyyah (Mubtada' dan Khabar)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan kalimat nominal (Jumlah Ismiyyah) dengan subjek mu'annats, peserta didik dapat menyesuaikan jenis dan bilangan Khabar (predikat kata sifat).",
+        stimulus: "<p>Perhatikan pola kesesuaian <em>Mubtada'</em> (subjek) dan <em>Khabar</em> (predikat) berikut:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">الْمَدْرَسَةُ [....] وَالْفَصْلُ [....]</span><br>(Sekolah itu [....] dan kelas itu [....]).</p>",
+        question: "Pasangan kata sifat (<em>Khabar</em>) yang paling tepat secara kaidah gender untuk melengkapi kalimat tersebut adalah ....",
         options: [
-            'الْمَكْتَبَةُ — مَكَانٌ لِقِرَاءَةِ الْكُتُبِ وَاسْتِعَارَتِهَا (Perpustakaan tempat membaca dan meminjam buku)',
-            'الْمَعْمَلُ الْعِلْمِيُّ — مَكَانٌ لِإِجْرَاءِ التَّجَارِبِ الْكِيمِيَائِيَّةِ (Laboratorium tempat melakukan eksperimen kimia)',
-            'الْمَقْصَفُ — مَكَانٌ لِشِرَاءِ الْأَطْعِمَةِ وَالْمَشْرُوبَاتِ (Kantin tempat membeli makanan dan minuman)',
-            'الْمَلْعَبُ — مَكَانٌ لِطَبْخِ الطَّعَامِ وَغَسْلِ الْأَوَانِي (Lapangan tempat memasak)'
+            "<span dir=\"rtl\" lang=\"ar\">كَبِيرٌ</span> dan <span dir=\"rtl\" lang=\"ar\">نَظِيفَةٌ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">كَبِيرَةٌ</span> dan <span dir=\"rtl\" lang=\"ar\">نَظِيفٌ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">الْكَبِيرَةُ</span> dan <span dir=\"rtl\" lang=\"ar\">النَّظِيفُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">كَبِيرَتَانِ</span> dan <span dir=\"rtl\" lang=\"ar\">نَظِيفُونَ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">كَبِيرًا</span> dan <span dir=\"rtl\" lang=\"ar\">نَظِيفًا</span>"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Perpustakaan (مَكْتَبَة), laboratorium (مَعْمَل), dan kantin (مَقْصَف) sesuai fungsinya; sedangkan مَلْعَب adalah lapangan olahraga.'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• <em>Mubtada'</em> pertama <span dir=\"rtl\" lang=\"ar\">الْمَدْرَسَةُ</span> adalah <em>mu'annats mufrad</em> sehingga khabarnya juga harus <em>mu'annats mufrad</em> nakirah: <strong><span dir=\"rtl\" lang=\"ar\">كَبِيرَةٌ</span></strong>.<br>• <em>Mubtada'</em> kedua <span dir=\"rtl\" lang=\"ar\">الْفَصْلُ</span> adalah <em>mudzakkar mufrad</em> sehingga khabarnya juga <em>mudzakkar mufrad</em> nakirah: <strong><span dir=\"rtl\" lang=\"ar\">نَظِيفٌ</span></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A terbalik gender; Opsi C memakai <em>alif-lam</em> pada khabar sehingga menjadi frasa sifat (na'at-man'ut), bukan kalimat sempurna."
     },
     {
-        id: 'BAR-21', no: 21, topic: 'فِي الْمَدْرَسَةِ — Informasi Tersurat', level: 'L2', type: 'PGK',
-        indicator: 'Tema في المدرسة: Peserta didik dapat menemukan informasi tersurat dari teks bacaan tentang sekolah.',
-        stimulus: 'مَدْرَسَتِي كَبِيرَةٌ وَنَظِيفَةٌ. فِيهَا ثَلَاثُونَ فَصْلًا، وَمَسْجِدٌ وَاسِعٌ، وَمَكْتَبَةٌ غَنِيَّةٌ بِالْكُتُبِ، وَمَعْمَلُ الْحَاسُوبِ. يَبْدَأُ الدَّرْسُ فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا وَيَنْتَهِي فِي السَّاعَةِ الثَّانِيَةِ ظُهْرًا.',
-        question: 'Pilih semua informasi TERSURAT yang sesuai dengan teks bacaan di atas!',
+        id: "ARB-14",
+        no: 14,
+        topic: "Perbedaan Jumlah Ismiyyah dan Jumlah Fi'liyyah",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan dua kalimat bahasa Arab yang bermakna sama tetapi berbeda susunan awal katanya, peserta didik dapat membedakan Jumlah Ismiyyah dan Jumlah Fi'liyyah.",
+        stimulus: "<p>Bandingkan dua kalimat berikut:<br>Kalimat I: <span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">يَقْرَأُ التِّلْمِيذُ الْكِتَابَ فِي الْمَكْتَبَةِ</span><br>Kalimat II: <span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">التِّلْمِيذُ يَقْرَأُ الْكِتَابَ فِي الْمَكْتَبَةِ</span></p>",
+        question: "Jenis struktur kalimat pada Kalimat I dan Kalimat II secara berturut-turut adalah ....",
         options: [
-            'Di sekolah tersebut terdapat 30 ruang kelas, masjid luas, perpustakaan, dan lab komputer',
-            'Pelajaran dimulai pukul 07.00 pagi dan berakhir pukul 14.00 siang',
-            'Kondisi sekolah digambarkan besar dan bersih',
-            'Pelajaran berakhir pada pukul 17.00 sore setiap hari'
+            "Jumlah Ismiyyah dan Jumlah Fi'liyyah",
+            "Jumlah Fi'liyyah (diawali kata kerja) dan Jumlah Ismiyyah (diawali kata benda)",
+            "Keduanya merupakan Jumlah Syarthiyyah",
+            "Keduanya merupakan kalimat tanya (Istifham)",
+            "Jumlah Fi'liyyah dan Syibhul Jumlah"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Semua fakta pada opsi A, B, dan C tertulis langsung dalam teks, sedangkan jam berakhirnya pelajaran adalah pukul 02.00 siang (14.00).'
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kalimat I diawali oleh kata kerja <span dir=\"rtl\" lang=\"ar\">يَقْرَأُ</span> sehingga disebut <strong>Jumlah Fi'liyyah</strong> (pola <em>Fi'il + Fa'il + Maf'ul bih</em>), sedangkan Kalimat II diawali oleh kata benda <span dir=\"rtl\" lang=\"ar\">التِّلْمِيذُ</span> sehingga disebut <strong>Jumlah Ismiyyah</strong> (pola <em>Mubtada' + Khabar</em>).<br><strong>Audit Pengecoh:</strong> Opsi A membalik urutan; Opsi C, D, dan E tidak sesuai."
     },
     {
-        id: 'BAR-22', no: 22, topic: 'فِي الْمَدْرَسَةِ — Informasi Tersirat', level: 'L3', type: 'PGK',
-        indicator: 'Tema في المدرسة: Peserta didik dapat menyimpulkan informasi tersirat dari teks bacaan tentang sekolah.',
-        stimulus: 'يَذْهَبُ عُمَرُ إِلَى مَكْتَبَةِ الْمَدْرَسَةِ فِي كُلِّ وَقْتِ اسْتِرَاحَةٍ لِيَقْرَأَ كُتُبَ التَّارِيخِ وَالْعُلُومِ، وَيُلَخِّصَ مَا قَرَأَهُ فِي دَفْتَرِهِ الْخَاصِّ.',
-        question: 'Pilih semua kesimpulan TERSIRAT yang tepat mengenai sosok Umar berdasarkan bacaan!',
+        id: "ARB-15",
+        no: 15,
+        topic: "Idhafah (Frasa Penyandaran / Kepemilikan)",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan susunan frasa idhafah (Mudhaf dan Mudhaf Ilaih) bertema lingkungan sekolah, peserta didik dapat menentukan kaidah harakat dan tanwin pada Mudhaf.",
+        stimulus: "<p>Untuk menyatakan frasa <em>pintu kelas</em> dalam bahasa Arab, kata <span dir=\"rtl\" lang=\"ar\">بَابٌ</span> (pintu) disandarkan kepada kata <span dir=\"rtl\" lang=\"ar\">الْفَصْلُ</span> (kelas) membentuk susunan <strong>Idhafah</strong> (<em>Mudhaf + Mudhaf Ilaih</em>).</p>",
+        question: "Bentuk susunan <strong>Idhafah</strong> yang benar untuk frasa <em>pintu kelas</em> adalah ....",
         options: [
-            'Umar adalah siswa yang gemar membaca dan memanfaatkan waktu istirahat dengan produktif',
-            'Umar memiliki minat besar pada bidang sejarah dan ilmu pengetahuan',
-            'Umar terbiasa mencatat intisari bacaan untuk memperkuat pemahamannya',
-            'Umar lebih suka bermain di lapangan daripada mengunjungi perpustakaan'
+            "<span dir=\"rtl\" lang=\"ar\">الْبَابُ الْفَصْلُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">بَابٌ الْفَصْلُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">بَابُ الْفَصْلِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">بَابُ الْفَصْلَ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">الْبَابُ الْفَصْلِ</span>"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Kebiasaan ke perpustakaan setiap jam istirahat dan merangkum buku sejarah/sains menunjukkan Umar kutu buku, produktif, dan teliti.'
+        answer: "C",
+        explanation: "<strong>Analisis Kunci (C):</strong> Dalam kaidah <strong>Idhafah</strong>: (1) <em>Mudhaf</em> (<span dir=\"rtl\" lang=\"ar\">بَابُ</span>) tidak boleh memakai <em>alif-lam</em> (<span dir=\"rtl\" lang=\"ar\">ال</span>) dan tidak boleh bertanwin, serta (2) <em>Mudhaf Ilaih</em> (<span dir=\"rtl\" lang=\"ar\">الْفَصْلِ</span>) wajib berkeadaan <em>majrur</em> dengan harakat akhir kasrah. Hasilnya: <strong><span dir=\"rtl\" lang=\"ar\">بَابُ الْفَصْلِ</span></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A dan E memakai <em>alif-lam</em> pada mudhaf; Opsi B memakai tanwin pada mudhaf; Opsi D memakai fathah pada mudhaf ilaih."
     },
     {
-        id: 'BAR-23', no: 23, topic: 'فِي الْمَدْرَسَةِ — Menganalisis Ide Pokok', level: 'L3', type: 'PGK',
-        indicator: 'Tema في المدرسة: Peserta didik dapat menganalisis ide pokok dan gagasan pendukung bacaan.',
-        stimulus: 'النَّظَافَةُ فِي الْمَدْرَسَةِ مَسْؤُولِيَّةُ الْجَمِيعِ. فَالطُّلَّابُ يُنَظِّفُونَ الْفُصُولَ وَيَرْمُونَ النُّفَايَاتِ فِي السَّلَّةِ، وَالْأَسَاتِذَةُ يُشَجِّعُونَ عَلَى الْبِيئَةِ الصِّحِّيَّةِ، حَتَّى تَكُونَ عَمَلِيَّةُ التَّعَلُّمِ مُرِيحَةً وَمُمْتِعَةً.',
-        question: 'Pilih semua pernyataan analisis ide yang BENAR dari paragraf di atas!',
+        id: "ARB-16",
+        no: 16,
+        topic: "Na'at dan Man'ut (Frasa Kata Sifat dalam Bahasa Arab)",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan kalimat yang memuat frasa benda-sifat (Na'at-Man'ut), peserta didik dapat menyelaraskan aspek ma'rifah/nakirah, gender, bilangan, dan harakat akhir antara Na'at dan Man'ut.",
+        stimulus: "<p>Lengkapilah kalimat berikut dengan kata sifat (<em>Na'at</em>) yang tepat:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">قَرَأْتُ الْكِتَابَ [....] فِي الْمَكْتَبَةِ.</span><br>(Saya telah membaca buku [....] itu di perpustakaan).</p>",
+        question: "Kata sifat (<em>Na'at</em>) yang paling tepat untuk menyifati kata <span dir=\"rtl\" lang=\"ar\">الْكِتَابَ</span> (ma'rifah, mudzakkar, mufrad, manshub) adalah ....",
         options: [
-            'Ide pokok paragraf adalah kebersihan sekolah merupakan tanggung jawab bersama seluruh warga sekolah',
-            'Siswa berperan aktif membersihkan kelas dan membuang sampah pada tempatnya',
-            'Lingkungan sekolah yang bersih mendukung proses belajar mengajar yang nyaman',
-            'Kebersihan sekolah hanya menjadi tugas petugas kebersihan semata'
+            "<span dir=\"rtl\" lang=\"ar\">مُفِيدٌ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">الْمُفِيدَةَ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">الْمُفِيدَ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">الْمُفِيدِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">مُفِيدًا</span>"
         ],
-        answers: [0, 1, 2],
-        explanation: 'Kalimat pertama menjadi gagasan utama ("kebersihan sekolah tanggung jawab semua"), didukung peran siswa, guru, dan dampaknya pada kenyamanan belajar.'
+        answer: "C",
+        explanation: "<strong>Analisis Kunci (C):</strong> <strong>Na'at</strong> wajib mengikuti <strong>Man'ut</strong> (<span dir=\"rtl\" lang=\"ar\">الْكِتَابَ</span>) dalam empat hal: (1) Ma'rifah (memakai <span dir=\"rtl\" lang=\"ar\">ال</span>), (2) Mudzakkar (tanpa <span dir=\"rtl\" lang=\"ar\">ة</span>), (3) Mufrad, dan (4) I'rab Nashab (berharakat akhir fathah) &rarr; <strong><span dir=\"rtl\" lang=\"ar\">الْمُفِيدَ</span></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A dan E nakirah (tanpa <span dir=\"rtl\" lang=\"ar\">ال</span>); Opsi B mu'annats; Opsi D berharakat kasrah."
     },
     {
-        id: 'BAR-24', no: 24, topic: 'فِي الْمَدْرَسَةِ — Menganalisis Dialog', level: 'L3', type: 'BS',
-        indicator: 'Tema في المدرسة: Peserta didik dapat menganalisis pernyataan benar dan salah dari sebuah dialog.',
-        stimulus: 'زَيْدٌ : كَمْ حِصَّةً تَدْرُسُ فِي الْيَوْمِ يَا حَسَنُ؟<br>حَسَنٌ : أَدْرُسُ ثَمَانِيَ حِصَصٍ فِي الْيَوْمِ، وَأُحِبُّ دَرْسَ الْكِيمِيَاءِ كَثِيرًا.',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berdasarkan dialog Zaid dan Hasan!',
+        id: "ARB-17",
+        no: 17,
+        topic: "Adad dan Ma'dud (Bilangan 1–10 dan Benda yang Dibilang)",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan bilangan antara 3 hingga 10 beserta kata benda mudzakkar maupun mu'annats, peserta didik dapat menerapkan kaidah kebalikan gender (mukhalafah) pada bilangan 3–10.",
+        stimulus: "<p>Dalam kaidah <em>Adad Ma'dud</em> bahasa Arab untuk bilangan <strong>3 sampai 10</strong>, jenis kelamin bilangan (<em>Adad</em>) harus <strong>berlawanan gender</strong> dengan bentuk tunggal benda yang dihitung (<em>Ma'dud</em>), sedangkan benda yang dihitung berbentuk jamak majrur.</p>",
+        question: "Ungkapan yang paling tepat untuk menyatakan <strong>lima buah pena</strong> (kata tunggal pena: <span dir=\"rtl\" lang=\"ar\">قَلَمٌ</span> — mudzakkar) adalah ....",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">خَمْسُ أَقْلَامٍ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">خَمْسَةُ أَقْلَامٍ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">خَمْسَةُ قَلَمٍ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">خَمْسٌ قَلَمٌ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">خَمْسَةَ عَشَرَ أَقْلَامٍ</span>"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata tunggal <span dir=\"rtl\" lang=\"ar\">قَلَمٌ</span> berjenis <strong>Mudzakkar</strong>, sehingga bilangan lima (<span dir=\"rtl\" lang=\"ar\">خَمْسَة</span>) ditulis dalam bentuk <strong>Mu'annats</strong> (berakhiran <em>ta' marbuthah</em>), diikuti bentuk jamak majrur <span dir=\"rtl\" lang=\"ar\">أَقْلَامٍ</span> &rarr; <strong><span dir=\"rtl\" lang=\"ar\">خَمْسَةُ أَقْلَامٍ</span></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A memakai bilangan mudzakkar; Opsi C dan D memakai bentuk mufrad pada ma'dud."
+    },
+    {
+        id: "ARB-18",
+        no: 18,
+        topic: "Kata Tanya (Adawatul Istifham) dalam Percakapan",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan potongan dialog hiwar yang memuat jawaban mengenai alasan, tempat, atau waktu, peserta didik dapat memilih kata tanya (Istifham) yang sesuai.",
+        stimulus: "<p>Perhatikan potongan percakapan berikut:<br><strong>A:</strong> <span dir=\"rtl\" lang=\"ar\">[....] تَسْكُنُ يَا عُمَرُ؟</span><br><strong>B:</strong> <span dir=\"rtl\" lang=\"ar\">أَسْكُنُ فِي مَدِينَةِ كَدِيرِي بِجَاوَى الشَّرْقِيَّةِ.</span> (Saya tinggal di Kota Kediri, Jawa Timur).</p>",
+        question: "Kata tanya (<em>Adatul Istifham</em>) yang paling tepat untuk melengkapi pertanyaan tersebut adalah ....",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">مَتَى</span> (kapan)",
+            "<span dir=\"rtl\" lang=\"ar\">أَيْنَ</span> (di mana)",
+            "<span dir=\"rtl\" lang=\"ar\">كَمْ</span> (berapa)",
+            "<span dir=\"rtl\" lang=\"ar\">لِمَاذَا</span> (mengapa)",
+            "<span dir=\"rtl\" lang=\"ar\">مَنْ</span> (siapa)"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Jawaban menyebutkan lokasi tempat tinggal (<em>di Kota Kediri</em>), sehingga kata tanya yang tepat adalah <strong><span dir=\"rtl\" lang=\"ar\">أَيْنَ</span> (di mana)</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A menanyakan waktu; Opsi C menanyakan jumlah; Opsi D menanyakan alasan; Opsi E menanyakan orang."
+    },
+    {
+        id: "ARB-19",
+        no: 19,
+        topic: "Kosakata Anggota Keluarga (Al-Usrah) dan Profesi (Al-Mihnah)",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan deskripsi tugas anggota keluarga di rumah sakit dan sekolah, peserta didik dapat menentukan istilah profesi dalam bahasa Arab.",
+        stimulus: "<p><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">أَبِي يَعْمَلُ فِي الْمُسْتَشْفَى وَيُعَالِجُ الْمَرْضَى، وَأُمِّي تَعْمَلُ فِي الْمَدْرَسَةِ وَتُعَلِّمُ الطُّلَّابَ.</span><br>(Ayahku bekerja di rumah sakit dan mengobati orang-orang sakit, sedangkan ibuku bekerja di sekolah dan mengajar para siswa).</p>",
+        question: "Profesi ayah dan ibu secara berturut-turut berdasarkan kalimat di atas adalah ....",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">مُهَنْدِسٌ</span> (insinyur) dan <span dir=\"rtl\" lang=\"ar\">فَلَّاحَةٌ</span> (petani pr.)",
+            "<span dir=\"rtl\" lang=\"ar\">طَبِيبٌ</span> (dokter lk.) dan <span dir=\"rtl\" lang=\"ar\">مُدَرِّسَةٌ</span> (guru pr.)",
+            "<span dir=\"rtl\" lang=\"ar\">تَاجِرٌ</span> (pedagang lk.) dan <span dir=\"rtl\" lang=\"ar\">مُمَرِّضَةٌ</span> (perawat pr.)",
+            "<span dir=\"rtl\" lang=\"ar\">شُرْطِيٌّ</span> (polisi lk.) dan <span dir=\"rtl\" lang=\"ar\">طَبِيبَةٌ</span> (dokter pr.)",
+            "<span dir=\"rtl\" lang=\"ar\">صَحَفِيٌّ</span> (wartawan lk.) dan <span dir=\"rtl\" lang=\"ar\">مُوَظَّفَةٌ</span> (pegawai pr.)"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Bekerja di rumah sakit mengobati pasien (<span dir=\"rtl\" lang=\"ar\">يُعَالِجُ الْمَرْضَى</span>) adalah tugas <strong><span dir=\"rtl\" lang=\"ar\">طَبِيبٌ</span> (dokter)</strong>, sedangkan mengajar siswa di sekolah (<span dir=\"rtl\" lang=\"ar\">تُعَلِّمُ الطُّلَّابَ</span>) adalah tugas <strong><span dir=\"rtl\" lang=\"ar\">مُدَرِّسَةٌ</span> (guru perempuan)</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak sesuai dengan keterangan pekerjaan dalam teks."
+    },
+    {
+        id: "ARB-20",
+        no: 20,
+        topic: "Pemahaman Teks Qira'ah: Kehidupan Sehari-Hari (Al-Hayah Al-Yaumiyyah)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan paragraf qira'ah pendek tentang jadwal kegiatan pelajar sejak bangun tidur hingga pulang sekolah, peserta didik dapat menjawab pertanyaan informasi tersurat.",
+        stimulus: "<p><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em; line-height:1.9;\">يَسْتَيْقِظُ عَلِيٌّ مِنَ النَّوْمِ فِي السَّاعَةِ الرَّابِعَةِ وَالنِّصْفِ صَبَاحًا، ثُمَّ يَتَوَضَّأُ وَيُصَلِّي الصُّبْحَ جَمَاعَةً فِي الْمَسْجِدِ. بَعْدَ ذٰلِكَ يَتَنَاوَلُ الْفُطُورَ مَعَ أُسْرَتِهِ وَيَذْهَبُ إِلَى الْمَدْرَسَةِ بِالدَّرَّاجَةِ فِي السَّاعَةِ السَّادِسَةِ وَالنِّصْفِ.</span></p>",
+        question: "Bagaimana cara Ali berangkat menuju sekolah berdasarkan teks <em>Qira'ah</em> tersebut?",
+        options: [
+            "Berjalan kaki bersama teman-temannya pukul enam tepat",
+            "Mengendarai sepeda (<span dir=\"rtl\" lang=\"ar\">بِالدَّرَّاجَةِ</span>) pada pukul setengah tujuh pagi",
+            "Diantar ayahnya menggunakan mobil pribadi pukul tujuh pagi",
+            "Menaiki bus kota setelah salat Dzuhur",
+            "Mengendarai sepeda motor sebelum salat Subuh"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kalimat terakhir menyebutkan <span dir=\"rtl\" lang=\"ar\">وَيَذْهَبُ إِلَى الْمَدْرَسَةِ بِالدَّرَّاجَةِ فِي السَّاعَةِ السَّادِسَةِ وَالنِّصْفِ</span> (dan ia pergi ke sekolah dengan sepeda pada pukul 06.30).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak sesuai isi teks."
+    },
+    {
+        id: "ARB-21",
+        no: 21,
+        topic: "Pemahaman Teks Qira'ah: Hobi dan Kegiatan Ekstrakurikuler (Al-Hiwayah)",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan teks qira'ah bertema hobi pelajar (membaca, menulis karya ilmiah, fotografi, olahraga), peserta didik dapat menyimpulkan gagasan utama paragraf.",
+        stimulus: "<p><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em; line-height:1.9;\">لِحَسَنٍ هِوَايَاتٌ مُتَنَوِّعَةٌ يُمَارِسُهَا فِي أَوْقَاتِ الْفَرَاغِ، مِنْهَا قِرَاءَةُ الْكُتُبِ الْعِلْمِيَّةِ وَكِتَابَةُ الْمَقَالَاتِ وَالتَّصْوِيرُ الْفُوتُوغْرَافِيُّ. يَشْتَرِكُ حَسَنٌ فِي جَمْعِيَّةِ الْبَحْثِ الْعِلْمِيِّ لِلشَّبَابِ فِي مَدْرَسَتِهِ لِتَنْمِيَةِ مَهَارَاتِهِ.</span></p>",
+        question: "Gagasan utama yang paling tepat untuk paragraf <em>Qira'ah</em> di atas adalah ....",
+        options: [
+            "Jadwal ujian akhir semester di sekolah Hasan",
+            "Beragam hobi positif yang ditekuni Hasan pada waktu luang untuk mengembangkan keterampilannya",
+            "Kesulitan Hasan dalam membeli buku-buku ilmiah di toko buku",
+            "Larangan mengikuti kegiatan ekstrakurikuler bagi siswa kelas sepuluh",
+            "Perjalanan wisata keluarga Hasan ke luar negeri pada musim liburan"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kalimat pertama memperkenalkan pokok bahasan mengenai beragam hobi Hasan pada waktu luang (<span dir=\"rtl\" lang=\"ar\">هِوَايَاتٌ مُتَنَوِّعَةٌ يُمَارِسُهَا فِي أَوْقَاتِ الْفَرَاغِ</span>), lalu dirinci jenis hobinya dan partisipasinya dalam kelompok ilmiah remaja.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak dibahas dalam teks."
+    },
+    {
+        id: "ARB-22",
+        no: 22,
+        topic: "Kosa Kata Makanan dan Minuman (Ath-Tha'am wasy-Syarab)",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan konteks kalimat pemesanan hidangan bergizi di kantin sekolah, peserta didik dapat menentukan makna kosakata makanan dan minuman sehat.",
+        stimulus: "<p><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">يَتَنَاوَلُ الطَّالِبُ فِي وَقْتِ الْغَدَاءِ الْأَرُزَّ وَالسَّمَكَ الْمَشْوِيَّ وَالْخَضْرَوَاتِ، وَيَشْرَبُ عَصِيرَ الْبُرْتُقَالِ الطَّازَجَ.</span></p>",
+        question: "Terjemahan yang paling tepat untuk menu makan siang siswa tersebut adalah ....",
+        options: [
+            "Roti panggang, daging ayam goreng, dan susu cokelat hangat",
+            "Nasi, ikan bakar, dan sayur-sayuran, serta minum jus jeruk segar",
+            "Mie rebus, telur dadar, dan segelas teh manis panas",
+            "Bubur ayam, kerupuk udang, dan air mineral dingin",
+            "Nasi goreng, sate kambing, dan jus alpukat"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong><br>• <span dir=\"rtl\" lang=\"ar\">الْأَرُزَّ</span> = nasi;<br>• <span dir=\"rtl\" lang=\"ar\">السَّمَكَ الْمَشْوِيَّ</span> = ikan bakar;<br>• <span dir=\"rtl\" lang=\"ar\">الْخَضْرَوَاتِ</span> = sayur-sayuran;<br>• <span dir=\"rtl\" lang=\"ar\">عَصِيرَ الْبُرْتُقَالِ الطَّازَجَ</span> = jus jeruk segar.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak sesuai dengan kosakata hidangan pada kalimat."
+    },
+    {
+        id: "ARB-23",
+        no: 23,
+        topic: "Menyusun Kata Acak Menjadi Kalimat Sempurna (Tartibul Kalimat)",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan lima kata berbahasa Arab yang disusun secara acak, peserta didik dapat merangkainya menjadi Jumlah Fi'liyyah yang benar secara tata bahasa dan makna.",
+        stimulus: "<p>Susunlah kata-kata acak berikut menjadi kalimat sempurna yang bermakna <em>Para siswa mempelajari ilmu kimia di laboratorium</em>:<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.2em;\">(١) الْمُخْتَبَرِ &nbsp; (٢) يَدْرُسُ &nbsp; (٣) الْكِيمِيَاءَ &nbsp; (٤) الطُّلَّابُ &nbsp; (٥) فِي</span></p>",
+        question: "Urutan nomor kata yang membentuk susunan kalimat bahasa Arab yang paling tepat adalah ....",
+        options: [
+            "4 - 2 - 5 - 1 - 3",
+            "2 - 4 - 3 - 5 - 1",
+            "5 - 1 - 3 - 2 - 4",
+            "3 - 2 - 4 - 5 - 1",
+            "2 - 3 - 5 - 1 - 4"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Susunan <em>Jumlah Fi'liyyah</em> dimulai dari Fi'il (<span dir=\"rtl\" lang=\"ar\">يَدْرُسُ</span> = 2), lalu Fa'il (<span dir=\"rtl\" lang=\"ar\">الطُّلَّابُ</span> = 4), diikuti Maf'ul bih (<span dir=\"rtl\" lang=\"ar\">الْكِيمِيَاءَ</span> = 3), dan keterangan tempat <em>Jar-Majrur</em> (<span dir=\"rtl\" lang=\"ar\">فِي الْمُخْتَبَرِ</span> = 5 - 1):<br><span dir=\"rtl\" lang=\"ar\" style=\"font-size:1.15em;\">يَدْرُسُ الطُّلَّابُ الْكِيمِيَاءَ فِي الْمُخْتَبَرِ</span>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menyalahi urutan fungsi sintaksis."
+    },
+    {
+        id: "ARB-24",
+        no: 24,
+        topic: "Kaidah Fi'il Amr (Kata Kerja Perintah) untuk Laki-Laki dan Perempuan",
+        level: "C3",
+        type: "PG",
+        indicator: "Diberikan perintah guru di dalam kelas kepada seorang siswa laki-laki dan seorang siswi perempuan, peserta didik dapat membedakan akhiran Fi'il Amr.",
+        stimulus: "<p>Seorang guru meminta siswanya membuka buku pelajaran:<br>Kepada Ahmad (laki-laki): <span dir=\"rtl\" lang=\"ar\">يَا أَحْمَدُ، [....] كِتَابَكَ!</span><br>Kepada Aisyah (perempuan): <span dir=\"rtl\" lang=\"ar\">يَا عَائِشَةُ، [....] كِتَابَكِ!</span></p>",
+        question: "Pasangan bentuk <strong>Fi'il Amr</strong> (kata kerja perintah) yang tepat untuk Ahmad dan Aisyah secara berturut-turut adalah ....",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">افْتَحِي</span> dan <span dir=\"rtl\" lang=\"ar\">افْتَحْ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">افْتَحْ</span> dan <span dir=\"rtl\" lang=\"ar\">افْتَحِي</span>",
+            "<span dir=\"rtl\" lang=\"ar\">يَفْتَحُ</span> dan <span dir=\"rtl\" lang=\"ar\">تَفْتَحُ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">فَتَحَ</span> dan <span dir=\"rtl\" lang=\"ar\">فَتَحَتْ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">افْتَحُوا</span> dan <span dir=\"rtl\" lang=\"ar\">افْتَحْنَ</span>"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata kerja perintah untuk orang kedua tunggal laki-laki (<span dir=\"rtl\" lang=\"ar\">أَنْتَ</span>) berakhiran sukun: <strong><span dir=\"rtl\" lang=\"ar\">افْتَحْ</span></strong>; sedangkan untuk orang kedua tunggal perempuan (<span dir=\"rtl\" lang=\"ar\">أَنْتِ</span>) ditambahkan ya' mukhathabah: <strong><span dir=\"rtl\" lang=\"ar\">افْتَحِي</span></strong>.<br><strong>Audit Pengecoh:</strong> Opsi A membalik gender; Opsi C (fi'il mudhari'); Opsi D (fi'il madhi); Opsi E untuk bentuk jamak."
+    },
+    {
+        id: "ARB-25",
+        no: 25,
+        topic: "Antonim (Al-Adhdad) dan Sinonim (Al-Mutaradifat) Dasar",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan dua pasangan kata sifat dalam deskripsi sekolah dan kota, peserta didik dapat menentukan pasangan antonim (lawan kata) yang tepat.",
+        stimulus: "<p>Dalam mendeskripsikan perbandingan ukuran dan jarak dua tempat, pelajar menggunakan pasangan kata sifat yang berlawanan makna (<em>Al-Adhdad</em>).</p>",
+        question: "Pasangan kata yang merupakan <strong>antonim (lawan kata)</strong> yang tepat adalah ....",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">كَبِيرٌ</span> (besar) &times; <span dir=\"rtl\" lang=\"ar\">عَظِيمٌ</span> (agung)",
+            "<span dir=\"rtl\" lang=\"ar\">قَرِيبٌ</span> (dekat) &times; <span dir=\"rtl\" lang=\"ar\">بَعِيدٌ</span> (jauh)",
+            "<span dir=\"rtl\" lang=\"ar\">جَمِيلٌ</span> (indah) &times; <span dir=\"rtl\" lang=\"ar\">حَسَنٌ</span> (bagus)",
+            "<span dir=\"rtl\" lang=\"ar\">سَرِيعٌ</span> (cepat) &times; <span dir=\"rtl\" lang=\"ar\">نَشِيطٌ</span> (giat)",
+            "<span dir=\"rtl\" lang=\"ar\">طَالِبٌ</span> (siswa) &times; <span dir=\"rtl\" lang=\"ar\">تِلْمِيذٌ</span> (murid)"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kata <span dir=\"rtl\" lang=\"ar\">قَرِيبٌ</span> (dekat) berlawanan makna secara langsung dengan <span dir=\"rtl\" lang=\"ar\">بَعِيدٌ</span> (jauh).<br><strong>Audit Pengecoh:</strong> Opsi A, C, dan E justru merupakan sinonim (<em>mutaradifat</em>); Opsi D tidak berlawanan makna."
+    },
+    {
+        id: "ARB-26",
+        no: 26,
+        topic: "Penggunaan Kana wa Akhwatuha dalam Kalimat Sederhana",
+        level: "C4",
+        type: "PG",
+        indicator: "Diberikan Jumlah Ismiyyah yang dimasuki kata kerja bantu lampau kana (كَانَ), peserta didik dapat menentukan perubahan harakat pada Khabar Kana.",
+        stimulus: "<p>Perhatikan perubahan kalimat berikut ketika diawali kata <span dir=\"rtl\" lang=\"ar\">كَانَ</span> (dahulu/adalah):<br>Sebelum dimasuki <span dir=\"rtl\" lang=\"ar\">كَانَ</span>: <span dir=\"rtl\" lang=\"ar\">الْجَوُّ بَارِدٌ</span> (Cuaca itu dingin).<br>Setelah dimasuki <span dir=\"rtl\" lang=\"ar\">كَانَ</span>: <span dir=\"rtl\" lang=\"ar\">كَانَ الْجَوُّ [....]</span></p>",
+        question: "Penulisan dan harakat akhir yang benar untuk kata <em>dingin</em> sebagai <strong>Khabar Kana</strong> adalah ....",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">بَارِدٌ</span> (tetap dhammatain)",
+            "<span dir=\"rtl\" lang=\"ar\">بَارِدًا</span> (berubah menjadi fathatain / manshub)",
+            "<span dir=\"rtl\" lang=\"ar\">بَارِدٍ</span> (berubah menjadi kasratain)",
+            "<span dir=\"rtl\" lang=\"ar\">بَارِدْ</span> (berubah menjadi sukun)",
+            "<span dir=\"rtl\" lang=\"ar\">بَارِدَةٌ</span> (berubah menjadi mu'annats)"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Kaidah <em>Kana wa Akhwatuha</em> (<span dir=\"rtl\" lang=\"ar\">تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ</span>) merafa'kan isimnya (<span dir=\"rtl\" lang=\"ar\">الْجَوُّ</span>) dan menashabkan khabarnya (<span dir=\"rtl\" lang=\"ar\">بَارِدًا</span> dengan harakat fathatain).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E tidak mengikuti kaidah amal <em>Kana</em>."
+    },
+    {
+        id: "ARB-27",
+        no: 27,
+        topic: "Ungkapan Salam, Sapaan, dan Etika Berbahasa (At-Tahiyyat)",
+        level: "C2",
+        type: "PG",
+        indicator: "Diberikan situasi percakapan di pagi hari dan ucapan terima kasih atas bantuan teman, peserta didik dapat memilih respons sapaan bahasa Arab yang santun.",
+        stimulus: "<p>Ketika bertemu guru pada pagi hari, siswa mengucapkan <span dir=\"rtl\" lang=\"ar\">صَبَاحَ الْخَيْرِ يَا أُسْتَاذُ</span> (Selamat pagi wahai Ustadz). Lalu ketika guru meminjamkan buku referensi, siswa mengucapkan <span dir=\"rtl\" lang=\"ar\">شُكْرًا جَزِيلًا</span> (Terima kasih banyak).</p>",
+        question: "Jawaban balasan yang paling tepat diucapkan oleh guru untuk kedua ungkapan tersebut secara berturut-turut adalah ....",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">مَسَاءَ النُّورِ</span> dan <span dir=\"rtl\" lang=\"ar\">إِلَى اللِّقَاءِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">صَبَاحَ النُّورِ</span> dan <span dir=\"rtl\" lang=\"ar\">عَفْوًا</span>",
+            "<span dir=\"rtl\" lang=\"ar\">أَهْلًا وَسَهْلًا</span> dan <span dir=\"rtl\" lang=\"ar\">مَعَ السَّلَامَةِ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">لَيْلَةً سَعِيدَةً</span> dan <span dir=\"rtl\" lang=\"ar\">كَيْفَ حَالُكَ</span>",
+            "<span dir=\"rtl\" lang=\"ar\">صَبَاحَ النُّورِ</span> dan <span dir=\"rtl\" lang=\"ar\">وَعَلَيْكُمُ السَّلَامُ</span>"
+        ],
+        answer: "B",
+        explanation: "<strong>Analisis Kunci (B):</strong> Sapaan pagi <span dir=\"rtl\" lang=\"ar\">صَبَاحَ الْخَيْرِ</span> dibalas dengan <strong><span dir=\"rtl\" lang=\"ar\">صَبَاحَ النُّورِ</span></strong>, sedangkan ucapan terima kasih <span dir=\"rtl\" lang=\"ar\">شُكْرًا جَزِيلًا</span> dibalas dengan <strong><span dir=\"rtl\" lang=\"ar\">عَفْوًا</span></strong> (sama-sama).<br><strong>Audit Pengecoh:</strong> Opsi A (selamat sore dan sampai jumpa), Opsi C, D, dan E tidak sesuai pasangan ungkapan."
+    },
+    {
+        id: "ARB-28",
+        no: 28,
+        topic: "Analisis Multi-Konsep Morfologi dan Sintaksis Dasar (Nahwu-Sharaf)",
+        level: "C4",
+        type: "PGX",
+        indicator: "Diberikan lima pernyataan mengenai pembagian kata, tanda isim, dhamir, dan huruf jar, peserta didik dapat memilih tiga pernyataan yang bernilai benar.",
+        stimulus: "<p>Dalam pendalaman kaidah tata bahasa Arab dasar (Nahwu dan Sharaf) Kelas X Semester 1, disajikan lima pernyataan berikut:</p>",
+        question: "Pilih <strong>TIGA</strong> pernyataan yang bernilai benar!",
+        options: [
+            "Kata kerja dalam bahasa Arab terbagi menjadi tiga berdasarkan waktunya, yaitu Fi'il Madhi (lampau), Fi'il Mudhari' (sekarang/akan datang), dan Fi'il Amr (perintah)",
+            "Salah satu ciri utama yang membedakan Isim dari Fi'il adalah kemampuan Isim menerima awalan <em>alif-lam</em> (<span dir=\"rtl\" lang=\"ar\">ال</span>) dan akhiran <em>tanwin</em>",
+            "Dhamir Munfashil berjumlah empat belas kata ganti yang penulisannya berdiri sendiri terpisah dari kata lain, seperti <span dir=\"rtl\" lang=\"ar\">هُوَ, هِيَ, أَنْتَ, أَنْتِ, أَنَا, نَحْنُ</span>",
+            "Huruf jar seperti <span dir=\"rtl\" lang=\"ar\">فِي</span> dan <span dir=\"rtl\" lang=\"ar\">إِلَى</span> menyebabkan kata kerja (Fi'il) di depannya berharakat kasrah",
+            "Setiap kata benda jamak dalam bahasa Arab wajib dibentuk dengan menambahkan akhiran <span dir=\"rtl\" lang=\"ar\">ونَ</span> tanpa pengecualian"
+        ],
+        answers: ["A", "B", "C"],
+        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Pembagian tiga jenis Fi'il berdasarkan kala waktu.<br>• <strong>Opsi B Benar:</strong> <em>Alif-lam</em> dan <em>tanwin</em> hanya masuk pada Isim.<br>• <strong>Opsi C Benar:</strong> Dhamir Munfashil berjumlah 14 (6 ghaib, 6 mukhathab, 2 mutakallim).<br><strong>Audit Pengecoh:</strong> Opsi D salah karena <em>harf jar</em> hanya masuk pada <strong>Isim</strong>; Opsi E salah karena ada Jamak Mu'annats Salim dan Jamak Taksir."
+    },
+    {
+        id: "ARB-29",
+        no: 29,
+        topic: "Analisis Multi-Konsep Struktur Kalimat dan Kosakata Tematik",
+        level: "C4",
+        type: "PGX",
+        indicator: "Diberikan lima kalimat berbahasa Arab bertema sekolah dan keluarga, peserta didik dapat memilih tiga kalimat yang tersusun secara gramatikal.",
+        stimulus: "<p>Perhatikan ketepatan kaidah tata bahasa pada lima kalimat bahasa Arab berikut:</p>",
+        question: "Pilih <strong>TIGA</strong> kalimat yang tersusun secara benar sesuai kaidah bahasa Arab!",
+        options: [
+            "<span dir=\"rtl\" lang=\"ar\">هٰذِهِ الْحَقِيبَةُ جَدِيدَةٌ وَجَمِيلَةٌ</span> (Tas ini baru dan indah)",
+            "<span dir=\"rtl\" lang=\"ar\">يَذْهَبُ الطُّلَّابُ إِلَى الْمَكْتَبَةِ لِقِرَاءَةِ الْكُتُبِ</span> (Para siswa pergi ke perpustakaan untuk membaca buku-buku)",
+            "<span dir=\"rtl\" lang=\"ar\">أَنَا أُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ وَالْعُلُومَ الطَّبِيعِيَّةَ</span> (Saya menyukai bahasa Arab dan ilmu pengetahuan alam)",
+            "<span dir=\"rtl\" lang=\"ar\">هٰذَا مَدْرَسَةٌ كَبِيرٌ فِي الْمَدِينَةِ</span> (memakai <span dir=\"rtl\" lang=\"ar\">هٰذَا</span> dan <span dir=\"rtl\" lang=\"ar\">كَبِيرٌ</span> untuk kata mu'annats <span dir=\"rtl\" lang=\"ar\">مَدْرَسَةٌ</span>)",
+            "<span dir=\"rtl\" lang=\"ar\">يَجْلِسُ الطَّالِبُ عَلَى الْكُرْسِيُّ</span> (kata <span dir=\"rtl\" lang=\"ar\">الْكُرْسِيُّ</span> berharakat dhammah setelah huruf jar <span dir=\"rtl\" lang=\"ar\">عَلَى</span>)"
+        ],
+        answers: ["A", "B", "C"],
+        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Kesesuaian mu'annats antara <span dir=\"rtl\" lang=\"ar\">هٰذِهِ</span>, <span dir=\"rtl\" lang=\"ar\">الْحَقِيبَةُ</span>, <span dir=\"rtl\" lang=\"ar\">جَدِيدَةٌ</span>, dan <span dir=\"rtl\" lang=\"ar\">جَمِيلَةٌ</span>.<br>• <strong>Opsi B Benar:</strong> Fi'il mufrad <span dir=\"rtl\" lang=\"ar\">يَذْهَبُ</span> tetap tunggal di awal Jumlah Fi'liyyah meskipun fa'ilnya jamak (<span dir=\"rtl\" lang=\"ar\">الطُّلَّابُ</span>), dan <span dir=\"rtl\" lang=\"ar\">الْمَكْتَبَةِ</span> majrur setelah <span dir=\"rtl\" lang=\"ar\">إِلَى</span>.<br>• <strong>Opsi C Benar:</strong> Kesesuaian dhamir <span dir=\"rtl\" lang=\"ar\">أَنَا</span> dengan <span dir=\"rtl\" lang=\"ar\">أُحِبُّ</span> serta na'at-man'ut yang tepat.<br><strong>Audit Pengecoh:</strong> Opsi D salah gender; Opsi E seharusnya berharakat kasrah (<span dir=\"rtl\" lang=\"ar\">الْكُرْسِيِّ</span>)."
+    },
+    {
+        id: "ARB-30",
+        no: 30,
+        topic: "Evaluasi Terpadu Bahasa Arab Kelas X Semester 1",
+        level: "C5",
+        type: "BS",
+        indicator: "Diberikan empat pernyataan analitis mengenai kaidah Nahwu-Sharaf dasar, isim isyarah, jumlah fi'liyyah, dan kosakata Semester 1, peserta didik dapat mengevaluasi nilai kebenarannya.",
+        stimulus: "<p>Evaluasi akhir semester mata pelajaran Bahasa Arab Kelas X memuat empat pernyataan verifikasi konsep di bawah ini.</p>",
+        question: "Tentukan nilai Benar (B) atau Salah (S) untuk setiap pernyataan Bahasa Arab berikut!",
         statements: [
-            { text: 'Hasan mengikuti delapan jam pelajaran (ثَمَانِيَ حِصَصٍ) dalam sehari.', answer: true },
-            { text: 'Mata pelajaran yang paling disukai Hasan adalah Kimia (الْكِيمِيَاءُ).', answer: true },
-            { text: 'Zaid menanyakan jumlah ruang kelas yang ada di madrasah.', answer: false },
-            { text: 'Dialog tersebut membahas kegiatan belajar di sekolah.', answer: true }
+            { text: "Dalam susunan Jumlah Fi'liyyah yang dimulai dengan kata kerja di awal kalimat, bentuk Fi'il tetap tunggal (mufrad) meskipun pelakunya (Fa'il) berjumlah dua atau banyak, namun tetap menyesuaikan jenis kelamin (mudzakkar/mu'annats).", answer: true },
+            { text: "Kata <span dir=\"rtl\" lang=\"ar\">تِلْكَ</span> digunakan sebagai kata tunjuk jarak jauh untuk benda tunggal berjenis laki-laki (Mudzakkar), sedangkan <span dir=\"rtl\" lang=\"ar\">ذٰلِكَ</span> digunakan untuk benda tunggal berjenis perempuan (Mu'annats).", answer: false },
+            { text: "Huruf-huruf mudhara'ah yang menandai awal Fi'il Mudhari' terhimpun dalam empat huruf, yaitu hamzah (<span dir=\"rtl\" lang=\"ar\">أ</span>), nun (<span dir=\"rtl\" lang=\"ar\">ن</span>), ya' (<span dir=\"rtl\" lang=\"ar\">ي</span>), dan ta' (<span dir=\"rtl\" lang=\"ar\">ت</span>).", answer: true },
+            { text: "Dalam susunan Idhafah (penyandaran dua kata benda), kata pertama (Mudhaf) wajib diberi awalan alif-lam (<span dir=\"rtl\" lang=\"ar\">ال</span>) dan akhiran tanwin.", answer: false }
         ],
-        explanation: 'Zaid menanyakan jumlah jam pelajaran («كَمْ حِصَّةً»), bukan jumlah ruang kelas.'
-    },
-    {
-        id: 'BAR-25', no: 25, topic: 'الْبَيْتُ وَالْأُسْرَةُ — Menganalisis Silsilah Keluarga', level: 'L3', type: 'BS',
-        indicator: 'Tema الأسرة والبيت: Peserta didik dapat menganalisis hubungan silsilah keluarga dalam bahasa Arab.',
-        stimulus: 'إِبْرَاهِيمُ هُوَ وَالِدُ عَبْدِ اللهِ، وَعَبْدُ اللهِ لَهُ ابْنٌ اسْمُهُ يُوسُفُ وَبِنْتٌ اسْمُهَا مَرْيَمُ. وَأَخُو عَبْدِ اللهِ اسْمُهُ صَالِحٌ.',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan hubungan silsilah keluarga tersebut!',
-        statements: [
-            { text: 'إِبْرَاهِيمُ هُوَ جَدُّ يُوسُفَ وَمَرْيَمَ (Ibrahim adalah kakek dari Yusuf dan Maryam).', answer: true },
-            { text: 'صَالِحٌ هُوَ عَمُّ يُوسُفَ وَمَرْيَمَ (Shalih adalah paman dari pihak ayah bagi Yusuf dan Maryam).', answer: true },
-            { text: 'مَرْيَمُ هِيَ عَمَّةُ يُوسُفَ (Maryam adalah bibi dari Yusuf).', answer: false },
-            { text: 'يُوسُفُ هُوَ أَخُو مَرْيَمَ (Yusuf adalah saudara laki-laki Maryam).', answer: true }
-        ],
-        explanation: 'Yusuf dan Maryam adalah kakak-adik (anak dari Abdullah), bukan bibi-keponakan. Saudara ayah (Shalih) disebut «عَمٌّ» (paman).'
-    },
-    {
-        id: 'BAR-26', no: 26, topic: 'الْبَيْتُ وَالْأُسْرَةُ — Melengkapi Kalimat Rumpang', level: 'L2', type: 'BS',
-        indicator: 'Tema الأسرة والبيت: Peserta didik dapat menilai ketepatan kata pengisi kalimat rumpang tentang aktivitas keluarga di rumah.',
-        stimulus: 'Perhatikan empat kalimat tentang aktivitas keluarga di rumah berikut:',
-        question: 'Tentukan Benar atau Salah ketepatan pasangan kata kerja dan tempat dalam kalimat berikut!',
-        statements: [
-            { text: 'تَطْبَخُ الْأُمُّ الطَّعَامَ فِي الْمَطْبَخِ (Ibu memasak makanan di dapur).', answer: true },
-            { text: 'يَقْرَأُ الْأَبُ الْجَرِيدَةَ فِي غُرْفَةِ الْجُلُوسِ (Ayah membaca koran di ruang tamu/keluarga).', answer: true },
-            { text: 'يَنَامُ الْوَلَدُ فِي الْحَمَّامِ كُلَّ لَيْلَةٍ (Anak itu tidur di kamar mandi setiap malam).', answer: false },
-            { text: 'تَجْتَمِعُ الْأُسْرَةُ لِتَنَاوُلِ الْعَشَاءِ فِي غُرْفَةِ الطَّعَامِ (Keluarga berkumpul makan malam di ruang makan).', answer: true }
-        ],
-        explanation: 'Tidur dilakukan di kamar tidur («غُرْفَةُ النَّوْمِ»), bukan di kamar mandi («الْحَمَّامُ»). Tiga kalimat lainnya tepat.'
-    },
-    {
-        id: 'BAR-27', no: 27, topic: 'الْعِبَارَاتُ الِاتِّصَالِيَّةُ — Terima Kasih & Responnya', level: 'L2', type: 'BS',
-        indicator: 'Tema العبارات الاتصالية: Peserta didik dapat menentukan ungkapan terima kasih beserta responnya yang tepat.',
-        stimulus: 'Perhatikan pasangan ungkapan komunikatif (الْعِبَارَاتُ الِاتِّصَالِيَّةُ) berikut:',
-        question: 'Tentukan Benar atau Salah kesesuaian antara ungkapan dan responnya!',
-        statements: [
-            { text: 'Ungkapan: «شُكْرًا كَثِيرًا عَلَى مُسَاعَدَتِكَ» — Respon: «عَفْوًا / لَا شُكْرَ عَلَى وَاجِبٍ» (Terima kasih banyak — Sama-sama).', answer: true },
-            { text: 'Ungkapan: «جَزَاكَ اللهُ خَيْرًا» — Respon: «وَإِيَّاكَ / آمِينَ» (Semoga Allah membalasmu kebaikan — Dan kepadamu juga).', answer: true },
-            { text: 'Ungkapan: «شُكْرًا جَزِيلًا» — Respon: «وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللهِ» sebagai jawaban terima kasih.', answer: false },
-            { text: 'Ungkapan: «تَفَضَّلْ بِالدُّخُولِ» — Respon: «شُكْرًا لَكَ» (Silakan masuk — Terima kasih).', answer: true }
-        ],
-        explanation: '«وَعَلَيْكُمُ السَّلَامُ» adalah jawaban salam, bukan jawaban ungkapan terima kasih («شُكْرًا»).'
-    },
-    {
-        id: 'BAR-28', no: 28, topic: 'الْمُفْرَدُ وَالْمُثَنَّى وَالْجَمْعُ (Tunggal, Ganda, Jamak)', level: 'L3', type: 'BS',
-        indicator: 'Tema المفرد والمثنى والجمع: Peserta didik dapat menentukan bentuk mufrad, mutsanna, atau jamak kata dengan tepat.',
-        stimulus: 'Perhatikan perubahan bentuk bilangan isim (مُفْرَد – مُثَنَّى – جَمْع) berikut:',
-        question: 'Tentukan Benar atau Salah pasangan bentuk tunggal (mufrad) dan jamaknya!',
-        statements: [
-            { text: 'Bentuk jamak dari kata «كِتَابٌ» (1 buku) adalah «كُتُبٌ» (buku-buku).', answer: true },
-            { text: 'Bentuk mutsanna (2 orang siswa) dari «طَالِبٌ» adalah «طَالِبَانِ».', answer: true },
-            { text: 'Bentuk jamak dari «مَدْرَسَةٌ» (sekolah) adalah «مَدَارِسُ» (sekolah-sekolah).', answer: true },
-            { text: 'Bentuk jamak dari «قَلَمٌ» (1 pena) adalah «قَلَمَانِ» (pena-pena).', answer: false }
-        ],
-        explanation: '«قَلَمَانِ» adalah bentuk mutsanna (2 buah pena), sedangkan bentuk jamak dari «قَلَمٌ» adalah «أَقْلَامٌ».'
-    },
-    {
-        id: 'BAR-29', no: 29, topic: 'الْبَيْتُ وَالْأُسْرَةُ — Menganalisis Silsilah Keluarga', level: 'L3', type: 'BS',
-        indicator: 'Tema الأسرة والبيت: Peserta didik dapat menganalisis silsilah dan peran anggota keluarga dari teks.',
-        stimulus: 'أَنَا رَافَا، لِي أُخْتٌ صَغِيرَةٌ اسْمُهَا سَلْمَى، وَأَخٌ صَغِيرٌ اسْمُهُ زَيْدٌ. وَالِدِي مُهَنْدِسٌ وَوَالِدَتِي مُدَرِّسَةٌ. نَعِيشُ جَمِيعًا مَعَ جَدِّي وَجَدَّتِي فِي بَيْتٍ وَاحِدٍ.',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berdasarkan silsilah keluarga Rafa!',
-        statements: [
-            { text: 'رَافَا هُوَ الْأَخُ الْأَكْبَرُ لِسَلْمَى وَزَيْدٍ (Rafa adalah kakak tertua bagi Salma dan Zaid).', answer: true },
-            { text: 'عَدَدُ أَفْرَادِ الْأُسْرَةِ فِي الْبَيْتِ سَبْعَةُ أَشْخَاصٍ (Jumlah anggota keluarga di rumah tersebut ada 7 orang).', answer: true },
-            { text: 'وَالِدَةُ رَافَا تَعْمَلُ طَبِيبَةً فِي الْمُسْتَشْفَى (Ibu Rafa bekerja sebagai dokter di rumah sakit).', answer: false },
-            { text: 'يَسْكُنُ الْجَدُّ وَالْجَدَّةُ مَعَ أُسْرَةِ رَافَا (Kakek dan nenek tinggal bersama keluarga Rafa).', answer: true }
-        ],
-        explanation: 'Anggota keluarga: Rafa (1), Salma (2), Zaid (3), Ayah (4), Ibu (5), Kakek (6), Nenek (7) = 7 orang. Ibu bekerja sebagai guru («مُدَرِّسَةٌ»), bukan dokter.'
-    },
-    {
-        id: 'BAR-30', no: 30, topic: 'فِي الْمَدْرَسَةِ — Jenis-jenis Mata Pelajaran', level: 'L2', type: 'BS',
-        indicator: 'Tema في المدرسة: Peserta didik dapat mengidentifikasi nama-nama mata pelajaran dalam bahasa Arab.',
-        stimulus: 'Perhatikan terjemahan nama-nama mata pelajaran (الْمَوَادُّ الدِّرَاسِيَّةُ) berikut:',
-        question: 'Tentukan Benar atau Salah kesesuaian nama mata pelajaran dalam bahasa Arab dan artinya!',
-        statements: [
-            { text: '«عِلْمُ الْكِيمِيَاءِ» artinya Ilmu Kimia, sedangkan «عِلْمُ الْفِيزِيَاءِ» artinya Ilmu Fisika.', answer: true },
-            { text: '«الرِّيَاضِيَّاتُ» artinya Mata Pelajaran Matematika.', answer: true },
-            { text: '«التَّارِيخُ الْإِسْلَامِيُّ» artinya Ilmu Biologi.', answer: false },
-            { text: '«اللُّغَةُ الْعَرَبِيَّةُ وَاللُّغَةُ الْإِنْجِلِيزِيَّةُ» artinya Bahasa Arab dan Bahasa Inggris.', answer: true }
-        ],
-        explanation: '«التَّارِيخُ الْإِسْلَامِيُّ» artinya Sejarah Islam (SKI), sedangkan Ilmu Biologi adalah «عِلْمُ الْأَحْيَاءِ».'
+        explanation: "<strong>Audit Pernyataan:</strong><br>• <strong>Pernyataan 1 (Benar):</strong> Kaidah baku <em>Jumlah Fi'liyyah</em> adalah <em>tajridul fi'li</em> (fi'il di awal kalimat tetap mufrad walau fa'ilnya mutsanna atau jamak).<br>• <strong>Pernyataan 2 (Salah):</strong> Terbalik — <strong><span dir=\"rtl\" lang=\"ar\">ذٰلِكَ</span></strong> untuk <em>mudzakkar</em> dan <strong><span dir=\"rtl\" lang=\"ar\">تِلْكَ</span></strong> untuk <em>mu'annats</em>.<br>• <strong>Pernyataan 3 (Benar):</strong> Empat huruf mudhara'ah disingkat menjadi <span dir=\"rtl\" lang=\"ar\">أَنَيْتُ</span> (<span dir=\"rtl\" lang=\"ar\">أ - ن - ي - ت</span>).<br>• <strong>Pernyataan 4 (Salah):</strong> <em>Mudhaf</em> justru <strong>dilarang</strong> memakai <em>alif-lam</em> maupun <em>tanwin</em>."
     }
 ];
+
+window.QUIZ_BANK.BAR = window.QUIZ_BANK.ARB;

@@ -1,2016 +1,2431 @@
-window.QUIZ_BANK.FQH = [
-    {
-        id: 'FQH-1', no: 1, topic: 'Taharah: Klasifikasi Najis', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi kategori najis pada air kencing bayi laki-laki yang hanya mengonsumsi ASI.',
-        question: 'Air kencing bayi laki-laki yang belum berusia dua tahun dan hanya mengonsumsi Air Susu Ibu (ASI) tanpa makanan pendamping lainnya termasuk kategori ....',
-        options: [
-            'Najis mukhaffafah (najis ringan), cara menyucikannya cukup dipercikkan air bersih pada bagian yang terkena',
-            'Najis mutawassithah hukmiyah, wajib dialiri air tujuh kali',
-            'Najis mughaladah (najis berat), wajib dibasuh tujuh kali salah satunya dengan tanah',
-            'Najis mutawassithah ainiyah, harus direndam dengan sabun antibakteri selama satu jam',
-            'Bukan najis sehingga tidak perlu dibersihkan sebelum salat'
-        ],
-        answer: 0,
-        explanation: 'Kencing bayi laki-laki di bawah dua tahun yang hanya mengonsumsi ASI adalah najis mukhaffafah; cukup dipercikkan air hingga merata setelah menghilangkan genangannya.'
-    },
-    {
-        id: 'FQH-2', no: 2, topic: 'Taharah: Najis Mughaladah', level: 'C3', type: 'PG',
-        indicator: 'Menentukan tata cara menyucikan benda yang terkena najis mughaladah.',
-        stimulus: 'Sepatu kulit milik Ahmad terjilat oleh seekor anjing saat ia berjalan melewati gang perkampungan.',
-        question: 'Tata cara menyucikan bagian sepatu yang terkena najis tersebut menurut fikih Mazhab Syafi\'i adalah ....',
-        options: [
-            'Cukup dilap dengan tisu basah hingga baunya hilang',
-            'Dipercikkan air bersih satu kali pada bagian yang terjilat',
-            'Dicuci dengan air suci menyucikan sebanyak tujuh kali basuhan, dan salah satu basuhannya dicampur dengan tanah/debu yang suci',
-            'Dijemur di bawah terik matahari sampai kering tanpa dicuci air',
-            'Direndam di dalam air mustakmal sebanyak tiga kali'
-        ],
-        answer: 2,
-        explanation: 'Najis mughaladah (anjing dan babi) wajib dibasuh 7 kali dengan air mutlak dan salah satunya dicampur tanah/debu suci.'
-    },
-    {
-        id: 'FQH-3', no: 3, topic: 'Taharah: Air Mustakmal', level: 'C2', type: 'PG',
-        indicator: 'Menjelaskan pengertian dan status hukum air mustakmal.',
-        question: 'Pengertian serta status hukum air mustakmal menurut jumhur ulama Mazhab Syafi\'i adalah ....',
-        options: [
-            'Air yang berubah warna dan baunya karena terkena kotoran; hukumnya najis',
-            'Air sedikit (kurang dari dua kulah) yang telah digunakan untuk mengangkat hadas atau menghilangkan najis; hukumnya suci tetapi tidak dapat menyucikan',
-            'Air hujan yang tertampung langsung di bak besar; hukumnya suci menyucikan',
-            'Air yang dipanaskan terik matahari dalam wadah logam; hukumnya haram diminum',
-            'Air laut yang rasanya asin; hukumnya makruh digunakan berwudu'
-        ],
-        answer: 1,
-        explanation: 'Air mustakmal (kurang dari dua kulah yang bekas dipakai bersuci wajib) tetap suci zatnya (thahir), namun tidak lagi memiliki daya menyucikan (ghairu muthahhir).'
-    },
-    {
-        id: 'FQH-4', no: 4, topic: 'Taharah: Penyebab Mandi Wajib', level: 'C4', type: 'PG',
-        indicator: 'Menganalisis peristiwa yang tidak mewajibkan mandi besar.',
-        question: 'Perhatikan beberapa keadaan berikut ini! Keadaan yang TIDAK mewajibkan seseorang melakukan mandi besar (janabah) adalah ....',
-        options: [
-            'Keluarnya air mani (sperma) baik saat terjaga maupun bermimpi',
-            'Berhentinya darah haid dan darah nifas bagi perempuan',
-            'Keluarnya cairan bening tipis (madzi) akibat terbersit pikiran syahwat atau keluarnya cairan kental (wadi) setelah kelelahan buang air kecil',
-            'Bertemunya dua alat kelamin meskipun tidak sampai mengeluarkan mani',
-            'Meninggalnya seorang muslim yang bukan syahid perang'
-        ],
-        answer: 2,
-        explanation: 'Keluarnya madzi dan wadi termasuk najis mutawassithah yang membatalkan wudu (cukup dibersihkan kemaluannya lalu berwudu), tidak mewajibkan mandi besar.'
-    },
-    {
-        id: 'FQH-5', no: 5, topic: 'Taharah: Pandangan Mazhab Hanafi', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi pandangan Hanafiyah tentang alternatif penyucian najis selain air.',
-        question: 'Pandangan Mazhab Hanafi mengenai benda cair lain (seperti cuka atau air mawar yang suci dan mampu melarutkan kotoran) dalam menyucikan najis hakiki adalah ....',
-        options: [
-            'Sama sekali tidak sah karena penyucian najis hanya boleh memakai air mutlak',
-            'Diperbolehkan menyucikan najis hakiki menggunakan cairan suci yang dapat menghilangkan wujud, bau, dan rasa najis selain air, meski untuk bersuci dari hadas tetap wajib memakai air mutlak',
-            'Boleh digunakan untuk berwudu dan mandi janabah sebagai pengganti air mutlak setiap saat',
-            'Hanya berlaku untuk menyucikan najis anjing dan babi',
-            'Dilarang keras bahkan dalam keadaan darurat sekalipun'
-        ],
-        answer: 1,
-        explanation: 'Mazhab Hanafi membedakan pembersihan najis (bisa memakai cairan suci pelarut kotoran seperti cuka) dengan pengangkatan hadas (wajib air mutlak atau tayamum).'
-    },
-    {
-        id: 'FQH-6', no: 6, topic: 'Salat dalam Berbagai Situasi: Salat Qasar', level: 'C2', type: 'PG',
-        indicator: 'Menentukan salat fardu yang diperbolehkan untuk diqasar.',
-        question: 'Salat fardu lima waktu yang diperbolehkan untuk diqasar (diringkas dari empat rakaat menjadi dua rakaat) saat safar adalah ....',
-        options: [
-            'Subuh, Zuhur, dan Asar',
-            'Zuhur, Asar, dan Isya',
-            'Magrib dan Isya saja',
-            'Zuhur, Magrib, dan Isya',
-            'Seluruh salat fardu lima waktu tanpa pengecualian'
-        ],
-        answer: 1,
-        explanation: 'Hanya salat fardu yang berjumlah 4 rakaat (ruba\'iyah)—yakni Zuhur, Asar, dan Isya—yang dapat diqasar menjadi 2 rakaat.'
-    },
-    {
-        id: 'FQH-7', no: 7, topic: 'Salat dalam Berbagai Situasi: Jamak Takhir', level: 'C3', type: 'PG',
-        indicator: 'Menentukan ketentuan niat dalam pelaksanaan jamak takhir.',
-        stimulus: 'Seorang musafir menempuh perjalanan kereta api dari Kediri menuju Jakarta pada pukul 12.30 WIB dan berniat menggabungkan salat Zuhur ke dalam waktu Asar (jamak takhir).',
-        question: 'Ketentuan penting terkait niat agar pelaksanaan jamak takhir tersebut sah menurut fikih adalah ....',
-        options: [
-            'Niat jamak takhir wajib diucapkan setelah selesai salam pada salat kedua',
-            'Niat melakukan jamak takhir harus sudah dihadirkan di dalam hati sebelum waktu salat pertama (Zuhur) berakhir',
-            'Tidak perlu niat sama sekali sebelum waktu Asar tiba',
-            'Niat jamak takhir baru boleh dilakukan setelah tiba di tempat tujuan',
-            'Salat pertama wajib dilaksanakan sebelum masuk waktu salat kedua'
-        ],
-        answer: 1,
-        explanation: 'Syarat sah jamak takhir adalah berniat mengakhirkan salat pertama ke waktu salat kedua selama masih berada di dalam waktu salat pertama.'
-    },
-    {
-        id: 'FQH-8', no: 8, topic: 'Salat dalam Berbagai Situasi: Salat Orang Sakit', level: 'C3', type: 'PG',
-        indicator: 'Menentukan tata cara rukuk dan sujud bagi orang yang salat berbaring.',
-        question: 'Bagi pasien yang hanya mampu melaksanakan salat fardu dalam posisi berbaring miring atau telentang karena sakit berat, tata cara pelaksanaan rukuk dan sujudnya adalah ....',
-        options: [
-            'Gugur kewajiban salatnya hingga sembuh total meskipun akalnya masih sadar',
-            'Dilakukan dengan isyarat gerakan kepala atau kedipan kelopak mata, di mana isyarat untuk sujud dibuat lebih rendah daripada isyarat rukuk',
-            'Tetap wajib memaksakan diri berdiri dan menempelkan dahi ke lantai',
-            'Cukup membaca niat di dalam hati tanpa gerakan maupun bacaan salat',
-            'Diganti dengan membayar fidyah setiap hari'
-        ],
-        answer: 1,
-        explanation: 'Orang sakit yang mampu berbaring melakukan rukuk dan sujud dengan isyarat kepala atau mata, dengan posisi sujud lebih rendah daripada rukuk.'
-    },
-    {
-        id: 'FQH-9', no: 9, topic: 'Salat dalam Berbagai Situasi: Makmum Musafir & Imam Mukim', level: 'C4', type: 'PG',
-        indicator: 'Menganalisis ketentuan salat makmum musafir ketika bermakmum kepada imam mukim.',
-        stimulus: 'Dalam perjalanan jauh ke luar kota, Zaid singgah di sebuah masjid dan mendapati jamaah setempat sedang melaksanakan salat Zuhur berjamaah yang dipimpin oleh imam penduduk lokal (mukim). Zaid pun ikut bermakmum sejak rakaat pertama.',
-        question: 'Ketentuan hukum pelaksanaan salat Zaid dalam kondisi tersebut adalah ....',
-        options: [
-            'Zaid boleh salam sendiri pada rakaat kedua karena ia berstatus musafir',
-            'Zaid wajib menyempurnakan salatnya menjadi empat rakaat (itmam) mengikuti imam yang mukim dan tidak boleh mengqasarnya',
-            'Salat Zaid batal karena musafir dilarang bermakmum kepada imam mukim',
-            'Zaid harus memisahkan diri (mufaraqah) di rakaat kedua agar tetap bisa qasar',
-            'Imam mukim wajib mengikuti makmum musafir dengan meringkas salat menjadi dua rakaat'
-        ],
-        answer: 1,
-        explanation: 'Berdasarkan hadis Nabi saw., apabila seorang musafir bermakmum kepada imam yang mukim (salat sempurna 4 rakaat), maka makmum musafir wajib menyempurnakan salatnya menjadi 4 rakaat.'
-    },
-    {
-        id: 'FQH-10', no: 10, topic: 'Salat dalam Berbagai Situasi: Jamak karena Hujan', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi salat yang dapat dijamak karena hujan menurut Mazhab Hanbali.',
-        question: 'Menurut pandangan Mazhab Hanbali, salat fardu yang diperbolehkan untuk dijamak karena turunnya hujan lebat yang menyulitkan jamaah ke masjid adalah ....',
-        options: [
-            'Hanya salat Zuhur dan Asar saja',
-            'Salat Magrib dan Isya saja',
-            'Salat Subuh dan Zuhur',
-            'Salat Asar dan Magrib',
-            'Semua salat lima waktu boleh dijamak saat hujan gerimis'
-        ],
-        answer: 1,
-        explanation: 'Mazhab Hanbali membolehkan jamak karena hujan lebat/salju/angin dingin yang memberatkan khusus untuk salat Magrib dan Isya (yang dilaksanakan di masjid berjamaah), sedangkan Mazhab Syafi\'i membolehkan baik Zuhur-Asar maupun Magrib-Isya (jamak takdim).'
-    },
-    {
-        id: 'FQH-11', no: 11, topic: 'Zakat Profesi dan Wakaf: Lembaga Zakat Resmi', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi lembaga pengelola zakat resmi yang dibentuk pemerintah.',
-        question: 'Berdasarkan Undang-Undang Nomor 23 Tahun 2011 tentang Pengelolaan Zakat, lembaga nonstruktural yang dibentuk secara resmi oleh pemerintah untuk mengelola zakat secara nasional di Indonesia adalah ....',
-        options: [
-            'Badan Amil Zakat Nasional (BAZNAS)',
-            'Lembaga Amil Zakat Swasta (LAZ)',
-            'Badan Wakaf Indonesia (BWI)',
-            'Dewan Syariah Nasional (DSN-MUI)',
-            'Kementerian Koordinator Pembangunan Manusia'
-        ],
-        answer: 0,
-        explanation: 'BAZNAS adalah lembaga resmi yang dibentuk pemerintah untuk mengelola zakat secara nasional, sedangkan LAZ adalah lembaga pengelola zakat yang dibentuk masyarakat dan dikukuhkan pemerintah.'
-    },
-    {
-        id: 'FQH-12', no: 12, topic: 'Zakat Profesi dan Wakaf: Golongan Mustahik', level: 'C3', type: 'PG',
-        indicator: 'Menentukan golongan penerima zakat bagi orang yang terlilit utang untuk kebutuhan hidup.',
-        stimulus: 'Pak Hasan mengalami kebangkrutan usaha kecil sehingga terlilit utang untuk memenuhi kebutuhan pokok makan dan pengobatan keluarganya, dan ia tidak memiliki aset untuk melunasinya.',
-        question: 'Dalam pembagian delapan golongan penerima zakat (asnaf), Pak Hasan termasuk kategori ....',
-        options: ['Gharimin', 'Riqab', 'Ibnu Sabil', 'Muallaf', 'Amil'],
-        answer: 0,
-        explanation: 'Gharimin adalah orang yang berutang untuk kepentingan yang bukan maksiat (seperti kebutuhan pokok hidup atau mendamaikan sengketa) dan tidak sanggup melunasinya.'
-    },
-    {
-        id: 'FQH-13', no: 13, topic: 'Zakat Profesi dan Wakaf: Metode Penghitungan Zakat Profesi', level: 'C3', type: 'PG',
-        indicator: 'Mengidentifikasi metode penghitungan zakat profesi berdasarkan penghasilan neto.',
-        stimulus: 'Seorang insinyur menerima gaji bulanan sebesar Rp12.000.000,00. Setelah dikurangi kebutuhan pokok bulanan dan cicilan utang jatuh tempo sebesar Rp3.500.000,00, sisa penghasilan bersihnya adalah Rp8.500.000,00 (telah melampaui nisab bulanan).',
-        question: 'Metode penghitungan zakat penghasilan yang menghitung kadar 2,5% setelah gaji kotor dikurangi pengeluaran kebutuhan pokok minimum tersebut disebut metode ....',
-        options: [
-            'Penghasilan bersih (neto)',
-            'Penghasilan kotor (bruto)',
-            'Zakat rikaz (barang temuan)',
-            'Zakat pertanian tadah hujan',
-            'Zakat fitrah jiwa'
-        ],
-        answer: 0,
-        explanation: 'Metode neto menghitung zakat 2,5% dari selisih pendapatan setelah dikurangi kebutuhan pokok sehari-hari dan utang jatuh tempo (dengan syarat mencapai nisab setara 85 gram emas/tahun).'
-    },
-    {
-        id: 'FQH-14', no: 14, topic: 'Zakat Profesi dan Wakaf: Kepemilikan Harta Wakaf', level: 'C2', type: 'PG',
-        indicator: 'Menjelaskan status kepemilikan harta wakaf menurut Mazhab Syafi\'i dan Hanbali.',
-        question: 'Menurut pandangan Mazhab Syafi\'i dan Mazhab Hanbali, apabila seseorang telah mengikrarkan wakaf secara sah atas sebidang tanah untuk pembangunan madrasah, maka status kepemilikan tanah tersebut berpindah menjadi ....',
-        options: [
-            'Milik Allah Swt. secara mutlak sehingga terlepas dari hak milik wakif, tidak boleh dijual, dihibahkan, maupun diwariskan',
-            'Tetap menjadi hak milik pribadi wakif yang sewaktu-waktu boleh ditarik kembali',
-            'Menjadi milik pribadi nadzir (pengelola wakaf) untuk diwariskan kepada anaknya',
-            'Boleh digadaikan untuk modal usaha pribadi pengurus',
-            'Otomatis kembali menjadi harta warisan apabila wakif meninggal dunia'
-        ],
-        answer: 0,
-        explanation: 'Menurut Mazhab Syafi\'i dan Hanbali, harta yang sudah diwakafkan keluar dari kepemilikan manusia menjadi milik Allah Swt. dan manfaatnya dialirkan untuk mauquf \'alaih.'
-    },
-    {
-        id: 'FQH-15', no: 15, topic: 'Zakat Profesi dan Wakaf: Administrasi Wakaf', level: 'C3', type: 'PG',
-        indicator: 'Menentukan tindak lanjut administratif setelah penerbitan akta ikrar wakaf.',
-        stimulus: 'Wakif telah mengucapkan ikrar wakaf tanah di hadapan Pejabat Pembuat Akta Ikrar Wakaf (PPAIW) dan telah diterbitkan Akta Ikrar Wakaf (AIW).',
-        question: 'Tindak lanjut administratif berikutnya yang wajib dilakukan PPAIW atas nama nadzir untuk menjamin kepastian hukum aset tanah wakaf tersebut adalah ....',
-        options: [
-            'Mendaftarkan tanah wakaf tersebut kepada instansi pertanahan (BPN) untuk penerbitan Sertifikat Tanah Wakaf',
-            'Menjual sebagian tanah wakaf untuk biaya syukuran desa',
-            'Menyimpan akta ikrar wakaf tanpa melaporkannya ke Badan Pertanahan Nasional',
-            'Mengubah status tanah wakaf menjadi sertifikat hak milik pribadi nadzir',
-            'Membagikan sertifikat tanah kepada ahli waris wakif'
-        ],
-        answer: 0,
-        explanation: 'Sesuai UU Wakaf, setelah AIW diterbitkan, PPAIW atas nama nadzir wajib mendaftarkan harta benda wakaf kepada BPN untuk diterbitkan Sertifikat Tanah Wakaf.'
-    },
-    {
-        id: 'FQH-16', no: 16, topic: 'Haji dan Umroh: Syarat Istitha\'ah', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi kriteria kemampuan (istitha\'ah) sebagai syarat wajib haji.',
-        question: 'Kriteria kemampuan (istitha\'ah) yang menjadi syarat wajib menunaikan ibadah haji meliputi ....',
-        options: [
-            'Kemampuan fisik/kesehatan, kecukupan biaya perjalanan pergi-pulang beserta nafkah keluarga yang ditinggalkan, serta keamanan jalur perjalanan',
-            'Memiliki jabatan tinggi di pemerintahan meskipun sedang sakit parah dan tidak ada biaya',
-            'Cukup memiliki keinginan kuat meski harus berutang tanpa kemampuan melunasi',
-            'Menelantarkan nafkah anak dan istri demi membeli tiket keberangkatan haji',
-            'Hanya diwajibkan bagi penduduk yang tinggal di sekitar kota Makkah saja'
-        ],
-        answer: 0,
-        explanation: 'Istitha\'ah dalam ibadah haji mencakup istitha\'ah jasmani (sehat fisik), maliyah (kecukupan bekal perjalanan dan nafkah keluarga yang ditinggalkan), serta amniyah (keamanan perjalanan).'
-    },
-    {
-        id: 'FQH-17', no: 17, topic: 'Haji dan Umroh: Pakaian Ihram', level: 'C2', type: 'PG',
-        indicator: 'Menentukan ketentuan pakaian ihram bagi laki-laki dan perempuan.',
-        question: 'Ketentuan pakaian ihram yang sah dan sesuai tuntunan fikih bagi jemaah haji/umrah laki-laki dan perempuan adalah ....',
-        options: [
-            'Laki-laki mengenakan dua helai kain putih tidak berjahit (izar dan rida\'), sedangkan perempuan mengenakan pakaian syar\'i yang menutup seluruh aurat kecuali wajah dan kedua telapak tangan tanpa cadar dan sarung tangan',
-            'Laki-laki mengenakan baju gamis berjahit dan peci, sedangkan perempuan wajib memakai cadar dan sarung tangan',
-            'Baik laki-laki maupun perempuan sama-sama mengenakan dua helai kain putih tanpa jahitan',
-            'Laki-laki mengenakan celana panjang berjahit berwarna putih',
-            'Perempuan diperbolehkan membuka bagian kepala saat berada di tanah haram'
-        ],
-        answer: 0,
-        explanation: 'Laki-laki dilarang memakai pakaian berjahit/berbentuk lekuk tubuh (cukup 2 helai kain), sedangkan perempuan memakai pakaian menutup aurat biasa namun dilarang menutup wajah (niqab/cadar) dan telapak tangan (sarung tangan).'
-    },
-    {
-        id: 'FQH-18', no: 18, topic: 'Haji dan Umroh: Rukun Haji', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi amalan yang termasuk rukun haji.',
-        question: 'Amalan-amalan berikut yang seluruhnya termasuk RUKUN HAJI (tidak dapat diganti dengan dam apabila ditinggalkan) adalah ....',
-        options: [
-            'Ihram (niat), wukuf di Arafah, tawaf ifadah, sa\'i, tahalul, dan tertib',
-            'Berihram dari miqat, mabit di Muzdalifah, mabit di Mina, dan melontar jumrah',
-            'Tawaf qudum, salat sunah tawaf, dan minum air zamzam',
-            'Mabit di Mina pada hari tasyrik, tawaf wada\', dan memakai wewangian sebelum ihram',
-            'Berpuasa tiga hari di tanah suci dan tujuh hari setelah pulang'
-        ],
-        answer: 0,
-        explanation: 'Rukun haji ada enam: Ihram (niat), Wukuf di Arafah, Tawaf Ifadah, Sa\'i antara Shafa dan Marwah, Tahalul (mencukur rambut), dan Tertib.'
-    },
-    {
-        id: 'FQH-19', no: 19, topic: 'Haji dan Umroh: Miqat Makani Madinah', level: 'C2', type: 'PG',
-        indicator: 'Menentukan lokasi miqat makani bagi jemaah yang berangkat dari Madinah.',
-        question: 'Lokasi miqat makani yang ditetapkan Rasulullah saw. bagi jemaah haji atau umrah yang berangkat dari arah Kota Madinah menuju Makkah adalah ....',
-        options: [
-            'Dzulhulaifah (Bir Ali)',
-            'Juhfah (Rabigh)',
-            'Qarnul Manazil (As-Sailul Kabir)',
-            'Yalamlam (As-Sa\'diyah)',
-            'Dzatu Irqin'
-        ],
-        answer: 0,
-        explanation: 'Dzulhulaifah atau Bir Ali (sekitar 9–11 km dari Masjid Nabawi Madinah) adalah miqat makani bagi penduduk Madinah dan jemaah yang melewati jalur tersebut.'
-    },
-    {
-        id: 'FQH-20', no: 20, topic: 'Haji dan Umroh: Miqat Umrah dari Makkah', level: 'C2', type: 'PG',
-        indicator: 'Menentukan miqat makani terdekat bagi orang yang akan umrah ketika berada di Makkah.',
-        question: 'Bagi jemaah yang sudah berada di dalam Kota Makkah (tanah haram) dan hendak mengambil miqat untuk melaksanakan ibadah umrah sunah, lokasi miqat makani terdekat menuju tanah halal adalah ....',
-        options: [
-            'Tan\'im (Masjid Aisyah)',
-            'Dzulhulaifah (Bir Ali)',
-            'Yalamlam',
-            'Bukit Shafa di dalam Masjidil Haram',
-            'Padang Arafah'
-        ],
-        answer: 0,
-        explanation: 'Untuk umrah, orang yang berada di dalam tanah haram Makkah harus keluar menuju tanah halal terdekat, yakni Tan\'im (sekitar 7 km dari Masjidil Haram) atau Ji\'ranah.'
-    },
-    {
-        id: 'FQH-21', no: 21, topic: 'Haji dan Umroh: Tahalul Awal', level: 'C3', type: 'PG',
-        indicator: 'Menentukan waktu pelaksanaan tahalul awal dalam rangkaian ibadah haji.',
-        question: 'Tahalul awal dalam rangkaian ibadah haji tercapai apabila jemaah telah melaksanakan minimal dua dari tiga amalan pada tanggal 10 Zulhijah (Hari Nahar), yaitu ....',
-        options: [
-            'Melontar Jumrah Aqabah, mencukur rambut (halq/taqshir), dan melaksanakan Tawaf Ifadah (disertai Sa\'i)',
-            'Wukuf di Arafah, mabit di Muzdalifah, dan tawaf wada\'',
-            'Ihram di miqat, tawaf qudum, dan minum air zamzam',
-            'Melontar Jumrah Ula, Wustha, dan Aqabah pada tanggal 13 Zulhijah',
-            'Salat Iduladha, khotbah haji, dan ziarah ke Madinah'
-        ],
-        answer: 0,
-        explanation: 'Tahalul awal terwujud setelah mengerjakan 2 dari 3 amalan tanggal 10 Zulhijah (lempar Jumrah Aqabah, cukur rambut, tawaf ifadah + sa\'i), yang menghalalkan semua larangan ihram kecuali hubungan suami istri.'
-    },
-    {
-        id: 'FQH-22', no: 22, topic: 'Haji dan Umroh: Muharramat Ihram', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi perbuatan yang termasuk larangan (muharramat) ketika ihram.',
-        question: 'Perbuatan berikut ini yang termasuk larangan (muharramat) bagi jemaah yang sedang dalam keadaan berihram adalah ....',
-        options: [
-            'Memakai minyak wangi pada badan atau pakaian, memotong kuku/rambut, serta berburu binatang darat liar',
-            'Membaca talbiyah dengan suara lantang bagi laki-laki',
-            'Mandi untuk menyegarkan badan tanpa memakai sabun berparfum',
-            'Mengganti kain ihram yang kotor dengan kain ihram bersih lainnya',
-            'Bernaung di bawah payung atau atap tenda saat terik matahari'
-        ],
-        answer: 0,
-        explanation: 'Memakai wewangian, memotong rambut/kuku, memburu hewan darat, akad nikah, dan hubungan suami istri termasuk larangan ihram.'
-    },
-    {
-        id: 'FQH-23', no: 23, topic: 'Makanan Halal dan Penyembelihan: Hewan Halal', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi hewan yang halal dimakan berdasarkan ketentuan fikih.',
-        question: 'Kelompok hewan berikut yang seluruhnya halal dikonsumsi oleh umat Islam berdasarkan ketentuan syariat adalah ....',
-        options: [
-            'Sapi, kambing, ayam, kelinci, belalang, dan seluruh ikan yang hidup di air laut',
-            'Kuda, keledai jinak, kambing, dan burung elang',
-            'Belalang, lebah, semut, dan burung gagak',
-            'Ikan tongkol, kepiting laut, katak, dan buaya',
-            'Rusa, kijang, harimau, dan kelinci'
-        ],
-        answer: 0,
-        explanation: 'Hewan ternak (bahimatul an\'am), ayam, kelinci, belalang, serta hewan air murni (ikan) seluruhnya halal dikonsumsi.'
-    },
-    {
-        id: 'FQH-24', no: 24, topic: 'Makanan Halal dan Penyembelihan: Kriteria Penyembelihan', level: 'C2', type: 'PG',
-        indicator: 'Menentukan kriteria hewan yang halal dimakan berdasarkan ketentuan penyembelihan.',
-        question: 'Agar hewan darat yang halal zatnya sah dan halal dikonsumsi melalui proses penyembelihan syar\'i, kriteria wajib yang harus dipenuhi adalah ....',
-        options: [
-            'Disembelih oleh seorang muslim (atau ahli kitab) dengan menyebut nama Allah, menggunakan alat tajam yang mengalirkan darah, serta memutus saluran pernapasan (hulqum) dan saluran makanan (mari\')',
-            'Dipukul kepalanya hingga mati terlebih dahulu baru kemudian dipotong lehernya',
-            'Disembelih menggunakan tulang atau kuku yang masih menempel pada hewan',
-            'Ditembak dari jarak jauh lalu dibiarkan mati tanpa disembelih saat masih hidup',
-            'Disembelih dengan membaca mantra selain nama Allah Swt.'
-        ],
-        answer: 0,
-        explanation: 'Syarat sah penyembelihan meliputi penyembelih beragama Islam/ahli kitab, membaca basmalah, alat tajam selain tulang/kuku, dan terputusnya hulqum serta mari\'.'
-    },
-    {
-        id: 'FQH-25', no: 25, topic: 'Makanan Halal dan Penyembelihan: Hewan Perusak (Fawasiq)', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi hewan yang disebut sebagai hewan perusak dalam hadis.',
-        question: 'Dalam hadis sahih riwayat Bukhari dan Muslim, terdapat lima hewan perusak (fawasiq) yang boleh dibunuh baik di tanah halal maupun tanah haram sehingga haram dimakan, yaitu ....',
-        options: [
-            'Burung gagak, burung elang, kalajengking, tikus, dan anjing galak',
-            'Kambing gunung, unta liar, burung merpati, kelinci, dan ayam hutan',
-            'Semut, lebah, burung hud-hud, dan burung suradi',
-            'Ikan paus, lumba-lumba, penyu, dan kepiting',
-            'Kuda, keledai liar, rusa, dan kijang'
-        ],
-        answer: 0,
-        explanation: 'Lima hewan fawasiq dalam hadis Nabi saw. adalah gagak (al-ghurab), elang (al-hid\'ah), kalajengking (al-\'aqrab), tikus (al-fa\'rah), dan anjing galak (al-kalbul \'aqur).'
-    },
-    {
-        id: 'FQH-26', no: 26, topic: 'Makanan Halal dan Penyembelihan: Minuman Memabukkan', level: 'C4', type: 'PG',
-        indicator: 'Menganalisis contoh makanan atau minuman yang termasuk kategori memabukkan dan haram.',
-        stimulus: 'Sebuah produk minuman fermentasi buah-buahan alami dikemas dengan label modern dan diklaim sebagai "tonik kesehatan", namun hasil uji laboratorium menunjukkan kandungan etanol 8% yang dapat menghilangkan kesadaran akal bila diminum dalam jumlah tertentu.',
-        question: 'Analisis hukum fikih yang paling tepat terhadap produk minuman tersebut adalah ....',
-        options: [
-            'Halal dikonsumsi selama diminum sedikit demi sedikit untuk menghangatkan tubuh',
-            'Haram dikonsumsi karena termasuk kategori khamr (setiap zat yang memabukkan dan menutupi akal), berdasarkan kaidah "kullu muskirin khamrun wa kullu khamrin haram"',
-            'Mubah karena berasal dari fermentasi buah-buahan alami yang halal',
-            'Makruh saja apabila diminum di tempat tertutup',
-            'Halal apabila kemasannya mencantumkan label tonik kesehatan'
-        ],
-        answer: 1,
-        explanation: 'Setiap minuman atau zat yang memabukkan akal adalah khamr dan hukumnya haram, baik sedikit maupun banyak, apa pun bahan dasar dan namanya.'
-    },
-    {
-        id: 'FQH-27', no: 27, topic: 'Pemulasaran Jenazah: Rukun Salat Jenazah', level: 'C2', type: 'PG',
-        indicator: 'Mengidentifikasi rangkaian rukun salat jenazah.',
-        question: 'Rangkaian rukun salat jenazah yang dilaksanakan secara berurutan adalah ....',
-        options: [
-            'Niat, berdiri bagi yang mampu, empat kali takbir, membaca Surah Al-Fatihah setelah takbir pertama, membaca selawat Nabi setelah takbir kedua, mendoakan jenazah setelah takbir ketiga, serta salam',
-            'Niat, takbiratul ihram, rukuk dua kali, sujud dua kali, tasyahud akhir, dan salam',
-            'Niat, tujuh kali takbir pada rakaat pertama, membaca Al-Fatihah, dan khotbah',
-            'Niat, dua kali takbir, membaca doa qunut, dan sujud sahwi',
-            'Niat, berdiri, membaca doa iftitah, rukuk, dan salam ke kanan saja'
-        ],
-        answer: 0,
-        explanation: 'Salat jenazah tidak memiliki rukuk maupun sujud; rukunnya terdiri atas niat, berdiri (bagi yang mampu), 4 takbir, Al-Fatihah, selawat Nabi, doa untuk jenazah, dan salam.'
-    },
-    {
-        id: 'FQH-28', no: 28, topic: 'Pemulasaran Jenazah: Jenazah Nonmuslim Dhimmi', level: 'C3', type: 'PG',
-        indicator: 'Menentukan kewajiban kaum muslimin terhadap jenazah nonmuslim dhimmi yang tidak terurus.',
-        stimulus: 'Di sebuah lingkungan pemukiman mayoritas muslim, seorang warga nonmuslim dhimmi (warga yang hidup damai di bawah perlindungan negara) meninggal dunia sebatang kara tanpa ada keluarga maupun komunitas seagama yang mengurus jenazahnya.',
-        question: 'Kewajiban kaum muslimin dan otoritas setempat terhadap jenazah tersebut menurut ketentuan fikih adalah ....',
-        options: [
-            'Membiarkan jenazah tersebut telantar di tempat terbuka',
-            'Wajib memandikan, mengafani, dan menguburkannya secara layak demi menjaga kemuliaan martabat manusia dan kebersihan lingkungan, tanpa menyalati dan tanpa mendoakan ampunan keimanan',
-            'Wajib menyalatinya di masjid sebagaimana jenazah kaum muslimin',
-            'Membakar jenazah tersebut di tepi sungai',
-            'Menguburkannya satu liang lahat dengan jenazah seorang syahid'
-        ],
-        answer: 1,
-        explanation: 'Fikih menetapkan kewajiban memandikan/membersihkan, membungkus, dan menguburkan jenazah nonmuslim dhimmi yang tidak ada keluarganya sebagai penghormatan kemanusiaan, namun haram menyalatinya.'
-    },
-    {
-        id: 'FQH-29', no: 29, topic: 'Pemulasaran Jenazah: Syahid Dunia-Akhirat', level: 'C4', type: 'PG',
-        indicator: 'Menganalisis kondisi jenazah yang penanganannya cukup disempurnakan kafannya lalu dikuburkan.',
-        stimulus: 'Dalam pertempuran mempertahankan wilayah dan agama Allah dari serangan musuh (syahid fi sabilillah), seorang prajurit muslim gugur seketika di medan laga dengan pakaian perang yang berlumuran darah.',
-        question: 'Tata cara pemulasaran jenazah syahid medan perang tersebut menurut jumhur ulama adalah ....',
-        options: [
-            'Wajib dimandikan bersih dari seluruh darahnya lalu disalatkan di masjid',
-            'Tidak dimandikan dan tidak disalatkan; cukup dilepaskan atribut logam/senjatanya, disempurnakan kafannya di atas pakaiannya, lalu langsung dikuburkan',
-            'Dimandikan dengan tujuh kali basuhan air tanah kemudian disalatkan',
-            'Dikafani dengan tujuh lapis kain sutra putih setelah dimandikan',
-            'Ditunggu hingga darahnya kering selama tiga hari sebelum dikuburkan'
-        ],
-        answer: 1,
-        explanation: 'Syahid dunia-akhirat yang gugur langsung di medan perang tidak dimandikan dan tidak disalatkan; darahnya menjadi saksi di hari kiamat sehingga cukup disempurnakan kafannya dan dikuburkan.'
-    },
-    {
-        id: 'FQH-30', no: 30, topic: 'Pemulasaran Jenazah: Orang Utama Memandikan Jenazah', level: 'C3', type: 'PG',
-        indicator: 'Menentukan orang yang paling utama memandikan jenazah laki-laki berdasarkan hubungan keluarga.',
-        question: 'Urutan pihak yang paling utama dan berhak memandikan jenazah seorang laki-laki dewasa menurut fikih adalah ....',
-        options: [
-            'Ayahnya, kemudian kakeknya, lalu anak laki-lakinya, dan kerabat laki-laki terdekat yang amanah',
-            'Tetangga perempuan yang paling senior di kampung tersebut',
-            'Teman sejawat di kantor yang tidak memiliki hubungan keluarga',
-            'Siapa saja yang datang paling awal tanpa memandang jenis kelamin',
-            'Anak perempuan kandungnya seorang diri tanpa kerabat laki-laki'
-        ],
-        answer: 0,
-        explanation: 'Yang paling utama memandikan jenazah laki-laki adalah ahli waris/kerabat laki-laki terdekat (ayah, kakek, anak laki-laki, saudara laki-laki) atau istrinya yang amanah menjaga aib jenazah.'
-    },
-    {
-        id: 'FQH-31', no: 31, topic: 'Taharah: Evaluasi Jenis-Jenis Air', level: 'C4', type: 'PGX',
-        indicator: 'Menilai pernyataan tentang jenis air (mutlak, musyamas, mustakmal, dan mutanajis) serta penggunaannya untuk bersuci.',
-        question: 'Pilih TIGA pernyataan yang BENAR mengenai klasifikasi air dan hukum penggunaannya untuk bersuci!',
-        options: [
-            'Air mutlak (air hujan, air laut, air sungai, air sumur, air mata air, air salju, dan air embun) berstatus suci sekaligus menyucikan',
-            'Air musyammas (air yang dipanaskan sinar matahari dalam wadah logam mudah berkarat di negeri panas) hukumnya makruh digunakan pada badan menurut Mazhab Syafi\'i',
-            'Air mutanajis yang kurang dari dua kulah menjadi najis apabila kemasukan najis meskipun warna, bau, dan rasanya tidak berubah',
-            'Air mustakmal sebanyak satu gayung boleh digunakan kembali untuk berwudu menghilangkan hadas kecil',
-            'Air yang mencapai volume dua kulah (±216 liter) langsung menjadi najis begitu kejatuhan setetes kotoran meski sifatnya tidak berubah'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Air mutlak suci menyucikan; air musyammas makruh dipakai di badan; air kurang dari 2 kulah menjadi najis bila terkena najis walau tidak berubah sifatnya.'
-    },
-    {
-        id: 'FQH-32', no: 32, topic: 'Salat Jamak dan Qasar', level: 'C4', type: 'PGX',
-        indicator: 'Menilai ketepatan pernyataan tentang salat yang dapat diqasar, jamak takdim, dan jarak safar.',
-        question: 'Pilih TIGA pernyataan yang TEPAT mengenai ketentuan salat jamak dan qasar dalam perjalanan!',
-        options: [
-            'Jarak minimal safar yang membolehkan rukhsah qasar menurut jumhur ulama adalah 16 farsakh atau sekitar 80,64 km hingga 89 km dalam perjalanan yang bukan maksiat',
-            'Syarat sah jamak takdim meliputi tertib (mendahulukan salat pertama), berniat jamak pada salat pertama, dan muwalah (bersegera menyambung antar-dua salat)',
-            'Salat yang boleh diqasar hanyalah salat fardu yang berjumlah empat rakaat, yaitu Zuhur, Asar, dan Isya',
-            'Salat Magrib dapat diqasar menjadi satu setengah rakaat atau dua rakaat saat safar',
-            'Musafir tetap boleh melakukan qasar meskipun sudah berniat menetap di kota tujuan selama sebulan penuh'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Jarak safar ±81–89 km; jamak takdim mensyaratkan tertib, niat di salat pertama, dan muwalah; salat qasar hanya berlaku pada salat 4 rakaat.'
-    },
-    {
-        id: 'FQH-33', no: 33, topic: 'Zakat Profesi: Ketentuan & Penghitungan', level: 'C4', type: 'PGX',
-        indicator: 'Menilai pernyataan tentang kadar, nisab, sumber penghasilan, dan pendekatan zakat profesi.',
-        question: 'Pilih TIGA pernyataan yang BENAR mengenai ketentuan zakat penghasilan (zakat profesi)!',
-        options: [
-            'Kadar wajib zakat penghasilan/profesi yang diqiyaskan dengan zakat emas dan perak adalah sebesar 2,5%',
-            'Nisab zakat profesi setara dengan nilai 85 gram emas murni dalam satu tahun (atau dibagi 12 bulan untuk pembayaran bulanan)',
-            'Sumber penghasilan yang dikenai zakat profesi harus berasal dari pekerjaan atau jasa keahlian yang halal dan baik',
-            'Kadar zakat profesi adalah 20% seperti zakat barang temuan (rikaz) tanpa memperhatikan nisab',
-            'Penghasilan dari usaha yang haram dapat dibersihkan statusnya cukup dengan mengeluarkan zakat profesi 2,5%'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Zakat profesi berkadar 2,5%, nisabnya setara 85 gram emas/tahun, dan hanya berlaku pada harta hasil usaha halal.'
-    },
-    {
-        id: 'FQH-34', no: 34, topic: 'Haji dan Umroh: Ketentuan Dam', level: 'C4', type: 'PGX',
-        indicator: 'Menilai ketepatan pernyataan tentang ketentuan dam pada pelaksanaan haji dan umroh.',
-        question: 'Pilih TIGA pernyataan yang TEPAT mengenai ketentuan denda (dam) dalam ibadah haji dan umrah!',
-        options: [
-            'Jemaah yang melaksanakan haji Tamattu\' atau haji Qiran wajib membayar dam nusuk berupa menyembelih seekor kambing, atau berpuasa 10 hari (3 hari di tanah suci dan 7 hari di kampung halaman) jika tidak mampu',
-            'Melanggar larangan ihram seperti mencukur rambut atau memakai wewangian dikenai dam takhyir wa taqdir (memilih antara menyembelih kambing, puasa 3 hari, atau bersedekah 3 sha\' makanan kepada 6 fakir miskin)',
-            'Membunuh hewan buruan darat saat ihram dikenai dam jaza\' yang sebanding (mitsl) dengan hewan yang dibunuh',
-            'Melakukan hubungan suami istri (jima\') sebelum tahalul awal tidak merusak ibadah haji dan cukup ditebus dengan sedekah satu genggam kurma',
-            'Jemaah haji Ifrad wajib membayar dam kambing karena mendahulukan haji daripada umrah'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Haji Tamattu\'/Qiran terkena dam nusuk; pelanggaran ringan ihram terkena fidyah pilihan (kambing/puasa 3 hari/sedekah 6 miskin); berburu hewan darat terkena dam mitsl.'
-    },
-    {
-        id: 'FQH-35', no: 35, topic: 'Makanan Halal dan Penyembelihan: Klasifikasi Hewan Haram', level: 'C4', type: 'PGX',
-        indicator: 'Mengklasifikasikan hewan yang haram dimakan berdasarkan karakteristik yang disebutkan dalam hadis dan materi.',
-        question: 'Pilih TIGA kelompok hewan yang HARAM dikonsumsi berdasarkan karakteristik dan dalil hadis Nabi saw.!',
-        options: [
-            'Setiap binatang buas yang bertaring kuat untuk memangsa (seperti harimau, serigala, dan singa)',
-            'Setiap burung yang memiliki cakar tajam untuk mencengkeram mangsa (seperti elang, rajawali, dan burung hantu)',
-            'Hewan yang diperintahkan syariat untuk dibunuh (fawasiq seperti kalajengking dan tikus) serta hewan yang dilarang dibunuh (semut, lebah, burung hud-hud, burung suradi)',
-            'Hewan ternak pemamah biak seperti sapi, kerbau, dan domba yang disembelih secara syar\'i',
-            'Ikan laut yang mati mengapung secara alami di perairan laut tanpa tercemar racun berbahaya'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Hadis melarang konsumsi hewan buas bertaring (kullu dzi nabin minas siba\'), burung bercakar tajam (kullu dzi mikhlabin minat thair), serta hewan yang diperintah/dilarang dibunuh.'
-    },
-    {
-        id: 'FQH-36', no: 36, topic: 'Pemulasaran Jenazah: Kondisi Khusus', level: 'C4', type: 'PGX',
-        indicator: 'Menilai ketepatan tata cara penanganan jenazah dalam beberapa kondisi khusus.',
-        question: 'Pilih TIGA pernyataan yang TEPAT mengenai tata cara pemulasaran jenazah dalam kondisi-kondisi khusus!',
-        options: [
-            'Jenazah korban kebakaran parah atau kecelakaan yang kulitnya akan hancur jika diguyur air cukup ditayamumkan sebagai pengganti mandi',
-            'Bayi yang lahir dalam keadaan sudah meninggal (keguguran) setelah berusia 4 bulan kandungan dan sempat menunjukkan tanda kehidupan wajib dimandikan, dikafani, disalatkan, dan dikuburkan',
-            'Jika seorang perempuan meninggal di tengah rombongan laki-laki tanpa ada satu pun perempuan maupun mahramnya, maka jenazahnya ditayamumkan tanpa dibuka pakaiannya',
-            'Jenazah pasien penyakit menular berbahaya wajib dimandikan tanpa alat pelindung diri dan dibuka kafannya saat pemakaman',
-            'Jenazah yang ditemukan hanyut di laut tidak perlu dikafani maupun dikuburkan di daratan'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Kondisi uzur fisik (luka bakar parah/tidak ada mahram sejenis) dialihkan ke tayamum; bayi lahir hidup lalu wafat diperlakukan seperti jenazah dewasa.'
-    },
-    {
-        id: 'FQH-37', no: 37, topic: 'Taharah: Benar-Salah Jenis Air', level: 'C4', type: 'BS',
-        indicator: 'Menentukan benar atau salahnya pernyataan tentang air mutlak, musyammas, mustakmal, dan mutanajis.',
-        stimulus: 'Evaluasilah lima pernyataan fikih berikut mengenai pembagian jenis-jenis air dalam bab Taharah:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Air kelapa, air teh, dan kuah kaldu termasuk air suci tetapi tidak menyucikan (thahir ghairu muthahhir) karena bukan lagi air mutlak.', answer: true },
-            { text: 'Air yang terkena sinar matahari dalam wadah logam (musyammas) tetap sah digunakan untuk berwudu meskipun hukumnya makruh dipakai pada anggota badan.', answer: true },
-            { text: 'Air mutanajis adalah air yang terkena najis sehingga berubah salah satu sifatnya (warna, bau, atau rasa), atau volume airnya kurang dari dua kulah saat kejatuhan najis.', answer: true },
-            { text: 'Air mustakmal dapat digunakan kembali untuk mandi wajib apabila dicampur dengan sedikit sabun.', answer: false },
-            { text: 'Air embun dan air salju yang mencair tidak termasuk kategori air mutlak sehingga tidak sah untuk berwudu.', answer: false }
-        ],
-        explanation: 'Air embun/salju adalah air mutlak (sah bersuci), sedangkan air mustakmal tidak sah dipakai mengangkat hadas walau dicampur sabun.'
-    },
-    {
-        id: 'FQH-38', no: 38, topic: 'Salat Jamak dan Qasar: Benar-Salah', level: 'C4', type: 'BS',
-        indicator: 'Menentukan benar atau salahnya pernyataan tentang salat yang dapat diqasar, jamak takdim, dan jarak safar.',
-        stimulus: 'Evaluasilah lima pernyataan berikut terkait rukhsah salat jamak dan qasar bagi musafir:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Salat jamak qasar menggabungkan dua waktu salat sekaligus meringkas rakaat salat ruba\'iyah menjadi dua rakaat.', answer: true },
-            { text: 'Pada pelaksanaan jamak takdim, salat pertama dikerjakan terlebih dahulu baru diikuti salat kedua secara berurutan (tertib).', answer: true },
-            { text: 'Safar yang bertujuan untuk melakukan kemaksiatan tidak berhak mendapatkan keringanan salat jamak maupun qasar.', answer: true },
-            { text: 'Salat Subuh dan salat Magrib boleh dijamak bersama-sama dalam satu waktu.', answer: false },
-            { text: 'Jarak perjalanan sejauh 5 kilometer di dalam satu kota sudah memenuhi syarat jarak minimal salat qasar.', answer: false }
-        ],
-        explanation: 'Salat Subuh tidak dapat dijamak dengan salat lain, dan jarak minimal safar qasar menurut jumhur adalah ±81–89 km (16 farsakh).'
-    },
-    {
-        id: 'FQH-39', no: 39, topic: 'Zakat Profesi: Benar-Salah', level: 'C4', type: 'BS',
-        indicator: 'Menentukan benar atau salahnya pernyataan tentang kadar, nisab, syarat sumber penghasilan, dan pendekatan zakat profesi.',
-        stimulus: 'Evaluasilah lima pernyataan berikut tentang regulasi dan fikih zakat profesi kontemporer:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Pendekatan perhitungan zakat profesi secara bruto menghitung 2,5% langsung dari total penghasilan kotor yang telah mencapai nisab sebelum dikurangi pengeluaran.', answer: true },
-            { text: 'Nisab zakat penghasilan dalam Fatwa MUI Nomor 3 Tahun 2003 ditetapkan senilai 85 gram emas murni dalam satu tahun.', answer: true },
-            { text: 'Zakat profesi dapat ditunaikan setiap bulan ketika menerima gaji (diqiyaskan dengan waktu panen zakat pertanian) maupun diakumulasikan setahun sekali.', answer: true },
-            { text: 'Seluruh pendapatan dari praktik perjudian dan korupsi wajib dizakati agar menjadi harta yang halal.', answer: false },
-            { text: 'Kadar wajib zakat profesi adalah sebesar 10% dari gaji pokok bulanan.', answer: false }
-        ],
-        explanation: 'Harta haram tidak dibersihkan dengan zakat melainkan wajib dikembalikan/diserahkan untuk kemaslahatan umum, dan kadar zakat profesi adalah 2,5%.'
-    },
-    {
-        id: 'FQH-40', no: 40, topic: 'Haji dan Umroh: Benar-Salah Ketentuan Dam', level: 'C4', type: 'BS',
-        indicator: 'Menilai pernyataan tentang dam akibat pelanggaran ihram, jima\', haji tamattu\', tidak berihram dari miqat, dan membunuh hewan.',
-        stimulus: 'Evaluasilah lima pernyataan berikut tentang jenis-jenis dam dalam manasik haji dan umrah:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Melakukan jima\' (hubungan suami istri) sebelum tahalul awal menyebabkan hajinya rusak (fasid), wajib tetap menyelesaikan rangkaian haji, mengqada haji tahun berikutnya, dan membayar dam unta (badanah).', answer: true },
-            { text: 'Melewati batas miqat makani tanpa berniat ihram dan tidak kembali ke miqat mewajibkan jemaah membayar dam seekor kambing.', answer: true },
-            { text: 'Jemaah haji Tamattu\' yang tidak mampu menyembelih kambing wajib menggantinya dengan berpuasa 3 hari di masa haji dan 7 hari setelah tiba di tanah air.', answer: true },
-            { text: 'Membunuh nyamuk atau semut yang mengganggu saat ihram dikenai denda menyembelih seekor unta.', answer: false },
-            { text: 'Pelanggaran memakai pakaian berjahit bagi laki-laki saat ihram tidak dikenai dam atau fidyah apa pun.', answer: false }
-        ],
-        explanation: 'Memakai pakaian berjahit saat ihram dikenai fidyah/dam (kambing, puasa 3 hari, atau sedekah 6 miskin), sedangkan membunuh serangga kecil tidak dikenai dam unta.'
-    },
-    {
-        id: 'FQH-41', no: 41, topic: 'Makanan Halal dan Penyembelihan: Benar-Salah', level: 'C4', type: 'BS',
-        indicator: 'Menentukan benar atau salahnya pernyataan tentang hewan yang haram dimakan berdasarkan ciri dan ketentuan fikih.',
-        stimulus: 'Evaluasilah lima pernyataan berikut mengenai kriteria hewan yang haram dikonsumsi dalam Islam:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Hewan ternak yang mayoritas makanannya berasal dari benda najis dan kotoran (jallalah) sehingga berubah bau dan rasanya haram dimakan sebelum dikarantina dengan pakan bersih.', answer: true },
-            { text: 'Bangkai hewan darat (hewan yang mati tanpa penyembelihan syar\'i, seperti tercekik atau tertabrak mati) haram dikonsumsi berdasarkan QS. Al-Ma\'idah ayat 3.', answer: true },
-            { text: 'Keledai jinak (al-humur al-ahliyah) haram dimakan dagingnya berdasarkan larangan Rasulullah saw. pada Perang Khaibar, sedangkan keledai liar (zebra/onager) halal.', answer: true },
-            { text: 'Bangkai ikan dan bangkai belalang termasuk kategori bangkai yang haram dimakan oleh umat Islam.', answer: false },
-            { text: 'Darah yang mengalir (masfuh) yang ditampung saat penyembelihan sapi halal diolah menjadi makanan.', answer: false }
-        ],
-        explanation: 'Dua bangkai yang dihalalkan dalam hadis adalah ikan dan belalang, sedangkan darah yang mengalir (masfuh) tegas diharamkan.'
-    },
-    {
-        id: 'FQH-42', no: 42, topic: 'Pemulasaran Jenazah: Benar-Salah Kondisi Jenazah', level: 'C4', type: 'BS',
-        indicator: 'Menilai ketepatan tata cara pemulasaran jenazah muslim, korban kecelakaan/kapal, bayi, dan hewan.',
-        stimulus: 'Evaluasilah lima pernyataan berikut mengenai tata cara penanganan berbagai kategori jenazah:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Jenazah seorang muslim yang wafat tenggelam di laut atau tertimpa reruntuhan bangunan (syahid akhirat) tetap wajib dimandikan, dikafani, disalatkan, dan dikuburkan sebagaimana biasa.', answer: true },
-            { text: 'Janin yang mengalami keguguran sebelum usia 4 bulan dan belum menunjukkan tanda kehidupan tidak perlu disalatkan, cukup dibersihkan, dibungkus kain, dan dikuburkan.', answer: true },
-            { text: 'Bangkai hewan yang mati tidak boleh disalatkan dan tidak dikafani seperti manusia, melainkan cukup dikuburkan di dalam tanah agar tidak mencemari lingkungan.', answer: true },
-            { text: 'Jenazah perempuan muslimah disunahkan dikafani dengan tiga lapis kain putih saja, sedangkan jenazah laki-laki lima lapis.', answer: false },
-            { text: 'Pada salat jenazah perempuan, posisi berdiri imam sejajar dengan bagian kepala jenazah.', answer: false }
-        ],
-        explanation: 'Jenazah laki-laki disunahkan 3 lapis kafan (imam berdiri sejajar kepala), sedangkan jenazah perempuan disunahkan 5 lapis kafan (imam berdiri sejajar bagian tengah/pinggul jenazah).'
-    }
+window.QUIZ_BANK = window.QUIZ_BANK || {};
+
+/* ==========================================================================
+   BANK SOAL FIKIH KELAS X (42 SOAL: 30 PG, 6 PGK, 6 B-S)
+   ========================================================================== */
+window.QUIZ_BANK.FIQ = [
+  // PILIHAN GANDA (1 - 30)
+  {
+    number: 1,
+    type: "pg",
+    subMateri: "Taharah",
+    question: "Seorang ibu hendak melaksanakan salat Zuhur, namun kain mukenanya terkena percikan air kencing bayi laki-lakinya yang berusia empat bulan dan selama ini hanya mengonsumsi air susu ibu (ASI) tanpa makanan pendamping. Dalam kajian fikih, jenis najis yang mengenai mukena tersebut termasuk kategori ....",
+    options: [
+      "Najis mughallazah",
+      "Najis mutawassitah 'ainiyyah",
+      "Najis mukhaffafah",
+      "Najis mutawassitah hukmiyyah",
+      "Najis ma'fu"
+    ],
+    answer: 2,
+    explanation: "Air kencing bayi laki-laki yang belum berusia dua tahun dan belum mengonsumsi makanan atau minuman selain ASI tergolong najis mukhaffafah (najis ringan), yang cara penyuciannya cukup dengan memercikkan air bersih hingga merata."
+  },
+  {
+    number: 2,
+    type: "pg",
+    subMateri: "Taharah",
+    question: "Ketika pulang sekolah, sepatu dan ujung celana Ahmad terjilat oleh seekor anjing liar di pinggir jalan. Berdasarkan ketentuan fikih Mazhab Syafi'i, tata cara menyucikan benda yang terkena najis tersebut adalah ....",
+    options: [
+      "Memercikkan air mutlak ke bagian yang terkena jilatan hingga basah merata",
+      "Membasuhnya sebanyak tujuh kali dengan air suci dan salah satu basuhan dicampur tanah atau debu yang suci",
+      "Mencucinya dengan sabun deterjen hingga wangi tanpa perlu menggunakan air mutlak",
+      "Menjemurnya di bawah terik matahari sampai bekas air liur mengering dan hilang baunya",
+      "Membasuhnya sebanyak tiga kali dengan air mengalir hingga hilang warna dan rasanya"
+    ],
+    answer: 1,
+    explanation: "Jilatan anjing dan babi termasuk najis mughallazah (najis berat). Cara menyucikannya wajib dibasuh tujuh kali dengan air mutlak dan salah satunya dicampur tanah/debu suci hingga sifat najisnya hilang."
+  },
+  {
+    number: 3,
+    type: "pg",
+    subMateri: "Taharah",
+    question: "Air yang volumenya kurang dari dua kulah dan telah digunakan untuk membasuh anggota tubuh dalam menghilangkan hadas kecil (wudu) atau hadas besar (mandi wajib) disebut air mustakmal. Status hukum penggunaan air tersebut dalam bersuci adalah ....",
+    options: [
+      "Suci zatnya tetapi tidak sah digunakan kembali untuk menyucikan hadas maupun najis",
+      "Suci dan menyucikan sehingga boleh dipakai berulang kali untuk berwudu",
+      "Mutanajis dan haram digunakan untuk keperluan minum maupun memasak",
+      "Makruh digunakan apabila terkena sinar matahari langsung di wadah logam",
+      "Sah digunakan untuk mandi wajib selama belum berubah warna dan baunya"
+    ],
+    answer: 0,
+    explanation: "Menurut jumhur ulama Mazhab Syafi'i, air mustakmal berstatus thahir ghairu muthahhir (suci pada dirinya sendiri, tetapi tidak dapat menyucikan hadas atau najis lainnya)."
+  },
+  {
+    number: 4,
+    type: "pg",
+    subMateri: "Taharah",
+    question: "Perhatikan beberapa peristiwa yang dialami oleh seorang mukalaf berikut:\n1) Seorang suami istri melakukan hubungan biologis meskipun tidak keluar mani.\n2) Seorang perempuan selesai menjalani masa nifas setelah melahirkan.\n3) Seorang muslim bermimpi basah hingga mengeluarkan air mani saat tidur.\n4) Seorang perempuan mengalami keluarnya darah penyakit (istihadah) di luar siklus haidnya.\n5) Seorang nonmuslim mengucapkan dua kalimat syahadat untuk memeluk agama Islam.\n\nPeristiwa yang tidak mewajibkan mandi besar (junub) ditunjukkan oleh nomor ....",
+    options: [
+      "Nomor (1)",
+      "Nomor (2)",
+      "Nomor (3)",
+      "Nomor (4)",
+      "Nomor (5)"
+    ],
+    answer: 3,
+    explanation: "Darah istihadah merupakan darah penyakit yang berstatus hadas kecil, sehingga penderitanya tidak wajib mandi besar melainkan cukup membersihkan darah, memakai pembalut, dan berwudu setiap kali hendak salat."
+  },
+  {
+    number: 5,
+    type: "pg",
+    subMateri: "Taharah",
+    question: "Dalam fikih perbandingan mazhab mengenai alat bersuci, Mazhab Hanafi memiliki pandangan yang lebih luas dibandingkan Mazhab Syafi'i terkait penghilangan najis hakiki pada pakaian atau badan, yaitu ....",
+    options: [
+      "Wajib menggunakan air hujan yang ditampung langsung dari langit tanpa wadah",
+      "Cukup menyapu pakaian yang bernajis menggunakan kain kering tanpa cairan apa pun",
+      "Membolehkan penggunaan cairan suci lain yang mampu melarutkan dan menghilangkan sifat najis seperti air mawar atau cuka",
+      "Melarang penggunaan air laut dan air sungai untuk menghilangkan najis mutawassitah",
+      "Mewajibkan penggunaan tanah liat dalam setiap proses pembersihan najis ringan maupun sedang"
+    ],
+    answer: 2,
+    explanation: "Mazhab Hanafi berpandangan bahwa tujuan utama menghilangkan najis adalah melenyapkan zat dan sifat najisnya, sehingga benda cair suci selain air mutlak (seperti cuka atau air perasan) sah digunakan untuk menyucikan najis."
+  },
+  {
+    number: 6,
+    type: "pg",
+    subMateri: "Salat dalam Berbagai Situasi",
+    question: "Seorang musafir menempuh perjalanan darat dari Kediri menuju Jakarta dengan jarak tempuh melebihi batas minimal safar (sekitar 82 km atau lebih) dan bukan untuk tujuan maksiat. Salat fardu yang diperbolehkan untuk diringkas (diqasar) menjadi dua rakaat oleh musafir tersebut adalah ....",
+    options: [
+      "Subuh, Zuhur, dan Asar",
+      "Zuhur, Asar, dan Isya",
+      "Magrib, Isya, dan Subuh",
+      "Zuhur, Magrib, dan Isya",
+      "Seluruh salat fardu lima waktu tanpa kecuali"
+    ],
+    answer: 1,
+    explanation: "Salat fardu yang boleh diqasar hanyalah salat yang berjumlah empat rakaat (rubaiyah), yaitu Zuhur, Asar, dan Isya. Salat Subuh (2 rakaat) dan Magrib (3 rakaat) tidak dapat diqasar."
+  },
+  {
+    number: 7,
+    type: "pg",
+    subMateri: "Salat dalam Berbagai Situasi",
+    question: "Keluarga Pak Ridwan melakukan perjalanan jauh dan memutuskan menunda pelaksanaan salat Zuhur untuk digabungkan pada waktu salat Asar (jamak takhir). Agar pelaksanaan jamak takhir tersebut sah menurut ketentuan fikih, syarat niat yang wajib dipenuhi adalah ....",
+    options: [
+      "Berniat melakukan jamak takhir di dalam rentang waktu salat yang pertama (Zuhur) sebelum waktunya habis",
+      "Mengucapkan niat jamak takhir setelah selesai menunaikan salam pada salat yang kedua",
+      "Niat jamak baru dilakukan ketika azan salat Asar selesai dikumandangkan",
+      "Tidak memerlukan niat khusus selama perjalanan masih berlangsung di jalan raya",
+      "Berniat jamak takhir pada malam hari sebelum memulai perjalanan safar"
+    ],
+    answer: 0,
+    explanation: "Pada jamak takhir, seseorang wajib berniat menunda salat pertama ke waktu salat kedua saat masih berada di dalam waktu salat pertama agar penundaan tersebut tidak dianggap melalaikan waktu salat."
+  },
+  {
+    number: 8,
+    type: "pg",
+    subMateri: "Salat dalam Berbagai Situasi",
+    question: "Pak Arman sedang dirawat di rumah sakit akibat cedera tulang belakang sehingga sama sekali tidak mampu berdiri maupun duduk untuk menunaikan salat fardu. Ia melaksanakan salat dengan posisi berbaring miring menghadap kiblat. Tata cara pelaksanaan gerakan rukuk dan sujud yang tepat bagi Pak Arman adalah ....",
+    options: [
+      "Menggugurkan seluruh gerakan rukuk dan sujud serta cukup membaca niat di dalam hati",
+      "Meminta bantuan perawat untuk mengangkat tubuhnya setiap kali hendak rukuk dan sujud",
+      "Menunda seluruh salat fardu hingga sembuh total dan mampu berdiri tegak",
+      "Menggunakan isyarat kepala atau kelopak mata, dengan menundukkan kepala lebih rendah saat sujud dibandingkan saat rukuk",
+      "Melakukan takbiratul ihram saja kemudian langsung menutup salat dengan salam"
+    ],
+    answer: 3,
+    explanation: "Orang sakit yang salat berbaring tetap wajib menjalankan rukun salat sesuai kemampuannya menggunakan isyarat kepala (atau kelopak mata jika kepala tak mampu bergerak), dengan posisi isyarat sujud lebih rendah daripada rukuk."
+  },
+  {
+    number: 9,
+    type: "pg",
+    subMateri: "Salat dalam Berbagai Situasi",
+    question: "Fauzan sedang menempuh perjalanan luar kota sehingga berstatus musafir. Ketika tiba waktu Zuhur, ia singgah di sebuah masjid dan mengikuti salat berjamaah dengan imam yang merupakan warga mukim setempat. Ketentuan salat yang wajib dilakukan oleh Fauzan adalah ....",
+    options: [
+      "Tetap mengqasar salat menjadi dua rakaat dan salam mendahului imam",
+      "Duduk menunggu imam pada rakaat ketiga dan keempat lalu salam bersamaan",
+      "Wajib menyempurnakan salat sebanyak empat rakaat (itmam) mengikuti imam mukim",
+      "Membatalkan makmum pada rakaat kedua kemudian salat sendiri dua rakaat",
+      "Melakukan sujud sahwi setelah salam karena menambah dua rakaat"
+    ],
+    answer: 2,
+    explanation: "Apabila seorang musafir bermakmum kepada imam yang mukim (tidak musafir), maka makmum musafir wajib mengikuti imam dengan menyempurnakan salat empat rakaat (itmam) dan tidak boleh mengqasarnya."
+  },
+  {
+    number: 10,
+    type: "pg",
+    subMateri: "Salat dalam Berbagai Situasi",
+    question: "Hujan lebat disertai angin kencang mengguyur wilayah perkotaan menjelang waktu malam sehingga menyulitkan jemaah pulang dan kembali ke masjid. Menurut pandangan Mazhab Hanbali, pasangan salat fardu yang diperbolehkan untuk dijamak karena uzur hujan lebat adalah ....",
+    options: [
+      "Salat Zuhur dan salat Asar saja",
+      "Salat Magrib dan salat Isya",
+      "Salat Asar dan salat Magrib",
+      "Salat Isya dan salat Subuh",
+      "Salat Subuh dan salat Zuhur"
+    ],
+    answer: 1,
+    explanation: "Mazhab Hanbali memberikan keringanan menjamak salat karena hujan lebat, salju, atau lumpur berat yang menyulitkan jemaah secara khusus pada pasangan salat Magrib dan Isya (baik jamak takdim maupun jamak takhir)."
+  },
+  {
+    number: 11,
+    type: "pg",
+    subMateri: "Zakat Profesi dan Wakaf",
+    question: "Untuk menjamin transparansi, akuntabilitas, dan pemerataan pendayagunaan zakat secara nasional, pemerintah Republik Indonesia membentuk lembaga resmi pengelola zakat tingkat nasional berdasarkan undang-undang pengelolaan zakat, yaitu ....",
+    options: [
+      "Badan Amil Zakat Nasional (BAZNAS)",
+      "Badan Wakaf Indonesia (BWI)",
+      "Otoritas Jasa Keuangan (OJK)",
+      "Majelis Ulama Indonesia (MUI)",
+      "Lembaga Penjamin Simpanan (LPS)"
+    ],
+    answer: 0,
+    explanation: "BAZNAS (Badan Amil Zakat Nasional) merupakan lembaga resmi dan nonstruktural yang dibentuk pemerintah untuk mengelola zakat secara nasional sesuai UU No. 23 Tahun 2011."
+  },
+  {
+    number: 12,
+    type: "pg",
+    subMateri: "Zakat Profesi dan Wakaf",
+    question: "Pak Hendra merupakan kepala keluarga yang mengalami kebangkrutan usaha kecilnya akibat bencana kebakaran sehingga ia terpaksa meminjam uang untuk memenuhi kebutuhan pokok keluarganya dan kini tidak sanggup melunasi utang tersebut. Dalam pembagian delapan golongan penerima zakat (asnaf), Pak Hendra berhak menerima zakat pada kategori ....",
+    options: [
+      "Riqab",
+      "Muallaf",
+      "Ibnu Sabil",
+      "Gharimin",
+      "Fisabilillah"
+    ],
+    answer: 3,
+    explanation: "Gharimin adalah orang-orang yang terlilit utang demi memenuhi kebutuhan hidup yang mendesak (bukan untuk maksiat atau pemborosan) dan tidak memiliki kemampuan untuk melunasinya."
+  },
+  {
+    number: 13,
+    type: "pg",
+    subMateri: "Zakat Profesi dan Wakaf",
+    question: "Seorang dokter spesialis menerima penghasilan bulanan sebesar Rp18.000.000,00. Dalam penghitungan zakat profesi menggunakan pendekatan penghasilan neto (bersih), besaran zakat yang wajib dikeluarkan dihitung dengan cara ....",
+    options: [
+      "Mengalikan langsung seluruh gaji kotor sebesar Rp18.000.000,00 dengan kadar 10%",
+      "Mengurangi gaji kotor dengan seluruh cicilan barang mewah lalu dikalikan 5%",
+      "Mengurangi penghasilan kotor dengan pengeluaran kebutuhan pokok bulanan yang wajar, lalu jika sisanya mencapai nisab dikeluarkan sebesar 2,5%",
+      "Menunggu hingga akhir tahun tanpa batas nisab lalu mengeluarkan seluruh sisa tabungan",
+      "Membagi gaji menjadi dua bagian sama besar untuk kebutuhan pribadi dan infak"
+    ],
+    answer: 2,
+    explanation: "Pada metode penghasilan neto, zakat profesi dihitung dari penghasilan bersih (penghasilan kotor dikurangi kebutuhan pokok dasar bulanan) dengan kadar 2,5% apabila telah memenuhi nisab setara 85 gram emas."
+  },
+  {
+    number: 14,
+    type: "pg",
+    subMateri: "Zakat Profesi dan Wakaf",
+    question: "Pak Darmawan mewakafkan sebidang tanah miliknya untuk pembangunan madrasah dan masjid masyarakat. Menurut pendapat jumhur ulama dari Mazhab Syafi'i dan Mazhab Hanbali, status kepemilikan harta yang telah diikrarkan sebagai wakaf adalah ....",
+    options: [
+      "Tetap menjadi hak milik penuh pewakaf (wakif) sehingga sewaktu-waktu boleh ditarik kembali",
+      "Terlepas dari kepemilikan wakif dan berpindah menjadi milik Allah Swt. sehingga tidak boleh dijual, dihibahkan, atau diwariskan",
+      "Menjadi hak milik pribadi pengelola wakaf (nazir) yang dapat diagunkan ke lembaga perbankan",
+      "Otomatis berubah menjadi aset milik ahli waris wakif apabila wakif telah meninggal dunia",
+      "Dapat diperjualbelikan secara bebas oleh pengurus masjid apabila harga tanah naik tinggi"
+    ],
+    answer: 1,
+    explanation: "Menurut Mazhab Syafi'i dan Hanbali, harta wakaf terputus dari hak milik wakif dan menjadi milik Allah Swt. yang manfaatnya ditahan untuk kepentingan umat, sehingga haram dijual, dihibahkan, atau diwariskan."
+  },
+  {
+    number: 15,
+    type: "pg",
+    subMateri: "Zakat Profesi dan Wakaf",
+    question: "Setelah proses ikrar wakaf diucapkan di hadapan Pejabat Pembuat Akta Ikrar Wakaf (PPAIW) dan Akta Ikrar Wakaf (AIW) diterbitkan, langkah administratif lanjutan yang harus ditempuh agar tanah wakaf memiliki kekuatan hukum tetap adalah ....",
+    options: [
+      "PPAIW atas nama nazir mendaftarkan AIW ke Kantor Pertanahan (BPN) untuk penerbitan Sertifikat Tanah Wakaf",
+      "Nazir menyimpan salinan AIW di rumah tanpa perlu melapor ke instansi pertanahan",
+      "Wakif mengajukan pembatalan sertifikat lama kepada kepala desa setempat secara lisan",
+      "Ahli waris mencatatkan tanah wakaf sebagai harta warisan bersama di pengadilan",
+      "Menjual sebagian kecil tanah wakaf untuk membiayai peresmian gedung"
+    ],
+    answer: 0,
+    explanation: "Sesuai regulasi perwakafan, setelah AIW diterbitkan, PPAIW atas nama nazir wajib mendaftarkan tanah wakaf tersebut ke Kantor Pertanahan (BPN) setempat guna diterbitkan Sertifikat Tanah Wakaf."
+  },
+  {
+    number: 16,
+    type: "pg",
+    subMateri: "Haji dan Umrah",
+    question: "Ibadah haji diwajibkan sekali seumur hidup bagi setiap muslim yang memenuhi syarat wajib, salah satunya adalah kemampuan (istitha'ah). Kriteria kemampuan (istitha'ah) yang dimaksud dalam fikih haji meliputi ....",
+    options: [
+      "Memiliki jabatan tinggi di pemerintahan dan rombongan pengawal khusus",
+      "Mampu menghafal seluruh isi kitab fikih manasik dalam bahasa Arab sebelum berangkat",
+      "Sehat jasmani dan rohani, memiliki biaya perjalanan pulang-pergi serta nafkah keluarga yang ditinggalkan, dan aman dalam perjalanan",
+      "Memiliki kekayaan berlimpah meskipun kondisi fisik sedang lumpuh total tanpa pendamping",
+      "Sudah berusia di atas enam puluh tahun dan pernah menunaikan umrah minimal tiga kali"
+    ],
+    answer: 2,
+    explanation: "Istitha'ah dalam haji mencakup kesehatan fisik/mental untuk menempuh perjalanan, kecukupan biaya transportasi dan akomodasi pulang-pergi beserta nafkah keluarga di rumah, serta keamanan rute perjalanan."
+  },
+  {
+    number: 17,
+    type: "pg",
+    subMateri: "Haji dan Umrah",
+    question: "Ketika hendak memulai ihram dari miqat, jemaah laki-laki dan perempuan memiliki ketentuan berpakaian yang berbeda sesuai tuntunan syariat. Ketentuan pakaian ihram yang benar adalah ....",
+    options: [
+      "Laki-laki mengenakan baju gamis putih berjahit, sedangkan perempuan mengenakan cadar penutup wajah",
+      "Laki-laki mengenakan dua helai kain putih tidak berjahit (izar dan rida) tanpa menutup kepala, sedangkan perempuan menutup seluruh aurat kecuali wajah dan telapak tangan tanpa cadar maupun sarung tangan",
+      "Laki-laki mengenakan kain sarung berjahit dan peci putih, sedangkan perempuan mengenakan mukena berenda",
+      "Baik laki-laki maupun perempuan wajib mengenakan dua helai kain tanpa jahitan dengan bahu kanan terbuka",
+      "Perempuan wajib menutup seluruh wajah dengan niqab dan tangan dengan sarung tangan tebal selama tawaf"
+    ],
+    answer: 1,
+    explanation: "Jemaah laki-laki mengenakan dua helai kain ihram tak berjahit (tidak membentuk lekuk anggota tubuh) dan tidak menutup kepala. Jemaah perempuan mengenakan pakaian berjahit yang menutup seluruh aurat kecuali wajah dan kedua telapak tangan."
+  },
+  {
+    number: 18,
+    type: "pg",
+    subMateri: "Haji dan Umrah",
+    question: "Perhatikan daftar amalan dalam ibadah haji berikut:\n1) Bermalam (mabit) di Muzdalifah.\n2) Melontar Jamrah Aqabah pada tanggal 10 Zulhijah.\n3) Wukuf di Padang Arafah pada tanggal 9 Zulhijah.\n4) Melaksanakan tawaf qudum saat baru tiba di Makkah.\n5) Bermalam (mabit) di Mina pada hari-hari Tasyrik.\n\nAmalan yang termasuk rukun haji sehingga apabila ditinggalkan menyebabkan ibadah hajinya tidak sah adalah nomor ....",
+    options: [
+      "Nomor (1)",
+      "Nomor (2)",
+      "Nomor (4)",
+      "Nomor (3)",
+      "Nomor (5)"
+    ],
+    answer: 3,
+    explanation: "Wukuf di Padang Arafah merupakan rukun haji paling utama (Al-Hajju 'Arafah). Adapun mabit di Muzdalifah, mabit di Mina, dan melontar jamrah termasuk wajib haji, sedangkan tawaf qudum termasuk sunah haji."
+  },
+  {
+    number: 19,
+    type: "pg",
+    subMateri: "Haji dan Umrah",
+    question: "Jemaah haji Indonesia gelombang pertama mendarat terlebih dahulu di Madinah untuk melaksanakan ibadah Arbain di Masjid Nabawi sebelum bertolak ke Makkah guna melaksanakan umrah/haji. Lokasi miqat makani tempat jemaah tersebut memulai niat ihram adalah ....",
+    options: [
+      "Dzulhulaifah (Bir Ali)",
+      "Qarnul Manazil",
+      "Yalamlam",
+      "Juhfah",
+      "Dzatu Irqin"
+    ],
+    answer: 0,
+    explanation: "Dzulhulaifah (kini dikenal sebagai Bir Ali) adalah miqat makani yang ditetapkan Rasulullah saw. bagi penduduk Madinah serta jemaah yang datang dari arah Madinah menuju Makkah."
+  },
+  {
+    number: 20,
+    type: "pg",
+    subMateri: "Haji dan Umrah",
+    question: "Seorang jemaah yang telah berada di dalam wilayah Tanah Haram Kota Makkah ingin menunaikan ibadah umrah sunah untuk kedua kalinya. Ia harus keluar terlebih dahulu menuju tanah halal terdekat untuk mengambil miqat makani. Lokasi miqat makani terdekat dari Masjidil Haram adalah ....",
+    options: [
+      "Jabal Rahmah di Arafah",
+      "Lembah Muhassir di Mina",
+      "Tan'im (Masjid Aisyah)",
+      "Pelabuhan Jeddah",
+      "Bukit Shafa"
+    ],
+    answer: 2,
+    explanation: "Bagi orang yang sudah berada di dalam Kota Makkah dan hendak berihram umrah, ia wajib keluar ke tanah halal terdekat, yakni Tan'im (Masjid Aisyah) atau Ji'ranah."
+  },
+  {
+    number: 21,
+    type: "pg",
+    subMateri: "Haji dan Umrah",
+    question: "Dalam rangkaian manasik haji, seorang jemaah telah diperbolehkan melepas pakaian ihramnya dan terbebas dari sebagian besar larangan ihram (kecuali hubungan suami istri) setelah melaksanakan tahalul awal. Waktu tercapainya tahalul awal adalah apabila jemaah telah menyelesaikan ....",
+    options: [
+      "Wukuf di Arafah dan mabit di Muzdalifah pada malam 10 Zulhijah",
+      "Dua dari tiga rangkaian amalan tanggal 10 Zulhijah, yaitu melontar Jamrah Aqabah, mencukur rambut (halq/taqsir), dan tawaf ifadah",
+      "Tawaf qudum dan salat sunah dua rakaat di belakang Maqam Ibrahim",
+      "Seluruh rangkaian mabit di Mina pada tanggal 11, 12, dan 13 Zulhijah",
+      "Tawaf wada sebelum meninggalkan Kota Makkah menuju tanah air"
+    ],
+    answer: 1,
+    explanation: "Tahalul awal tercapai apabila jemaah telah mengerjakan dua di antara tiga amalan utama pada Hari Nahar (10 Zulhijah): melontar Jamrah Aqabah, mencukur rambut, dan tawaf ifadah (disertai sa'i bagi yang belum)."
+  },
+  {
+    number: 22,
+    type: "pg",
+    subMateri: "Haji dan Umrah",
+    question: "Perbuatan berikut yang termasuk larangan (muharramat) ketika seseorang sedang dalam keadaan berihram haji maupun umrah adalah ....",
+    options: [
+      "Memperbanyak bacaan talbiyah sepanjang perjalanan menuju Masjidil Haram",
+      "Mandi membersihkan badan dengan air tanpa menggunakan sabun beraroma wangi",
+      "Mengenakan kacamata atau ikat pinggang untuk menyimpan dokumen perjalanan",
+      "Memakai minyak wangi pada badan atau pakaian serta memotong kuku dan rambut",
+      "Bernaung di bawah payung atau atap tenda saat terik matahari di Arafah"
+    ],
+    answer: 3,
+    explanation: "Memakai wewangian (parfum), memotong kuku, dan mencukur/mencabut rambut termasuk larangan ihram yang mewajibkan pembayaran dam apabila dilanggar."
+  },
+  {
+    number: 23,
+    type: "pg",
+    subMateri: "Makanan Halal dan Penyembelihan",
+    question: "Dalam ketentuan fikih mengenai makanan halal, seluruh hewan yang hidup di dalam air laut maupun air tawar halal dikonsumsi. Bahkan, terdapat dua jenis bangkai hewan yang dikecualikan dari keharaman bangkai sehingga tetap halal dimakan tanpa melalui proses penyembelihan, yaitu ....",
+    options: [
+      "Ikan dan belalang",
+      "Ikan dan kepiting bakau",
+      "Belalang dan katak sawah",
+      "Ayam kampung dan burung puyuh",
+      "Udang dan kura-kura darat"
+    ],
+    answer: 0,
+    explanation: "Berdasarkan hadis sahih riwayat Ibnu Majah dan Ahmad, dihalalkan bagi umat Islam dua jenis bangkai (ikan dan belalang) serta dua jenis darah (hati dan limpa)."
+  },
+  {
+    number: 24,
+    type: "pg",
+    subMateri: "Makanan Halal dan Penyembelihan",
+    question: "Seekor sapi yang sehat dan halal zatnya wajib disembelih sesuai syariat Islam agar dagingnya halal dikonsumsi. Kriteria sahnya penyembelihan hewan ternak secara syar'i ditandai oleh terputusnya ....",
+    options: [
+      "Tulang leher bagian belakang hingga kepala terpisah sepenuhnya dari badan",
+      "Kulit leher bagian luar tanpa menyentuh saluran pernapasan agar hewan tidak kesakitan",
+      "Saluran pernapasan (hulqum), saluran makanan (mari'), dan dua urat nadi leher (wadajain) disertai bacaan basmalah",
+      "Kaki depan dan kaki belakang terlebih dahulu sebelum menyentuh bagian leher",
+      "Saluran pencernaan bagian perut menggunakan alat tumpul dari tulang hewan"
+    ],
+    answer: 2,
+    explanation: "Penyembelihan syar'i mensyaratkan penyembelih muslim/ahli kitab membaca basmalah dan menggunakan alat tajam untuk memutus hulqum (saluran napas), mari' (saluran makan/minum), dan dua wadajain (urat leher)."
+  },
+  {
+    number: 25,
+    type: "pg",
+    subMateri: "Makanan Halal dan Penyembelihan",
+    question: "Rasulullah saw. menyebutkan lima jenis hewan perusak (fawasiq) yang berbahaya bagi manusia sehingga boleh dibunuh baik di tanah halal maupun di tanah haram (Makkah), dan hewan-hewan tersebut haram dimakan. Hewan yang termasuk kelompok tersebut adalah ....",
+    options: [
+      "Kambing hutan, rusa, kelinci, ayam hutan, dan merpati",
+      "Ular, kalajengking, tikus, anjing galak, dan burung gagak/elang",
+      "Unta, sapi, kerbau, kuda, dan keledai peliharaan",
+      "Belalang, ikan paus, udang, cumi-cumi, dan kerang",
+      "Semut, lebah madu, burung hud-hud, dan katak"
+    ],
+    answer: 1,
+    explanation: "Dalam hadis riwayat Bukhari dan Muslim, lima hewan fawasiq yang boleh dibunuh di tanah halal maupun haram adalah burung gagak, burung elang, kalajengking, tikus, dan anjing galak (serta ular dalam riwayat lainnya)."
+  },
+  {
+    number: 26,
+    type: "pg",
+    subMateri: "Makanan Halal dan Penyembelihan",
+    question: "Di pasaran beredar produk minuman fermentasi tradisional yang apabila diminum dalam jumlah banyak dapat menghilangkan kesadaran akal (memabukkan), serta produk kue cokelat yang dicampur dengan ekstrak minuman keras (rum) sebagai penambah aroma. Hukum mengonsumsi kedua produk tersebut adalah ....",
+    options: [
+      "Halal selama diminum atau dimakan dalam takaran sedikit dan tidak sampai mabuk",
+      "Makruh bagi pelajar tetapi mubah bagi orang dewasa yang sudah terbiasa",
+      "Halal apabila kue tersebut sudah dipanggang pada suhu tinggi hingga alkoholnya menguap",
+      "Haram mutlak karena setiap zat yang memabukkan dalam jumlah banyak hukumnya tetap haram meskipun dikonsumsi sedikit",
+      "Syubhat sehingga boleh dikonsumsi selama belum ada label peringatan di kemasannya"
+    ],
+    answer: 3,
+    explanation: "Kaidah fikih berdasarkan hadis Nabi saw. menegaskan bahwa segala sesuatu yang memabukkan dalam jumlah banyak, maka sedikitnya pun tetap haram dikonsumsi (ma askara katsiruhu faqaliluhu haram)."
+  },
+  {
+    number: 27,
+    type: "pg",
+    subMateri: "Pemulasaran Jenazah",
+    question: "Salat jenazah merupakan kewajiban fardu kifayah yang memiliki tata cara berbeda dari salat fardu biasa karena tidak disertai gerakan rukuk maupun sujud. Urutan rukun salat jenazah yang benar adalah ....",
+    options: [
+      "Niat, berdiri bagi yang mampu, empat kali takbir, membaca Al-Fatihah, membaca selawat Nabi, mendoakan jenazah, dan salam",
+      "Niat, takbiratul ihram, membaca doa iftitah, rukuk, iktidal, sujud dua kali, dan salam",
+      "Niat, tujuh kali takbir, membaca surat pendek, duduk tasyahud akhir, dan salam",
+      "Niat, empat kali takbir, membaca doa qunut, sujud tilawah, dan salam",
+      "Niat, dua kali takbir, membaca Al-Fatihah, membaca ayat kursi, dan salam"
+    ],
+    answer: 0,
+    explanation: "Rukun salat jenazah meliputi niat, berdiri bagi yang mampu, empat kali takbir, membaca surah Al-Fatihah (setelah takbir pertama), membaca selawat atas Nabi saw. (takbir kedua), mendoakan jenazah (takbir ketiga), doa (takbir keempat), dan salam."
+  },
+  {
+    number: 28,
+    type: "pg",
+    subMateri: "Pemulasaran Jenazah",
+    question: "Di suatu permukiman warga muslim, ditemukan seorang warga nonmuslim dzimmi (yang hidup damai dan dilindungi negara) meninggal dunia tanpa memiliki sanak keluarga yang mengurus jenazahnya. Kewajiban kaum muslimin terhadap jenazah tersebut adalah ....",
+    options: [
+      "Membiarkan jenazah tersebut hingga diurus oleh petugas kebersihan kota",
+      "Memandikan, mengafani, menyalatkan secara berjamaah, dan menguburkannya di pemakaman khusus muslim",
+      "Wajib mengafani dan menguburkannya sebagai bentuk penghormatan kemanusiaan tanpa memandikan secara syar'i dan tanpa menyalatkannya",
+      "Menyalatkannya terlebih dahulu di masjid kemudian menyerahkan kepada warga sekitar",
+      "Melakukan tayamum pada jenazah tersebut lalu mendoakan ampunan dalam salat jenazah"
+    ],
+    answer: 2,
+    explanation: "Terhadap jenazah nonmuslim dzimmi yang tidak ada keluarganya, kaum muslimin berkewajiban mengafani dan menguburkannya (fardu kifayah kemanusiaan), namun haram menyalatkannya."
+  },
+  {
+    number: 29,
+    type: "pg",
+    subMateri: "Pemulasaran Jenazah",
+    question: "Dalam fikih pemulasaran jenazah, terdapat kondisi jenazah tertentu yang tidak perlu dimandikan dan tidak perlu disalatkan, melainkan cukup disempurnakan kafannya (bersama pakaian yang melekat) lalu langsung dimakamkan. Kondisi jenazah yang dimaksud adalah ....",
+    options: [
+      "Muslim yang wafat karena tenggelam di laut saat mencari nafkah",
+      "Muslim yang gugur sebagai syahid dunia-akhirat di medan pertempuran membela agama Allah",
+      "Muslim yang wafat akibat tertimpa reruntuhan bangunan saat terjadi gempa bumi",
+      "Bayi yang lahir dalam keadaan menangis sebentar lalu meninggal dunia",
+      "Muslim yang wafat ketika sedang menunaikan ibadah wukuf di Arafah"
+    ],
+    answer: 1,
+    explanation: "Jenazah syahid dunia-akhirat (gugur di medan perang fi sabilillah) haram dimandikan dan haram disalatkan; ia dikafani dengan pakaian yang dikenakannya dan langsung dikuburkan agar darah syahidnya menjadi saksi di akhirat."
+  },
+  {
+    number: 30,
+    type: "pg",
+    subMateri: "Pemulasaran Jenazah",
+    question: "Ketika seorang laki-laki muslim meninggal dunia, terdapat beberapa pihak di rumah duka yang siap membantu proses pemulasaran. Berdasarkan urutan keutamaan dalam fikih, orang yang paling utama dan berhak memandikan jenazah laki-laki tersebut adalah ....",
+    options: [
+      "Tetangga perempuan yang sering menjadi relawan sosial di lingkungan RT",
+      "Teman dekat almarhum yang tidak memiliki hubungan kekerabatan",
+      "Saudari perempuan kandung almarhum secara langsung tanpa sarung tangan",
+      "Ayah kandung, anak laki-laki, atau kerabat laki-laki terdekat yang memahami tata cara memandikan jenazah",
+      "Petugas administrasi rumah sakit dari kalangan nonmuslim"
+    ],
+    answer: 3,
+    explanation: "Yang paling utama memandikan jenazah laki-laki adalah laki-laki yang paling dekat hubungan kekerabatannya (ayah, kakek, anak laki-laki, saudara laki-laki) serta amanah dalam menjaga rahasia tubuh jenazah."
+  },
+
+  // PILIHAN GANDA KOMPLEKS (31 - 36) -> Pilih 3 jawaban benar
+  {
+    number: 31,
+    type: "pgk",
+    subMateri: "Taharah",
+    question: "Perhatikan pernyataan-pernyataan mengenai pembagian jenis air dan penggunaannya dalam bersuci berikut! Pilih tiga pernyataan yang benar!",
+    options: [
+      "Air mutlak seperti air hujan, air laut, air sungai, air sumur, dan air embun bersifat suci sekaligus menyucikan (thahir muthahhir)",
+      "Air musyammas adalah air yang dipanaskan di bawah terik matahari dalam wadah logam yang mudah berkarat dan hukumnya haram mutlak diminum",
+      "Air kurang dari dua kulah yang kejatuhan bangkai cicak menjadi mutanajis dan tidak sah digunakan berwudu meskipun warna, bau, dan rasanya belum berubah",
+      "Air mustakmal sah digunakan untuk menyucikan pakaian yang terkena najis mughallazah",
+      "Air mutlak yang berubah salah satu sifatnya karena tercampur teh atau kopi dalam jumlah banyak berubah status menjadi thahir ghairu muthahhir (suci tetapi tidak menyucikan)"
+    ],
+    answers: [0, 2, 4],
+    explanation: "Pernyataan 1, 3, dan 5 benar. Pernyataan 2 salah karena air musyammas hukumnya makruh tanzih dipakai pada tubuh (bukan haram mutlak), dan pernyataan 4 salah karena air mustakmal tidak dapat menyucikan."
+  },
+  {
+    number: 32,
+    type: "pgk",
+    subMateri: "Salat Jamak dan Qasar",
+    question: "Analisislah ketentuan pelaksanaan salat jamak dan qasar bagi musafir berikut! Pilih tiga pernyataan yang tepat!",
+    options: [
+      "Jarak perjalanan minimal yang membolehkan musafir mengqasar salat menurut mayoritas ulama (Syafi'iyah, Malikiyah, Hanabilah) adalah sekitar 16 farsakh atau ±82–89 km",
+      "Salat Magrib dan salat Isya boleh dijamak takdim pada waktu Magrib dengan rincian 3 rakaat Magrib dan 2 rakaat Isya (jamak qasar)",
+      "Salat Subuh dan salat Zuhur boleh digabungkan dengan cara jamak takdim pada waktu Subuh apabila perjalanan dimulai sebelum fajar",
+      "Pada pelaksanaan jamak takdim, disyaratkan tertib (mendahulukan salat pertama) dan muwalah (berkesinambungan tanpa jeda waktu lama di antara kedua salat)",
+      "Seseorang yang bepergian untuk tujuan melakukan tindak kejahatan tetap berhak mendapatkan keringanan salat qasar"
+    ],
+    answers: [0, 1, 3],
+    explanation: "Pernyataan 1, 2, dan 4 benar. Pernyataan 3 salah karena salat Subuh tidak dapat dijamak dengan salat apa pun, dan pernyataan 5 salah karena rukhsah safar tidak berlaku untuk perjalanan maksiat."
+  },
+  {
+    number: 33,
+    type: "pgk",
+    subMateri: "Zakat Profesi",
+    question: "Cermati ketentuan syariat dan regulasi mengenai zakat profesi (penghasilan) berikut! Pilih tiga pernyataan yang sesuai!",
+    options: [
+      "Kadar zakat profesi diqiyaskan dengan zakat emas dan perak (nuqud), yaitu sebesar 2,5% dari penghasilan yang telah mencapai nisab",
+      "Sumber penghasilan yang dikenai zakat profesi mencakup seluruh jenis pekerjaan baik halal maupun hasil korupsi asalkan disucikan dengan zakat",
+      "Nisab zakat profesi setara dengan 85 gram emas murni dalam satu tahun (atau dikonversi per bulan sebesar seperdua belas dari harga 85 gram emas)",
+      "Zakat profesi hanya diwajibkan bagi pegawai negeri sipil dan tidak berlaku bagi dokter, konsultan, maupun pekerja swasta",
+      "Dalam praktiknya, penghitungan zakat profesi dapat dilakukan melalui pendekatan penghasilan bruto maupun penghasilan neto setelah dikurangi kebutuhan pokok"
+    ],
+    answers: [0, 2, 4],
+    explanation: "Pernyataan 1, 3, dan 5 benar. Pernyataan 2 salah karena harta haram (seperti hasil korupsi) wajib dikembalikan seluruhnya dan tidak dapat disucikan dengan zakat, sedangkan pernyataan 4 salah karena zakat profesi berlaku untuk semua profesi halal yang mencapai nisab."
+  },
+  {
+    number: 34,
+    type: "pgk",
+    subMateri: "Haji dan Umrah",
+    question: "Evaluasilah ketentuan pembayaran denda (dam) dalam pelaksanaan ibadah haji dan umrah berikut! Pilih tiga pernyataan yang benar!",
+    options: [
+      "Jemaah yang melaksanakan haji tamattu' (mendahulukan umrah di bulan haji kemudian berihram haji) dikenai dam nusuk berupa menyembelih seekor kambing atau berpuasa 10 hari (3 hari di tanah suci dan 7 hari di tanah air)",
+      "Jemaah yang melanggar larangan memakai parfum atau memotong rambut saat ihram dikenai dam takhyir wa taqdir (memilih menyembelih kambing, puasa 3 hari, atau bersedekah 3 sha' makanan kepada 6 fakir miskin)",
+      "Pelanggaran berupa berhubungan suami istri (jima') sebelum tahalul awal menyebabkan ibadah hajinya rusak (fasid), wajib tetap menyelesaikannya hingga selesai, mengqada di tahun berikutnya, serta membayar dam unta",
+      "Jemaah yang melintasi batas miqat makani menuju Makkah tanpa berihram sama sekali tidak dikenai dam selama ia beristighfar di Masjidil Haram",
+      "Membunuh hewan buruan darat saat berihram tidak menimbulkan kewajiban dam apabila hewan tersebut langsung dibagikan dagingnya"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Pernyataan 1, 2, dan 3 akurat sesuai ketentuan dam haji/umrah. Pernyataan 4 salah karena melewati miqat tanpa berihram wajib kembali ke miqat atau membayar dam, dan pernyataan 5 salah karena membunuh hewan buruan darat saat ihram dikenai dam jaza' (ganti yang sepadan)."
+  },
+  {
+    number: 35,
+    type: "pgk",
+    subMateri: "Makanan Halal dan Penyembelihan",
+    question: "Berdasarkan dalil hadis Nabi Muhammad saw. dan kaidah fikih, klasifikasikan tiga kelompok hewan yang diharamkan untuk dikonsumsi berikut!",
+    options: [
+      "Setiap binatang buas yang memiliki taring kuat untuk memangsa seperti singa, harimau, serigala, dan beruang",
+      "Seluruh jenis hewan ternak berkaki empat yang memamah biak seperti unta, sapi, domba, dan kerbau",
+      "Setiap jenis burung pemangsa yang memiliki cakar atau kuku tajam untuk mencengkeram mangsanya seperti elang dan rajawali",
+      "Hewan air bersisik yang hidup di sungai maupun laut dalam",
+      "Hewan yang menjijikkan (khabis) atau diperintahkan untuk dibunuh seperti tikus, kalajengking, dan ular"
+    ],
+    answers: [0, 2, 4],
+    explanation: "Hadis sahih melarang konsumsi binatang buas bertaring (1), burung bercakar tajam pemangsa (3), serta hewan kotor/menjijikkan dan fawasiq (5)."
+  },
+  {
+    number: 36,
+    type: "pgk",
+    subMateri: "Pemulasaran Jenazah",
+    question: "Analisislah ketepatan tata cara pemulasaran jenazah dalam berbagai kondisi khusus berikut! Pilih tiga pernyataan yang benar!",
+    options: [
+      "Apabila jenazah mengalami luka bakar parah atau kerusakan tubuh akibat kecelakaan sehingga dikhawatirkan hancur jika diguyur air, maka proses memandikannya diganti dengan tayamum",
+      "Jenazah janin keguguran yang telah berusia lebih dari empat bulan dan sempat menunjukkan tanda kehidupan (menangis/bergerak) saat lahir wajib dimandikan, dikafani, disalatkan, dan dikuburkan",
+      "Jenazah laki-laki dewasa disunahkan dikafani menggunakan tiga helai kain putih yang menutupi seluruh tubuh",
+      "Jenazah perempuan dewasa wajib dikafani menggunakan tepat dua helai kain saja agar tidak berlebihan",
+      "Jenazah muslim yang meninggal dunia di tengah pelayaran kapal laut jauh dari daratan boleh langsung dibuang ke laut tanpa dimandikan maupun disalatkan"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Pernyataan 1, 2, dan 3 benar. Pernyataan 4 salah karena jenazah perempuan disunahkan dikafani lima lapis kain, dan pernyataan 5 salah karena jenazah di kapal laut tetap wajib dimandikan, dikafani, dan disalatkan terlebih dahulu sebelum dilarung jika darurat tidak bisa mencapai daratan."
+  },
+
+  // BENAR / SALAH (37 - 42) -> 5 pernyataan per soal (3 Benar, 2 Salah sesuai kisi-kisi)
+  {
+    number: 37,
+    type: "bs",
+    subMateri: "Taharah",
+    question: "Tentukan apakah setiap pernyataan mengenai klasifikasi air dalam bersuci berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Air mutlak yang jumlahnya mencapai dua kulah atau lebih tidak menjadi najis apabila kejatuhan najis sedikit selama tidak mengubah warna, bau, maupun rasanya.",
+        answer: true
+      },
+      {
+        text: "Air mustakmal dapat dikembalikan statusnya menjadi suci menyucikan dengan cara mendidihkannya di atas kompor selama sepuluh menit.",
+        answer: false
+      },
+      {
+        text: "Penggunaan air musyammas untuk bersuci pada anggota badan dihukumi makruh karena dikhawatirkan menimbulkan dampak kesehatan pada kulit.",
+        answer: true
+      },
+      {
+        text: "Air mutanajis adalah air yang terkena najis dan tetap sah digunakan untuk berwudu apabila jumlahnya kurang dari dua kulah dan warnanya masih jernih.",
+        answer: false
+      },
+      {
+        text: "Air embun, air salju yang mencair, dan air mata air alami termasuk ke dalam tujuh macam air mutlak yang sah untuk bersuci.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 3, dan 5 Benar. Pernyataan 2 Salah (pemanasan tidak mengubah status air mustakmal menjadi suci menyucikan, kecuali digabungkan hingga mencapai dua kulah), dan pernyataan 4 Salah (air kurang dari dua kulah yang terkena najis langsung berstatus mutanajis)."
+  },
+  {
+    number: 38,
+    type: "bs",
+    subMateri: "Salat Jamak dan Qasar",
+    question: "Evaluasilah kebenaran pernyataan-pernyataan mengenai rukhsah salat jamak dan qasar bagi musafir berikut!",
+    statements: [
+      {
+        text: "Salat Zuhur dan salat Asar dapat dikerjakan dengan cara jamak takdim sekaligus qasar masing-masing dua rakaat pada waktu Zuhur.",
+        answer: true
+      },
+      {
+        text: "Status safar seseorang sudah dimulai dan membolehkan qasar salat sejak ia masih berada di dalam kamar rumahnya sebelum melangkah keluar batas desa/kota.",
+        answer: false
+      },
+      {
+        text: "Dalam pelaksanaan jamak takdim, niat jamak harus dihadirkan sebelum salam pada salat yang pertama selesai dikerjakan.",
+        answer: true
+      },
+      {
+        text: "Apabila musafir melakukan perjalanan sejauh 20 km untuk berbelanja ke pusat kota, ia sudah berhak mengqasar seluruh salat fardunya.",
+        answer: false
+      },
+      {
+        text: "Musafir yang berniat menetap (mukim) di suatu kota tujuan selama empat hari penuh atau lebih (tidak termasuk hari datang dan pulang) terputus status musafirnya sehingga tidak lagi boleh mengqasar salat.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 3, dan 5 Benar. Pernyataan 2 Salah (rukhsah safar dimulai setelah melewati batas wilayah tempat tinggal), dan pernyataan 4 Salah (20 km belum mencapai jarak minimal safar ±82 km)."
+  },
+  {
+    number: 39,
+    type: "bs",
+    subMateri: "Zakat Profesi",
+    question: "Tentukan apakah setiap pernyataan mengenai ketentuan zakat profesi berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Kadar zakat profesi ditetapkan sebesar 2,5% dari total penghasilan yang telah memenuhi standar nisab setara 85 gram emas.",
+        answer: true
+      },
+      {
+        text: "Zakat profesi wajib dibayarkan setiap hari Jumat tanpa memperhatikan apakah penghasilan seseorang sudah mencapai nisab atau belum.",
+        answer: false
+      },
+      {
+        text: "Salah satu syarat mutlak wajibnya zakat atas penghasilan profesi adalah harta tersebut diperoleh dari pekerjaan yang halal secara syariat.",
+        answer: true
+      },
+      {
+        text: "Pendekatan penghasilan bruto menghitung zakat 2,5% setelah seluruh gaji dikurangi biaya cicilan rumah mewah dan biaya liburan keluarga.",
+        answer: false
+      },
+      {
+        text: "Penyaluran zakat profesi ditujukan kepada delapan golongan mustahik sebagaimana tercantum dalam QS. At-Taubah ayat 60.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 3, dan 5 Benar. Pernyataan 2 Salah (zakat profesi tetap mensyaratkan tercapainya nisab), dan pernyataan 4 Salah (penghasilan bruto dihitung langsung dari pendapatan kotor tanpa pengurangan biaya)."
+  },
+  {
+    number: 40,
+    type: "bs",
+    subMateri: "Haji dan Umrah",
+    question: "Analisislah kebenaran ketentuan dam (denda) pada pelaksanaan manasik haji dan umrah berikut!",
+    statements: [
+      {
+        text: "Jemaah haji yang memilih skema haji ifrad (mendahulukan haji baru kemudian umrah) tidak dikenai kewajiban membayar dam tamattu'.",
+        answer: true
+      },
+      {
+        text: "Jemaah yang melanggar larangan memakai wewangian saat ihram wajib mengulang seluruh ibadah hajinya dari awal pada tahun berikutnya.",
+        answer: false
+      },
+      {
+        text: "Membunuh hewan buruan darat ketika sedang berihram mewajibkan pembayaran dam berupa hewan ternak yang sepadan dengan hewan yang dibunuh.",
+        answer: true
+      },
+      {
+        text: "Jemaah yang terlanjur melewati miqat makani tanpa niat ihram wajib kembali ke miqat sebelum berihram atau membayar dam isa'ah apabila langsung berihram setelah melewati miqat.",
+        answer: true
+      },
+      {
+        text: "Melakukan hubungan suami istri (jima') sebelum tahalul awal cukup ditebus dengan berpuasa satu hari tanpa merusak keabsahan haji.",
+        answer: false
+      }
+    ],
+    explanation: "Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah (memakai parfum cukup ditebus dengan dam takhyir wa taqdir tanpa membatalkan haji), dan pernyataan 5 Salah (jima' sebelum tahalul awal merusak haji dan wajib dam unta serta qada)."
+  },
+  {
+    number: 41,
+    type: "bs",
+    subMateri: "Makanan Halal dan Penyembelihan",
+    question: "Tentukan apakah pernyataan-pernyataan mengenai kehalalan dan keharaman hewan berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Hewan yang hidup di dua alam (amfibi sejati seperti katak dan buaya) diharamkan untuk dikonsumsi menurut ketentuan jumhur ulama fikih.",
+        answer: true
+      },
+      {
+        text: "Hewan halal yang mati karena tercekik tali (al-munkhaniqah) atau terpukul benda keras (al-mauqudzah) sebelum sempat disembelih secara syar'i berstatus bangkai yang haram dimakan.",
+        answer: true
+      },
+      {
+        text: "Daging sapi yang disembelih secara sengaja tanpa menyebut nama Allah oleh penyembelih yang mengingkari syariat tetap halal dimakan selama pisaunya tajam.",
+        answer: false
+      },
+      {
+        text: "Seluruh jenis hewan bertaring seperti harimau dan serigala menjadi halal dimakan apabila disembelih menghadap kiblat dengan membaca basmalah.",
+        answer: false
+      },
+      {
+        text: "Keledai jinak peliharaan (humur ahliyah) diharamkan untuk dikonsumsi berdasarkan ketetapan Rasulullah saw. pada peristiwa Perang Khaibar.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 5 Benar. Pernyataan 3 Salah (penyembelihan yang sengaja meninggalkan basmalah tidak halal), dan pernyataan 4 Salah (hewan yang haram zatnya tidak menjadi halal meski disembelih)."
+  },
+  {
+    number: 42,
+    type: "bs",
+    subMateri: "Pemulasaran Jenazah",
+    question: "Evaluasilah ketepatan tata cara pemulasaran jenazah dalam berbagai situasi berikut!",
+    statements: [
+      {
+        text: "Apabila terdapat bagian anggota tubuh seorang muslim yang ditemukan terpisah akibat kecelakaan fatal, bagian tubuh tersebut tetap wajib dimandikan, dikafani, disalatkan, dan dikuburkan.",
+        answer: true
+      },
+      {
+        text: "Bangkai hewan peliharaan yang mati wajib disalatkan oleh pemiliknya sebelum dikuburkan di halaman rumah.",
+        answer: false
+      },
+      {
+        text: "Bayi yang lahir dalam keadaan sudah meninggal dunia sebelum sempat menangis atau bernapas (lahir mati) tidak perlu disalatkan, melainkan cukup dimandikan, dikafani, dan dikuburkan.",
+        answer: true
+      },
+      {
+        text: "Saat menyalatkan jenazah laki-laki, posisi imam berdiri sejajar dengan bagian tengah (perut/pinggang) jenazah.",
+        answer: false
+      },
+      {
+        text: "Ketika memandikan jenazah muslim, petugas wajib menutup aurat jenazah dan menyiramkan air suci ke seluruh tubuh secara merata dimulai dari anggota wudu dan sisi kanan.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 3, dan 5 Benar. Pernyataan 2 Salah (salat jenazah hanya berlaku untuk manusia muslim, bukan hewan), dan pernyataan 4 Salah (untuk jenazah laki-laki, imam berdiri sejajar dengan kepala jenazah, sedangkan untuk jenazah perempuan sejajar dengan bagian tengah/pinggang)."
+  }
 ];
 
-window.QUIZ_BANK.SKI = [
-    {
-        id: 'SKI-1', no: 1, topic: 'Kondisi Bangsa Arab Sebelum Islam', level: 'C4', type: 'PG',
-        indicator: 'Disajikan tiga kondisi masyarakat Arab jahiliyah, siswa mampu menganalisis akar masalah yang melatarbelakanginya.',
-        stimulus: 'Masyarakat Arab pra-Islam mengalami tiga kondisi kronis: (1) pemujaan terhadap ratusan berhala di sekitar Ka\'bah, (2) perang antarsuku berkepanjangan seperti Perang Fijar hanya karena persoalan sepele, dan (3) tradisi mengubur bayi perempuan hidup-hidup.',
-        question: 'Akar masalah fundamental yang melatarbelakangi ketiga penyimpangan sosial-keagamaan masyarakat Arab jahiliyah tersebut adalah ....',
-        options: [
-            'Hilangnya ajaran tauhid Nabi Ibrahim a.s. yang tergantikan kemusyrikan serta fanatisme kesukuan yang sempit (\'ashabiyah)',
-            'Ketidakmampuan bangsa Arab dalam menyusun syair sastra dan berdagang lintas negara',
-            'Terisolasinya Jazirah Arab secara total dari peradaban Romawi dan Persia',
-            'Kelebihan populasi perempuan yang menyebabkan kelaparan di seluruh Makkah',
-            'Tidak adanya struktur pemerintahan kerajaan di wilayah Yaman dan Hirah'
-        ],
-        answer: 0,
-        explanation: 'Penyimpangan akidah dari tauhid ke politeisme serta fanatisme kabilah (\'ashabiyah) menjadi akar krisis moral, sosial, dan kemanusiaan pada era Jahiliyah.'
-    },
-    {
-        id: 'SKI-2', no: 2, topic: 'Dakwah Nabi Muhammad Saw. Periode Mekah', level: 'C4', type: 'PG',
-        indicator: 'Disajikan tahapan dakwah Nabi Muhammad Saw., siswa mampu menganalisis penyebab perubahan strategi dakwah.',
-        stimulus: 'Selama kurang lebih tiga tahun awal kenabian, Rasulullah saw. menjalankan dakwah secara sembunyi-sembunyi (sirriyah) di rumah Arqam bin Abi Arqam. Setelah turun wahyu QS. Al-Hijr ayat 94 dan QS. Asy-Syu\'ara ayat 214, strategi dakwah berubah menjadi terang-terangan (jahriyah).',
-        question: 'Analisis penyebab utama perubahan strategi dakwah Nabi Muhammad saw. dari tahap sembunyi-sembunyi menuju terang-terangan adalah ....',
-        options: [
-            'Perintah langsung dari Allah Swt. setelah terbentuknya kader inti (assabiqunal awwalun) yang siap menjadi fondasi penopang dakwah terbuka',
-            'Seluruh pemuka Quraisy telah memeluk Islam secara serentak pada tahun ketiga kenabian',
-            'Keinginan Nabi Muhammad saw. merebut jabatan pimpinan perdagangan Darun Nadwah',
-            'Berakhirnya kekuasaan suku Quraisy di Kota Makkah',
-            'Dukungan militer penuh dari Kerajaan Persia kepada kaum muslimin Makkah'
-        ],
-        answer: 0,
-        explanation: 'Perubahan strategi merupakan tindak lanjut wahyu Allah (QS. Al-Hijr: 94) setelah fondasi kader inti sahabat terbina matang selama tiga tahun pertama.'
-    },
-    {
-        id: 'SKI-3', no: 3, topic: 'Hijrah Nabi Muhammad Saw. ke Madinah', level: 'C4', type: 'PG',
-        indicator: 'Disajikan dua peristiwa hijrah (Habasyah dan Madinah), siswa mampu menganalisis perbedaan tujuan utama keduanya.',
-        stimulus: 'Dalam sejarah dakwah periode Mekah, tercatat dua peristiwa hijrah besar: Hijrah ke Habasyah (tahun ke-5 kenabian) dan Hijrah ke Yatsrib/Madinah (tahun ke-13 kenabian).',
-        question: 'Perbedaan tujuan strategis utama antara Hijrah ke Habasyah dan Hijrah ke Madinah adalah ....',
-        options: [
-            'Hijrah ke Habasyah bertujuan mencari suaka perlindungan akidah dan keselamatan jiwa sementara di negeri yang rajanya adil, sedangkan Hijrah ke Madinah bertujuan membangun pusat kedaulatan masyarakat dan peradaban Islam yang mandiri',
-            'Hijrah ke Habasyah dipimpin langsung oleh Rasulullah saw., sedangkan Hijrah ke Madinah hanya diikuti oleh sepuluh sahabat',
-            'Hijrah ke Habasyah bertujuan memperluas jalur dagang kain, sedangkan Hijrah ke Madinah bertujuan menghindari kelaparan',
-            'Hijrah ke Habasyah bersifat permanen hingga akhir hayat sahabat, sedangkan Hijrah ke Madinah hanya berlangsung satu bulan',
-            'Keduanya memiliki tujuan yang identik tanpa perbedaan strategis sedikit pun'
-        ],
-        answer: 0,
-        explanation: 'Habasyah menjadi tempat suaka sementara menyelamatkan iman sahabat dari penyiksaan Quraisy, sedangkan Madinah adalah basis pembangunan masyarakat Islam berdaulat.'
-    },
-    {
-        id: 'SKI-4', no: 4, topic: 'Perjalanan Dakwah ke Thaif dan Isra\' Mi\'raj', level: 'C4', type: 'PG',
-        indicator: 'Disajikan rangkaian peristiwa tahun kesepuluh kenabian, siswa mampu menganalisis fungsi Isra\' Mi\'raj dalam rangkaian tersebut.',
-        stimulus: 'Pada tahun kesepuluh kenabian (\'Amul Huzni), Rasulullah saw. kehilangan dua pelindung utama (Abu Thalib dan Khadijah r.a.), lalu mengalami penolakan keras serta pelemparan batu saat berdakwah ke Thaif. Tidak lama setelah itu, Allah Swt. memperjalankan beliau dalam peristiwa Isra\' Mi\'raj.',
-        question: 'Fungsi strategis dan spiritual peristiwa Isra\' Mi\'raj dalam rangkaian ujian berat tersebut adalah ....',
-        options: [
-            'Menghibur dan menguatkan mental-spiritual Rasulullah saw. (tasliyah), meneguhkan keyakinan akan kebesaran Allah, serta membawa risalah kewajiban salat lima waktu sebagai mikraj spiritual umat Islam',
-            'Mengungsikan seluruh penduduk Makkah ke Baitul Maqdis dalam satu malam',
-            'Menghentikan seluruh kewajiban ibadah ritual selama masa penindasan Quraisy',
-            'Menjalin perjanjian militer rahasia dengan kaisar Romawi di Yerusalem',
-            'Memindahkan kiblat umat Islam dari Ka\'bah menuju Masjidil Aqsa secara permanen'
-        ],
-        answer: 0,
-        explanation: 'Isra\' Mi\'raj menjadi penguat batin Nabi pasca-\'Amul Huzni dan peristiwa Thaif sekaligus momen pensyariatan salat fardu lima waktu.'
-    },
-    {
-        id: 'SKI-5', no: 5, topic: 'Pembinaan Masyarakat Islam Periode Madinah', level: 'C4', type: 'PG',
-        indicator: 'Disajikan isi Piagam Madinah, siswa mampu menganalisis dasar persatuan masyarakat Madinah.',
-        stimulus: 'Piagam Madinah (Shahifah al-Madinah) menetapkan bahwa kaum Muhajirin, Anshar, dan kabilah-kabilah Yahudi Madinah merupakan satu komunitas warga negara (ummatan wahidah) yang wajib saling membela kota dari serangan luar serta bebas menjalankan ajaran agamanya masing-masing.',
-        question: 'Berdasarkan isi Piagam Madinah tersebut, dasar persatuan masyarakat Madinah yang dibangun Rasulullah saw. adalah ....',
-        options: [
-            'Kesepakatan konstitusional berbasis kesetaraan hak dan kewajiban warga negara, keadilan hukum, penghormatan kebebasan beragama, serta tanggung jawab pertahanan bersama',
-            'Pemaksaan seluruh penduduk nonmuslim untuk berpindah agama dalam waktu tiga hari',
-            'Dominasi mutlak satu kabilah Arab atas seluruh penduduk asli Yatsrib',
-            'Penghapusan seluruh hak kepemilikan harta penduduk lokal Madinah',
-            'Penyerahan kekuasaan politik kepada para pemuka pedagang Quraisy Mekah'
-        ],
-        answer: 0,
-        explanation: 'Piagam Madinah memadukan ikatan ukhuwah Islamiyah dan ukhuwah wathaniyah melalui kontrak sosial yang menjamin keadilan dan kebebasan beragama.'
-    },
-    {
-        id: 'SKI-6', no: 6, topic: 'Pembinaan Masyarakat Islam Periode Madinah', level: 'C4', type: 'PG',
-        indicator: 'Disajikan konflik Aus dan Khazraj, siswa mampu menganalisis faktor diterimanya Nabi Muhammad Saw. sebagai pemersatu.',
-        stimulus: 'Suku Aus dan Suku Khazraj di Yatsrib telah terlibat perang saudara selama puluhan tahun hingga berpuncak pada Perang Bu\'ats yang melelahkan kedua belah pihak. Mereka pun sepakat mengundang Nabi Muhammad saw. melalui Bai\'at Aqabah untuk memimpin dan mendamaikan Yatsrib.',
-        question: 'Faktor utama yang membuat kedua suku yang bermusuhan tersebut menerima kepemimpinan Nabi Muhammad saw. sebagai pemersatu adalah ....',
-        options: [
-            'Posisi Nabi sebagai figur netral di luar faksi Aus maupun Khazraj, reputasi kejujurannya sebagai Al-Amin, serta ajaran tauhid yang menghapus fanatisme kesukuan',
-            'Pasukan bersenjata besar yang dibawa Nabi Muhammad saw. dari Makkah untuk menaklukkan Yatsrib',
-            'Janji Nabi untuk memenangkan Suku Aus dan menyingkirkan Suku Khazraj',
-            'Kekayaan emas berlimpah yang dibagikan Nabi kepada para kepala suku Yatsrib',
-            'Ancaman boikot perdagangan dari Romawi jika mereka menolak kepemimpinan Nabi'
-        ],
-        answer: 0,
-        explanation: 'Kenetralan Nabi dari konflik lokal Aus-Khazraj, integritas pribadi Al-Amin, dan nilai persaudaraan Islam menjawab kebutuhan mendesak warga Yatsrib akan pemimpin adil.'
-    },
-    {
-        id: 'SKI-7', no: 7, topic: 'Peperangan pada Masa Nabi Muhammad Saw.', level: 'C4', type: 'PG',
-        indicator: 'Disajikan kondisi pasukan pada Perang Badar, siswa mampu menganalisis faktor kemenangan pasukan Muslim.',
-        stimulus: 'Pada Perang Badar Kubra (17 Ramadan 2 H), pasukan Muslim hanya berjumlah 313 personel dengan perlengkapan terbatas menghadapi sekitar 1.000 pasukan Quraisy bersenjata lengkap. Namun, pasukan Muslim berhasil meraih kemenangan gemilang.',
-        question: 'Analisis faktor kunci di balik kemenangan pasukan Muslim pada Perang Badar adalah ....',
-        options: [
-            'Kekuatan iman dan doa yang tulus, ketepatan strategi taktis penguasaan sumber mata air Badar atas saran Hubab bin Mundzir, disiplin komando, serta pertolongan Allah Swt.',
-            'Keunggulan jumlah pasukan berkuda Muslim yang tiga kali lipat lebih banyak dari Quraisy',
-            'Bantuan pasukan bayaran dari Kerajaan Romawi Timur di perbatasan Syam',
-            'Pasukan Quraisy mengundurkan diri sebelum pertempuran dimulai tanpa perlawanan',
-            'Penggunaan meriam berat oleh pasukan kaum muslimin'
-        ],
-        answer: 0,
-        explanation: 'Kemenangan Badar merupakan perpaduan tawakal/pertolongan Allah, soliditas moral pasukan beriman, dan strategi penguasaan sumber air yang brilian.'
-    },
-    {
-        id: 'SKI-8', no: 8, topic: 'Peperangan pada Masa Nabi Muhammad Saw.', level: 'C4', type: 'PG',
-        indicator: 'Disajikan kejadian pada Perang Uhud, siswa mampu menyimpulkan pelajaran utama dari peristiwa tersebut.',
-        stimulus: 'Pada fase awal Perang Uhud (3 H), pasukan Muslim sebenarnya sudah berhasil memukul mundur barisan Quraisy. Namun, sebagian besar pasukan pemanah di Bukit Rumat meninggalkan pos mereka untuk mengambil harta rampasan perang (ghanimah) meskipun telah diperingatkan Nabi saw. agar tidak turun dalam kondisi apa pun, sehingga Khalid bin Walid memanfaatkan celah itu untuk menyerang dari belakang.',
-        question: 'Pelajaran strategis utama yang dapat disimpulkan dari peristiwa Perang Uhud adalah ....',
-        options: [
-            'Ketaatan dan disiplin terhadap instruksi pemimpin serta pengendalian diri dari godaan duniawi (ghanimah) merupakan syarat mutlak menjaga kemenangan bersama',
-            'Jumlah pasukan yang lebih sedikit tidak akan pernah mampu menghadapi musuh di medan terbuka',
-            'Pasukan pemanah tidak diperlukan dalam peperangan di daerah perbukitan',
-            'Kemenangan awal di medan tempur sudah menjamin hasil akhir tanpa perlu kewaspadaan',
-            'Strategi bertahan di kota selalu lebih buruk daripada bertempur di luar kota'
-        ],
-        answer: 0,
-        explanation: 'Tragedi Uhud membuktikan bahwa ketidakdisiplinan terhadap arahan pimpinan dan tergiur keuntungan sesaat dapat membalikkan kemenangan menjadi kekalahan.'
-    },
-    {
-        id: 'SKI-9', no: 9, topic: 'Peperangan pada Masa Nabi Muhammad Saw.', level: 'C4', type: 'PG',
-        indicator: 'Disajikan kondisi Perang Khandaq, siswa mampu menganalisis alasan efektivitas strategi parit.',
-        stimulus: 'Menghadapi koalisi 10.000 pasukan Ahzab yang mengepung Madinah pada tahun 5 H, Rasulullah saw. menerima usul Salman Al-Farisi untuk menggali parit besar (khandaq) di sisi utara Madinah yang terbuka.',
-        question: 'Alasan utama strategi penggalian parit (khandaq) tersebut sangat efektif melumpuhkan serangan pasukan Ahzab adalah ....',
-        options: [
-            'Sisi lain Madinah sudah terlindungi benteng alami perbukitan batu vulkanik (harrah) dan permukiman padat, sementara parit lebar mematahkan keunggulan utama pasukan kavaleri berkuda Quraisy dan memicu kejenuhan logistik pengepung',
-            'Parit tersebut diisi air laut merah sehingga menenggelamkan seluruh pasukan musuh',
-            'Pasukan Ahzab tidak memiliki senjata panah sama sekali',
-            'Penggalian parit memaksa pasukan Quraisy berdamai dalam waktu satu hari',
-            'Strategi parit digunakan untuk memindahkan seluruh penduduk Madinah keluar kota'
-        ],
-        answer: 0,
-        explanation: 'Topografi Madinah yang dikelilingi perbukitan batu di sisi timur-barat membuat serangan frontal hanya mungkin dari utara; parit mematahkan taktik serangan cepat kavaleri Arab.'
-    },
-    {
-        id: 'SKI-10', no: 10, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C4', type: 'PG',
-        indicator: 'Disajikan keputusan Abu Bakar memberangkatkan pasukan Usamah, siswa mampu menganalisis maksud keputusan tersebut.',
-        stimulus: 'Sesaat setelah wafatnya Rasulullah saw., kondisi Madinah masih bergejolak akibat munculnya nabi palsu dan kelompok murtad. Meski banyak sahabat menyarankan penundaan, Khalifah Abu Bakar Ash-Shiddiq tetap memberangkatkan pasukan pimpinan Usamah bin Zaid ke perbatasan Syam.',
-        question: 'Analisis maksud strategis di balik ketegasan Khalifah Abu Bakar tetap memberangkatkan pasukan Usamah adalah ....',
-        options: [
-            'Menjalankan wasiat langsung Rasulullah saw. tanpa keraguan sekaligus mengirim pesan ketangguhan bahwa negara Islam tetap kokoh dan berwibawa pasca-wafatnya Nabi',
-            'Mengosongkan Kota Madinah dari seluruh pasukan pelindung ibu kota',
-            'Menghindari perundingan dengan para pemuka suku di Makkah',
-            'Memindahkan pusat pemerintahan kekhalifahan ke wilayah perbatasan Romawi',
-            'Mencari keuntungan harta rampasan perang untuk mengisi kas pribadi khalifah'
-        ],
-        answer: 0,
-        explanation: 'Keberangkatan pasukan Usamah menunjukkan komitmen mutlak terhadap perintah Nabi sekaligus membuktikan kepada kabilah-kabilah Arab bahwa kekuatan Madinah tetap solid.'
-    },
-    {
-        id: 'SKI-11', no: 11, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C4', type: 'PG',
-        indicator: 'Disajikan peristiwa Perang Yamamah, siswa mampu menganalisis hubungan sebab-akibat penghimpunan Al-Qur\'an pada masa Abu Bakar.',
-        stimulus: 'Dalam Perang Yamamah (11 H) melawan gerakan nabi palsu Musailamah Al-Kadzdzab, gugur sekitar 70 sahabat penghafal Al-Qur\'an (qurra\'). Peristiwa ini mendorong Umar bin Khattab mengusulkan penghimpunan Al-Qur\'an kepada Khalifah Abu Bakar.',
-        question: 'Hubungan sebab-akibat langsung antara Perang Yamamah dan kebijakan kodifikasi (jam\'ul Qur\'an) pada masa Abu Bakar adalah ....',
-        options: [
-            'Gugurnya puluhan penghafal Al-Qur\'an menimbulkan kekhawatiran hilangnya sebagian hafalan Al-Qur\'an apabila tidak segera dihimpun dari catatan pelepah kurma, tulang, dan hafalan sahabat ke dalam satu mushaf terverifikasi',
-            'Seluruh naskah tertulis Al-Qur\'an terbakar habis dalam pertempuran di wilayah Yamamah',
-            'Pasukan Musailamah berhasil merebut catatan wahyu milik Zaid bin Tsabit',
-            'Abu Bakar ingin mengubah susunan surat dalam Al-Qur\'an sesuai urutan turunnya',
-            'Umar bin Khattab melarang umat Islam menghafal Al-Qur\'an di luar kepala'
-        ],
-        answer: 0,
-        explanation: 'Syahidnya para huffaz di Perang Yamamah menjadi pemicu utama proyek kodifikasi Al-Qur\'an pertama oleh tim yang diketuai Zaid bin Tsabit.'
-    },
-    {
-        id: 'SKI-12', no: 12, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C4', type: 'PG',
-        indicator: 'Disajikan peristiwa tahkim pada Perang Shiffin, siswa mampu menganalisis akibat peristiwa tersebut bagi persatuan umat.',
-        stimulus: 'Pada Perang Shiffin (37 H), pihak Mu\'awiyah bin Abi Sufyan mengangkat mushaf Al-Qur\'an di ujung tombak untuk mengajak perundingan damai (tahkim/arbitrase), yang kemudian diterima oleh Khalifah Ali bin Abi Thalib demi menghentikan pertumpahan darah sesama muslim.',
-        question: 'Akibat langsung dari diterimanya peristiwa tahkim tersebut terhadap keutuhan barisan pendukung Ali bin Abi Thalib adalah ....',
-        options: [
-            'Pecahnya barisan pendukung Ali karena munculnya kelompok Khawarij yang memisahkan diri dan mengafirkan pihak-pihak yang menerima tahkim',
-            'Seluruh wilayah Syam dan Mesir langsung tunduk kembali kepada pemerintahan Kufah',
-            'Berakhirnya seluruh konflik politik di dunia Islam secara permanen',
-            'Mu\'awiyah bin Abi Sufyan mengundurkan diri dari jabatan gubernur Syam',
-            'Bersatunya seluruh kabilah Arab tanpa perbedaan pendapat politik'
-        ],
-        answer: 0,
-        explanation: 'Peristiwa tahkim memicu lahirnya faksi ekstrem Khawarij yang keluar dari barisan Ali bin Abi Thalib dan memperdalam polarisasi politik umat Islam.'
-    },
-    {
-        id: 'SKI-13', no: 13, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C4', type: 'PG',
-        indicator: 'Disajikan sikap Abu Bakar terhadap pembangkang zakat, siswa mampu menganalisis alasan sikap tegas tersebut.',
-        stimulus: 'Beberapa kabilah Arab menyatakan tetap menjalankan salat setelah Nabi saw. wafat, tetapi menolak membayar zakat kepada pemerintahan Khalifah Abu Bakar. Abu Bakar menegaskan akan memerangi siapa pun yang memisahkan kewajiban salat dan zakat.',
-        question: 'Alasan syar\'i dan kenegaraan di balik sikap tegas Khalifah Abu Bakar terhadap para pembangkang zakat tersebut adalah ....',
-        options: [
-            'Zakat merupakan rukun Islam yang tidak terpisahkan dari salat sekaligus instrumen keadilan sosial dan kedaulatan baitul mal negara; membiarkan pembangkangan berarti meruntuhkan sendi agama dan otoritas hukum negara',
-            'Abu Bakar membutuhkan dana zakat untuk membangun istana megah di pusat Madinah',
-            'Para pembangkang zakat telah membayar pajak dua kali lipat kepada kekaisaran Persia',
-            'Kewajiban zakat hanya berlaku khusus pada tahun pertama pemerintahan Abu Bakar',
-            'Umar bin Khattab memaksa Abu Bakar untuk melancarkan ekspansi wilayah'
-        ],
-        answer: 0,
-        explanation: 'Abu Bakar memandang zakat sebagai hak harta yang ditetapkan Allah (haqqul mal) dan pilar ekonomi umat yang tidak boleh ditawar atau dipisahkan dari rukun Islam lainnya.'
-    },
-    {
-        id: 'SKI-14', no: 14, topic: 'Hijrah Nabi Muhammad Saw. ke Madinah', level: 'C5', type: 'PG',
-        indicator: 'Disajikan pernyataan bahwa hijrah adalah bentuk menyerah, siswa mampu menilai kebenaran pernyataan tersebut berdasarkan persiapan hijrah.',
-        stimulus: 'Seorang penulis menganggap bahwa keputusan Nabi Muhammad saw. berhijrah dari Makkah ke Madinah merupakan bentuk sikap menyerah dan melarikan diri dari kegagalan dakwah.',
-        question: 'Penilaian historis yang paling tepat untuk membantah anggapan tersebut berdasarkan fakta persiapan hijrah Nabi adalah ....',
-        options: [
-            'Anggapan tersebut keliru karena hijrah dirancang melalui perencanaan matang selama bertahun-tahun—mulai dari Bai\'at Aqabah I dan II, pengiriman duta dakwah Mush\'ab bin Umair, pemilihan rute selatan yang tidak terduga, hingga pengaturan logistik—sebagai manuver strategis membangun basis peradaban baru',
-            'Anggapan tersebut benar karena Nabi Muhammad saw. tidak pernah lagi kembali ke Kota Makkah hingga akhir hayatnya',
-            'Anggapan tersebut benar karena kaum muslimin meninggalkan Makkah tanpa persiapan dan tanpa tujuan wilayah',
-            'Anggapan tersebut keliru karena Nabi berhijrah dengan membawa pasukan perang untuk menghancurkan Yatsrib',
-            'Anggapan tersebut benar karena dakwah Islam berhenti total setelah peristiwa hijrah'
-        ],
-        answer: 0,
-        explanation: 'Hijrah bukanlah pelarian panik, melainkan strategi transformasi dakwah terukur yang diawali diplomasi Bai\'at Aqabah dan pembinaan awal warga Madinah.'
-    },
-    {
-        id: 'SKI-15', no: 15, topic: 'Hijrah Nabi Muhammad Saw. ke Madinah', level: 'C5', type: 'PG',
-        indicator: 'Disajikan pembagian peran pada malam hijrah, siswa mampu menilai ketepatan pembagian peran tersebut.',
-        stimulus: 'Pada malam keberangkatan hijrah ke Madinah, Ali bin Abi Thalib menggantikan posisi tidur Nabi, Abu Bakar mendampingi perjalanan, Abdullah bin Abu Bakar memantau informasi intelijen Quraisy di Makkah, Asma\' binti Abu Bakar mengantar logistik makanan ke Gua Tsur, dan Abdullah bin Uraiqith menjadi penunjuk jalan.',
-        question: 'Evaluasi yang paling tepat mengenai manajemen pembagian peran dalam operasi hijrah tersebut adalah ....',
-        options: [
-            'Pembagian peran tersebut sangat tepat dan profesional karena memadukan keberanian pemuda, kerahasiaan informasi, ketahanan logistik, serta pemanfaatan keahlian geografis lokal secara terkoordinasi',
-            'Pembagian peran tersebut tidak efektif karena melibatkan terlalu banyak anggota keluarga',
-            'Penunjukan Abdullah bin Uraiqith membuktikan kaum muslimin tidak memiliki kemampuan navigasi',
-            'Penggantian posisi tidur oleh Ali bin Abi Thalib dilakukan tanpa persetujuan dan perencanaan',
-            'Pengiriman logistik oleh Asma\' binti Abu Bakar dilakukan secara terbuka di siang hari'
-        ],
-        answer: 0,
-        explanation: 'Manajemen tim hijrah menunjukkan prinsip delegation of authority berbasis kompetensi: intelijen, logistik rahasia, pengelabuan musuh, dan navigasi gurun.'
-    },
-    {
-        id: 'SKI-16', no: 16, topic: 'Perjalanan Dakwah ke Thaif dan Isra\' Mi\'raj', level: 'C5', type: 'PG',
-        indicator: 'Disajikan penilaian kritikus terhadap perjalanan dakwah ke Thaif, siswa mampu menilai ketepatan penilaian tersebut.',
-        stimulus: 'Seorang pengamat sejarah menilai bahwa perjalanan dakwah Nabi Muhammad saw. ke Thaif sepenuhnya sia-sia karena beliau justru diusir dan dilempari batu oleh penduduk Bani Tsaqif.',
-        question: 'Evaluasi yang paling tepat terhadap penilaian pengamat tersebut adalah ....',
-        options: [
-            'Penilaian tersebut tidak tepat; secara jangka pendek dakwah di Thaif memang ditolak, namun sikap pemaaf Nabi yang menolak tawaran malaikat penjaga gunung untuk menghancurkan Thaif kelak berbuah masuk Islamnya seluruh penduduk Thaif secara sukarela setelah Fathu Makkah',
-            'Penilaian tersebut sepenuhnya benar karena penduduk Thaif tidak pernah memeluk Islam sepanjang sejarah',
-            'Penilaian tersebut benar karena Rasulullah saw. membalas kekerasan penduduk Thaif dengan kutukan keras',
-            'Penilaian tersebut tidak tepat karena Nabi berhasil menaklukkan Thaif pada hari yang sama',
-            'Penilaian tersebut benar karena setelah peristiwa Thaif Nabi menghentikan seluruh aktivitas dakwah'
-        ],
-        answer: 0,
-        explanation: 'Kelembutan dan doa kebaikan Nabi bagi keturunan penduduk Thaif merupakan investasi dakwah jangka panjang yang membuahkan keislaman Bani Tsaqif pada tahun 9 H.'
-    },
-    {
-        id: 'SKI-17', no: 17, topic: 'Pembinaan Masyarakat Islam Periode Madinah', level: 'C5', type: 'PG',
-        indicator: 'Disajikan sikap Abdurrahman bin Auf terhadap tawaran Sa\'ad bin Rabi\', siswa mampu menilai ketepatan sikap tersebut.',
-        stimulus: 'Saat dipersaudarakan di Madinah, Sa\'ad bin Rabi\' (sahabat Anshar yang kaya) menawarkan separuh hartanya kepada Abdurrahman bin Auf (sahabat Muhajirin). Namun, Abdurrahman bin Auf mendoakan keberkahan bagi keluarga dan harta Sa\'ad lalu berkata, "Tunjukkan saja kepadaku di mana letak pasar."',
-        question: 'Penilaian etis dan ekonomis yang paling tepat terhadap sikap Abdurrahman bin Auf tersebut adalah ....',
-        options: [
-            'Sikap tersebut sangat mulia dan visioner karena menjaga kehormatan diri (\'iffah), menghindari ketergantungan pada bantuan, serta menggerakkan kemandirian ekonomi produktif di pasar Madinah',
-            'Sikap tersebut kurang bijaksana karena menolak rezeki yang sudah halal diberikan',
-            'Sikap tersebut menunjukkan kurangnya rasa persaudaraan di antara kaum Muhajirin dan Anshar',
-            'Sikap tersebut bertujuan memonopoli seluruh perdagangan kurma di pasar Madinah',
-            'Sikap tersebut hanya berlaku bagi sahabat yang tidak memiliki keluarga di Makkah'
-        ],
-        answer: 0,
-        explanation: 'Abdurrahman bin Auf mencontohkan etos kemandirian wirausaha dan menjaga kehormatan diri tanpa memanfaatkan kedermawanan saudaranya secara berlebihan.'
-    },
-    {
-        id: 'SKI-18', no: 18, topic: 'Pembinaan Masyarakat Islam Periode Madinah', level: 'C5', type: 'PG',
-        indicator: 'Disajikan pendapat tentang relevansi Piagam Madinah bagi Indonesia, siswa mampu menilai ketepatan pendapat tersebut.',
-        stimulus: 'Sebuah opini menyatakan bahwa Piagam Madinah memiliki relevansi historis dan filosofis yang kuat dengan kehidupan berbangsa di Indonesia yang majemuk.',
-        question: 'Alasan paling tepat yang membenarkan pendapat tentang relevansi Piagam Madinah bagi Indonesia adalah ....',
-        options: [
-            'Piagam Madinah meletakkan prinsip persatuan dalam keberagaman suku dan agama, supremasi hukum yang adil bagi semua golongan, serta gotong royong membela tanah air yang selaras dengan nilai Pancasila dan Bhinneka Tunggal Ika',
-            'Piagam Madinah mengharuskan penyeragaman bahasa daerah dan adat istiadat di seluruh wilayah negara',
-            'Piagam Madinah menghapuskan hak-hak sipil kelompok minoritas dalam kehidupan sosial',
-            'Piagam Madinah menetapkan sistem pemerintahan monarki absolut turun-temurun',
-            'Piagam Madinah hanya mengatur tata cara ibadah ritual di dalam masjid'
-        ],
-        answer: 0,
-        explanation: 'Konsep ummatan wahidah, perlindungan hak minoritas, toleransi beragama, dan keadilan hukum dalam Piagam Madinah selaras dengan semangat kebangsaan Indonesia.'
-    },
-    {
-        id: 'SKI-19', no: 19, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C5', type: 'PG',
-        indicator: 'Disajikan penunjukan Umar bin Khattab oleh Abu Bakar, siswa mampu menilai alasan kebijakan suksesi tersebut.',
-        stimulus: 'Menjelang wafatnya pada tahun 13 H, Khalifah Abu Bakar melakukan musyawarah dengan para sahabat senior (seperti Abdurrahman bin Auf dan Utsman bin Affan) sebelum menuliskan wasiat penunjukan Umar bin Khattab sebagai penggantinya.',
-        question: 'Penilaian paling tepat mengenai kebijakan suksesi yang ditempuh Abu Bakar tersebut adalah ....',
-        options: [
-            'Kebijakan tersebut sangat bijaksana karena mencegah potensi perpecahan politik saat pasukan Islam sedang bertempur di front Syam dan Persia, sekaligus tetap melalui konsultasi dengan para tokoh sahabat bukan atas dasar hubungan darah',
-            'Kebijakan tersebut merupakan praktik dinasti keluarga karena Umar adalah putra kandung Abu Bakar',
-            'Kebijakan tersebut ditolak oleh seluruh kaum muslimin di Kota Madinah',
-            'Kebijakan tersebut dilakukan tanpa meminta pandangan satu pun sahabat senior',
-            'Kebijakan tersebut bertentangan dengan kemaslahatan stabilitas negara Islam'
-        ],
-        answer: 0,
-        explanation: 'Abu Bakar memilih Umar karena kompetensi kepemimpinannya dan mengkonsultasikannya terlebih dahulu dengan tokoh sahabat demi menjaga stabilitas negara.'
-    },
-    {
-        id: 'SKI-20', no: 20, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C5', type: 'PG',
-        indicator: 'Disajikan pemindahan ibu kota ke Kufah oleh Ali bin Abi Thalib, siswa mampu menilai alasan kebijakan tersebut.',
-        stimulus: 'Pada masa pemerintahannya, Khalifah Ali bin Abi Thalib memindahkan pusat pemerintahan dari Madinah ke Kota Kufah di Irak.',
-        question: 'Evaluasi strategis yang paling tepat mengenai alasan kebijakan pemindahan ibu kota ke Kufah tersebut adalah ....',
-        options: [
-            'Kufah memiliki posisi geografis yang lebih sentral untuk mengendalikan gejolak di wilayah timur (Basrah, Persia) maupun mengawasi pergerakan oposisi di Syam, serta menjadi basis dukungan kuat bagi pemerintahan Ali',
-            'Kota Madinah mengalami bencana gempa bumi yang menghancurkan seluruh bangunan masjid',
-            'Ali bin Abi Thalib ingin menghapus nilai sejarah Kota Madinah sebagai kota hijrah Nabi',
-            'Kufah merupakan kota kelahiran Ali bin Abi Thalib dan seluruh anggota keluarganya',
-            'Madinah sudah diserahkan kembali kepada para pemuka suku Quraisy nonmuslim'
-        ],
-        answer: 0,
-        explanation: 'Secara geopolitik, Kufah berada di posisi strategis antara Syam, Hijaz, dan Persia sehingga memudahkan koordinasi keamanan dan administrasi wilayah luas.'
-    },
-    {
-        id: 'SKI-21', no: 21, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C5', type: 'PG',
-        indicator: 'Disajikan anggapan bahwa Abu Bakar tidak toleran, siswa mampu menilai ketepatan anggapan tersebut.',
-        stimulus: 'Sebagian kalangan keliru menilai bahwa sikap tegas Khalifah Abu Bakar dalam Perang Riddah menunjukkan karakter pemimpin yang tidak toleran terhadap perbedaan pendapat.',
-        question: 'Evaluasi yang paling tepat untuk meluruskan anggapan keliru tersebut adalah ....',
-        options: [
-            'Anggapan tersebut keliru; Perang Riddah bukan pemaksaan keyakinan terhadap warga nonmuslim, melainkan penegakan hukum terhadap pemberontak bersenjata, nabi palsu, dan pembangkang zakat yang mengancam eksistensi negara, sementara terhadap nonmuslim damai Abu Bakar memerintahkan perlindungan penuh',
-            'Anggapan tersebut benar karena Abu Bakar memaksa seluruh penduduk Nasrani dan Yahudi masuk Islam',
-            'Anggapan tersebut benar karena Abu Bakar melarang sahabat menyampaikan pendapat di masjid',
-            'Anggapan tersebut keliru karena Perang Riddah sebenarnya tidak pernah terjadi di Jazirah Arab',
-            'Anggapan tersebut benar karena Abu Bakar langsung menyerang setiap kabilah tanpa mengirim utusan damai'
-        ],
-        answer: 0,
-        explanation: 'Abu Bakar terlebih dahulu mengirim utusan dakwah/diplomasi dan tetap menjamin hak warga nonmuslim damai (dhimmi); tindakan militer hanya diarahkan pada pemberontak bersenjata.'
-    },
-    {
-        id: 'SKI-22', no: 22, topic: 'Pembinaan Masyarakat Islam Periode Madinah', level: 'C6', type: 'PG',
-        indicator: 'Disajikan rencana "Pekan Toleransi" di sekolah, siswa mampu merancang program yang sesuai dengan nilai-nilai Piagam Madinah.',
-        stimulus: 'OSIS madrasah akan menyelenggarakan kegiatan "Pekan Toleransi dan Kebinekaan" untuk menanamkan nilai-nilai Piagam Madinah kepada seluruh peserta didik.',
-        question: 'Rancangan program kegiatan yang paling mencerminkan substansi nilai Piagam Madinah adalah ....',
-        options: [
-            'Forum dialog lintas budaya antarsiswa, pakta anti-perundungan berbasis kesetaraan hak, serta proyek bakti sosial kolaboratif membersihkan fasilitas umum bersama masyarakat sekitar',
-            'Lomba debat untuk membuktikan bahwa hanya satu daerah asal siswa yang paling unggul',
-            'Pembentukan kelompok piket kelas berdasarkan kesamaan suku dan bahasa daerah saja',
-            'Kegiatan upacara seremonial tanpa melibatkan partisipasi aktif siswa dari berbagai kelas',
-            'Penggalangan dana khusus untuk siswa berprestasi akademik saja'
-        ],
-        answer: 0,
-        explanation: 'Piagam Madinah menekankan kesetaraan warga, penghormatan perbedaan, perlindungan dari kezaliman, dan kerja sama menjaga kepentingan bersama.'
-    },
-    {
-        id: 'SKI-23', no: 23, topic: 'Hijrah Nabi Muhammad Saw. ke Madinah', level: 'C6', type: 'PG',
-        indicator: 'Disajikan rencana pembuatan infografis, siswa mampu menyusun urutan peristiwa dari Mekah ke Madinah secara kronologis.',
-        stimulus: 'Tim desain mading kelas akan membuat infografis kronologi perjalanan Hijrah Nabi Muhammad saw. dari Makkah menuju Madinah tahun 622 M.',
-        question: 'Urutan tahapan peristiwa hijrah yang paling tepat dan kronologis untuk dicantumkan dalam infografis adalah ....',
-        options: [
-            'Bai\'at Aqabah II → Rencana pembunuhan Quraisy di Darun Nadwah → Keberangkatan malam hari & bersembunyi 3 malam di Gua Tsur → Menyusuri jalur pesisir Laut Merah → Singgah di Quba & mendirikan Masjid Quba → Tiba di Yatsrib/Madinah',
-            'Bersembunyi di Gua Tsur → Bai\'at Aqabah I → Mendirikan Masjid Nabawi → Perang Badar → Singgah di Quba',
-            'Singgah di Quba → Keberangkatan dari rumah Nabi → Bersembunyi di Gua Hira → Bai\'at Aqabah II → Tiba di Madinah',
-            'Bai\'at Aqabah I → Perjanjian Hudaibiyah → Bersembunyi di Gua Tsur → Mendirikan Masjid Quba → Tiba di Madinah',
-            'Tiba di Madinah → Singgah di Quba → Bersembunyi di Gua Tsur → Bai\'at Aqabah II → Rencana Darun Nadwah'
-        ],
-        answer: 0,
-        explanation: 'Kronologi hijrah 622 M: Bai\'at Aqabah II → Makar Darun Nadwah → Gua Tsur (3 malam) → Jalur pesisir Laut Merah → Quba (Masjid Quba) → Madinah.'
-    },
-    {
-        id: 'SKI-24', no: 24, topic: 'Kepemimpinan Khulafaur Rasyidin', level: 'C6', type: 'PG',
-        indicator: 'Disajikan kebutuhan kode etik ketua OSIS, siswa mampu merumuskan kode etik yang meneladani Khulafaurrasyidin.',
-        stimulus: 'Majelis Perwakilan Kelas (MPK) merumuskan Kode Etik Ketua OSIS dengan meneladani pidato pelantikan Khalifah Abu Bakar Ash-Shiddiq ("Jika aku berbuat baik bantulah aku, jika aku keliru luruskanlah aku") serta keteladanan Khulafaurrasyidin lainnya.',
-        question: 'Rumusan butir kode etik yang paling tepat mencerminkan keteladanan kepemimpinan Khulafaurrasyidin adalah ....',
-        options: [
-            'Ketua OSIS wajib terbuka terhadap kritik konstruktif anggota, mengelola kas organisasi secara transparan dan amanah, serta mengutamakan musyawarah dalam setiap keputusan',
-            'Ketua OSIS berhak mengubah anggaran organisasi secara sepihak tanpa pertanggungjawaban rapat',
-            'Kritik terhadap kebijakan ketua OSIS dilarang keras demi menjaga wibawa pimpinan',
-            'Jabatan ketua OSIS diprioritaskan untuk menguntungkan kelompok pertemanan dekat',
-            'Seluruh keputusan program kerja diambil sendiri oleh ketua tanpa melibatkan pengurus lain'
-        ],
-        answer: 0,
-        explanation: 'Kepemimpinan Khulafaurrasyidin berlandaskan amanah, akuntabilitas publik, keterbukaan terhadap koreksi, keadilan, dan musyawarah (syura).'
-    },
-    {
-        id: 'SKI-25', no: 25, topic: 'Pembinaan Masyarakat Islam Periode Madinah', level: 'C6', type: 'PG',
-        indicator: 'Disajikan rencana pembangunan masjid madrasah, siswa mampu merancang fungsi masjid yang meneladani Masjid Nabawi.',
-        stimulus: 'Panitia pengembangan madrasah merancang optimalisasi fungsi masjid madrasah agar tidak hanya digunakan untuk salat berjamaah, tetapi juga meneladani peran multifungsi Masjid Nabawi pada masa Rasulullah saw.',
-        question: 'Rancangan program optimalisasi masjid madrasah yang paling sesuai dengan keteladanan Masjid Nabawi adalah ....',
-        options: [
-            'Menjadikan masjid sebagai pusat ibadah berjamaah, ruang kajian ilmu dan literasi keislaman (inspirasi Suffah), pusat pembinaan karakter serta musyawarah kegiatan sosial siswa',
-            'Mengunci pintu masjid di luar waktu salat Zuhur agar tidak digunakan siswa berdiskusi ilmu',
-            'Menjadikan ruang utama masjid sebagai tempat transaksi jual beli komersial setiap hari',
-            'Melarang kegiatan belajar mengajar dan pembinaan akhlak di area serambi masjid',
-            'Membatasi akses masjid hanya bagi pengurus inti saja'
-        ],
-        answer: 0,
-        explanation: 'Pada masa Rasulullah saw., Masjid Nabawi berfungsi sebagai pusat ibadah, pusat pendidikan (Ashabus Suffah), balai musyawarah umat, dan pusat solidaritas sosial.'
-    },
-    {
-        id: 'SKI-26', no: 26, topic: 'Persaudaraan Muhajirin dan Anshar', level: 'C6', type: 'PGK',
-        indicator: 'Disajikan kebutuhan adaptasi siswa baru, siswa mampu memilih semua rancangan program yang meneladani persaudaraan Muhajirin dan Anshar.',
-        stimulus: 'Banyak siswa baru kelas X yang berasal dari luar kota dan mengalami kesulitan beradaptasi dengan lingkungan madrasah dan asrama.',
-        question: 'Pilih SEMUA rancangan program OSIS yang meneladani semangat persaudaraan (mu\'akhah) kaum Muhajirin dan Anshar!',
-        options: [
-            'Program "Kakak Asuh / Sahabat Pendamping" yang memasangkan siswa lama dengan siswa baru untuk membantu orientasi belajar dan lingkungan',
-            'Gerakan berbagi buku pelajaran bekas layak pakai dan perlengkapan belajar bagi siswa perantau yang membutuhkan',
-            'Pembentukan kelompok belajar lintas asal daerah agar tercipta rasa kekeluargaan tanpa membeda-bedakan latar belakang',
-            'Memisahkan tempat duduk dan kegiatan siswa perantau dari siswa lokal selama satu tahun penuh'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Persaudaraan Muhajirin dan Anshar diwujudkan melalui empati nyata, berbagi sumber daya, pendampingan adaptasi, dan penghapusan sekat asal daerah.'
-    },
-    {
-        id: 'SKI-27', no: 27, topic: 'Musyawarah Saqifah Bani Sa\'idah', level: 'C6', type: 'PGK',
-        indicator: 'Disajikan rencana pemilihan ketua organisasi siswa, siswa mampu memilih semua unsur mekanisme pemilihan yang meneladani musyawarah Saqifah Bani Sa\'idah.',
-        question: 'Pilih SEMUA unsur mekanisme pemilihan ketua organisasi siswa yang meneladani nilai positif musyawarah Saqifah Bani Sa\'idah!',
-        options: [
-            'Menghadirkan perwakilan dari seluruh elemen kelas/organisasi secara inklusif untuk bermusyawarah sebelum kekosongan kepemimpinan berlarut-larut',
-            'Menyampaikan argumentasi pemilihan calon pemimpin secara terbuka berdasarkan rekam jejak, integritas, dan kapabilitas',
-            'Menyepakati hasil keputusan musyawarah secara lapang dada melalui bai\'at/komitmen dukungan bersama demi persatuan organisasi',
-            'Memaksakan calon dari satu kelompok tertentu melalui intimidasi tanpa membuka ruang dialog'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Peristiwa Saqifah Bani Sa\'idah mencerminkan percepatan penyelesaian suksesi, dialog terbuka antarkelompok (Muhajirin-Anshar), serta komitmen persatuan pascakeputusan.'
-    },
-    {
-        id: 'SKI-28', no: 28, topic: 'Strategi Perang Khandaq dalam Mitigasi Sekolah', level: 'C6', type: 'PGK',
-        indicator: 'Disajikan ancaman banjir tahunan di sekolah, siswa mampu memilih semua rancangan strategi yang meneladani strategi Khandaq.',
-        stimulus: 'Lingkungan madrasah kerap terancam luapan air banjir dari saluran utama saat curah hujan tinggi setiap akhir tahun.',
-        question: 'Pilih SEMUA rancangan strategi mitigasi sekolah yang meneladani prinsip strategi Perang Khandaq!',
-        options: [
-            'Menggali dan memperdalam saluran drainase/parit resapan di sisi rawan luapan air untuk mengalihkan aliran banjir sebelum masuk ke area kelas',
-            'Melibatkan seluruh warga madrasah secara gotong royong dan terbagi dalam kelompok kerja efektif sebagaimana pembagian sektor penggalian khandaq oleh Nabi saw.',
-            'Menerima ide kreatif dari seluruh siswa dan warga sekolah tanpa memandang senioritas (meneladani keterbukaan Nabi menerima usul Salman Al-Farisi)',
-            'Menunggu air banjir masuk ke ruang kelas terlebih dahulu baru mencari solusi'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Strategi Khandaq mengajarkan antisipasi defensif berbasis rekayasa lingkungan (parit), keterbukaan terhadap ide inovatif, dan kerja tim gotong royong.'
-    },
-    {
-        id: 'SKI-29', no: 29, topic: 'Hikmah Hijrah dalam Pidato 1 Muharram', level: 'C6', type: 'PGK',
-        indicator: 'Disajikan penyusunan pidato peringatan 1 Muharram, siswa mampu memilih semua poin hikmah hijrah yang tepat.',
-        question: 'Pilih SEMUA poin pesan utama yang tepat untuk dimasukkan ke dalam naskah pidato peringatan Tahun Baru Islam 1 Muharram tentang hikmah hijrah!',
-        options: [
-            'Hijrah bermakna transformasi diri menuju akhlak, disiplin ilmu, dan kontribusi sosial yang lebih baik dari waktu ke waktu',
-            'Keberhasilan perubahan besar membutuhkan perencanaan strategis, kerja sama tim yang solid, dan tawakal kepada Allah Swt.',
-            'Ukhuwah (persaudaraan) dan persatuan di atas keberagaman merupakan fondasi utama kemajuan umat dan bangsa',
-            'Peringatan 1 Muharram semata-mata bertujuan mengenang kesedihan tanpa perlu melakukan perbaikan perilaku masa kini'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Makna hijrah mencakup hijrah makaniyah (historis) dan hijrah maknawiyah (perpindahan menuju nilai, prestasi, dan akhlak yang lebih mulia).'
-    },
-    {
-        id: 'SKI-30', no: 30, topic: 'Perbedaan Strategi Dakwah Mekah dan Madinah', level: 'C4', type: 'PGK',
-        indicator: 'Disajikan perbedaan strategi dakwah di Mekah dan Madinah, siswa mampu menganalisis pernyataan yang benar mengenai perbedaan tersebut.',
-        question: 'Pilih SEMUA pernyataan analisis yang BENAR mengenai perbedaan fokus dan strategi dakwah Nabi Muhammad saw. pada periode Mekah dan periode Madinah!',
-        options: [
-            'Pada periode Mekah, fokus utama dakwah adalah penanaman akidah tauhid, pemurnian akhlak, dan kesabaran menghadapi tekanan tanpa perlawanan fisik',
-            'Pada periode Madinah, fokus dakwah meluas pada pembangunan pranata sosial-politik, hukum syariat muamalah, persaudaraan masyarakat, serta diplomasi kenegaraan',
-            'Ayat-ayat Al-Qur\'an periode Mekah (Makkiyah) umumnya bernada tegas tentang ketauhidan dan hari akhir, sedangkan ayat Madaniyah banyak memuat rincian hukum sosial dan kenegaraan',
-            'Pada periode Mekah Rasulullah saw. sudah membentuk angkatan perang untuk menaklukkan negeri-negeri di luar Jazirah Arab'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Periode Mekah (13 tahun) berfokus pada fondasi tauhid dan ketahanan mental, sedangkan periode Madinah (10 tahun) berfokus pada pembangunan tatanan masyarakat dan negara.'
-    },
-    {
-        id: 'SKI-31', no: 31, topic: 'Tantangan Pemerintahan Abu Bakar dan Ali', level: 'C4', type: 'BS',
-        indicator: 'Disajikan tantangan pemerintahan Abu Bakar dan Ali, siswa mampu menganalisis benar atau salah pernyataan mengenai perbandingan keduanya.',
-        stimulus: 'Evaluasilah lima pernyataan analisis perbandingan tantangan masa kekhalifahan Abu Bakar Ash-Shiddiq dan Ali bin Abi Thalib berikut:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan perbandingan tersebut!',
-        statements: [
-            { text: 'Khalifah Abu Bakar menghadapi tantangan utama berupa gerakan kemurtadan (riddah), kemunculan nabi palsu, serta kelompok pembangkang zakat di awal masa transisi kepemimpinan.', answer: true },
-            { text: 'Khalifah Ali bin Abi Thalib menghadapi konflik internal politik yang kompleks seperti Perang Jamal, Perang Shiffin, serta munculnya kelompok ekstrem Khawarij.', answer: true },
-            { text: 'Baik Abu Bakar maupun Ali sama-sama berjuang keras mempertahankan keutuhan dan persatuan wilayah kekhalifahan Islam dari ancaman perpecahan.', answer: true },
-            { text: 'Masa pemerintahan Khalifah Ali bin Abi Thalib sepenuhnya terbebas dari konflik internal sehingga seluruh fokusnya diarahkan pada penaklukan Eropa Barat.', answer: false },
-            { text: 'Khalifah Abu Bakar membiarkan para nabi palsu menyebarkan ajarannya secara bebas demi menghindari pertempuran.', answer: false }
-        ],
-        explanation: 'Abu Bakar fokus menumpas fitnah riddah dan mengonsolidasikan Jazirah Arab, sedangkan Ali menghadapi ujian berat perpecahan politik internal pasca-terbunuhnya Utsman.'
-    },
-    {
-        id: 'SKI-32', no: 32, topic: 'Evaluasi Kemenangan Perang Badar', level: 'C5', type: 'BS',
-        indicator: 'Disajikan kemenangan pada Perang Badar, siswa mampu menilai benar atau salah pernyataan mengenai faktor kemenangan tersebut.',
-        stimulus: 'Evaluasilah lima pernyataan berikut mengenai faktor-faktor kemenangan kaum muslimin dalam Perang Badar Kubra (2 H):',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Rasulullah saw. membuka ruang musyawarah taktis dengan menerima saran Hubab bin Mundzir untuk menempatkan pasukan di mata air terdekat dengan musuh dan menutup sumur lainnya.', answer: true },
-            { text: 'Soliditas komando pasukan Muslim dalam satu barisan rapi (shaf) memberikan keunggulan disiplin dibanding pasukan Quraisy yang bertempur secara individualistis.', answer: true },
-            { text: 'Munajat doa Rasulullah saw. yang khusyuk sebelum pertempuran menguatkan keyakinan spiritual para sahabat akan pertolongan Allah Swt.', answer: true },
-            { text: 'Pasukan Muslim menang karena jumlah prajurit mereka lebih dari 3.000 orang dengan baju zirah lengkap.', answer: false },
-            { text: 'Rasulullah saw. menolak seluruh masukan strategi dari para sahabat sebelum Perang Badar dimulai.', answer: false }
-        ],
-        explanation: 'Pasukan Muslim hanya berjumlah 313 orang, dan Nabi saw. justru bermusyawarah serta menerima usul taktis Hubab bin Mundzir.'
-    },
-    {
-        id: 'SKI-33', no: 33, topic: 'Evaluasi Relevansi Piagam Madinah', level: 'C5', type: 'BS',
-        indicator: 'Disajikan evaluasi relevansi Piagam Madinah, siswa mampu menilai benar atau salah pernyataan mengenai relevansinya bagi masyarakat Indonesia yang majemuk.',
-        stimulus: 'Evaluasilah lima pernyataan berikut mengenai nilai-nilai Piagam Madinah dalam konteks kehidupan masyarakat Indonesia:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
-        statements: [
-            { text: 'Pasal-pasal kebebasan beragama dan perlindungan hak warga nonmuslim dalam Piagam Madinah relevan dengan jaminan kebebasan beragama dalam Pasal 29 UUD NRI Tahun 1945.', answer: true },
-            { text: 'Prinsip penyelesaian sengketa secara adil melalui hukum yang disepakati bersama mencegah tindakan main hakim sendiri di masyarakat majemuk.', answer: true },
-            { text: 'Semangat bela negara bersama dalam menghadapi ancaman eksternal pada Piagam Madinah selaras dengan konsep pertahanan rakyat semesta di Indonesia.', answer: true },
-            { text: 'Piagam Madinah mengajarkan bahwa warga berbeda keyakinan tidak boleh bekerja sama dalam kegiatan sosial kemasyarakatan.', answer: false },
-            { text: 'Relevansi Piagam Madinah telah berakhir sejak abad ke-7 Masehi dan tidak memiliki nilai universal bagi tata kelola negara modern.', answer: false }
-        ],
-        explanation: 'Piagam Madinah merupakan konstitusi tertulis pertama yang menjunjung tinggi pluralisme, keadilan hukum, dan kerja sama warga lintas agama.'
-    },
-    {
-        id: 'SKI-34', no: 34, topic: 'Naskah Drama Malam Hijrah', level: 'C6', type: 'BS',
-        indicator: 'Disajikan penyusunan naskah drama "Malam Hijrah", siswa mampu menyusun adegan dengan menentukan benar atau salah pernyataan yang sesuai fakta sejarah.',
-        stimulus: 'Tim teater sekolah menyusun naskah drama sejarah berjudul "Malam Hijrah". Evaluasilah kesesuaian lima rancangan adegan berikut dengan fakta sejarah!',
-        question: 'Tentukan Benar atau Salah kesesuaian setiap adegan naskah drama tersebut dengan fakta sejarah!',
-        statements: [
-            { text: 'Adegan Ali bin Abi Thalib mengenakan selimut hijau Hadrami milik Rasulullah saw. dan berbaring di tempat tidur Nabi untuk mengelabui pemuda Quraisy yang mengepung rumah.', answer: true },
-            { text: 'Adegan Rasulullah saw. keluar dari rumah sambil menaburkan segenggam pasir dan membaca awal Surah Yasin sehingga para pengepung tidak menyadari kepergian beliau.', answer: true },
-            { text: 'Adegan Rasulullah saw. dan Abu Bakar bersembunyi di Gua Tsur yang terletak di sebelah selatan Makkah (berlawanan arah dari Madinah) selama tiga malam.', answer: true },
-            { text: 'Adegan Rasulullah saw. langsung menunggang kuda menuju utara ke arah Madinah pada malam itu juga tanpa singgah di gua mana pun.', answer: false },
-            { text: 'Adegan Umar bin Khattab menyembunyikan keberangkatannya secara diam-diam di tengah malam tanpa berani memberi tahu pemuka Quraisy.', answer: false }
-        ],
-        explanation: 'Umar bin Khattab justru berhijrah secara terang-terangan di siang bolong setelah bertawaf dan menantang pemuka Quraisy di Ka\'bah.'
-    },
-    {
-        id: 'SKI-35', no: 35, topic: 'Poster Keteladanan Khulafaurrasyidin', level: 'C6', type: 'BS',
-        indicator: 'Disajikan penyusunan poster "Keteladanan Khulafaurrasyidin", siswa mampu menentukan benar atau salah pernyataan mengenai pasangan tokoh dan keteladanannya.',
-        stimulus: 'Dalam penyusunan poster edukasi "Keteladanan Khulafaurrasyidin", evaluasilah ketepatan lima pasangan tokoh dan prestasi/keteladanannya berikut:',
-        question: 'Tentukan Benar atau Salah untuk setiap pasangan tokoh dan keteladanannya berikut!',
-        statements: [
-            { text: 'Abu Bakar Ash-Shiddiq — Keteguhan iman (Ash-Shiddiq), kedermawanan total untuk dakwah, serta prakarsa penghimpunan mushaf Al-Qur\'an pertama.', answer: true },
-            { text: 'Umar bin Khattab — Ketegasan menegakkan keadilan hukum (Al-Faruq), kesederhanaan pemimpin, serta penetapan kalender Hijriah dan reformasi birokrasi diwan.', answer: true },
-            { text: 'Utsman bin Affan — Kedermawanan luar biasa (membeli Sumur Raumah & membiayai pasukan Tabuk) serta standarisasi penulisan Mushaf Utsmani untuk menyatukan bacaan umat.', answer: true },
-            { text: 'Ali bin Abi Thalib — Kebijaksanaan ilmu pengetahuan (Babul \'Ilmi), keberanian membela kebenaran, serta pengembangan dasar ilmu nahwu bahasa Arab.', answer: true },
-            { text: 'Utsman bin Affan — Pemindahan ibu kota kekhalifahan dari Madinah ke Kota Kufah dan penetapan awal kalender Hijriah.', answer: false }
-        ],
-        explanation: 'Penetapan kalender Hijriah dilakukan oleh Khalifah Umar bin Khattab, sedangkan pemindahan ibu kota ke Kufah dilakukan oleh Khalifah Ali bin Abi Thalib.'
-    }
-];
-
+/* ==========================================================================
+   BANK SOAL AKIDAH AKHLAK KELAS X (30 SOAL: 16 PG, 7 PGK, 7 B-S)
+   ========================================================================== */
 window.QUIZ_BANK.AAK = [
-    {
-        id: 'AAK-1', no: 1, topic: 'Akidah: Sifat Salbiyah Allah', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan tentang sifat wajib Allah murid mampu menentukan yang termasuk sifat salbiyah (baqa\', wahdaniyah).',
-        stimulus: 'Segala makhluk di alam semesta pasti mengalami kerusakan dan kebinasaan, sedangkan Allah Swt. Maha Kekal selamanya serta Maha Esa dalam zat, sifat, dan perbuatan-Nya tanpa sekutu.',
-        question: 'Dua sifat wajib Allah Swt. yang tergambar dalam pernyataan tersebut dan termasuk kategori sifat SALBIYAH adalah ....',
-        options: [
-            'Baqa\' dan Wahdaniyah',
-            'Wujud dan Qudrat',
-            'Ilmu dan Hayat',
-            'Kaunuhu Qadiran dan Kaunuhu \'Aliman',
-            'Sama\' dan Bashar'
-        ],
-        answer: 0,
-        explanation: 'Sifat salbiyah (menafikan sifat tidak layak bagi Allah) berjumlah lima: Qidam, Baqa\', Mukhalafatu lil hawaditsi, Qiyamuhu binafsihi, dan Wahdaniyah.'
-    },
-    {
-        id: 'AAK-2', no: 2, topic: 'Akidah: Cara Mengenal Allah (Ma\'rifatullah)', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan tentang sifat wajib Allah, murid mampu menentukan cara mengenal Allah.',
-        stimulus: 'Seorang pelajar merenungi keteraturan orbit planet, struktur atom yang presisi, serta kehidupan makhluk di Bumi, lalu menyimpulkan bahwa alam semesta yang teratur ini mustahil ada tanpa Pencipta Yang Maha Ada (Wujud), Maha Kuasa (Qudrat), dan Maha Mengetahui (\'Ilmu).',
-        question: 'Cara mengenal Allah Swt. (ma\'rifatullah) yang ditempuh pelajar tersebut melalui perenungan tanda-tanda ciptaan-Nya di alam semesta disebut pendekatan ....',
-        options: [
-            'Ayat kauniyah dan penalaran akal sehat (dalil aqli) yang selaras dengan dalil naqli',
-            'Taklid buta tanpa menggunakan akal pikiran sama sekali',
-            'Pemujaan terhadap benda-benda langit sebagai perantara',
-            'Pengingkaran terhadap hukum sebab-akibat di alam semesta',
-            'Spekulasi khayalan tanpa berlandaskan wahyu Al-Qur\'an'
-        ],
-        answer: 0,
-        explanation: 'Mengenal Allah ditempuh dengan memadukan dalil naqli (Al-Qur\'an dan Hadis) serta dalil aqli melalui tadabur ayat-ayat kauniyah ciptaan-Nya.'
-    },
-    {
-        id: 'AAK-3', no: 3, topic: 'Akidah: Sifat Jaiz Allah', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan tentang Sifat Jaiz Allah murid mampu menentukan sifat Jaiz.',
-        stimulus: 'Allah Swt. berkehendak menganugerahkan kesehatan dan kekayaan kepada sebagian hamba-Nya serta menguji sebagian lainnya dengan sakit atau keterbatasan rezeki sesuai hikmah kebijaksanaan-Nya, tanpa ada satu pun pihak yang dapat memaksa-Nya.',
-        question: 'Sifat Jaiz bagi Allah Swt. yang sesuai dengan ilustrasi tersebut adalah ....',
-        options: [
-            'Fi\'lu kulli mumkinin au tarkuhu (kebebasan mutlak Allah untuk memperbuat segala sesuatu yang mungkin atau meninggalkannya)',
-            'Wujuduhu ta\'ala (kewajiban adanya zat Allah Swt.)',
-            'Mumatsalatuhu lil hawaditsi (keserupaan Allah dengan makhluk baru)',
-            'Ihtiyajuhu ila ghairihi (ketergantungan Allah kepada makhluk)',
-            'Kewajiban Allah memenuhi seluruh keinginan hamba tanpa hikmah'
-        ],
-        answer: 0,
-        explanation: 'Sifat jaiz Allah hanya satu, yaitu fi\'lu kulli mumkinin au tarkuhu (berbuat segala sesuatu yang mungkin atau tidak memperbuatnya atas kehendak-Nya sendiri).'
-    },
-    {
-        id: 'AAK-4', no: 4, topic: 'Akidah: Sifat Qidam dalam QS. Al-Hadid: 3', level: 'C3', type: 'PG',
-        indicator: 'Disajikan QS al-Hadid ayat 3, murid mampu menentukan kandungan ayat tsb yang berkaitan dengan sifat Qidam.',
-        stimulus: 'Perhatikan firman Allah Swt. dalam QS. Al-Hadid ayat 3: "Huwal-awwalu wal-akhiru wazh-zhahiru wal-bathinu wa huwa bikulli syai\'in \'alim" (Dialah Yang Awal dan Yang Akhir, Yang Zahir dan Yang Batin; dan Dia Maha Mengetahui segala sesuatu).',
-        question: 'Kandungan lafaz "Huwal-Awwalu" (Dialah Yang Awal) pada ayat tersebut menegaskan bahwa Allah Swt. memiliki sifat wajib ....',
-        options: [
-            'Qidam (Terdahulu tanpa ada permulaan dan mendahului segala sesuatu yang diciptakan)',
-            'Huduts (Baru dan memiliki awal penciptaan)',
-            'Fana\' (Mengalami kerusakan pada akhir zaman)',
-            'Ta\'addud (Berbilang dalam ketuhanan)',
-            'Bukmun (Bisu tidak berfirman)'
-        ],
-        answer: 0,
-        explanation: 'Al-Awwal bermakna Allah telah ada sebelum segala sesuatu ada tanpa permulaan, yang merupakan makna hakiki sifat Qidam.'
-    },
-    {
-        id: 'AAK-5', no: 5, topic: 'Akidah: Sifat Mustahil Ta\'addud', level: 'C3', type: 'PG',
-        indicator: 'Disajikan ayat terkait sifat mustahil Allah, murid mampu menentukan kandungan ayat tsb yang berkaitan dengan sifat mustahil Allah (ta\'adud).',
-        stimulus: 'Firman Allah Swt. dalam QS. Al-Anbiya ayat 22: "Lau kana fihima alihatun illallahu lafasadata" (Sekiranya ada di langit dan di bumi tuhan-tuhan selain Allah, tentulah keduanya itu telah rusak binasa).',
-        question: 'Ayat tersebut merupakan dalil naqli sekaligus aqli yang menafikan sifat mustahil bagi Allah Swt., yaitu ....',
-        options: [
-            'Ta\'addud (berbilang / lebih dari satu tuhan), yang merupakan kebalikan dari sifat wajib Wahdaniyah',
-            'Adam (tiada), yang merupakan kebalikan dari sifat wajib Wujud',
-            '\'Ajzun (lemah), yang merupakan kebalikan dari sifat wajib Qudrat',
-            'Jahlun (bodoh), yang merupakan kebalikan dari sifat wajib \'Ilmu',
-            'Mautun (mati), yang merupakan kebalikan dari sifat wajib Hayat'
-        ],
-        answer: 0,
-        explanation: 'Andai ada banyak tuhan (ta\'addud), pasti terjadi pertentangan kehendak yang merusak keteraturan alam; hal ini membuktikan wajibnya sifat Wahdaniyah (Maha Esa).'
-    },
-    {
-        id: 'AAK-6', no: 6, topic: 'Akidah: Sifat Ma\'ani (Bashar)', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan tentang Sifat wajib Allah murid mampu menentukan sifat wajib yang termasuk sifat ma\'ani (bashar).',
-        stimulus: 'Meskipun seseorang berada di ruang gelap gulita tanpa sorotan kamera maupun pengawasan manusia lain, ia tetap menjaga kejujuran karena meyakini Allah Swt. Maha Melihat segala perbuatan hamba-Nya sekecil apa pun.',
-        question: 'Sifat wajib Allah yang tergolong dalam kelompok sifat MA\'ANI pada ilustrasi tersebut adalah ....',
-        options: ['Bashar (Maha Melihat)', 'Sama\' (Maha Mendengar)', 'Kalam (Maha Berfirman)', 'Qidam (Terdahulu)', 'Baqa\' (Kekal)'],
-        answer: 0,
-        explanation: 'Sifat ma\'ani berjumlah tujuh: Qudrat, Iradat, \'Ilmu, Hayat, Sama\', Bashar (Maha Melihat), dan Kalam.'
-    },
-    {
-        id: 'AAK-7', no: 7, topic: 'Akidah: Sifat Ma\'ani (Kalam)', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan tentang Sifat wajib Allah murid mampu menentukan sifat wajib yang termasuk sifat ma\'ani (kalam).',
-        stimulus: 'Allah Swt. menurunkan wahyu kitab-kitab suci kepada para rasul-Nya serta berbicara langsung kepada Nabi Musa a.s. di Bukit Thur tanpa membutuhkan alat ucap atau pita suara seperti makhluk.',
-        question: 'Sifat wajib dalam kelompok sifat MA\'ANI yang ditunjukkan oleh pernyataan tersebut adalah ....',
-        options: ['Kalam (Maha Berfirman)', 'Iradat (Maha Berkehendak)', 'Hayat (Maha Hidup)', 'Wujud (Ada)', 'Kaunuhu Mutakalliman (sifat ma\'nawiyah)'],
-        answer: 0,
-        explanation: 'Kalam adalah sifat ma\'ani Allah (berfirman secara sempurna tanpa huruf dan suara makhluk), sedangkan Kaunuhu Mutakalliman adalah sifat ma\'nawiyah-nya.'
-    },
-    {
-        id: 'AAK-8', no: 8, topic: 'Akhlak Terpuji: Hikmah', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan murid mampu menentukan makna hikmah.',
-        stimulus: 'Dalam menghadapi perbedaan pendapat saat diskusi kelompok, seorang siswa mampu memilih kata-kata yang santun, tepat waktu dalam menyampaikan solusi, serta menempatkan kebenaran ilmu pada porsi yang semestinya.',
-        question: 'Perilaku menempatkan sesuatu secara tepat pada tempatnya berdasarkan ilmu yang benar dan akal sehat tersebut merupakan makna akhlak terpuji ....',
-        options: ['Hikmah', 'Syaja\'ah', 'Iffah', 'Qana\'ah', 'Tawadhu\''],
-        answer: 0,
-        explanation: 'Hikmah adalah kebijaksanaan memadukan ilmu dan amal sehingga mampu mengetahui kebenaran serta menempatkan segala sesuatu pada tempatnya dengan tepat.'
-    },
-    {
-        id: 'AAK-9', no: 9, topic: 'Akhlak Terpuji: Syaja\'ah Fikriyah', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan, murid mampu menentukan contoh syaja\'ah fikriyah.',
-        question: 'Manakah di antara perilaku berikut yang merupakan contoh nyata penerapan SYAJA\'AH FIKRIYAH (keberanian intelektual/berpikir) di lingkungan madrasah?',
-        options: [
-            'Berani menyampaikan pendapat ilmiah dan koreksi konstruktif secara santun dalam forum diskusi kelas meskipun berbeda dari pandangan mayoritas',
-            'Berani berkelahi secara fisik di luar pagar sekolah untuk membela teman yang bersalah',
-            'Berani melanggar peraturan tata tertib madrasah demi terlihat hebat',
-            'Berani menyontek saat ujian berlangsung tanpa rasa takut',
-            'Berani menyebarkan rumor yang belum terverifikasi di media sosial'
-        ],
-        answer: 0,
-        explanation: 'Syaja\'ah fikriyah adalah keberanian akal dan nurani dalam menyuarakan kebenaran, gagasan ilmiah, dan kritik membangun secara bertanggung jawab.'
-    },
-    {
-        id: 'AAK-10', no: 10, topic: 'Akhlak Terpuji: Macam-macam Adil (\'Adalah)', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pernyataan, murid mampu menentukan macam-macam Adil.',
-        stimulus: 'Seorang siswa menjaga pola tidur teratur, mengonsumsi makanan halal dan bergizi, serta menyeimbangkan waktu belajar dan ibadah agar tubuh serta jiwanya tidak terzalimi.',
-        question: 'Perilaku tersebut merupakan wujud penerapan sikap adil dalam kategori ....',
-        options: [
-            'Adil terhadap diri sendiri',
-            'Adil terhadap orang lain/sesama manusia',
-            'Adil terhadap lingkungan alam',
-            'Adil dalam memutuskan perkara hukum',
-            'Adil dalam pembagian warisan'
-        ],
-        answer: 0,
-        explanation: 'Macam-macam adil meliputi adil kepada Allah Swt., adil terhadap diri sendiri (memenuhi hak jasmani dan rohani secara proporsional), adil terhadap sesama manusia, dan adil terhadap makhluk lain.'
-    },
-    {
-        id: 'AAK-11', no: 11, topic: 'Akhlak Terpuji: Analisis Syaja\'ah', level: 'C4', type: 'PG',
-        indicator: 'Disajikan pernyataan tentang akhlak terpuji, murid mampu menganalisis penerapan perilaku syaja\'ah dalam kehidupan sehari-hari.',
-        stimulus: 'Saat pelaksanaan ujian akhir semester, Fadli menyadari dirinya lupa menghafal satu rumus penting, sementara lembar jawaban teman di sebelahnya terbuka jelas. Fadli memilih tetap mengerjakan semampunya dengan jujur daripada menyontek.',
-        question: 'Analisis nilai syaja\'ah yang tampak pada sikap Fadli dalam situasi tersebut adalah ....',
-        options: [
-            'Syaja\'ah nafsiyah, yaitu keberanian mengendalikan hawa nafsu sendiri dan kesiapan menanggung risiko nilai apa adanya demi mempertahankan integritas kejujuran',
-            'Tahawwur (kenekatan tanpa perhitungan) karena mengabaikan peluang mendapatkan nilai tinggi',
-            'Jubun (sifat pengecut) karena takut ditegur oleh pengawas ruangan',
-            'Ghadhab (luapan amarah) terhadap soal ujian yang dianggap sulit',
-            'Riya\' agar dipuji oleh teman-teman satu ruangan'
-        ],
-        answer: 0,
-        explanation: 'Syaja\'ah bukan sekadar berani di medan tempur, melainkan keberanian moral menundukkan ego dan hawa nafsu sendiri demi kejujuran (syaja\'ah nafsiyah).'
-    },
-    {
-        id: 'AAK-12', no: 12, topic: 'Adab: Berbakti kepada Kedua Orang Tua', level: 'C3', type: 'PG',
-        indicator: 'Disajikan sebuah narasi, murid mampu menentukan adab terhadap kedua orang tua.',
-        stimulus: 'Ketika ibu sedang memberikan nasihat tentang kedisiplinan waktu belajar, Naufal menyimak dengan penuh perhatian, menundukkan pandangan penuh hormat, tidak menyela pembicaraan, dan menjawab dengan tutur kata lembut (qaulan karima).',
-        question: 'Perilaku Naufal tersebut mencerminkan pengamalan adab kepada kedua orang tua berupa ....',
-        options: [
-            'Merendahkan diri dengan kasih sayang (tawadhu\') dan bertutur kata mulia serta sopan di hadapan orang tua',
-            'Membantah nasihat orang tua dengan nada suara lebih tinggi',
-            'Menunjukkan ekspresi kesal dan mengucapkan keluhan saat dinasihati',
-            'Menunda perintah kebaikan dari orang tua tanpa alasan syar\'i',
-            'Membanding-bandingkan perhatian orang tua sendiri dengan orang tua teman'
-        ],
-        answer: 0,
-        explanation: 'QS. Al-Isra ayat 23–24 memerintahkan anak agar bertutur kata mulia (qaulan karima), tidak membentak, dan merendahkan sayap kasih sayang kepada orang tua.'
-    },
-    {
-        id: 'AAK-13', no: 13, topic: 'Adab: Adab terhadap Guru menurut Imam Al-Ghazali', level: 'C3', type: 'PG',
-        indicator: 'Disajikan sebuah narasi, murid mampu menentukan adab terhadap guru menurut Imam Al Ghozali.',
-        stimulus: 'Dalam kitab Ihya\' \'Ulumiddin dan Bidayatul Hidayah, Imam Al-Ghazali menjelaskan beberapa adab murid terhadap guru, di antaranya mendahului mengucapkan salam, tidak banyak bertanya hal yang tidak bermanfaat saat guru lelah, serta menyimak pelajaran dengan takzim.',
-        question: 'Adab murid terhadap guru menurut Imam Al-Ghazali ketika mendapati perbedaan pandangan atau kekeliruan teknis dari guru adalah ....',
-        options: [
-            'Memperbaiki atau mengonfirmasi dengan cara paling halus, santun, dan penuh penghormatan tanpa mempermalukan guru di hadapan umum',
-            'Menyoraki dan menyalahkan guru secara keras di depan seluruh siswa di kelas',
-            'Membicarakan kekurangan guru di grup percakapan kelas',
-            'Berhenti menghormati guru dan mengabaikan seluruh pelajaran yang disampaikan',
-            'Langsung meninggalkan ruang kelas tanpa meminta izin'
-        ],
-        answer: 0,
-        explanation: 'Imam Al-Ghazali menekankan bahwa murid hendaknya menjaga kehormatan guru, sabar menyimak penjelasannya, dan bertanya atau mengklarifikasi dengan penuh kesantunan.'
-    },
-    {
-        id: 'AAK-14', no: 14, topic: 'Adab: Kandungan QS. Luqman Ayat 15', level: 'C3', type: 'PG',
-        indicator: 'Disajikan QS Luqman ayat 15, murid mampu menentukan kandungan ayat tsb yang berkaitan dengan adab terhadap orang tua.',
-        stimulus: 'QS. Luqman ayat 15 menegaskan: "Dan jika keduanya memaksamu untuk mempersekutukan dengan Aku sesuatu yang tidak ada pengetahuanmu tentang itu, maka janganlah kamu mengikuti keduanya, dan pergaulilah keduanya di dunia dengan baik..."',
-        question: 'Prinsip utama adab seorang anak terhadap orang tua yang terkandung dalam QS. Luqman ayat 15 adalah ....',
-        options: [
-            'Tidak menaati perintah orang tua apabila mengajak kepada kemusyrikan atau kemaksiatan, namun tetap wajib mempergauli dan berbuat baik kepada keduanya dalam urusan dunia secara santun',
-            'Wajib menaati seluruh perintah orang tua termasuk apabila disuruh meninggalkan salat fardu',
-            'Memutuskan hubungan silaturahmi sepenuhnya jika orang tua memiliki perbedaan pandangan',
-            'Bersikap kasar dan menolak merawat orang tua yang sudah lanjut usia',
-            'Mengabaikan nasihat kebaikan orang tua dengan dalih kebebasan pribadi'
-        ],
-        answer: 0,
-        explanation: 'Ketaatan kepada makhluk (termasuk orang tua) dibatasi oleh ketaatan kepada Allah, namun kewajiban berbuat baik (ihsan) dalam hubungan duniawi tetap berlaku.'
-    },
-    {
-        id: 'AAK-15', no: 15, topic: 'Adab: Dominasi Adab atas Kecerdasan Ilmu', level: 'C3', type: 'PG',
-        indicator: 'Disajikan sebuah narasi, murid mampu menentukan dominasi adab/akhlak dalam kesuksesan siswa dibanding kecerdasan.',
-        stimulus: 'Para ulama salaf seperti Imam Malik rahimahullah berpesan kepada muridnya: "Pelajarilah adab sebelum engkau mempelajari ilmu." Banyak siswa yang cerdas secara akademik, namun keberkahan dan kesuksesan sejatinya ditentukan oleh keluhuran adabnya.',
-        question: 'Alasan utama mengapa adab/akhlak memiliki posisi lebih dominan dalam menentukan keberhasilan sejati seorang penuntut ilmu dibanding kecerdasan intelektual semata adalah ....',
-        options: [
-            'Adab membimbing kecerdasan ilmu agar digunakan untuk kemaslahatan, melahirkan keridaan guru serta orang tua, dan mencegah kesombongan intelektual yang merusak diri maupun masyarakat',
-            'Kecerdasan akademik tidak diperlukan sama sekali dalam menuntut ilmu pengetahuan',
-            'Siswa yang beradab tidak perlu belajar dan berusaha mempersiapkan ujian',
-            'Adab hanya berfungsi untuk mendapatkan pujian nilai dari wali kelas',
-            'Ilmu pengetahuan hanya dapat dipahami oleh orang yang tidak pernah bertanya'
-        ],
-        answer: 0,
-        explanation: 'Ilmu tanpa adab dapat menjerumuskan pada kesombongan dan penyalahgunaan kepandaian, sedangkan adab menjadikan ilmu berkah dan bermanfaat.'
-    },
-    {
-        id: 'AAK-16', no: 16, topic: 'Kisah Teladan: Nabi Luth a.s.', level: 'C2', type: 'PG',
-        indicator: 'Disajikan gambaran perilaku umat nabi luth yang menyimpang diazab oleh Allah, murid mampu menunjukan pesan moral dari kisah nabi luth.',
-        stimulus: 'Penduduk Kota Sodom pada masa Nabi Luth a.s. melakukan penyimpangan seksual sesama jenis (homoseksual), merampok musafir, dan menolak seruan dakwah Nabi Luth hingga akhirnya Allah Swt. menurunkan azab hujan batu panas dan membalikkan negeri mereka.',
-        question: 'Pesan moral utama yang dapat dipetik dari kisah Nabi Luth a.s. dan kaum Sodom tersebut adalah ....',
-        options: [
-            'Wajib menjaga fitrah kesucian diri, menjauhi perilaku penyimpangan seksual serta kemaksiatan sosial, dan istikamah menegakkan amar ma\'ruf nahi munkar meskipun berada di lingkungan yang rusak',
-            'Sikap diam membiarkan kemaksiatan merajalela demi menjaga kenyamanan pergaulan',
-            'Ketaatan pada hukum Allah hanya berlaku apabila mayoritas masyarakat menyetujuinya',
-            'Azab Allah hanya menimpa bangsa-bangsa terdahulu dan tidak relevan sebagai pelajaran masa kini',
-            'Hubungan kekerabatan darah otomatis menyelamatkan seseorang dari azab meskipun ia mendukung kemaksiatan (seperti istri Nabi Luth)'
-        ],
-        answer: 0,
-        explanation: 'Kisah Nabi Luth mengajarkan pentingnya menjaga fitrah kemanusiaan, keteguhan dakwah di tengah lingkungan menyimpang, serta keselamatan hanya diraih dengan iman dan amal saleh.'
-    },
-    {
-        id: 'AAK-17', no: 17, topic: 'Akidah: Sifat Salbiyah (PGX)', level: 'C3', type: 'PGX',
-        indicator: 'Disajikan pernyataan tentang Sifat wajib Allah murid mampu menentukan yang termasuk sifat salbiyah (baqa\', wahdaniyah).',
-        question: 'Pilih semua sifat wajib Allah Swt. di bawah ini yang termasuk dalam kelompok sifat SALBIYAH!',
-        options: [
-            'Qidam (Terdahulu tanpa permulaan) dan Baqa\' (Maha Kekal)',
-            'Mukhalafatu lil hawaditsi (Berbeda dengan seluruh makhluk baru)',
-            'Qiyamuhu binafsihi (Berdiri sendiri tidak butuh bantuan) dan Wahdaniyah (Maha Esa)',
-            'Qudrat (Maha Kuasa) dan Iradat (Maha Berkehendak)'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Lima sifat salbiyah adalah Qidam, Baqa\', Mukhalafatu lil hawaditsi, Qiyamuhu binafsihi, dan Wahdaniyah. Sedangkan Qudrat dan Iradat termasuk sifat ma\'ani.'
-    },
-    {
-        id: 'AAK-18', no: 18, topic: 'Akhlak Terpuji: Macam-macam Adil (PGX)', level: 'C3', type: 'PGX',
-        indicator: 'Disajikan pernyataan, murid mampu menentukan macam-macam Adil.',
-        question: 'Pilih semua pernyataan yang BENAR mengenai penerapan macam-macam sikap adil (\'adalah) dalam Islam!',
-        options: [
-            'Adil kepada Allah Swt. diwujudkan dengan mengesakan-Nya dan tidak menyekutukan-Nya dengan sesuatu pun',
-            'Adil kepada diri sendiri diwujudkan dengan menjaga kesehatan fisik, ketenangan jiwa, serta tidak membebani diri di luar batas kemampuan',
-            'Adil kepada sesama manusia diwujudkan dengan memenuhi hak setiap orang secara proporsional tanpa memandang status sosial',
-            'Adil berarti harus menyamakan takaran sepatu dan porsi makan untuk bayi dan orang dewasa secara persis sama'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Adil bermakna proporsional (menempatkan sesuatu pada tempatnya), bukan menyamaratakan secara kaku tanpa melihat kebutuhan dan hak masing-masing.'
-    },
-    {
-        id: 'AAK-19', no: 19, topic: 'Akidah: Sifat Ma\'nawiyah (PGX)', level: 'C3', type: 'PGX',
-        indicator: 'Disajikan pernyataan tentang Sifat wajib Allah murid mampu menentukan sifat wajib yang termasuk sifat ma\'nawiyah (\'aliman, sami\'an).',
-        question: 'Pilih semua sifat wajib Allah Swt. berikut ini yang tergolong ke dalam kelompok sifat MA\'NAWIYAH!',
-        options: [
-            'Kaunuhu \'Aliman (Keadaan Allah Yang Maha Mengetahui)',
-            'Kaunuhu Sami\'an (Keadaan Allah Yang Maha Mendengar)',
-            'Kaunuhu Bashiran (Keadaan Allah Yang Maha Melihat) dan Kaunuhu Mutakalliman (Keadaan Allah Yang Maha Berfirman)',
-            'Wujud (Ada) dan Baqa\' (Kekal)'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Sifat ma\'nawiyah adalah sifat yang melazimi sifat ma\'ani, ditandai lafaz Kaunuhu (Qadiran, Muridan, \'Aliman, Hayyan, Sami\'an, Bashiran, Mutakalliman).'
-    },
-    {
-        id: 'AAK-20', no: 20, topic: 'Adab: Dominasi Adab dalam Kesuksesan Siswa (PGX)', level: 'C3', type: 'PGX',
-        indicator: 'Disajikan sebuah narasi, murid mampu menentukan dominasi adab/akhlak dalam kesuksesan siswa dibanding kecerdasan.',
-        question: 'Pilih semua alasan tepat yang menjelaskan mengapa adab dan akhlak menjadi faktor penentu utama kesuksesan pelajar di samping kecerdasan akademik!',
-        options: [
-            'Adab menumbuhkan kerendahan hati sehingga pelajar selalu siap menerima nasihat dan ilmu baru',
-            'Akhlak yang jujur dan amanah membangun kepercayaan masyarakat dan dunia kerja di masa depan',
-            'Penghormatan kepada guru dan orang tua menghadirkan keberkahan ilmu serta ketenangan batin dalam belajar',
-            'Siswa yang memiliki adab baik tidak perlu lagi membaca buku maupun berlatih soal ujian'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Adab dan ikhtiar belajar berjalan beriringan; keluhuran adab menjadikan kecerdasan intelektual bermakna dan membawa keberkahan.'
-    },
-    {
-        id: 'AAK-21', no: 21, topic: 'Akhlak Terpuji: Implikasi Syaja\'ah (PGX)', level: 'C3', type: 'PGX',
-        indicator: 'Disajikan sebuah narasi, murid mampu menentukan implikasi syaja\'ah.',
-        stimulus: 'Sifat syaja\'ah (keberanian yang berlandaskan kebenaran dan akal sehat) melahirkan berbagai dampak positif dalam karakter seorang muslim.',
-        question: 'Pilih semua implikasi positif yang lahir dari tertanamnya sifat SYAJA\'AH dalam diri seseorang!',
-        options: [
-            'Memiliki keteguhan pendirian (istikamah) dalam membela kebenaran meskipun menghadapi tekanan sosial',
-            'Berani mengakui kesalahan diri sendiri dan segera memperbaikinya tanpa mencari-cari alasan pembenaran',
-            'Mampu mengendalikan rasa takut yang berlebihan maupun amarah yang tidak terkendali saat menghadapi krisis',
-            'Bertindak nekat tanpa perhitungan (tahawwur) dan meremehkan keselamatan orang lain'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Syaja\'ah merupakan titik tengah (wasathiyah) antara sifat pengecut (jubun) dan sifat nekat membabi buta (tahawwur).'
-    },
-    {
-        id: 'AAK-22', no: 22, topic: 'Adab: Adab terhadap Guru menurut Imam Al-Ghazali (PGX)', level: 'C3', type: 'PGX',
-        indicator: 'Disajikan sebuah narasi, murid mampu menentukan adab terhadap guru menurut Imam Al Ghozali.',
-        question: 'Pilih semua bentuk adab murid terhadap guru yang diajarkan oleh Imam Al-Ghazali!',
-        options: [
-            'Mendahului mengucapkan salam, duduk dengan tenang dan sopan, serta menyimak penjelasan guru dengan penuh perhatian',
-            'Meminta izin terlebih dahulu sebelum bertanya dan tidak memotong pembicaraan guru',
-            'Mendoakan kebaikan bagi guru baik saat masih hidup maupun setelah wafat serta menjaga nama baiknya',
-            'Menyela penjelasan guru secara terus-menerus untuk memamerkan hafalan pribadi di depan teman'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Imam Al-Ghazali menekankan penghormatan lahir batin kepada guru sebagai orang tua ruhani yang membimbing akal dan akhlak murid.'
-    },
-    {
-        id: 'AAK-23', no: 23, topic: 'Akhlak Terpuji: Keutamaan & Cara Menjaga Iffah (PGX)', level: 'C3', type: 'PGX',
-        indicator: 'Disajikan pernyataan, murid mampu menentukan keutamaan iffah dan cara menjaga Iffah.',
-        question: 'Pilih semua pernyataan yang BENAR mengenai keutamaan dan cara menjaga sifat IFFAH (memelihara kesucian dan kehormatan diri)!',
-        options: [
-            'Menjaga pandangan mata, pendengaran, dan lisan dari hal-hal yang diharamkan Allah Swt.',
-            'Membiasakan sifat qana\'ah (merasa cukup dengan rezeki halal) sehingga tidak menghinakan diri dengan meminta-minta atau mengambil hak orang lain',
-            'Menjaga batasan pergaulan lawan jenis serta berpakaian menutup aurat secara syar\'i',
-            'Mengumbar aurat dan kehidupan pribadi di media sosial demi mengejar popularitas'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Iffah memelihara kehormatan diri dari syahwat haram, ketamakan harta, maupun perilaku yang menjatuhkan martabat kemuliaan manusia.'
-    },
-    {
-        id: 'AAK-24', no: 24, topic: 'Akidah: Pengelompokan Sifat Wajib, Mustahil, Jaiz', level: 'C2', type: 'BS',
-        indicator: 'Disajikan pernyataan tentang sifat bagi Allah SWT. murid mampu mengelompokkan mengenai sifat wajib, mustahil, dan jaiz bagi Allah SWT.',
-        stimulus: 'Evaluasilah empat pernyataan berikut mengenai pengelompokan sifat-sifat bagi Allah Swt.:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan pengelompokan sifat Allah tersebut!',
-        statements: [
-            { text: 'Sifat wajib bagi Allah adalah sifat kesempurnaan yang pasti dimiliki oleh Allah Swt. dan berjumlah 20 sifat pokok.', answer: true },
-            { text: 'Sifat mustahil bagi Allah adalah sifat kekurangan yang tidak mungkin ada pada zat Allah Swt. dan merupakan kebalikan dari sifat wajib.', answer: true },
-            { text: 'Sifat jaiz bagi Allah adalah kebebasan Allah untuk menciptakan atau tidak menciptakan segala sesuatu yang mungkin menurut akal.', answer: true },
-            { text: 'Sifat \'Ajzun (lemah) dan Jahlun (bodoh) termasuk ke dalam kelompok sifat jaiz bagi Allah Swt.', answer: false }
-        ],
-        explanation: '\'Ajzun dan Jahlun merupakan sifat mustahil bagi Allah Swt., bukan sifat jaiz.'
-    },
-    {
-        id: 'AAK-25', no: 25, topic: 'Akidah: Pasangan Sifat Wajib dan Mustahil', level: 'C4', type: 'BS',
-        indicator: 'Disajikan pernyataan tentang sifat-sifat wajib Allah SWT, murid mampu menganalisis sifat wajib Allah beserta kebalikannya (sifat mustahilnya).',
-        stimulus: 'Perhatikan analisis pasangan sifat wajib Allah Swt. beserta kebalikannya (sifat mustahil) berikut ini:',
-        question: 'Tentukan Benar atau Salah ketepatan pasangan sifat wajib dan sifat mustahil berikut!',
-        statements: [
-            { text: 'Sifat wajib Qiyamuhu binafsihi (berdiri sendiri) berlawanan dengan sifat mustahil Ihtiyajuhu ila ghairihi (membutuhkan yang lain).', answer: true },
-            { text: 'Sifat wajib Iradat (berkehendak) berlawanan dengan sifat mustahil Karahah (terpaksa).', answer: true },
-            { text: 'Sifat wajib Sama\' (Maha Mendengar) berlawanan dengan sifat mustahil Shamam (tuli).', answer: true },
-            { text: 'Sifat wajib Mukhalafatu lil hawaditsi berlawanan dengan sifat mustahil Wahdaniyah.', answer: false }
-        ],
-        explanation: 'Kebalikan dari sifat wajib Mukhalafatu lil hawaditsi adalah sifat mustahil Mumatsalatuhu lil hawaditsi (menyerupai makhluk).'
-    },
-    {
-        id: 'AAK-26', no: 26, topic: 'Akidah: Klasifikasi 20 Sifat Wajib Allah', level: 'C2', type: 'BS',
-        indicator: 'Disajikan pernyataan tentang sifat wajib bagi Allah SWT. murid mampu mengelompokkan mengenai sifat wajib bagi Allah Swt.',
-        stimulus: 'Dua puluh sifat wajib Allah Swt. diklasifikasikan ke dalam empat kelompok: Nafsiyah, Salbiyah, Ma\'ani, dan Ma\'nawiyah.',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan klasifikasi sifat wajib Allah berikut!',
-        statements: [
-            { text: 'Sifat Nafsiyah hanya terdiri atas satu sifat, yaitu sifat Wujud (Ada).', answer: true },
-            { text: 'Sifat Salbiyah terdiri atas lima sifat yang menafikan sifat-sifat tidak layak bagi kesempurnaan Allah.', answer: true },
-            { text: 'Sifat Ma\'ani terdiri atas tujuh sifat hakiki yang ada pada zat Allah seperti Qudrat, Iradat, \'Ilmu, dan Hayat.', answer: true },
-            { text: 'Sifat Ma\'nawiyah berjumlah sepuluh sifat yang berdiri sendiri tanpa keterkaitan dengan sifat Ma\'ani.', answer: false }
-        ],
-        explanation: 'Sifat ma\'nawiyah berjumlah tujuh (bukan sepuluh) dan merupakan kelaziman dari tujuh sifat ma\'ani.'
-    },
-    {
-        id: 'AAK-27', no: 27, topic: 'Akhlak: Penerapan Iffah di Era Modern', level: 'C3', type: 'BS',
-        indicator: 'Disajikan pernyataan tentang akhlak terpuji, murid mampu menerapkan praktik akhlak iffah dalam pergaulan modern.',
-        stimulus: 'Di tengah keterbukaan arus informasi dan media sosial modern, pelajar muslim dituntut menerapkan akhlak \'iffah.',
-        question: 'Tentukan Benar atau Salah kesesuaian tindakan berikut dengan praktik akhlak \'iffah!',
-        statements: [
-            { text: 'Menjaga kesopanan dalam berkomunikasi dan berpakaian saat mengunggah konten di media sosial merupakan wujud \'iffah.', answer: true },
-            { text: 'Menolak ajakan teman untuk berpacaran atau berduaan di tempat sepi (khalwat) mencerminkan penjagaan kehormatan diri (\'iffah).', answer: true },
-            { text: 'Menghindari perilaku pamer kekayaan maupun meminta-minta belas kasihan orang lain demi gaya hidup konsumtif merupakan bagian dari \'iffah.', answer: true },
-            { text: 'Mengikuti seluruh tren pergaulan bebas yang viral agar tidak dianggap tertinggal zaman merupakan bentuk \'iffah modern.', answer: false }
-        ],
-        explanation: 'Iffah menjaga benteng kesucian jiwa, raga, dan martabat dari dorongan hawa nafsu serta tren pergaulan yang melanggar syariat.'
-    },
-    {
-        id: 'AAK-28', no: 28, topic: 'Akhlak: Penerapan Hikmah di Era Modern', level: 'C3', type: 'BS',
-        indicator: 'Disajikan pernyataan tentang akhlak terpuji, murid mampu menerapkan praktik akhlak hikmah dalam pergaulan modern.',
-        stimulus: 'Evaluasilah penerapan nilai akhlak hikmah dalam situasi pergaulan dan komunikasi digital berikut:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan penerapan akhlak hikmah tersebut!',
-        statements: [
-            { text: 'Memverifikasi kebenaran berita (tabayyun) sebelum membagikannya ke grup percakapan merupakan wujud sikap hikmah.', answer: true },
-            { text: 'Memilih waktu yang tepat dan bahasa yang santun saat menasihati teman yang berbuat keliru mencerminkan kebijaksanaan (hikmah).', answer: true },
-            { text: 'Mengambil keputusan penyelesaian konflik dengan mempertimbangkan maslahat jangka panjang bagi semua pihak adalah bentuk hikmah.', answer: true },
-            { text: 'Langsung menghakimi dan mempermalukan teman di kolom komentar publik tanpa mencari tahu duduk perkaranya adalah wujud hikmah.', answer: false }
-        ],
-        explanation: 'Akhlak hikmah menuntut kejernihan ilmu, ketenangan emosi, tabayyun, dan ketepatan cara dalam bertindak.'
-    },
-    {
-        id: 'AAK-29', no: 29, topic: 'Adab: Berbakti kepada Orang Tua dan Guru', level: 'C3', type: 'BS',
-        indicator: 'Disajikan pernyataan tentang akhlak terpuji, murid mampu menerapkan sikap berbakti kepada orang tua dan guru dalam kehidupan sehari-hari.',
-        stimulus: 'Evaluasilah empat pernyataan perilaku seorang pelajar terhadap orang tua dan gurunya berikut:',
-        question: 'Tentukan Benar atau Salah kesesuaian perilaku berikut dengan adab berbakti kepada orang tua dan guru!',
-        statements: [
-            { text: 'Mendoakan ampunan dan rahmat bagi kedua orang tua serta para guru setiap selesai melaksanakan salat fardu merupakan wujud bakti yang terus mengalir.', answer: true },
-            { text: 'Menjaga nama baik keluarga dan madrasah dengan menjauhi perilaku tercela di luar lingkungan sekolah termasuk bagian dari berbakti.', answer: true },
-            { text: 'Menyapa dan bersalaman dengan sopan saat berpapasan dengan guru di luar jam sekolah menunjukkan penghormatan yang tulus.', answer: true },
-            { text: 'Kewajiban berbakti kepada orang tua berakhir secara otomatis setelah anak lulus SMA atau orang tua meninggal dunia.', answer: false }
-        ],
-        explanation: 'Berbakti kepada orang tua (birrul walidain) tetap berlanjut meskipun orang tua telah wafat melalui doa, menyambung silaturahmi kerabatnya, dan meneruskan amal baiknya.'
-    },
-    {
-        id: 'AAK-30', no: 30, topic: 'Kisah Teladan: Refleksi Kisah Nabi Luth a.s.', level: 'C5', type: 'BS',
-        indicator: 'Disajikan pernyataan tentang kisah Nabi Luth a.s, murid mampu merefleksikan keteladanan Nabi Luth a.s. dalam menghadapi situasi kehidupan masa kini.',
-        stimulus: 'Merefleksikan perjuangan dakwah Nabi Luth a.s. dalam menghadapi tantangan moral generasi muda masa kini:',
-        question: 'Tentukan Benar atau Salah refleksi keteladanan Nabi Luth a.s. berikut!',
-        statements: [
-            { text: 'Seorang muslim harus berani bersikap tegas menolak normalisasi penyimpangan perilaku seksual sambil tetap menyampaikannya dengan dakwah yang bermartabat.', answer: true },
-            { text: 'Keteguhan Nabi Luth menjaga kesucian keluarganya mengajarkan pentingnya membentengi rumah tangga dari pengaruh lingkungan yang merusak akhlak.', answer: true },
-            { text: 'Kesabaran Nabi Luth menghadapi cemoohan kaumnya menjadi teladan agar tidak berputus asa dalam mengajak kebaikan.', answer: true },
-            { text: 'Jika mayoritas teman di lingkungan sekitar melakukan perbuatan maksiat, seorang muslim sebaiknya ikut serta agar tidak dikucilkan.', answer: false }
-        ],
-        explanation: 'Kebenaran syariat tidak diukur oleh suara mayoritas yang menyimpang; keteladanan Nabi Luth menuntut keteguhan prinsip akhlak.'
-    }
+  // PILIHAN GANDA (1 - 16)
+  {
+    number: 1,
+    type: "pg",
+    subMateri: "Sifat Wajib Allah Swt.",
+    question: "Sifat-sifat wajib Allah Swt. dikelompokkan menjadi empat kategori, salah satunya adalah sifat salbiyah yang berfungsi menafikan atau meniadakan sifat-sifat yang tidak layak bagi kesempurnaan Zat Allah Swt. Kelompok sifat wajib yang termasuk kategori sifat salbiyah adalah ....",
+    options: [
+      "Wujud, Qudrat, dan Iradat",
+      "Qidam, Baqa', dan Wahdaniyah",
+      "Ilmu, Hayat, dan Sama'",
+      "Qadiran, Muridan, dan 'Aliman",
+      "Bashar, Kalam, dan Mutakalliman"
+    ],
+    answer: 1,
+    explanation: "Sifat salbiyah terdiri atas lima sifat: Qidam (Terdahulu), Baqa' (Kekal), Mukhalafatu lil hawaditsi (Berbeda dengan makhluk), Qiyamuhu binafsihi (Berdiri sendiri), dan Wahdaniyah (Esa)."
+  },
+  {
+    number: 2,
+    type: "pg",
+    subMateri: "Mengenal Sifat Wajib Allah Swt.",
+    question: "Seorang pelajar mengamati keteraturan peredaran planet di tata surya, pergantian siang dan malam yang presisi, serta mekanisme sel hidup yang sangat kompleks, lalu menyimpulkan bahwa alam semesta pasti memiliki Pencipta yang Maha Kuasa, Maha Berkehendak, dan Maha Mengetahui. Metode mengenal sifat-sifat wajib Allah Swt. dalam ilustrasi tersebut ditempuh melalui ....",
+    options: [
+      "Pengalaman mistis tanpa dasar ilmu pengetahuan",
+      "Dugaan spekulatif yang bertentangan dengan akal sehat",
+      "Perpaduan dalil aqli melalui perenungan ciptaan alam dan dalil naqli dari wahyu Al-Qur'an",
+      "Penyerupaan sifat-sifat pencipta dengan kemampuan fisik manusia",
+      "Pengabaian terhadap hukum sebab-akibat yang berlaku di alam"
+    ],
+    answer: 2,
+    explanation: "Umat Islam mengenal sifat-sifat wajib Allah Swt. melalui dua jalan yang saling menguatkan: dalil naqli (wahyu Al-Qur'an dan Hadis sahih) serta dalil aqli (penggunaan akal sehat untuk merenungi tanda-tanda kebesaran ciptaan-Nya)."
+  },
+  {
+    number: 3,
+    type: "pg",
+    subMateri: "Sifat Jaiz Allah Swt.",
+    question: "Allah Swt. memiliki kewenangan mutlak untuk menciptakan atau tidak menciptakan segala sesuatu yang bersifat mungkin, seperti menentukan rezeki, umur, maupun turunnya hujan tanpa ada satu pun pihak yang dapat memaksa atau menghalangi-Nya. Ketentuan akidah ini dikenal sebagai sifat jaiz bagi Allah Swt., yakni ....",
+    options: [
+      "Fi'lu kulli mumkinin au tarkuhu",
+      "Qiyamuhu binafsihi",
+      "Mukhalafatu lil hawaditsi",
+      "Ihtiyajuhu ila ghairihi",
+      "Kaunuhu qadiran"
+    ],
+    answer: 0,
+    explanation: "Sifat jaiz Allah Swt. hanya satu, yaitu fi'lu kulli mumkinin au tarkuhu (kebebasan mutlak Allah untuk memperbuat segala sesuatu yang mungkin atau meninggalkannya sesuai kehendak-Nya)."
+  },
+  {
+    number: 4,
+    type: "pg",
+    subMateri: "Sifat Qidam (QS. Al-Hadid: 3)",
+    question: "Dalam Surah Al-Hadid ayat 3 ditegaskan bahwa Allah Swt. adalah Yang Maha Awal dan Yang Maha Akhir, Yang Zahir dan Yang Batin, serta Dia Maha Mengetahui segala sesuatu. Kandungan makna 'Yang Maha Awal' pada ayat tersebut membuktikan bahwa Allah Swt. memiliki sifat wajib ....",
+    options: [
+      "Kalam",
+      "Bashar",
+      "Sama'",
+      "Qidam",
+      "Iradat"
+    ],
+    answer: 3,
+    explanation: "Penegasan bahwa Allah adalah Al-Awwal (Yang Maha Awal) menunjukkan sifat Qidam, yakni keberadaan Allah Swt. tidak didahului oleh ketiadaan dan telah ada sebelum segala makhluk diciptakan."
+  },
+  {
+    number: 5,
+    type: "pg",
+    subMateri: "Sifat Mustahil Ta'addud",
+    question: "Al-Qur'an dalam Surah Al-Anbiya ayat 22 menjelaskan bahwa sekiranya di langit dan di bumi terdapat tuhan-tuhan selain Allah Swt., niscaya keduanya telah rusak binasa akibat benturan kehendak di antara mereka. Ayat tersebut merupakan dalil naqli sekaligus dalil aqli yang membatalkan sifat mustahil bagi Allah Swt., yaitu ....",
+    options: [
+      "Fana' (binasa)",
+      "Ta'addud (berbilang atau lebih dari satu)",
+      "'Ajzun (lemah)",
+      "Jahlun (bodoh)",
+      "Bukmun (bisu)"
+    ],
+    answer: 1,
+    explanation: "Sifat wajib Wahdaniyah (Esa) menafikan sifat mustahil Ta'addud (berbilang). Jika tuhan lebih dari satu, akan terjadi pertentangan kehendak yang merusak keteraturan alam semesta."
+  },
+  {
+    number: 6,
+    type: "pg",
+    subMateri: "Sifat Ma'ani (Bashar)",
+    question: "Rafi tetap menjaga kejujuran saat mengerjakan ujian di kelas meskipun pengawas sedang keluar ruangan dan tidak ada kamera pengawas, karena ia meyakini bahwa Allah Swt. senantiasa melihat seluruh gerak-gerik hamba-Nya hingga detail terkecil sekalipun. Keyakinan Rafi mencerminkan penghayatan terhadap sifat ma'ani Allah Swt., yaitu ....",
+    options: [
+      "Hayat",
+      "Iradat",
+      "Bashar",
+      "Qudrat",
+      "Sama'"
+    ],
+    answer: 2,
+    explanation: "Bashar termasuk kelompok sifat ma'ani yang berarti Allah Maha Melihat segala sesuatu—baik yang tampak maupun yang tersembunyi—tanpa memerlukan alat indra seperti makhluk."
+  },
+  {
+    number: 7,
+    type: "pg",
+    subMateri: "Sifat Ma'ani (Kalam)",
+    question: "Allah Swt. menurunkan wahyu kitab-kitab suci kepada para rasul-Nya dan berfirman langsung kepada Nabi Musa a.s. secara sempurna tanpa memerlukan alat ucap, huruf, maupun gelombang suara sebagaimana makhluk. Sifat ma'ani Allah Swt. yang dimaksud adalah ....",
+    options: [
+      "Kalam",
+      "Sama'",
+      "Bashar",
+      "Ilmu",
+      "Qudrat"
+    ],
+    answer: 0,
+    explanation: "Kalam adalah sifat ma'ani yang berarti Allah Maha Berfirman secara azali dan sempurna tanpa huruf, suara, maupun organ bicara seperti manusia."
+  },
+  {
+    number: 8,
+    type: "pg",
+    subMateri: "Akhlak Terpuji: Hikmah",
+    question: "Dalam kajian akhlak Islam, hikmah menjadi induk dari berbagai akhlak mulia karena membimbing seseorang untuk menempatkan segala sesuatu secara proporsional. Makna tepat dari sifat hikmah adalah ....",
+    options: [
+      "Keberanian fisik menghadapi musuh di medan pertempuran tanpa perhitungan",
+      "Kemampuan menahan diri dari segala bentuk makanan dan minuman lezat",
+      "Sikap mengalah terhadap kemungkaran demi menghindari perdebatan di masyarakat",
+      "Kebijaksanaan jiwa yang mampu memahami kebenaran sejati serta bertindak tepat selaras dengan ilmu dan syariat",
+      "Kesediaan membagi harta secara sama rata tanpa melihat tingkat kebutuhan"
+    ],
+    answer: 3,
+    explanation: "Hikmah adalah kebijaksanaan berpikir dan bersikap yang lahir dari kedalaman ilmu, sehingga seseorang mampu membedakan kebenaran dari kebatilan serta mengambil keputusan paling tepat."
+  },
+  {
+    number: 9,
+    type: "pg",
+    subMateri: "Akhlak Terpuji: Syaja'ah Fikriyah",
+    question: "Perilaku syaja'ah (keberanian yang berlandaskan kebenaran) terbagi ke dalam beberapa bentuk, di antaranya syaja'ah fikriyah. Contoh penerapan syaja'ah fikriyah di lingkungan madrasah adalah ....",
+    options: [
+      "Berani berkelahi melawan pelajar sekolah lain demi membela nama baik kelas",
+      "Berani menyampaikan koreksi ilmiah dan gagasan solutif secara santun dalam forum diskusi ketika muncul pendapat yang keliru",
+      "Memaksakan pendapat pribadi dalam rapat OSIS meskipun bertentangan dengan aturan madrasah",
+      "Menyebarkan kritik bernada penghinaan terhadap kebijakan guru di media sosial secara anonim",
+      "Menantang teman sebaya beradu kecepatan sepeda motor di jalan raya"
+    ],
+    answer: 1,
+    explanation: "Syaja'ah fikriyah adalah keberanian intelektual dalam menyuarakan kebenaran, mengoreksi kekeliruan pemikiran, dan menyampaikan argumen secara objektif serta santun."
+  },
+  {
+    number: 10,
+    type: "pg",
+    subMateri: "Akhlak Terpuji: Macam-Macam Adil",
+    question: "Sifat adil ('adalah) menuntut seseorang menunaikan hak setiap pihak sesuai porsinya. Berikut ini yang merupakan pembagian macam-macam perilaku adil dalam ruang lingkup akhlak Islam adalah ....",
+    options: [
+      "Adil secara lahiriah saja dan adil kepada kelompok sendiri saja",
+      "Adil dalam mencari keuntungan dagang dan adil dalam menimbun barang",
+      "Adil terhadap Allah Swt., adil terhadap diri sendiri, adil terhadap sesama manusia, dan adil dalam memutuskan perkara",
+      "Adil berdasarkan kedekatan keluarga dan adil berdasarkan status kekayaan",
+      "Adil dalam menuntut hak pribadi tanpa menunaikan kewajiban sosial"
+    ],
+    answer: 2,
+    explanation: "Dalam akhlak Islam, perilaku adil mencakup empat dimensi utama: adil kepada Allah (mengesakan dan menaati-Nya), adil kepada diri sendiri (menjaga kesehatan jasmani-rohani), adil kepada sesama manusia, dan adil dalam menetapkan hukum."
+  },
+  {
+    number: 11,
+    type: "pg",
+    subMateri: "Penerapan Syaja'ah dalam Kehidupan Sehari-Hari",
+    question: "Nadia tidak sengaja memecahkan alat ukur gelas kimia saat praktikum di laboratorium. Meskipun tidak ada teman yang melihat kejadian tersebut, ia segera melapor kepada guru pembimbing, mengakui kekeliruannya dengan jujur, dan bersedia bertanggung jawab. Sikap Nadia mencerminkan penerapan syaja'ah berupa ....",
+    options: [
+      "Keberanian mengakui kesalahan diri sendiri dan menanggung konsekuensi secara ksatria",
+      "Keberanian membela teman dekat yang melakukan pelanggaran tata tertib",
+      "Keberanian mengambil risiko berbahaya demi mendapatkan pujian teman",
+      "Sikap nekat tanpa mempertimbangkan keselamatan kerja di laboratorium",
+      "Keinginan menghindari sanksi dengan mencari alasan pembenaran"
+    ],
+    answer: 0,
+    explanation: "Salah satu bentuk tertinggi dari syaja'ah nafsiyah (keberanian mengendalikan jiwa) adalah keberanian mengakui kesalahan sendiri dengan jujur dan siap bertanggung jawab."
+  },
+  {
+    number: 12,
+    type: "pg",
+    subMateri: "Adab terhadap Orang Tua",
+    question: "Ketika kedua orang tua telah memasuki usia lanjut dan terkadang mengulang-ulang nasihat yang sama, seorang anak tetap mendengarkan dengan penuh perhatian, merendahkan nada suaranya, tidak mengucapkan kata kasar sedikit pun, serta senantiasa mendoakan keselamatan keduanya. Perilaku tersebut mencerminkan adab terhadap orang tua berupa ....",
+    options: [
+      "Menyamakan kedudukan orang tua dengan teman sebaya dalam berdiskusi",
+      "Menaati seluruh perintah orang tua termasuk apabila disuruh meninggalkan salat fardu",
+      "Menyerahkan sepenuhnya urusan perawatan orang tua kepada pihak lain agar tidak mengganggu karier",
+      "Bertutur kata lemah lembut (qaulan kariman), berbakti (birrul walidain), dan merendahkan diri dengan penuh kasih sayang",
+      "Membantah nasihat orang tua dengan nada tinggi agar mereka memahami perkembangan zaman"
+    ],
+    answer: 3,
+    explanation: "Islam memerintahkan anak berbuat baik kepada kedua orang tua dengan tutur kata mulia (qaulan kariman), sikap rendah hati penuh kasih sayang, dan mendoakan keduanya."
+  },
+  {
+    number: 13,
+    type: "pg",
+    subMateri: "Adab terhadap Guru Menurut Imam Al-Ghazali",
+    question: "Dalam kitab Ihya' Ulumiddin dan Bidayatul Hidayah, Imam Al-Ghazali merumuskan adab seorang penuntut ilmu terhadap gurunya agar ilmu yang diperoleh membawa keberkahan. Di antara adab murid terhadap guru menurut Imam Al-Ghazali adalah ....",
+    options: [
+      "Mendahului guru berbicara saat pelajaran berlangsung untuk menunjukkan kecerdasan diri",
+      "Menghormati guru dengan memberi salam terlebih dahulu, menyimak penjelasan dengan penuh perhatian, dan tidak menyanggah secara merendahkan",
+      "Mencari-cari kekurangan pribadi guru lalu mendiskusikannya bersama teman sekelas",
+      "Hanya menghormati guru yang mengajar mata pelajaran ujian nasional saja",
+      "Bertanya bertubi-tubi dengan maksud menguji kemampuan penguasaan materi guru"
+    ],
+    answer: 1,
+    explanation: "Imam Al-Ghazali menekankan agar murid menghormati guru, mengucapkan salam lebih dahulu, tidak banyak bicara tanpa izin di hadapan guru, menyimak ilmu dengan tawaduk, dan bertanya dengan santun."
+  },
+  {
+    number: 14,
+    type: "pg",
+    subMateri: "Adab terhadap Orang Tua (QS. Luqman: 15)",
+    question: "Dalam Surah Luqman ayat 15 dijelaskan mengenai sikap seorang anak apabila kedua orang tuanya memaksa dirinya untuk menyekutukan Allah Swt. dengan sesuatu yang tidak memiliki dasar ilmu. Ketentuan sikap anak yang diajarkan oleh ayat tersebut adalah ....",
+    options: [
+      "Menaati ajakan menyekutukan Allah demi menjaga perasaan kedua orang tua",
+      "Memutus hubungan kekeluargaan dan meninggalkan orang tua tanpa memberi nafkah",
+      "Tidak boleh menaati perintah kemusyrikan tersebut, namun tetap wajib mempergauli dan berbakti kepada keduanya dalam urusan dunia dengan cara yang baik",
+      "Membalas paksaan orang tua dengan ucapan kasar dan perlawanan fisik",
+      "Mengabaikan seluruh nasihat orang tua dalam urusan pendidikan maupun kehidupan sehari-hari"
+    ],
+    answer: 2,
+    explanation: "QS. Luqman ayat 15 menegaskan prinsip ketaatan bersyarat: tidak ada ketaatan kepada makhluk dalam bermaksiat kepada Allah (la tha'ata li makhluqin fi ma'shiyatil khaliq), namun anak tetap wajib berbuat baik (ma'ruf) kepada orang tua dalam urusan duniawi."
+  },
+  {
+    number: 15,
+    type: "pg",
+    subMateri: "Dominasi Adab Dibanding Kecerdasan",
+    question: "Banyak tokoh ulama dan ilmuwan besar menegaskan bahwa kedudukan adab dan akhlak lebih utama daripada sekadar kecerdasan intelektual. Alasan mendasar mengapa adab lebih menentukan kesuksesan dan kebermanfaatan seorang pelajar dibandingkan kecerdasan semata adalah ....",
+    options: [
+      "Adab mengarahkan kecerdasan agar digunakan untuk kebaikan, membuka pintu keberkahan ilmu, serta membangun kepercayaan masyarakat",
+      "Pelajar yang beradab tidak perlu belajar keras karena nilai ujian akan naik dengan sendirinya",
+      "Kecerdasan intelektual tidak dibutuhkan sama sekali dalam pengembangan sains dan teknologi",
+      "Adab hanya berfungsi sebagai aturan formalitas di depan guru tanpa pengaruh terhadap karakter",
+      "Kecerdasan selalu melahirkan kesombongan sehingga harus dihindari oleh setiap pelajar"
+    ],
+    answer: 0,
+    explanation: "Ilmu dan kecerdasan tanpa adab dapat disalahgunakan untuk merugikan sesama, sedangkan adab menjadi kompas moral yang menjadikan ilmu berkah, bermanfaat, dan dipercaya oleh lingkungan."
+  },
+  {
+    number: 16,
+    type: "pg",
+    subMateri: "Keteladanan Kisah Nabi Luth a.s.",
+    question: "Kaum Nabi Luth a.s. di negeri Sodom melakukan penyimpangan moral dan perilaku seksual sesama jenis secara terang-terangan serta menolak seruan dakwah Nabi Luth a.s. hingga akhirnya Allah Swt. menurunkan azab yang membinasakan negeri mereka. Pesan moral utama dari kisah tersebut bagi generasi muda adalah ....",
+    options: [
+      "Menyerah dari tugas berdakwah apabila mayoritas masyarakat menentang kebenaran",
+      "Menganggap penyimpangan perilaku moral sebagai urusan pribadi yang tidak berdampak sosial",
+      "Meniru gaya hidup bebas masyarakat modern tanpa batas norma agama",
+      "Menjaga kesucian fitrah manusia, menjauhi perbuatan keji yang menyimpang, serta sabar dan teguh menegakkan amar ma'ruf nahi munkar",
+      "Menghindari pergaulan dengan seluruh masyarakat dan mengasingkan diri dari lingkungan"
+    ],
+    answer: 3,
+    explanation: "Kisah Nabi Luth a.s. mengajarkan pentingnya menjaga kesucian fitrah, menjauhi perilaku keji yang merusak tatanan kemanusiaan, serta keteguhan seorang dai dalam menyampaikan kebenaran meski minoritas."
+  },
+
+  // PILIHAN GANDA KOMPLEKS (17 - 23) -> Pilih lebih dari satu jawaban benar
+  {
+    number: 17,
+    type: "pgk",
+    subMateri: "Sifat Wajib Allah Swt. (Salbiyah)",
+    question: "Cermati pernyataan-pernyataan mengenai sifat wajib Allah Swt. yang termasuk kategori sifat salbiyah berikut! Pilih tiga pernyataan yang benar!",
+    options: [
+      "Sifat Baqa' menegaskan bahwa Allah Swt. Maha Kekal abadi dan mustahil mengalami kebinasaan (fana') seperti makhluk-Nya",
+      "Sifat Qudrat termasuk sifat salbiyah yang menunjukkan bahwa Allah membutuhkan bantuan malaikat dalam mengatur alam",
+      "Sifat Wahdaniyah menegaskan keesaan Allah Swt. pada Zat, sifat, maupun perbuatan-Nya tanpa ada sekutu sedikit pun",
+      "Sifat Mukhalafatu lil hawaditsi berarti Allah Swt. berbeda secara mutlak dari seluruh makhluk ciptaan-Nya baik zat maupun sifat-Nya",
+      "Sifat Hayat dan Ilmu dikelompokkan sebagai sifat salbiyah karena meniadakan sifat lemah pada diri Allah"
+    ],
+    answers: [0, 2, 3],
+    explanation: "Baqa', Wahdaniyah, dan Mukhalafatu lil hawaditsi merupakan bagian dari lima sifat salbiyah. Adapun Qudrat, Hayat, dan Ilmu termasuk kelompok sifat ma'ani."
+  },
+  {
+    number: 18,
+    type: "pgk",
+    subMateri: "Akhlak Terpuji: Adil ('Adalah)",
+    question: "Analisislah bentuk-bentuk penerapan perilaku adil ('adalah) dalam kehidupan pribadi dan sosial berikut! Pilih tiga pernyataan yang tepat!",
+    options: [
+      "Berlaku adil kepada Allah Swt. dengan mengesakan-Nya dalam ibadah dan tidak menyekutukan-Nya dengan sesuatu apa pun",
+      "Berlaku adil kepada diri sendiri dengan menyeimbangkan hak belajar, istirahat, ibadah, serta menjaga kesehatan tubuh",
+      "Memberikan pembelaan khusus kepada sahabat karib yang terbukti bersalah dalam sidang kedisiplinan kelas",
+      "Menetapkan keputusan hukum atau penilaian lomba secara objektif berdasarkan bukti dan kriteria tanpa memihak",
+      "Membagi tugas kelompok secara sepihak kepada satu anggota saja agar ketua kelompok tidak perlu bekerja"
+    ],
+    answers: [0, 1, 3],
+    explanation: "Pernyataan 1 (adil kepada Allah), pernyataan 2 (adil kepada diri sendiri), dan pernyataan 4 (adil dalam menetapkan hukum/keputusan) merupakan penerapan sifat 'adalah secara tepat."
+  },
+  {
+    number: 19,
+    type: "pgk",
+    subMateri: "Sifat Wajib Allah Swt. (Ma'nawiyah)",
+    question: "Sifat ma'nawiyah merupakan sifat yang melazimi atau tidak terpisahkan dari sifat ma'ani pada Zat Allah Swt. Pilih tiga pernyataan yang benar mengenai sifat ma'nawiyah, khususnya 'Aliman dan Sami'an!",
+    options: [
+      "Sifat Kaunuhu 'Aliman menegaskan bahwa Allah Swt. selalu dalam keadaan Maha Mengetahui segala sesuatu yang telah, sedang, dan akan terjadi",
+      "Sifat 'Aliman merupakan sifat mustahil bagi Allah yang berarti Allah tidak mengetahui isi hati manusia",
+      "Sifat Kaunuhu Sami'an menunjukkan bahwa Allah Swt. selalu dalam keadaan Maha Mendengar seluruh bisikan doa hamba-Nya tanpa terhalang jarak",
+      "Sifat ma'nawiyah berdiri sendiri tanpa memiliki keterkaitan dengan tujuh sifat ma'ani",
+      "Sifat Kaunuhu Bashiran merupakan pasangan dari sifat ma'ani Bashar yang berarti Allah selalu dalam keadaan Maha Melihat"
+    ],
+    answers: [0, 2, 4],
+    explanation: "Sifat ma'nawiyah berjumlah tujuh yang berpasangan langsung dengan sifat ma'ani, di antaranya Kaunuhu 'Aliman (Maha Mengetahui), Kaunuhu Sami'an (Maha Mendengar), dan Kaunuhu Bashiran (Maha Melihat)."
+  },
+  {
+    number: 20,
+    type: "pgk",
+    subMateri: "Adab Menuntut Ilmu",
+    question: "Mengapa para ulama salaf mendahulukan pembinaan adab sebelum mempelajari cabang-cabang ilmu yang tinggi? Pilih tiga alasan yang tepat mengenai dominasi adab dalam kesuksesan pelajar!",
+    options: [
+      "Adab menumbuhkan kerendahan hati sehingga pelajar siap menerima kebenaran dan tidak mudah merasa paling pintar",
+      "Penghormatan terhadap guru dan orang tua membuka keberkahan ilmu serta kelapangan hati dalam memahami pelajaran",
+      "Pelajar yang memiliki adab baik mampu bekerja sama, menjaga amanah, dan dipercaya dalam lingkungan akademik maupun dunia kerja",
+      "Penguasaan adab menggantikan kewajiban membaca buku, berlatih soal, dan melakukan penelitian ilmiah",
+      "Adab membuat seseorang bebas melanggar aturan sekolah asalkan tetap bersikap sopan saat ditegur"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Adab melahirkan kerendahan hati intelektual (1), keberkahan ilmu melalui penghormatan kepada guru/orang tua (2), dan integritas sosial yang menunjang kesuksesan jangka panjang (3)."
+  },
+  {
+    number: 21,
+    type: "pgk",
+    subMateri: "Implikasi Syaja'ah",
+    question: "Penghayatan sifat syaja'ah memberikan dampak positif yang nyata bagi karakter seorang muslim. Pilih tiga implikasi positif dari penerapan perilaku syaja'ah!",
+    options: [
+      "Tumbuhnya keteguhan prinsip dalam membela kebenaran meskipun menghadapi tekanan lingkungan pergaulan",
+      "Meningkatnya kemampuan mengendalikan amarah dan hawa nafsu saat menghadapi provokasi",
+      "Munculnya sikap sombong dan meremehkan orang lain yang dianggap penakut",
+      "Terwujudnya lingkungan sekolah yang aman karena pelajar berani melaporkan dan mencegah praktik perundungan",
+      "Kecenderungan bertindak ceroboh dan membahayakan nyawa tanpa perhitungan matang"
+    ],
+    answers: [0, 1, 3],
+    explanation: "Implikasi syaja'ah meliputi keteguhan prinsip kebenaran (1), pengendalian amarah/jiwa (2), dan keberanian mencegah kemungkaran/perundungan (4). Sifat sombong dan ceroboh justru merupakan penyimpangan (tahawwur)."
+  },
+  {
+    number: 22,
+    type: "pgk",
+    subMateri: "Adab terhadap Guru Menurut Imam Al-Ghazali",
+    question: "Cermati petunjuk Imam Al-Ghazali mengenai tata krama seorang murid di hadapan gurunya! Pilih tiga perilaku yang sesuai dengan ajaran Imam Al-Ghazali!",
+    options: [
+      "Tidak menanyakan persoalan yang tidak pantas atau bertujuan menguji kelemahan guru di depan umum",
+      "Meminta izin terlebih dahulu sebelum berbicara dan menyimak pelajaran dengan sikap tenang serta penuh hormat",
+      "Mendoakan kebaikan bagi guru baik ketika guru masih hidup maupun setelah wafat",
+      "Membantah penjelasan guru dengan suara keras apabila memiliki pendapat berbeda",
+      "Membanding-bandingkan gaya mengajar guru secara merendahkan di hadapan teman-teman"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Menurut Imam Al-Ghazali, murid hendaknya menjaga sopan santun bertanya, meminta izin sebelum berbicara, menyimak dengan takzim, serta senantiasa mendoakan gurunya."
+  },
+  {
+    number: 23,
+    type: "pgk",
+    subMateri: "Keutamaan dan Cara Menjaga Iffah",
+    question: "Iffah adalah kemampuan menjaga kesucian dan kehormatan diri dari hal-hal yang diharamkan maupun tidak pantas. Pilih tiga pernyataan yang benar mengenai keutamaan dan cara menjaga akhlak iffah!",
+    options: [
+      "Menjaga pandangan mata, pendengaran, dan lisan dari konten maupun perkataan yang merusak kesucian hati",
+      "Menahan diri dari sikap meminta-minta (mengemis) serta menjaga kehormatan dalam mencari rezeki yang halal",
+      "Memamerkan kekayaan dan gaya hidup mewah di media sosial agar dihormati oleh orang lain",
+      "Membatasi pergaulan bebas antara lawan jenis dengan menjaga adab pergaulan Islami dan menutup aurat secara sempurna",
+      "Mengikuti seluruh tren hiburan viral meskipun bertentangan dengan nilai kesopanan dan akidah"
+    ],
+    answers: [0, 1, 3],
+    explanation: "Iffah dijaga melalui pengendalian pancaindra dan lisan (1), menjaga harga diri dengan mencari rezeki halal tanpa mengemis (2), serta menjaga batas pergaulan dan aurat (4)."
+  },
+
+  // BENAR / SALAH (24 - 30) -> 4 pernyataan per soal
+  {
+    number: 24,
+    type: "bs",
+    subMateri: "Pengelompokan Sifat Wajib, Mustahil, dan Jaiz Allah Swt.",
+    question: "Tentukan apakah pengelompokan sifat-sifat bagi Allah Swt. pada pernyataan berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Sifat Wujud, Qidam, Baqa', Qudrat, dan Iradat termasuk kelompok dua puluh sifat wajib yang pasti dimiliki oleh Allah Swt.",
+        answer: true
+      },
+      {
+        text: "Sifat 'Adam (tiada), Huduts (baru), dan Fana' (binasa) termasuk kategori sifat jaiz yang boleh dimiliki oleh Allah Swt.",
+        answer: false
+      },
+      {
+        text: "Menciptakan alam semesta atau tidak menciptakannya merupakan bagian dari sifat jaiz Allah Swt. (fi'lu kulli mumkinin au tarkuhu).",
+        answer: true
+      },
+      {
+        text: "Jumlah sifat jaiz bagi Allah Swt. sama banyaknya dengan sifat wajib, yaitu terdiri atas dua puluh sifat.",
+        answer: false
+      }
+    ],
+    explanation: "Pernyataan 1 Benar. Pernyataan 2 Salah ('Adam, Huduts, dan Fana' adalah sifat mustahil bagi Allah). Pernyataan 3 Benar. Pernyataan 4 Salah (sifat jaiz Allah hanya satu)."
+  },
+  {
+    number: 25,
+    type: "bs",
+    subMateri: "Sifat Wajib Allah dan Kebalikannya (Sifat Mustahil)",
+    question: "Evaluasilah ketepatan pasangan sifat wajib Allah Swt. beserta kebalikannya (sifat mustahil) pada pernyataan berikut!",
+    statements: [
+      {
+        text: "Kebalikan dari sifat wajib Qiyamuhu binafsihi (berdiri sendiri) adalah sifat mustahil Ihtiyajuhu ila ghairihi (membutuhkan bantuan pihak lain).",
+        answer: true
+      },
+      {
+        text: "Kebalikan dari sifat wajib Iradat (berkehendak) adalah sifat mustahil Karahah (terpaksa).",
+        answer: true
+      },
+      {
+        text: "Kebalikan dari sifat wajib Hayat (hidup) adalah sifat mustahil Bukmun (bisu).",
+        answer: false
+      },
+      {
+        text: "Kebalikan dari sifat wajib 'Ilmu (mengetahui) adalah sifat mustahil Jahlun (bodoh).",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena kebalikan dari sifat wajib Hayat (hidup) adalah Mautun (mati), sedangkan Bukmun (bisu) adalah kebalikan dari Kalam."
+  },
+  {
+    number: 26,
+    type: "bs",
+    subMateri: "Klasifikasi Sifat Wajib Allah Swt.",
+    question: "Tentukan apakah pengelompokan sifat wajib Allah Swt. ke dalam Nafsiyah, Salbiyah, Ma'ani, dan Ma'nawiyah berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Sifat Qudrat dan Iradat dikelompokkan sebagai sifat nafsiyah karena berkaitan langsung dengan keberadaan Zat Allah.",
+        answer: false
+      },
+      {
+        text: "Sifat Wujud merupakan satu-satunya sifat yang termasuk dalam kategori sifat nafsiyah.",
+        answer: true
+      },
+      {
+        text: "Tujuh sifat yaitu Qudrat, Iradat, Ilmu, Hayat, Sama', Bashar, dan Kalam termasuk ke dalam kelompok sifat ma'ani.",
+        answer: true
+      },
+      {
+        text: "Sifat Wahdaniyah dan Baqa' termasuk kelompok sifat ma'nawiyah yang berdiri terpisah dari sifat salbiyah.",
+        answer: false
+      }
+    ],
+    explanation: "Pernyataan 1 Salah (Qudrat dan Iradat adalah sifat ma'ani). Pernyataan 2 Benar. Pernyataan 3 Benar. Pernyataan 4 Salah (Wahdaniyah dan Baqa' adalah sifat salbiyah)."
+  },
+  {
+    number: 27,
+    type: "bs",
+    subMateri: "Penerapan Syaja'ah dalam Kehidupan Sehari-Hari",
+    question: "Analisislah ketepatan penerapan nilai akhlak syaja'ah dalam kehidupan sehari-hari pada pernyataan berikut!",
+    statements: [
+      {
+        text: "Menolak ajakan teman untuk menyontek saat ujian meskipun berisiko dijauhi oleh kelompok bermain merupakan wujud syaja'ah.",
+        answer: true
+      },
+      {
+        text: "Melampiaskan kemarahan dengan merusak fasilitas umum saat tim sepak bola favorit kalah merupakan bentuk syaja'ah.",
+        answer: false
+      },
+      {
+        text: "Berani meminta maaf terlebih dahulu ketika menyadari diri telah menyinggung perasaan orang lain mencerminkan keberanian mengalahkan ego.",
+        answer: true
+      },
+      {
+        text: "Menegur teman yang menyebarkan berita bohong (hoaks) di grup kelas dengan bahasa yang santun dan disertai fakta merupakan contoh syaja'ah.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah karena tindakan anarkis akibat tidak mampu menahan amarah bertentangan dengan hakikat syaja'ah."
+  },
+  {
+    number: 28,
+    type: "bs",
+    subMateri: "Praktik Iffah dan Hikmah dalam Pergaulan Modern",
+    question: "Tentukan apakah praktik akhlak iffah dan hikmah dalam pergaulan era digital berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Menerapkan sifat iffah di media sosial dilakukan dengan menjaga privasi aurat, tidak mengunggah konten sensasional demi popularitas, dan menghindari komentar kotor.",
+        answer: true
+      },
+      {
+        text: "Penerapan akhlak hikmah di era digital tampak dari kebiasaan memverifikasi kebenaran informasi (tabayun) sebelum membagikannya kepada orang lain.",
+        answer: true
+      },
+      {
+        text: "Menggunakan uang saku untuk membeli barang-barang mewah di luar kemampuan finansial demi mengikuti tren media sosial merupakan wujud akhlak iffah.",
+        answer: false
+      },
+      {
+        text: "Memilih waktu dan bahasa yang bijak saat memberikan nasihat kepada teman agar tidak mempermalukannya di depan umum merupakan perwujudan sifat hikmah.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena gaya hidup konsumtif demi pamer (israf/tabdzir) bertentangan dengan sifat iffah dan kesederhanaan."
+  },
+  {
+    number: 29,
+    type: "bs",
+    subMateri: "Sikap Berbakti kepada Orang Tua dan Guru",
+    question: "Evaluasilah penerapan sikap berbakti kepada orang tua dan guru dalam kehidupan sehari-hari pada pernyataan berikut!",
+    statements: [
+      {
+        text: "Kewajiban berbakti kepada kedua orang tua (birrul walidain) berakhir secara otomatis setelah kedua orang tua meninggal dunia.",
+        answer: false
+      },
+      {
+        text: "Mendoakan ampunan untuk orang tua, menyambung silaturahmi dengan sahabat-sahabat mereka, dan melunasi utangnya merupakan bentuk bakti setelah orang tua wafat.",
+        answer: true
+      },
+      {
+        text: "Menjaga nama baik guru dan mengamalkan ilmu bermanfaat yang telah diajarkan merupakan wujud penghormatan berkelanjutan kepada guru.",
+        answer: true
+      },
+      {
+        text: "Seorang siswa diperbolehkan bersikap tidak sopan kepada guru yang memberikan nilai rendah karena merasa dirugikan.",
+        answer: false
+      }
+    ],
+    explanation: "Pernyataan 1 Salah (bakti kepada orang tua tetap berlanjut setelah wafat). Pernyataan 2 Benar. Pernyataan 3 Benar. Pernyataan 4 Salah (adab kepada guru tetap wajib dijaga dalam kondisi apa pun)."
+  },
+  {
+    number: 30,
+    type: "bs",
+    subMateri: "Refleksi Keteladanan Nabi Luth a.s.",
+    question: "Tentukan apakah refleksi keteladanan kisah Nabi Luth a.s. dalam menghadapi situasi kehidupan masa kini berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Meneladani Nabi Luth a.s. di era modern berarti berani menolak normalisasi penyimpangan seksual dan pergaulan bebas dengan berpegang teguh pada syariat Islam.",
+        answer: true
+      },
+      {
+        text: "Keteguhan Nabi Luth a.s. mengajarkan bahwa kebenaran nilai moral tidak diukur dari banyaknya jumlah pengikut, melainkan kesesuaiannya dengan perintah Allah Swt.",
+        answer: true
+      },
+      {
+        text: "Sikap istri Nabi Luth a.s. yang bersekongkol dengan kaumnya yang zalim membuktikan bahwa kedekatan hubungan keluarga menjamin keselamatan tanpa keimanan.",
+        answer: false
+      },
+      {
+        text: "Dalam menghadapi kemungkaran di masyarakat masa kini, seorang pelajar meneladani Nabi Luth a.s. dengan menjaga kesucian diri, menguatkan ketahanan keluarga, dan berdakwah secara bijak.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena kisah istri Nabi Luth a.s. justru membuktikan bahwa hubungan kekerabatan dengan seorang nabi sekalipun tidak menyelamatkan dari azab apabila berkhianat terhadap iman."
+  }
 ];
 
-window.QUIZ_BANK.AQH = [
-    {
-        id: 'AQH-1', no: 1, topic: 'Ilmu Al-Qur\'an: Definisi Etimologis', level: 'C2', type: 'PG',
-        indicator: 'Disajikan narasi tentang definisi Al-Qur\'an secara etimologis, peserta didik dapat menentukan bentuk pengamalannya dalam kehidupan sehari-hari.',
-        stimulus: 'Secara etimologis (bahasa), menurut pendapat mayoritas ulama seperti Al-Lihyani, kata "Al-Qur\'an" merupakan bentuk masdar dari kata kerja qara\'a – yaqra\'u – qur\'anan yang bermakna "bacaan" atau "yang dibaca".',
-        question: 'Bentuk pengamalan langsung dari makna etimologis Al-Qur\'an tersebut dalam kehidupan sehari-hari seorang pelajar adalah ....',
-        options: [
-            'Membiasakan tilawah (membaca) Al-Qur\'an secara rutin setiap hari dengan tartil, memahami artinya, dan mentadaburi pesan-pesannya',
-            'Menyimpan mushaf Al-Qur\'an di lemari tinggi sebagai pajangan tanpa pernah dibuka',
-            'Hanya membaca terjemahan buku filsafat tanpa pernah membaca ayat Al-Qur\'an',
-            'Membaca Al-Qur\'an hanya setahun sekali ketika ada musibah saja',
-            'Mengandalkan jimat bertuliskan potongan ayat tanpa mau mempelajari hukum tajwid'
-        ],
-        answer: 0,
-        explanation: 'Makna etimologis Al-Qur\'an sebagai "bacaan" menuntut umat Islam menjadikannya bacaan utama harian (tilawah, tahsin, tadabur, dan pengamalan).'
-    },
-    {
-        id: 'AQH-2', no: 2, topic: 'Ilmu Al-Qur\'an: Nama-nama Al-Qur\'an', level: 'C4', type: 'PG',
-        indicator: 'Disajikan fenomena problematika era digital, peserta didik dapat menganalisis nama Al-Qur\'an yang relevan beserta alasannya.',
-        stimulus: 'Di era digital saat ini, arus informasi di media sosial kerap mencampuradukkan antara fakta yang benar dengan hoaks, fitnah, serta standar nilai moral yang kabur sehingga remaja sulit membedakan mana yang hak dan mana yang batil.',
-        question: 'Nama lain Al-Qur\'an yang paling relevan sebagai solusi atas problematika era digital tersebut beserta alasannya adalah ....',
-        options: [
-            'Al-Furqan (Pembeda), karena Al-Qur\'an menjadi tolok ukur mutlak yang memisahkan secara tegas antara kebenaran (al-haq) dan kebatilan (al-bathil)',
-            'Asy-Syifa\' (Obat), karena Al-Qur\'an menggantikan seluruh fungsi rumah sakit dan apotek',
-            'Al-Kitab, karena Al-Qur\'an hanya berbentuk lembaran kertas fisik',
-            'Adz-Dzikr, karena Al-Qur\'an hanya berisi daftar silsilah raja-raja kuno',
-            'Al-Bayan, karena Al-Qur\'an ditulis dalam berbagai bahasa daerah di dunia'
-        ],
-        answer: 0,
-        explanation: 'Al-Furqan bermakna pembeda antara yang hak dan yang batil (QS. Al-Furqan: 1), menjadi filter nilai di tengah kaburnya informasi era digital.'
-    },
-    {
-        id: 'AQH-3', no: 3, topic: 'Ilmu Al-Qur\'an: Kekhususan Wahyu Al-Qur\'an', level: 'C3', type: 'PG',
-        indicator: 'Disajikan klasifikasi cara penyampaian wahyu, peserta didik dapat menentukan kekhususan proses pewahyuan Al-Qur\'an.',
-        stimulus: 'Berdasarkan QS. Asy-Syura ayat 51, Allah Swt. menyampaikan wahyu kepada para rasul melalui tiga cara: (1) bisikan/ilham langsung ke dalam hati, (2) dari balik tabir (seperti kepada Nabi Musa a.s.), dan (3) melalui utusan Malaikat Jibril.',
-        question: 'Kekhususan utama proses pewahyuan seluruh ayat Al-Qur\'an kepada Nabi Muhammad saw. dibandingkan wahyu lainnya (seperti hadis qudsi) adalah ....',
-        options: [
-            'Seluruh lafaz dan maknanya diturunkan secara langsung melalui perantara Malaikat Jibril a.s. dalam bahasa Arab yang mutawatir serta bernilai ibadah bagi yang membacanya',
-            'Seluruh ayat Al-Qur\'an diterima Nabi melalui mimpi saat tidur tanpa perantara Malaikat Jibril',
-            'Maknanya berasal dari Allah sedangkan susunan redaksi bahasanya dikarang sendiri oleh Nabi Muhammad saw.',
-            'Diturunkan sekaligus dalam bentuk buku cetak dari langit di atas Bukit Shafa',
-            'Hanya sebagian kecil ayat Al-Qur\'an yang disampaikan oleh Malaikat Jibril'
-        ],
-        answer: 0,
-        explanation: 'Al-Qur\'an bersifat tauqifi baik lafaz maupun maknanya, seluruhnya diwahyukan melalui Malaikat Jibril a.s. (wahyu jali) dan membacanya bernilai ibadah.'
-    },
-    {
-        id: 'AQH-4', no: 4, topic: 'Sejarah Al-Qur\'an: Tahapan Penurunan (Nuzulul Qur\'an)', level: 'C2', type: 'PG',
-        indicator: 'Disajikan narasi tentang tahapan turunnya Al-Qur\'an, peserta didik dapat mengidentifikasi pandangan ulama terkait proses tersebut.',
-        question: 'Menurut pandangan jumhur ulama (seperti riwayat Ibnu Abbas r.a.), proses turunnya Al-Qur\'an berlangsung melalui dua tahapan utama, yaitu ....',
-        options: [
-            'Pertama diturunkan sekaligus (jumlatan wahidah) dari Lauhul Mahfuzh ke Baitul \'Izzah di langit dunia pada malam Lailatul Qadar, kemudian diturunkan secara berangsur-angsur (munajjaman) kepada Nabi Muhammad saw. selama ±22 tahun 2 bulan 22 hari',
-            'Pertama diturunkan kepada Nabi Adam a.s., kemudian diwariskan secara tertulis kepada Nabi Muhammad saw.',
-            'Pertama diturunkan di Kota Madinah sekaligus, kemudian dibawa ke Kota Makkah pada tahun ke-10 kenabian',
-            'Diturunkan seluruhnya dalam satu malam di Gua Hira tanpa ada penurunan bertahap lagi',
-            'Diturunkan secara berangsur-angsur dari langit dunia ke Lauhul Mahfuzh setelah Nabi wafat'
-        ],
-        answer: 0,
-        explanation: 'Jumhur ulama menyelaraskan ayat "turun pada malam Lailatul Qadar" (sekaligus ke Baitul \'Izzah) dan ayat "turun berangsur-angsur" (kepada Nabi saw. via Jibril).'
-    },
-    {
-        id: 'AQH-5', no: 5, topic: 'Sejarah Al-Qur\'an: Hikmah Turun Berangsur-angsur', level: 'C4', type: 'PG',
-        indicator: 'Disajikan deskripsi tahap penurunan Al-Qur\'an, peserta didik dapat menganalisis hikmah diturunkannya Al-Qur\'an secara berangsur-angsur.',
-        question: 'Analisis hikmah terpenting dari diturunkannya Al-Qur\'an secara berangsur-angsur (munajjaman) selama masa kenabian adalah ....',
-        options: [
-            'Menguatkan hati Rasulullah saw. dalam menghadapi ujian dakwah, memudahkan para sahabat menghafal dan memahami kandungannya, serta menerapkan perubahan hukum sosial secara bertahap (tadarruj) seperti pengharaman khamr',
-            'Karena Malaikat Jibril tidak sanggup membawa seluruh wahyu sekaligus dalam satu kali perjalanan',
-            'Agar masyarakat Arab dapat memilih ayat mana yang disukai dan menolak ayat yang berat',
-            'Karena proses penulisan di atas kertas pada masa itu membutuhkan waktu puluhan tahun',
-            'Supaya hanya penduduk Kota Madinah saja yang dapat menghafal Al-Qur\'an'
-        ],
-        answer: 0,
-        explanation: 'Sebagaimana ditegaskan QS. Al-Furqan ayat 32, turunnya Al-Qur\'an secara bertahap meneguhkan hati Nabi, memudahkan hafalan, dan menyelaraskan syariat dengan realitas umat.'
-    },
-    {
-        id: 'AQH-6', no: 6, topic: 'Sejarah Al-Qur\'an: Landasan Syar\'i Kodifikasi Mushaf', level: 'C4', type: 'PG',
-        indicator: 'Disajikan kisah pengumpulan mushaf pada masa Khulafaur Rasyidin, peserta didik dapat menganalisis landasan syar\'i dari kebijakan tersebut.',
-        stimulus: 'Pada mulanya Khalifah Abu Bakar ragu mengumpulkan Al-Qur\'an dalam satu mushaf karena Rasulullah saw. tidak pernah melakukannya semasa hidup. Namun setelah berdialog dengan Umar bin Khattab, hati Abu Bakar pun lapang dan meyakini bahwa pengumpulan mushaf adalah kebaikan besar.',
-        question: 'Landasan syar\'i (ushul fikih) yang mendasari keabsahan kebijakan penghimpunan mushaf Al-Qur\'an pada masa Khulafaur Rasyidin tersebut adalah ....',
-        options: [
-            'Maslahah Mursalah (kemaslahatan umum yang sejalan dengan tujuan syariat untuk menjaga kemurnian Al-Qur\'an meskipun bentuk teknisnya belum ada pada masa Nabi)',
-            'Adat kebiasaan bangsa Romawi yang tidak berkaitan dengan syariat Islam',
-            'Penghapusan hukum-hukum yang terdapat di dalam ayat-ayat Al-Qur\'an',
-            'Keinginan pribadi keluarga khalifah untuk memiliki hak cipta tunggal atas mushaf',
-            'Perintah dari para pemimpin kabilah di luar Jazirah Arab'
-        ],
-        answer: 0,
-        explanation: 'Kodifikasi mushaf merupakan contoh klasik Maslahah Mursalah (hifzhud din / penjagaan otentisitas wahyu) yang dilakukan demi kemaslahatan seluruh umat Islam.'
-    },
-    {
-        id: 'AQH-7', no: 7, topic: 'Sejarah Al-Qur\'an: Kodifikasi Abu Bakar vs Utsman', level: 'C4', type: 'PG',
-        indicator: 'Disajikan perbandingan penulisan Al-Qur\'an pada dua periode khalifah, peserta didik dapat menganalisis faktor utama yang melatarbelakanginya.',
-        question: 'Perbedaan faktor utama yang melatarbelakangi pengumpulan Al-Qur\'an pada masa Khalifah Abu Bakar Ash-Shiddiq dan standarisasi mushaf pada masa Khalifah Utsman bin Affan adalah ....',
-        options: [
-            'Pada masa Abu Bakar dilatarbelakangi kekhawatiran hilangnya Al-Qur\'an akibat gugurnya banyak penghafal dalam Perang Yamamah, sedangkan pada masa Utsman dilatarbelakangi perselisihan perbedaan qira\'at (dialek bacaan) antardaerah di wilayah Islam yang luas',
-            'Pada masa Abu Bakar mushaf digandakan ke seluruh provinsi, sedangkan pada masa Utsman hanya disimpan di rumah Hafshah',
-            'Pada masa Abu Bakar dipimpin oleh Ali bin Abi Thalib, sedangkan pada masa Utsman dipimpin oleh Bilal bin Rabah',
-            'Pada masa Abu Bakar Al-Qur\'an diterjemahkan ke bahasa Persia, sedangkan pada masa Utsman dikembalikan ke bahasa Arab',
-            'Keduanya dilatarbelakangi oleh peristiwa yang persis sama tanpa perbedaan konteks'
-        ],
-        answer: 0,
-        explanation: 'Abu Bakar melakukan jam\'ul Qur\'an (penghimpunan dari catatan terpisah menjadi satu suhuf induk), sedangkan Utsman melakukan kodifikasi standar (Mushaf Utsmani) guna mencegah perpecahan akibat perbedaan dialek bacaan.'
-    },
-    {
-        id: 'AQH-8', no: 8, topic: 'Sejarah Al-Qur\'an: Pesan Khalifah Utsman kepada Tim Penyalin', level: 'C4', type: 'PG',
-        indicator: 'Disajikan kutipan pesan khalifah kepada tim penyalin mushaf, peserta didik dapat menganalisis prinsip metodologis di balik kebijakan tersebut.',
-        stimulus: 'Khalifah Utsman bin Affan berpesan kepada tim penyalin mushaf (Zaid bin Tsabit, Abdullah bin Zubair, Sa\'id bin Al-\'Ash, dan Abdurrahman bin Al-Harits): "Apabila kalian berselisih pendapat dengan Zaid bin Tsabit mengenai suatu lafaz dalam Al-Qur\'an, maka tulislah menurut dialek (lisan) suku Quraisy, karena sesungguhnya Al-Qur\'an diturunkan dalam bahasa mereka."',
-        question: 'Prinsip metodologis utama di balik instruksi Khalifah Utsman tersebut adalah ....',
-        options: [
-            'Menjadikan dialek asli Quraisy sebagai standar rujukan baku ortografi (rasm) demi menjaga otentisitas lafaz wahyu dan menyatukan bacaan umat Islam di seluruh penjuru negeri',
-            'Mengutamakan suku Quraisy secara politis di atas seluruh sahabat dari kalangan Anshar',
-            'Menghapus seluruh kosa kata bahasa Arab selain dialek penduduk kota Makkah',
-            'Membebaskan setiap daerah menuliskan Al-Qur\'an sesuai dialek lokalnya masing-masing',
-            'Mengganti peran Zaid bin Tsabit sebagai ketua tim penulis wahyu'
-        ],
-        answer: 0,
-        explanation: 'Standarisasi berdasarkan dialek Quraisy (bahasa asal turunnya Al-Qur\'an) menjamin keseragaman teks tertulis dan mencegah perselisihan pelafalan.'
-    },
-    {
-        id: 'AQH-9', no: 9, topic: 'Sejarah Al-Qur\'an: Hikmah Penulisan Rasm Awal', level: 'C4', type: 'PG',
-        indicator: 'Disajikan fakta sejarah penulisan mushaf awal, peserta didik dapat menganalisis hikmah di balik metode penulisan tersebut.',
-        stimulus: 'Pada masa awal penulisannya (Rasm Utsmani), mushaf Al-Qur\'an ditulis tanpa tanda titik huruf (nuqath) dan tanpa tanda harakat vokal (syakl), sehingga bacaan Al-Qur\'an tetap bertumpu pada transmisi hafalan (talaqqi/musyafahah) dari guru ke murid.',
-        question: 'Hikmah besar di balik metode penulisan mushaf awal tanpa tanda baca tersebut adalah ....',
-        options: [
-            'Mampu mewadahi ragam bacaan mutawatir (qira\'at sab\'ah) yang sahih dari Nabi saw. dalam satu kerangka tulisan sekaligus menjaga tradisi belajar Al-Qur\'an secara langsung (talaqqi) bersanad dari guru yang mutqin',
-            'Karena bangsa Arab pada abad ke-7 belum mengenal bahasa Arab sama sekali',
-            'Agar hanya para pejabat khalifah saja yang dapat membaca isi mushaf Al-Qur\'an',
-            'Untuk menyulitkan masyarakat non-Arab mempelajari terjemahan Al-Qur\'an',
-            'Karena tinta yang tersedia pada masa Utsman tidak cukup untuk menulis titik huruf'
-        ],
-        answer: 0,
-        explanation: 'Rasm Utsmani tanpa harakat awal memungkinkan satu bentuk tulisan mengakomodasi variasi qira\'at mutawatir yang diajarkan Rasulullah saw. secara musyafahah.'
-    },
-    {
-        id: 'AQH-10', no: 10, topic: 'Keotentikan Al-Qur\'an: QS. Al-Hijr Ayat 9', level: 'C2', type: 'PG',
-        indicator: 'Disajikan kutipan ayat Al-Qur\'an, peserta didik dapat menyimpulkan kandungan ayat terkait penjagaan kemurnian Al-Qur\'an.',
-        stimulus: 'Perhatikan firman Allah Swt. dalam QS. Al-Hijr ayat 9: "Inna nahnu nazzalnadz-dzikra wa inna lahu lahafizhun" (Sesungguhnya Kamilah yang menurunkan Al-Qur\'an, dan pasti Kami pula yang memeliharanya).',
-        question: 'Kesimpulan utama yang terkandung dalam ayat tersebut terkait keotentikan Al-Qur\'an adalah ....',
-        options: [
-            'Allah Swt. menjamin secara langsung kemurnian dan keaslian Al-Qur\'an sepanjang masa sehingga tidak akan pernah ada satu huruf pun yang dapat ditambah, dikurangi, atau dipalsukan hingga hari kiamat',
-            'Penjagaan Al-Qur\'an hanya berlangsung selama masa hidup generasi sahabat saja',
-            'Al-Qur\'an memerlukan revisi redaksi setiap seratus tahun agar sesuai perkembangan zaman',
-            'Keaslian Al-Qur\'an bergantung sepenuhnya pada kecanggihan mesin cetak modern',
-            'Sebagian isi Al-Qur\'an telah hilang sebagaimana kitab-kitab terdahulu'
-        ],
-        answer: 0,
-        explanation: 'QS. Al-Hijr: 9 adalah jaminan ilahi atas kemurnian Al-Qur\'an yang terbukti melalui jutaan penghafal (huffaz) dan mushaf yang identik di seluruh dunia.'
-    },
-    {
-        id: 'AQH-11', no: 11, topic: 'Kemukjizatan Al-Qur\'an: Tantangan Al-Qur\'an', level: 'C2', type: 'PG',
-        indicator: 'Disajikan kutipan ayat Al-Qur\'an, peserta didik dapat mengidentifikasi bentuk tantangan Al-Qur\'an kepada pihak yang meragukannya.',
-        stimulus: 'Perhatikan QS. Al-Baqarah ayat 23: "Dan jika kamu meragukan (Al-Qur\'an) yang Kami turunkan kepada hamba Kami (Muhammad), maka buatlah satu surah semisal dengannya dan ajaklah penolong-penolongmu selain Allah, jika kamu orang-orang yang benar."',
-        question: 'Bentuk tantangan Al-Qur\'an (tahaddi) kepada para penentang yang menuduhnya sebagai karangan manusia dalam ayat tersebut adalah ....',
-        options: [
-            'Menantang seluruh manusia dan jin untuk membuat satu surah saja yang sebanding keindahan bahasa, kedalaman makna, dan kebenarannya dengan Al-Qur\'an',
-            'Menantang para penyair Arab untuk beradu kekuatan fisik di medan perang',
-            'Meminta penentang Al-Qur\'an membayar denda harta kepada penduduk Makkah',
-            'Menantang manusia untuk menerjemahkan Al-Qur\'an ke dalam sepuluh bahasa asing',
-            'Melarang para ahli sastra Arab membaca syair-syair jahiliyah'
-        ],
-        answer: 0,
-        explanation: 'Al-Qur\'an menantang penentangnya secara bertahap: membuat kitab serupa (Al-Isra: 88), sepuluh surah (Hud: 13), hingga satu surah terpendek sekalipun (Al-Baqarah: 23), dan semuanya gagal.'
-    },
-    {
-        id: 'AQH-12', no: 12, topic: 'Kemukjizatan Al-Qur\'an: Perbandingan Mukjizat Para Nabi', level: 'C4', type: 'PG',
-        indicator: 'Disajikan perbandingan mukjizat para nabi, peserta didik dapat menganalisis hikmah perbedaan karakteristik kemukjizatan Al-Qur\'an.',
-        stimulus: 'Mukjizat para nabi terdahulu umumnya bersifat fisik-indrawi dan terikat ruang-waktu (seperti tongkat Nabi Musa membelah laut atau Nabi Isa menyembuhkan orang buta atas izin Allah), sedangkan mukjizat terbesar Nabi Muhammad saw. adalah Al-Qur\'an yang bersifat rasional-spiritual (\'aqliyah) dan abadi.',
-        question: 'Analisis hikmah utama di balik perbedaan karakteristik kemukjizatan Al-Qur\'an yang bersifat \'aqliyah dan abadi tersebut adalah ....',
-        options: [
-            'Karena Nabi Muhammad saw. adalah rasul terakhir untuk seluruh umat manusia hingga akhir zaman, sehingga mukjizatnya harus dapat disaksikan, dikaji secara ilmiah, dan dibuktikan kebenarannya oleh setiap generasi di mana pun berada',
-            'Karena Nabi Muhammad saw. tidak pernah diberikan mukjizat fisik oleh Allah Swt.',
-            'Karena masyarakat Arab pada masa Nabi Muhammad tidak mengenal keajaiban alam',
-            'Agar hanya kalangan ilmuwan astronomi saja yang dapat beriman kepada Al-Qur\'an',
-            'Karena mukjizat indrawi sudah tidak efektif sama sekali pada abad ke-7 Masehi'
-        ],
-        answer: 0,
-        explanation: 'Risalah Nabi Muhammad saw. bersifat universal dan final hingga kiamat, sehingga mukjizat utamanya berupa kitab ilmu dan petunjuk (\'aqliyah) yang tetap hidup sepanjang masa.'
-    },
-    {
-        id: 'AQH-13', no: 13, topic: 'Kemukjizatan Al-Qur\'an: Tujuan Mukjizat', level: 'C1', type: 'PG',
-        indicator: 'Disajikan pernyataan tentang mukjizat, peserta didik dapat menentukan tujuan utama diturunkannya mukjizat kepada para rasul.',
-        question: 'Tujuan utama Allah Swt. menganugerahkan mukjizat kepada para nabi dan rasul-Nya adalah ....',
-        options: [
-            'Sebagai bukti kebenaran risalah kenabian dan kerasulan mereka serta melemahkan argumentasi kaum yang menentang dakwah tauhid',
-            'Sebagai pertunjukan atraksi sulap untuk menghibur para raja dan bangsawan',
-            'Untuk mengumpulkan kekayaan pribadi dan kekuasaan politik bagi para nabi',
-            'Sebagai alat balas dendam pribadi kepada siapa saja yang tidak menyukai nabi',
-            'Untuk membuktikan bahwa para nabi memiliki kekuatan sihir tertinggi'
-        ],
-        answer: 0,
-        explanation: 'Mukjizat berasal dari kata a\'jaza (melemahkan), berfungsi membuktikan kebenaran pengakuan kenabian seseorang sebagai utusan Allah Swt.'
-    },
-    {
-        id: 'AQH-14', no: 14, topic: 'Kemukjizatan: Mukjizat Hissi Nabi Muhammad Saw.', level: 'C2', type: 'PG',
-        indicator: 'Peserta didik dapat mengidentifikasi contoh peristiwa yang termasuk kategori mukjizat indrawi (hissi) Nabi Muhammad saw.',
-        question: 'Peristiwa berikut ini yang termasuk kategori MUKJIZAT INDRAWI (HISSI) yang dianugerahkan Allah Swt. kepada Nabi Muhammad saw. adalah ....',
-        options: [
-            'Terbelahnya bulan (insyiqaqul qamar) atas isyarat jari Nabi saw. serta memancarnya air jernih dari sela-sela jari beliau untuk memenuhi kebutuhan wudu dan minum pasukan',
-            'Keindahan susunan sastra dan ketepatan isyarat ilmiah dalam ayat-ayat Al-Qur\'an',
-            'Kemampuan Nabi Muhammad saw. berdagang ke negeri Syam sejak usia remaja',
-            'Kesepakatan damai Piagam Madinah antara kaum Muhajirin dan Anshar',
-            'Penyusunan strategi penggalian parit dalam Perang Khandaq'
-        ],
-        answer: 0,
-        explanation: 'Terbelahnya bulan dan memancarnya air dari jari-jari Nabi saw. dapat ditangkap langsung oleh pancaindra sahabat saat itu sehingga tergolong mukjizat hissi.'
-    },
-    {
-        id: 'AQH-15', no: 15, topic: 'Kemukjizatan: Syarat Mukjizat', level: 'C2', type: 'PG',
-        indicator: 'Peserta didik dapat menentukan salah satu syarat suatu kejadian dapat dikategorikan sebagai mukjizat.',
-        question: 'Salah satu syarat mutlak agar suatu peristiwa luar biasa (khariqun lil \'adah) dapat dikategorikan sebagai MUKJIZAT menurut ilmu akidah dan Ulumul Qur\'an adalah ....',
-        options: [
-            'Terjadi pada diri seorang nabi atau rasul sebagai penguat dakwah kenabiannya dan tidak dapat ditandingi atau dipelajari sebagai ilmu sihir/teknologi oleh siapa pun',
-            'Dapat dipelajari melalui latihan konsentrasi dan mantra tertentu oleh orang biasa',
-            'Terjadi pada wali Allah yang saleh tanpa pengakuan sebagai nabi (karamah)',
-            'Terjadi pada orang fasik sebagai tipu daya yang menyesatkan (istidraj)',
-            'Dapat dilakukan berulang kali kapan saja sesuai keinginan manusia tanpa izin Allah'
-        ],
-        answer: 0,
-        explanation: 'Peristiwa luar biasa pada nabi disebut mukjizat, pada wali disebut karamah, pada calon nabi disebut irhash, dan pada pelaku maksiat disebut istidraj.'
-    },
-    {
-        id: 'AQH-16', no: 16, topic: 'Pokok-pokok Isi Al-Qur\'an: Tujuan Penciptaan Manusia', level: 'C2', type: 'PG',
-        indicator: 'Disajikan kutipan ayat Al-Qur\'an, peserta didik dapat menyimpulkan kandungan ayat mengenai tujuan penciptaan manusia.',
-        stimulus: 'Firman Allah Swt. dalam QS. Adz-Dzariyat ayat 56: "Wa ma khalaqtul-jinna wal-insa illa liya\'budun" (Dan Aku tidak menciptakan jin dan manusia melainkan agar mereka beribadah kepada-Ku).',
-        question: 'Kesimpulan utama mengenai tujuan hakiki penciptaan manusia berdasarkan ayat tersebut adalah ....',
-        options: [
-            'Mengabdi dan menghambakan diri hanya kepada Allah Swt. dalam seluruh aspek kehidupan, baik ibadah ritual maupun amal saleh sosial',
-            'Mengumpulkan kekayaan materi sebanyak mungkin tanpa peduli halal dan haram',
-            'Mengeksploitasi sumber daya alam tanpa batas demi kesenangan duniawi semata',
-            'Hidup menyendiri di gua dengan meninggalkan seluruh tanggung jawab keluarga dan masyarakat',
-            'Mencari kedudukan dan pujian manusia di atas segalanya'
-        ],
-        answer: 0,
-        explanation: 'QS. Adz-Dzariyat: 56 menegaskan bahwa orientasi tertinggi eksistensi manusia adalah penghambaan (ubudiyah) murni kepada Allah Swt.'
-    },
-    {
-        id: 'AQH-17', no: 17, topic: 'Pokok-pokok Isi Al-Qur\'an: Tujuan Kisah dalam Al-Qur\'an', level: 'C5', type: 'PG',
-        indicator: 'Disajikan karakteristik penyajian kisah dalam Al-Qur\'an, peserta didik dapat mengevaluasi tujuan utama penyajian kisah tersebut.',
-        stimulus: 'Al-Qur\'an menyajikan kisah-kisah umat terdahulu (seperti kisah Nabi Yusuf, Nabi Musa, dan Ashabul Kahfi) secara selektif tanpa selalu merinci tanggal kalender atau lokasi geografis yang tidak relevan dengan pesan moralnya.',
-        question: 'Evaluasi yang paling tepat mengenai tujuan utama penyajian kisah-kisah dalam Al-Qur\'an (Qashashul Qur\'an) adalah ....',
-        options: [
-            'Menjadi pelajaran berharga (\'ibrah) bagi orang-orang berakal, menguatkan keteguhan iman, serta menunjukkan hukum sunnatullah atas kaum yang taat maupun yang durhaka',
-            'Sekadar dongeng pengantar tidur untuk menghibur pendengar pada malam hari',
-            'Menggantikan seluruh fungsi kitab ensiklopedia kronologi sejarah dunia',
-            'Menonjolkan kehebatan suku bangsa tertentu di atas seluruh umat manusia',
-            'Menyembunyikan fakta kebenaran peristiwa masa lalu dari pembaca'
-        ],
-        answer: 0,
-        explanation: 'Sebagaimana ditegaskan QS. Yusuf ayat 111 ("Laqad kana fi qashashihim \'ibratun li\'ulil albab"), kisah Al-Qur\'an bertujuan memberikan \'ibrah dan petunjuk hidup.'
-    },
-    {
-        id: 'AQH-18', no: 18, topic: 'Pokok-pokok Isi Al-Qur\'an: Ibadah Mahdhah & Ghairu Mahdhah', level: 'C4', type: 'PG',
-        indicator: 'Disajikan klasifikasi ibadah dalam Al-Qur\'an, peserta didik dapat menganalisis hubungan fungsional di antara keduanya.',
-        stimulus: 'Dalam kajian isi pokok Al-Qur\'an, ibadah diklasifikasikan menjadi ibadah mahdhah (ritual khusus seperti salat, puasa, zakat, haji) dan ibadah ghairu mahdhah (aktivitas sosial/muamalah yang diniatkan ikhlas karena Allah seperti menuntut ilmu dan bekerja halal).',
-        question: 'Analisis hubungan fungsional antara ibadah mahdhah dan ibadah ghairu mahdhah dalam kehidupan seorang mukmin adalah ....',
-        options: [
-            'Ibadah mahdhah berfungsi sebagai fondasi spiritual yang menyucikan jiwa serta mencegah perbuatan keji dan munkar, yang kemudian terwujud nyata dalam kesalehan sosial melalui ibadah ghairu mahdhah',
-            'Keduanya saling menggantikan sehingga orang yang rajin bersedekah tidak perlu lagi melaksanakan salat lima waktu',
-            'Ibadah mahdhah hanya berlaku di dalam masjid, sedangkan di luar masjid hukum Allah tidak berlaku',
-            'Ibadah ghairu mahdhah tidak memiliki nilai pahala di sisi Allah Swt.',
-            'Ibadah mahdhah menghambat seseorang untuk berprestasi dalam bidang sains dan sosial'
-        ],
-        answer: 0,
-        explanation: 'Ibadah mahdhah (seperti salat yang mencegah fahsya\' wal munkar) membentuk karakter ketakwaan yang memancar ke dalam ibadah sosial (ghairu mahdhah).'
-    },
-    {
-        id: 'AQH-19', no: 19, topic: 'Pokok-pokok Isi Al-Qur\'an: Akhlak di Era Digital', level: 'C3', type: 'PG',
-        indicator: 'Disajikan narasi kedudukan akhlak dalam Al-Qur\'an, peserta didik dapat menentukan bentuk aktualisasi akhlak Qur\'ani di era digital.',
-        question: 'Bentuk aktualisasi akhlak Qur\'ani (seperti prinsip tabayyun dalam QS. Al-Hujurat: 6 dan larangan menggunjing dalam QS. Al-Hujurat: 12) di era komunikasi digital adalah ....',
-        options: [
-            'Memeriksa validitas sumber informasi sebelum menyebarkannya, menghindari ujaran kebencian/cyberbullying, serta menjaga privasi dan kehormatan sesama pengguna internet',
-            'Membagikan setiap berita sensasional secepat mungkin agar menjadi orang pertama yang viral',
-            'Menggunakan akun anonim untuk mengomentari fisik dan aib orang lain',
-            'Menyalin karya tulis orang lain tanpa mencantumkan sumber aslinya',
-            'Memperdebatkan masalah pribadi orang lain secara terbuka di kolom komentar'
-        ],
-        answer: 0,
-        explanation: 'QS. Al-Hujurat ayat 6 dan 11–12 mengajarkan tabayyun (klarifikasi berita), larangan mencela (talamuz), dan larangan ghibah yang sangat relevan dalam etika digital.'
-    },
-    {
-        id: 'AQH-20', no: 20, topic: 'Pokok-pokok Isi Al-Qur\'an: Hukum Muamalah', level: 'C4', type: 'PG',
-        indicator: 'Disajikan beberapa ketentuan hukum muamalah dalam Al-Qur\'an, peserta didik dapat menganalisis tujuan syariat dari aturan tersebut.',
-        stimulus: 'Al-Qur\'an memerintahkan pencatatan utang-piutang secara tertulis (QS. Al-Baqarah: 282), melarang praktik riba dan memakan harta secara batil (QS. An-Nisa: 29), serta mewajibkan penyempurnaan takaran dan timbangan (QS. Al-Muthaffifin: 1–3).',
-        question: 'Analisis tujuan syariat (maqashid syari\'ah) dari ketentuan hukum muamalah dalam ayat-ayat tersebut adalah ....',
-        options: [
-            'Menegakkan keadilan ekonomi, melindungi hak kepemilikan harta (hifzhul mal), mencegah sengketa serta eksploitasi pihak yang lemah, dan membangun kepercayaan dalam transaksi',
-            'Membatasi umat Islam agar tidak melakukan kegiatan perdagangan antardaerah',
-            'Menghapus seluruh bentuk kerja sama investasi dan jual beli di masyarakat',
-            'Menguntungkan pemilik modal besar agar bebas menentukan bunga pinjaman',
-            'Mempersulit prosedur transaksi ekonomi sehari-hari'
-        ],
-        answer: 0,
-        explanation: 'Hukum muamalah Al-Qur\'an berorientasi pada keadilan (\'adalah), transparansi, kerelaan bersama (\'an taradhin), dan perlindungan harta (hifzhul mal).'
-    },
-    {
-        id: 'AQH-21', no: 21, topic: 'Struktur Al-Qur\'an: Ciri-ciri Ayat Makkiyah', level: 'C2', type: 'PG',
-        indicator: 'Disajikan narasi klasifikasi turunnya ayat, peserta didik dapat mengidentifikasi ciri-ciri ayat Makkiyah.',
-        question: 'Ciri-ciri utama ayat atau surah yang tergolong MAKKIYAH (diturunkan sebelum hijrah Nabi Muhammad saw. ke Madinah) adalah ....',
-        options: [
-            'Ayat-ayatnya cenderung pendek dan padat, banyak diawali seruan "Ya ayyuhannas", berisi penegasan tauhid, kisah para nabi terdahulu, serta gambaran hari kiamat dan surga-neraka',
-            'Ayat-ayatnya panjang-panjang dan diawali seruan "Ya ayyuhalladzina amanu"',
-            'Banyak memuat rincian hukum pidana (hudud), hukum waris (faraidh), dan aturan hubungan internasional',
-            'Mengulas secara khusus perilaku golongan orang-orang munafik di kota hijrah',
-            'Seluruh surahnya diturunkan setelah peristiwa Perang Badar Kubra'
-        ],
-        answer: 0,
-        explanation: 'Surah Makkiyah dicirikan oleh ayat pendek berirama kuat, seruan "Ya ayyuhannas", fokus pada tauhid, hari akhir, dan kisah umat terdahulu.'
-    },
-    {
-        id: 'AQH-22', no: 22, topic: 'Pokok-pokok Isi Al-Qur\'an: Keteladanan Kisah Nabi', level: 'C3', type: 'PG',
-        indicator: 'Disajikan ringkasan kisah nabi dalam Al-Qur\'an, peserta didik dapat menyimpulkan nilai keteladanan dari kisah tersebut.',
-        stimulus: 'Dalam QS. Yusuf, diceritakan bagaimana Nabi Yusuf a.s. difitnah dan dipenjara bertahun-tahun, namun ketika Allah menganugerahkan kedudukan tinggi sebagai bendaharawan negara Mesir, beliau tetap memaafkan saudara-saudaranya yang dahulu mencelakainya serta mengelola logistik pangan negeri secara amanah.',
-        question: 'Nilai keteladanan utama yang dapat disimpulkan dari kisah Nabi Yusuf a.s. tersebut adalah ....',
-        options: [
-            'Kesabaran dalam menghadapi fitnah, kelapangan hati memaafkan kesalahan masa lalu saat berkuasa, serta integritas profesional dan amanah dalam mengelola jabatan publik',
-            'Memanfaatkan jabatan pemerintahan untuk membalas dendam kepada seluruh keluarga',
-            'Menolak tanggung jawab kepemimpinan meskipun memiliki kompetensi menyelamatkan rakyat dari kelaparan',
-            'Berputus asa dari rahmat Allah ketika menghadapi ujian penjara',
-            'Menyembunyikan keahlian diri agar tidak dimintai bantuan oleh masyarakat'
-        ],
-        answer: 0,
-        explanation: 'Kisah Nabi Yusuf meneladankan kesabaran, pemaafan (la tatsriba \'alaikumul yaum), serta kompetensi manajerial yang amanah.'
-    },
-    {
-        id: 'AQH-23', no: 23, topic: 'Pokok-pokok Isi Al-Qur\'an: Pemahaman Kandungan Ayat', level: 'C2', type: 'PG',
-        indicator: 'Disajikan kutipan ayat Al-Qur\'an, peserta didik dapat menentukan narasi yang sesuai dengan kandungan ayat tersebut.',
-        stimulus: 'Perhatikan firman Allah Swt. dalam QS. Al-Hujurat ayat 13: "Wahai manusia! Sungguh, Kami telah menciptakan kamu dari seorang laki-laki dan seorang perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal. Sungguh, yang paling mulia di antara kamu di sisi Allah ialah orang yang paling bertakwa..."',
-        question: 'Narasi perilaku yang paling sesuai dengan kandungan ayat tersebut adalah ....',
-        options: [
-            'Menghargai keberagaman suku dan bangsa sebagai sarana saling mengenal serta bekerja sama (ta\'aruf), dan menjadikan ketakwaan serta akhlak mulia sebagai ukuran kemuliaan manusia',
-            'Membanggakan asal-usul suku sendiri sambil merendahkan budaya suku lain',
-            'Menilai kemuliaan seseorang berdasarkan kekayaan harta dan warna kulitnya',
-            'Menghindari interaksi sosial dengan teman yang berbeda latar belakang daerah',
-            'Menganggap bahwa perbedaan suku merupakan sumber permusuhan yang tidak dapat disatukan'
-        ],
-        answer: 0,
-        explanation: 'QS. Al-Hujurat: 13 menegaskan kesetaraan asal-usul manusia, tujuan keragaman untuk saling mengenal (lita\'arafu), dan standar kemuliaan tertinggi adalah takwa.'
-    },
-    {
-        id: 'AQH-24', no: 24, topic: 'Pokok-pokok Isi Al-Qur\'an: Akidah dan Ibadah', level: 'C3', type: 'PG',
-        indicator: 'Disajikan pengertian akidah, peserta didik dapat menentukan contoh pengamalannya yang berkaitan dengan aspek ibadah.',
-        stimulus: 'Akidah merupakan keyakinan kokoh di dalam hati tentang keesaan Allah Swt. (tauhid) yang bebas dari keraguan dan menjadi landasan seluruh amal seorang muslim.',
-        question: 'Contoh pengamalan akidah tauhid yang berkaitan langsung dengan kemurnian aspek IBADAH adalah ....',
-        options: [
-            'Melaksanakan salat, berdoa, dan memohon pertolongan semata-mata ditujukan kepada Allah Swt. tanpa meminta kepada kuburan, benda keramat, atau dukun (ikhlas dalam ibadah)',
-            'Melaksanakan salat berjamaah di masjid hanya ketika dilihat oleh guru atau calon mertua',
-            'Bersedekah dalam jumlah besar agar namanya diumumkan sebagai dermawan paling hebat',
-            'Meyakini bahwa Allah Maha Kuasa namun tetap memakai jimat penolak bala',
-            'Menunda pelaksanaan salat wajib demi menyelesaikan urusan hiburan'
-        ],
-        answer: 0,
-        explanation: 'Konsekuensi langsung dari tauhid (akidah) adalah tauhid uluhiyah, yakni memurnikan seluruh bentuk ibadah dan doa hanya kepada Allah Swt. (QS. Al-Fatihah: 5).'
-    },
-    {
-        id: 'AQH-25', no: 25, topic: 'Kemukjizatan Al-Qur\'an: Penegasan Ketidakmampuan Penentang', level: 'C2', type: 'PG',
-        indicator: 'Disajikan kutipan ayat Al-Qur\'an, peserta didik dapat menyimpulkan penegasan Al-Qur\'an terhadap pihak yang meragukannya.',
-        stimulus: 'Perhatikan firman Allah Swt. dalam QS. Al-Isra ayat 88: "Katakanlah: Sesungguhnya jika manusia dan jin berkumpul untuk membuat yang serupa dengan Al-Qur\'an ini, niscaya mereka tidak akan dapat membuat yang serupa dengannya, sekalipun mereka saling membantu satu sama lain."',
-        question: 'Penegasan mutlak Al-Qur\'an terhadap pihak-pihak yang meragukan kebenarannya dalam ayat tersebut adalah ....',
-        options: [
-            'Seluruh makhluk dari golongan manusia dan jin tidak akan pernah mampu menciptakan karya yang menandingi kemukjizatan Al-Qur\'an meskipun mereka berkolaborasi sepanjang masa',
-            'Manusia dapat menandingi Al-Qur\'an apabila bekerja sama dengan golongan jin',
-            'Al-Qur\'an hanya unggul dalam aspek keindahan bunyi huruf tetapi lemah dalam aspek hukum',
-            'Tantangan Al-Qur\'an hanya berlaku bagi penyair Arab yang hidup di Kota Makkah',
-            'Keunggulan Al-Qur\'an dapat ditiru dengan bantuan teknologi kecerdasan buatan'
-        ],
-        answer: 0,
-        explanation: 'QS. Al-Isra: 88 menegaskan kemustahilan seluruh makhluk (manusia maupun jin) menandingi Al-Qur\'an, membuktikan bahwa Al-Qur\'an adalah kalamullah yang autentik.'
-    },
-    {
-        id: 'AQH-26', no: 26, topic: 'Wahyu dan Nama-Nama Al-Qur\'an (PGK)', level: 'C4', type: 'PGK',
-        indicator: 'Disajikan ilustrasi diskusi keislaman, peserta didik dapat menentukan beberapa pernyataan yang benar berdasarkan kaidah Ulumul Qur\'an.',
-        question: 'Pilih SEMUA pernyataan yang BENAR mengenai wahyu dan nama-nama Al-Qur\'an berdasarkan kaidah Ulumul Qur\'an!',
-        options: [
-            'Al-Qur\'an disebut Asy-Syifa\' karena menjadi penawar bagi penyakit hati (syirik, riya\', iri dengki) serta rahmat bagi orang-orang beriman',
-            'Al-Qur\'an disebut Al-Huda karena berfungsi sebagai petunjuk jalan lurus menuju keselamatan dunia dan akhirat',
-            'Perbedaan mendasar antara wahyu Al-Qur\'an dan Hadis Qudsi terletak pada lafaz Al-Qur\'an yang langsung dari Allah, mutawatir, dan bernilai ibadah saat dibaca',
-            'Nama-nama Al-Qur\'an seperti Al-Kitab, Al-Furqan, dan Adz-Dzikr merupakan nama buatan manusia yang tidak tercantum di dalam ayat Al-Qur\'an'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Seluruh nama utama Al-Qur\'an (Al-Kitab, Al-Furqan, Adz-Dzikr, Asy-Syifa\', Al-Huda) bersumber langsung dari ayat-ayat Al-Qur\'an sendiri.'
-    },
-    {
-        id: 'AQH-27', no: 27, topic: 'Sejarah Penulisan dan Otentisitas Al-Qur\'an (PGK)', level: 'C4', type: 'PGK',
-        indicator: 'Disajikan data sejarah kodifikasi Al-Qur\'an, peserta didik dapat menentukan beberapa kesimpulan yang tepat terkait otentisitas Al-Qur\'an.',
-        question: 'Pilih SEMUA kesimpulan yang TEPAT terkait penjagaan otentisitas Al-Qur\'an sepanjang sejarah kodifikasinya!',
-        options: [
-            'Pada masa Rasulullah saw., setiap wahyu yang turun langsung dihafal oleh para sahabat sekaligus dicatat oleh para penulis wahyu (seperti Zaid bin Tsabit dan Mu\'awiyah)',
-            'Zaid bin Tsabit menerapkan verifikasi ketat pada masa Abu Bakar dengan mensyaratkan setiap catatan tertulis harus didukung hafalan mutawatir dan dua saksi sahih',
-            'Mushaf Utsmani disalin menjadi beberapa naskah induk dan dikirim ke pusat-pusat wilayah Islam disertai qari pembimbing sehingga terjaga keseragamannya di seluruh dunia',
-            'Kodifikasi pada masa Utsman bin Affan mengubah urutan surah dan menambah ayat-ayat baru yang belum pernah diajarkan Rasulullah saw.'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Otentisitas Al-Qur\'an terjaga melalui dua jalur kembar yang saling mengunci: jalur hafalan mutawatir (jam\'un fis shudur) dan jalur catatan tertulis terverifikasi (jam\'un fis suthur).'
-    },
-    {
-        id: 'AQH-28', no: 28, topic: 'Dimensi Kemukjizatan Al-Qur\'an (PGK)', level: 'C4', type: 'PGK',
-        indicator: 'Disajikan narasi konteks turunnya Al-Qur\'an, peserta didik dapat memilih beberapa pernyataan yang benar mengenai dimensi kemukjizatan Al-Qur\'an.',
-        question: 'Pilih SEMUA pernyataan yang BENAR mengenai dimensi-dimensi kemukjizatan (I\'jaz) Al-Qur\'an!',
-        options: [
-            'I\'jaz Lughawi (kebahasaan): ketinggian nilai sastra, ketepatan diksi, dan harmoni irama yang melampaui puncak kemampuan para penyair Arab klasik',
-            'I\'jaz \'Ilmi (isyarat ilmiah): kesesuaian isyarat Al-Qur\'an tentang embriologi manusia, peredaran benda langit, dan fenomena alam dengan penemuan sains modern',
-            'I\'jaz Tasyri\'i (hukum) & Ikhbari (pemberitaan gaib): kesempurnaan sistem hukum yang adil serta ketepatan nubuat peristiwa masa depan seperti kemenangan Romawi atas Persia (QS. Ar-Rum: 2–4)',
-            'Kemukjizatan Al-Qur\'an hanya terbatas pada keindahan tulisan kaligrafi khat Arab pada sampul mushaf'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Dimensi i\'jaz Al-Qur\'an mencakup aspek kebahasaan (lughawi), pemberitaan gaib masa lalu dan masa depan (ikhbari), isyarat ilmiah (\'ilmi), serta kesempurnaan syariat (tasyri\'i).'
-    },
-    {
-        id: 'AQH-29', no: 29, topic: 'Fungsi Al-Qur\'an dalam Problematika Remaja (PGK)', level: 'C4', type: 'PGK',
-        indicator: 'Disajikan studi kasus problematika sosial remaja, peserta didik dapat menentukan beberapa langkah implementasi fungsi Al-Qur\'an yang tepat.',
-        stimulus: 'Banyak remaja mengalami krisis identitas, kecemasan berlebihan, dan mudah terpengaruh pergaulan bebas akibat kurangnya pegangan nilai hidup.',
-        question: 'Pilih SEMUA langkah implementasi fungsi Al-Qur\'an yang TEPAT untuk menjawab problematika remaja tersebut!',
-        options: [
-            'Menjadikan Al-Qur\'an sebagai pedoman hidup (Al-Huda) dalam memilih lingkaran pergaulan yang baik dan menjaga batasan akhlak',
-            'Menjadikan tadabur dan zikir Al-Qur\'an sebagai penenang jiwa (Asy-Syifa\') dalam mengelola stres dan kecemasan',
-            'Mengikuti kajian tadabur Al-Qur\'an tematik yang mengaitkan nilai ayat dengan tantangan kehidupan pelajar masa kini',
-            'Menggunakan ayat Al-Qur\'an untuk merendahkan teman yang sedang berusaha hijrah memperbaiki diri'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Al-Qur\'an berfungsi sebagai petunjuk arah hidup (huda), penawar kegelisahan batin (syifa\'), dan cahaya pencerah akal (nur).'
-    },
-    {
-        id: 'AQH-30', no: 30, topic: 'Keterkaitan Pokok-pokok Isi Al-Qur\'an (PGK)', level: 'C4', type: 'PGK',
-        indicator: 'Disajikan peta konsep isi pokok Al-Qur\'an, peserta didik dapat memilih beberapa pernyataan yang benar mengenai keterkaitan antar-unsurnya.',
-        question: 'Pilih SEMUA pernyataan yang BENAR mengenai keterkaitan antar-unsur isi pokok Al-Qur\'an (Akidah, Ibadah, Akhlak, Hukum/Muamalah, Kisah, dan Dasar Ilmu Pengetahuan)!',
-        options: [
-            'Akidah tauhid merupakan akar utama yang melandasi keikhlasan pelaksanaan ibadah serta melahirkan akhlak mulia dalam muamalah',
-            'Kisah-kisah dalam Al-Qur\'an berfungsi memperkuat keyakinan akidah dan memberikan teladan konkret penerapan akhlak serta hukum Allah',
-            'Isyarat-isyarat ilmu pengetahuan (ayat kauniyah) dalam Al-Qur\'an mendorong manusia meneliti alam semesta sehingga semakin mengokohkan keimanan kepada Sang Pencipta',
-            'Keenam pokok isi Al-Qur\'an berdiri sendiri secara terpisah dan saling bertentangan satu sama lain'
-        ],
-        answers: [0, 1, 2],
-        explanation: 'Seluruh pokok kandungan Al-Qur\'an membentuk satu kesatuan sistem ajaran Islam yang utuh, harmonis, dan saling menguatkan.'
-    },
-    {
-        id: 'AQH-31', no: 31, topic: 'Evaluasi Konsep Wahyu dan Nama Al-Qur\'an', level: 'C5', type: 'BS',
-        indicator: 'Disajikan wacana konseptual tentang wahyu dan nama Al-Qur\'an, peserta didik dapat mengevaluasi kebenaran dari beberapa pernyataan yang disajikan.',
-        stimulus: 'Evaluasilah empat pernyataan konseptual berikut mengenai wahyu dan nama-nama Al-Qur\'an:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan konseptual tersebut!',
-        statements: [
-            { text: 'Wahyu secara etimologis bermakna pemberitahuan secara cepat dan tersembunyi (isyarat halus), sedangkan secara terminologis adalah kalam Allah yang diturunkan kepada nabi/rasul-Nya.', answer: true },
-            { text: 'Nama Al-Kitab menunjukkan bahwa Al-Qur\'an merupakan wahyu Allah yang diabadikan dalam bentuk tulisan mushaf yang terjaga.', answer: true },
-            { text: 'Nama Adz-Dzikr menunjukkan fungsi Al-Qur\'an sebagai peringatan bagi seluruh umat manusia agar tidak lalai dari tujuan penciptaannya.', answer: true },
-            { text: 'Setiap ilham yang terlintas di benak seorang penyair atau filsuf memiliki kedudukan hukum yang sama dengan wahyu Al-Qur\'an.', answer: false }
-        ],
-        explanation: 'Wahyu kenabian bersifat maksum dan mengikat sebagai sumber syariat, berbeda dengan ilham biasa pada manusia non-nabi.'
-    },
-    {
-        id: 'AQH-32', no: 32, topic: 'Evaluasi Sejarah Penurunan dan Penulisan Al-Qur\'an', level: 'C5', type: 'BS',
-        indicator: 'Disajikan studi kasus penelitian sejarah Al-Qur\'an, peserta didik dapat mengevaluasi kebenaran dari beberapa pernyataan terkait sejarah penurunan dan penulisan Al-Qur\'an.',
-        stimulus: 'Dalam penelitian sejarah kodifikasi Al-Qur\'an (Tarikhul Qur\'an), evaluasilah kebenaran empat pernyataan berikut:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan sejarah Al-Qur\'an tersebut!',
-        statements: [
-            { text: 'Susunan ayat dan surah dalam mushaf Al-Qur\'an bersifat tauqifi (ditetapkan langsung oleh Rasulullah saw. berdasarkan bimbingan Malaikat Jibril), bukan disusun berdasarkan urutan waktu turunnya.', answer: true },
-            { text: 'Lembaran-lembaran Al-Qur\'an yang dihimpun pada masa Abu Bakar sempat disimpan oleh Ummul Mukminin Hafshah binti Umar sebelum dipinjam untuk standarisasi Mushaf Utsmani.', answer: true },
-            { text: 'Pemberian tanda titik huruf (i\'jam) dan tanda harakat pada masa Dinasti Umayyah (oleh Abu Aswad Ad-Du\'ali, Nashr bin \'Ashim, dan Khalil bin Ahmad) bertujuan memudahkan umat non-Arab membaca Al-Qur\'an dengan benar.', answer: true },
-            { text: 'Penambahan tanda harakat tersebut mengubah makna asli dan susunan huruf konsonan dalam Rasm Utsmani.', answer: false }
-        ],
-        explanation: 'Tanda titik dan harakat hanya berfungsi memandu pelafalan yang benar sesuai bacaan mutawatir tanpa mengubah satu huruf pun dari Rasm Utsmani.'
-    },
-    {
-        id: 'AQH-33', no: 33, topic: 'Evaluasi Kemukjizatan Al-Qur\'an', level: 'C5', type: 'BS',
-        indicator: 'Disajikan kasus diskusi mengenai konsep kemukjizatan Al-Qur\'an, peserta didik dapat mengevaluasi kebenaran dari beberapa pernyataan analitis yang disajikan.',
-        stimulus: 'Evaluasilah empat pernyataan analitis berikut dalam diskusi mengenai konsep kemukjizatan Al-Qur\'an:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan analitis tersebut!',
-        statements: [
-            { text: 'Keberadaan Al-Qur\'an yang diturunkan kepada Nabi Muhammad saw. yang ummi (tidak membaca dan tidak menulis kitab-kitab terdahulu) memperkuat bukti bahwa Al-Qur\'an bukan hasil saduran karya manusia.', answer: true },
-            { text: 'Keseimbangan redaksi dan koherensi makna seluruh ayat Al-Qur\'an yang turun selama ±23 tahun dalam berbagai situasi membuktikan kesatuan sumber ilahi (QS. An-Nisa: 82).', answer: true },
-            { text: 'Al-Qur\'an adalah kitab petunjuk hidayah (kitab hidayah) yang memuat isyarat ilmiah akurat, bukan sekadar buku teks teknis sains yang teorinya berubah-ubah.', answer: true },
-            { text: 'Al-Qur\'an memiliki banyak kontradiksi internal antara ayat yang turun di Mekah dan ayat yang turun di Madinah.', answer: false }
-        ],
-        explanation: 'QS. An-Nisa: 82 menegaskan bahwa sekiranya Al-Qur\'an bukan dari sisi Allah, tentulah terdapat banyak pertentangan di dalamnya.'
-    },
-    {
-        id: 'AQH-34', no: 34, topic: 'Evaluasi Kedudukan dan Fungsi Al-Qur\'an', level: 'C5', type: 'BS',
-        indicator: 'Disajikan analisis hubungan Al-Qur\'an dan sumber hukum Islam lainnya, peserta didik dapat mengevaluasi kebenaran dari beberapa pernyataan tentang kedudukan dan fungsi Al-Qur\'an.',
-        stimulus: 'Evaluasilah empat pernyataan mengenai kedudukan Al-Qur\'an dan hubungannya dengan Hadis serta Ijtihad sebagai sumber hukum Islam:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan tersebut!',
-        statements: [
-            { text: 'Al-Qur\'an berkedudukan sebagai sumber hukum Islam pertama dan utama yang memiliki otoritas tertinggi di atas seluruh sumber hukum lainnya.', answer: true },
-            { text: 'Hadis (Sunnah) Nabi saw. berfungsi menjelaskan (bayan) ayat-ayat Al-Qur\'an yang bersifat global (mujmal), mengkhususkan yang umum, serta menetapkan hukum yang tidak dirinci teks Al-Qur\'an.', answer: true },
-            { text: 'Ijtihad para ulama dilakukan untuk menggali hukum persoalan kontemporer dengan tetap berlandaskan prinsip-prinsip Al-Qur\'an dan Hadis tanpa boleh bertentangan dengan keduanya.', answer: true },
-            { text: 'Hasil ijtihad manusia dapat membatalkan ketentuan hukum yang sudah ditetapkan secara tegas (qath\'i) di dalam Al-Qur\'an.', answer: false }
-        ],
-        explanation: 'Ijtihad tidak pernah boleh bertentangan dengan nash Al-Qur\'an maupun Hadis sahih yang bersifat qath\'i (pasti).'
-    },
-    {
-        id: 'AQH-35', no: 35, topic: 'Evaluasi Pokok-pokok Isi Al-Qur\'an', level: 'C5', type: 'BS',
-        indicator: 'Disajikan wacana tentang tujuan diturunkannya Al-Qur\'an, peserta didik dapat mengevaluasi kebenaran dari beberapa pernyataan terkait isi pokok Al-Qur\'an.',
-        stimulus: 'Evaluasilah empat pernyataan berikut mengenai tujuan diturunkannya Al-Qur\'an dan isi pokok kandungannya:',
-        question: 'Tentukan Benar atau Salah untuk setiap pernyataan tersebut!',
-        statements: [
-            { text: 'Al-Qur\'an diturunkan untuk mengeluarkan manusia dari kegelapan syirik dan kebodohan menuju cahaya tauhid dan ilmu pengetahuan (minazh-zhulumati ilan-nur).', answer: true },
-            { text: 'Prinsip dasar hukum dalam Al-Qur\'an berorientasi pada menghilangkan kesempitan (\'adamul haraj), menyedikitkan beban, serta mewujudkan kemaslahatan rahmatan lil \'alamin.', answer: true },
-            { text: 'Janji kabar gembira (tabsyir) dan peringatan (indzar) dalam Al-Qur\'an menumbuhkan keseimbangan antara rasa harap (raja\') dan rasa takut (khauf) dalam jiwa mukmin.', answer: true },
-            { text: 'Al-Qur\'an hanya mengatur hubungan vertikal manusia dengan Allah (hablun minallah) dan mengabaikan etika hubungan sosial sesama manusia (hablun minannas).', answer: false }
-        ],
-        explanation: 'Al-Qur\'an menyeimbangkan hablun minallah (tauhid dan ibadah ritual) serta hablun minannas (keadilan hukum, muamalah, dan akhlak sosial).'
-    }
+window.QUIZ_BANK = window.QUIZ_BANK || {};
+
+/* ==========================================================================
+   BANK SOAL AL-QUR'AN HADIS KELAS X (35 SOAL: 25 PG, 5 PGK, 5 B-S)
+   ========================================================================== */
+window.QUIZ_BANK.QUR = [
+  // PILIHAN GANDA (1 - 25)
+  {
+    number: 1,
+    type: "pg",
+    subMateri: "Pengertian Al-Qur'an secara Etimologis",
+    question: "Secara etimologis (bahasa), kata Al-Qur'an merupakan bentuk masdar dari kata kerja qara'a yang berarti bacaan atau yang dibaca secara berulang-ulang dan terhimpun. Bentuk pengamalan definisi etimologis tersebut dalam kehidupan sehari-hari seorang pelajar muslim adalah ....",
+    options: [
+      "Menyimpan mushaf di rak tinggi tanpa pernah membacanya agar tetap bersih dari debu",
+      "Membiasakan membaca Al-Qur'an secara rutin dengan tartil, menghayati maknanya, serta menjadikannya pedoman bacaan dan tindakan harian",
+      "Membaca Al-Qur'an hanya pada saat mengikuti perlombaan tilawah tingkat sekolah saja",
+      "Menjadikan Al-Qur'an sebagai benda jimat pelindung rumah tanpa memahami isinya",
+      "Mengganti bacaan zikir dan doa harian dengan bacaan syair sastra Arab"
+    ],
+    answer: 1,
+    explanation: "Makna etimologis Al-Qur'an sebagai bacaan yang dibaca dan menghimpun petunjuk menuntut pengamalan berupa kebiasaan membaca secara tartil, memahami maknanya, dan mengamalkannya dalam kehidupan sehari-hari."
+  },
+  {
+    number: 2,
+    type: "pg",
+    subMateri: "Nama-Nama Al-Qur'an dalam Konteks Era Digital",
+    question: "Di era digital saat ini, masyarakat sering dihadapkan pada banjir informasi bohong (hoaks), disinformasi, serta kebingungan menentukan standar nilai moral dan kebenaran di ruang siber. Nama Al-Qur'an yang paling relevan dengan kebutuhan rujukan pembeda antara kebenaran dan kebatilan tersebut beserta alasannya adalah ....",
+    options: [
+      "Al-Furqan, karena berarti pembeda yang memberikan kriteria jelas antara yang haq (benar) dan yang batil (salah) di tengah kekaburan informasi",
+      "Asy-Syifa', karena hanya berfungsi sebagai obat penyakit fisik melalui air yang dibacakan ayat saja",
+      "Al-Kitab, karena menandakan bahwa wahyu hanya boleh dibaca dalam bentuk lembaran kertas cetak dan tidak boleh dalam format digital",
+      "Adz-Dzikr, karena membatasi fungsi Al-Qur'an hanya sebagai catatan sejarah masa lalu tanpa relevansi masa kini",
+      "Al-Mau'idhah, karena berisi larangan bagi umat Islam untuk menguasai teknologi informasi"
+    ],
+    answer: 0,
+    explanation: "Al-Furqan berarti pembeda antara kebenaran (al-haq) dan kebatilan (al-bathil), sehingga sangat relevan dijadikan kompas verifikasi dan nilai di era informasi digital yang penuh hoaks."
+  },
+  {
+    number: 3,
+    type: "pg",
+    subMateri: "Cara Penyampaian Wahyu dan Kekhususan Pewahyuan Al-Qur'an",
+    question: "Para ulama mengklasifikasikan cara turunnya wahyu kepada para nabi, seperti melalui mimpi yang benar (ar-ru'ya ash-shadiqah), kalam dari balik tabir, bisikan dalam hati, maupun melalui perantara malaikat. Kekhususan proses pewahyuan Al-Qur'an kepada Nabi Muhammad saw. adalah ....",
+    options: [
+      "Disampaikan seluruhnya dalam satu malam secara tertulis di atas batu prasasti tanpa perantara",
+      "Disampaikan melalui perantara Malaikat Jibril a.s. dengan lafaz dan makna langsung dari Allah Swt., terjaga kesuciannya, dan bernilai ibadah ketika dibaca",
+      "Disusun langsung oleh Nabi Muhammad saw. berdasarkan hasil perenungan filsafat pribadinya",
+      "Diturunkan hanya kepada para sahabat senior terlebih dahulu sebelum disampaikan kepada Nabi Muhammad saw.",
+      "Disampaikan melalui mimpi tidur saja sehingga tidak terikat hukum bacaan (tajwid)"
+    ],
+    answer: 1,
+    explanation: "Kekhususan wahyu Al-Qur'an terletak pada penyampaiannya melalui Malaikat Jibril a.s. (pada umumnya) dengan redaksi/lafaz dan makna dari Allah Swt., terjamin kemurniannya, serta bernilai ibadah saat dibaca."
+  },
+  {
+    number: 4,
+    type: "pg",
+    subMateri: "Tahapan Turunnya Al-Qur'an",
+    question: "Mayoritas ulama 'Ulumul Qur'an menjelaskan bahwa penurunan Al-Qur'an berlangsung melalui beberapa tahapan, yaitu dari Lauhul Mahfuz ke Baitul 'Izzah di langit dunia secara sekaligus pada malam Lailatul Qadar, kemudian diturunkan secara bertahap kepada Nabi Muhammad saw. selama kurang lebih 22 tahun lebih. Pandangan ulama mengenai tahapan tersebut menunjukkan bahwa ....",
+    options: [
+      "Al-Qur'an memiliki dimensi ketetapan azali sekaligus proses pembinaan umat secara bertahap sesuai realitas kehidupan",
+      "Al-Qur'an baru dirancang oleh Allah Swt. setelah Nabi Muhammad saw. berusia empat puluh tahun",
+      "Tahap penurunan di langit dunia meniadakan keautentikan ayat-ayat yang turun secara berangsur-angsur",
+      "Seluruh ayat Al-Qur'an turun sekaligus di Kota Madinah dalam waktu satu tahun",
+      "Nabi Muhammad saw. menerima seluruh isi Al-Qur'an dalam bentuk buku utuh pada pertemuan pertama di Gua Hira"
+    ],
+    answer: 0,
+    explanation: "Tahapan turunnya Al-Qur'an (dari Lauhul Mahfuz ke Baitul 'Izzah sekaligus, lalu ke bumi secara berangsur) mencerminkan kesempurnaan ketetapan ilahiah sekaligus pendekatan pedagogis-historis yang bertahap dalam membina masyarakat."
+  },
+  {
+    number: 5,
+    type: "pg",
+    subMateri: "Hikmah Turunnya Al-Qur'an Secara Berangsur-Angsur",
+    question: "Al-Qur'an tidak diturunkan sekaligus dalam satu kitab utuh, melainkan berangsur-angsur selama lebih dari dua dekade seiring peristiwa dan kebutuhan umat. Hikmah utama dari penurunan secara berangsur-angsur (tanjiim) tersebut adalah ....",
+    options: [
+      "Mempersulit para sahabat dalam menghafal dan mencatat ayat-ayat yang turun",
+      "Meneguhkan hati Nabi Muhammad saw., memudahkan pemahaman serta pengamalan secara bertahap, dan menjawab problematika sosial yang muncul",
+      "Membuka ruang bagi manusia untuk mengubah redaksi ayat sesuai perkembangan zaman",
+      "Menunda penetapan hukum syariat hingga seluruh bangsa Arab memeluk Islam",
+      "Membatasi berlakunya ajaran Al-Qur'an hanya bagi masyarakat Arab abad ke-7"
+    ],
+    answer: 1,
+    explanation: "Sebagaimana dijelaskan dalam QS. Al-Furqan ayat 32, penurunan bertahap bertujuan menguatkan hati Nabi saw., memudahkan umat menerima dan mengamalkan hukum secara bertahap, serta merespons peristiwa aktual."
+  },
+  {
+    number: 6,
+    type: "pg",
+    subMateri: "Landasan Pengumpulan Mushaf pada Masa Khulafaur Rasyidin",
+    question: "Setelah banyak penghafal Al-Qur'an (huffaz) gugur dalam Perang Yamamah pada masa Khalifah Abu Bakar Ash-Shiddiq r.a., Umar bin Khattab r.a. mengusulkan penghimpunan lembaran Al-Qur'an yang sempat ragu dilakukan Abu Bakar karena belum pernah dilakukan Nabi saw. Landasan syar'i dan metodologis yang menguatkan kebijakan pengumpulan mushaf tersebut adalah ....",
+    options: [
+      "Pertimbangan kemaslahatan umum (maslahah mursalah) dan penjagaan agama (hifdz ad-din) agar Al-Qur'an tidak hilang bersama wafatnya para penghafal",
+      "Keinginan mengganti bahasa Arab Al-Qur'an dengan bahasa Persia agar mudah dibaca wilayah taklukan baru",
+      "Perintah eksplisit dari penguasa Romawi untuk membukukan kitab suci umat Islam",
+      "Keputusan sepihak tanpa melibatkan kesepakatan (ijma') para sahabat senior",
+      "Upaya menambahkan tafsir pribadi para sahabat ke dalam teks utama Al-Qur'an"
+    ],
+    answer: 0,
+    explanation: "Penghimpunan mushaf pada masa Abu Bakar dilakukan atas dasar maslahah mursalah dan kesepakatan para sahabat demi menjaga kelestarian teks Al-Qur'an setelah gugurnya banyak huffaz."
+  },
+  {
+    number: 7,
+    type: "pg",
+    subMateri: "Perbandingan Penulisan Al-Qur'an pada Dua Periode Khalifah",
+    question: "Penghimpunan Al-Qur'an pada masa Khalifah Abu Bakar Ash-Shiddiq r.a. berbeda latar belakangnya dengan penyalinan dan penyeragaman mushaf pada masa Khalifah Utsman bin Affan r.a. Faktor utama yang melatarbelakangi kebijakan pada masa Utsman bin Affan adalah ....",
+    options: [
+      "Gugurnya seluruh penghafal Al-Qur'an di Kota Madinah akibat wabah penyakit",
+      "Meluasnya wilayah Islam dan munculnya perselisihan cara baca (qira'at) di kalangan umat di berbagai daerah sehingga perlu disatukan pada satu mushaf standar (Mushaf Utsmani)",
+      "Hilangnya seluruh catatan ayat yang pernah ditulis pada masa Rasulullah saw.",
+      "Keinginan menghapus seluruh dialek bacaan yang pernah diizinkan pada masa Nabi saw.",
+      "Pergantian huruf hijaiyah menjadi huruf Latin pada masa pemerintahan Islam awal"
+    ],
+    answer: 1,
+    explanation: "Masa Abu Bakar dilatarbelakangi kekhawatiran hilangnya hafalan akibat gugurnya para qari/huffaz di Perang Yamamah, sedangkan masa Utsman dilatarbelakangi meluasnya wilayah Islam dan munculnya perbedaan bacaan yang memicu perselisihan."
+  },
+  {
+    number: 8,
+    type: "pg",
+    subMateri: "Prinsip Metodologis Tim Penyalin Mushaf",
+    question: "Dalam proses penghimpunan dan penyalinan mushaf pada masa Khulafaur Rasyidin, Zaid bin Tsabit r.a. dan tim tidak sekadar mengandalkan hafalan satu orang saja, melainkan menerapkan prinsip verifikasi ketat dengan mensyaratkan adanya kesaksian hafalan sekaligus naskah tertulis yang disaksikan dua orang saksi. Prinsip metodologis di balik kebijakan tersebut adalah ....",
+    options: [
+      "Ketelitian (dhabt), kehati-hatian, dan validasi ganda (hafalan + tulisan + saksi) untuk menjamin akurasi mutlak tanpa kesalahan",
+      "Kecepatan penyelesaian penyalinan dengan mengabaikan perbandingan antarnaskah",
+      "Penyaringan ayat berdasarkan selera politik suku tertentu di Madinah",
+      "Penghapusan ayat-ayat yang tidak tercatat di atas kulit kayu meskipun sudah dihafal banyak sahabat",
+      "Penggabungan catatan pribadi sahabat dengan hadis-hadis Nabi saw. dalam satu bab"
+    ],
+    answer: 0,
+    explanation: "Persyaratan kesaksian tertulis dan hafalan yang terverifikasi menunjukkan prinsip kehati-hatian, ketelitian ilmiah, dan validasi silang agar mushaf yang dihimpun benar-benar autentik."
+  },
+  {
+    number: 9,
+    type: "pg",
+    subMateri: "Hikmah Metode Penulisan Mushaf Awal (Rasm Utsmani)",
+    question: "Mushaf awal pada masa sahabat ditulis dengan rasm (kaidah penulisan) tertentu yang pada awalnya belum dilengkapi tanda titik pembeda huruf (nuqthah) maupun harakat vokal, serta menampung ragam qira'at yang valid. Hikmah di balik metode penulisan mushaf awal tersebut adalah ....",
+    options: [
+      "Mempersulit generasi setelahnya agar tidak dapat membaca Al-Qur'an tanpa guru",
+      "Mengakomodasi keragaman qira'at yang mutawatir dalam satu rasm serta mendorong umat menjaga hafalan dan transmisi lisan yang bersanad",
+      "Membuktikan bahwa tulisan Arab kuno tidak dapat disempurnakan dengan tanda baca",
+      "Memisahkan antara surah Makkiyah dan Madaniyah ke dalam dua kitab yang berbeda",
+      "Menghilangkan makna ganda yang bermanfaat dalam penafsiran ayat"
+    ],
+    answer: 1,
+    explanation: "Rasm Utsmani dirancang secara fleksibel dan cermat sehingga mampu menampung berbagai bacaan (qira'at) yang sahih sekaligus menjaga tradisi transmisi lisan (talaqqi) dan hafalan yang kuat."
+  },
+  {
+    number: 10,
+    type: "pg",
+    subMateri: "Penjagaan Kemurnian Al-Qur'an (QS. Al-Hijr: 9)",
+    question: "Allah Swt. berfirman dalam Surah Al-Hijr ayat 9: 'Inna nahnu nazzalnadz-dzikra wa inna lahu lahafidzun' (Sesungguhnya Kamilah yang menurunkan Al-Qur'an dan pasti Kami pula yang memeliharanya). Kandungan utama ayat tersebut terkait keotentikan Al-Qur'an adalah ....",
+    options: [
+      "Kemurnian Al-Qur'an bergantung sepenuhnya pada kecanggihan mesin cetak modern manusia",
+      "Allah Swt. sendiri yang menjamin keaslian dan penjagaan Al-Qur'an dari pemalsuan maupun perubahan hingga akhir zaman melalui berbagai sarana, termasuk hafalan jutaan umat dan kodifikasi",
+      "Penjagaan Al-Qur'an hanya berlaku selama masa hidup Nabi Muhammad saw. saja",
+      "Ayat-ayat Al-Qur'an boleh direvisi apabila ditemukan ketidakcocokan dengan pendapat kelompok tertentu",
+      "Kemurnian Al-Qur'an hanya terjaga pada aspek terjemahannya ke dalam bahasa daerah"
+    ],
+    answer: 1,
+    explanation: "QS. Al-Hijr ayat 9 menegaskan jaminan langsung dari Allah Swt. atas terpeliharanya keaslian dan kemurnian Al-Qur'an sepanjang masa."
+  },
+  {
+    number: 11,
+    type: "pg",
+    subMateri: "Bentuk Tantangan Al-Qur'an (Tahaddi)",
+    question: "Dalam Surah Al-Baqarah ayat 23, Allah Swt. menantang pihak-pihak yang meragukan kebenaran Al-Qur'an yang diturunkan kepada Nabi Muhammad saw. agar mendatangkan sesuatu yang semisal dengan Al-Qur'an, dan mengajak mereka meminta bantuan kepada selain Allah jika mereka memang benar. Bentuk tantangan bertahap Al-Qur'an kepada pihak yang meragukannya adalah ....",
+    options: [
+      "Menantang membuat satu surah saja yang semisal dengan Al-Qur'an setelah sebelumnya menantang membuat sepuluh surah maupun seluruh kitab yang semisal",
+      "Meminta pihak yang meragukan untuk menghafal seluruh kitab Taurat dan Injil dalam satu malam",
+      "Menantang mengubah arah peredaran bintang di langit sebagai bukti kebenaran",
+      "Memerintahkan kaum kafir untuk menulis ulang sejarah bangsa Arab pra-Islam",
+      "Menantang memindahkan gunung-gunung di sekitar Kota Makkah menggunakan kekuatan fisik"
+    ],
+    answer: 0,
+    explanation: "Tantangan kemukjizatan (tahaddi) Al-Qur'an dilakukan bertahap: menantang membuat kitab semisal Al-Qur'an (QS. Al-Isra': 88), sepuluh surah (QS. Hud: 13), hingga satu surah saja (QS. Al-Baqarah: 23), dan terbukti tak seorang pun mampu memenuhinya."
+  },
+  {
+    number: 12,
+    type: "pg",
+    subMateri: "Hikmah Perbedaan Karakteristik Kemukjizatan Al-Qur'an",
+    question: "Mukjizat para nabi terdahulu umumnya bersifat fisik-indrawi dan terbatas pada masa serta tempat tertentu, sedangkan kemukjizatan Al-Qur'an bersifat abadi, rasional, bahasa, dan ilmiah yang terus relevan sepanjang zaman. Hikmah dari karakteristik kemukjizatan Al-Qur'an tersebut adalah ....",
+    options: [
+      "Membuktikan bahwa Al-Qur'an merupakan pedoman universal bagi seluruh umat manusia hingga akhir zaman yang dapat dikaji akal dan ilmu pengetahuan di setiap generasi",
+      "Menunjukkan bahwa para nabi terdahulu tidak memiliki peran penting dalam sejarah kenabian",
+      "Menjadikan Al-Qur'an hanya dapat dipahami oleh para ahli bahasa Arab kuno saja",
+      "Menghapuskan kebutuhan manusia untuk melakukan observasi dan penelitian ilmiah",
+      "Membatasi mukjizat hanya pada aspek keindahan puisi tanpa kandungan petunjuk hidup"
+    ],
+    answer: 0,
+    explanation: "Karena risalah Nabi Muhammad saw. bersifat universal dan penutup para nabi (khatamul anbiya'), mukjizat utamanya berupa Al-Qur'an bersifat abadi dan multidimensi agar terus menjadi bukti kebenaran bagi seluruh manusia sepanjang zaman."
+  },
+  {
+    number: 13,
+    type: "pg",
+    subMateri: "Tujuan Utama Diturunkannya Mukjizat",
+    question: "Mukjizat adalah kejadian luar biasa yang dianugerahkan Allah Swt. kepada para nabi dan rasul yang tidak mampu ditandingi oleh siapa pun. Tujuan utama diturunkannya mukjizat kepada para rasul adalah ....",
+    options: [
+      "Membuktikan kebenaran kerasulan dan risalah yang dibawa utusan Allah Swt. di hadapan manusia",
+      "Mempertontonkan kehebatan sihir dan kekuatan supranatural untuk menakuti penduduk negeri",
+      "Membantu para rasul mengumpulkan harta kekayaan yang melimpah di dunia",
+      "Membebaskan para rasul dari kewajiban berdakwah dan menghadapi ujian umat",
+      "Mengubah hukum alam secara acak tanpa tujuan pembinaan akidah"
+    ],
+    answer: 0,
+    explanation: "Tujuan utama mukjizat adalah menjadi tanda bukti kebenaran (burhan/hujjah) atas status kenabian dan kerasulan seseorang yang diutus oleh Allah Swt."
+  },
+  {
+    number: 14,
+    type: "pg",
+    subMateri: "Mukjizat Indrawi (Hissi) Nabi Muhammad saw.",
+    question: "Selain mukjizat aqliyah/maknawiyah berupa Al-Qur'an, Nabi Muhammad saw. juga pernah dianugerahi mukjizat yang dapat disaksikan secara langsung oleh pancaindra (mukjizat hissi) pada peristiwa tertentu. Contoh peristiwa yang termasuk mukjizat hissi Nabi Muhammad saw. adalah ....",
+    options: [
+      "Terbelahnya bulan (insyiqaq al-qamar) atas izin Allah Swt. saat ditantang pembesar Quraisy, serta memancarnya air dari sela-sela jari beliau",
+      "Kejayaan ekonomi kekhalifahan Islam pada abad pertengahan",
+      "Penemuan rumus matematika aljabar oleh ilmuwan muslim",
+      "Pembangunan perpustakaan besar di Baghdad pada masa Abbasiyah",
+      "Keteraturan siklus musim hujan dan kemarau di wilayah tropis"
+    ],
+    answer: 0,
+    explanation: "Contoh mukjizat hissi (indrawi) Nabi Muhammad saw. antara lain terbelahnya bulan, memancarnya air dari celah jari tangan beliau saat pasukan kehausan, dan makanan yang sedikit mencukupi banyak orang."
+  },
+  {
+    number: 15,
+    type: "pg",
+    subMateri: "Syarat Suatu Kejadian Dikategorikan sebagai Mukjizat",
+    question: "Tidak setiap kejadian aneh atau luar biasa dapat disebut sebagai mukjizat. Salah satu syarat mutlak agar suatu kejadian dapat dikategorikan sebagai mukjizat adalah ....",
+    options: [
+      "Dapat dipelajari dan direkayasa ulang oleh siapa saja melalui latihan sulap atau teknologi",
+      "Terjadi pada diri orang yang mengaku sebagai nabi palsu untuk membenarkan kebohongannya",
+      "Keluar dari kebiasaan hukum alam (khariqul lil 'adah), disertai tantangan (tahaddi), dan tidak ada seorang pun yang mampu menandinginya serta sejalan dengan kebenaran kerasulan",
+      "Selalu bersifat merusak dan menghancurkan seluruh harta benda kaum yang menentang",
+      "Hanya diketahui oleh satu orang pengikut secara rahasia"
+    ],
+    answer: 2,
+    explanation: "Syarat mukjizat antara lain: di luar kebiasaan hukum alam, dianugerahkan kepada nabi/rasul sejati, mengandung unsur tantangan/peneguhan kerasulan, dan mustahil ditandingi oleh pihak penentang."
+  },
+  {
+    number: 16,
+    type: "pg",
+    subMateri: "Tujuan Penciptaan Manusia (QS. Adz-Dzariyat: 56)",
+    question: "Dalam Surah Adz-Dzariyat ayat 56 ditegaskan bahwa Allah Swt. tidak menciptakan jin dan manusia melainkan agar mereka beribadah kepada-Nya. Kesimpulan utama ayat tersebut mengenai tujuan penciptaan manusia adalah ....",
+    options: [
+      "Manusia diciptakan semata-mata untuk menumpuk kekayaan materi dan mengejar kedudukan duniawi",
+      "Tujuan hakiki penciptaan manusia adalah mengabdi (beribadah) kepada Allah Swt. dalam arti luas—baik ibadah mahdhah maupun seluruh aktivitas kehidupan yang diniatkan karena-Nya",
+      "Manusia diciptakan tanpa tujuan dan bebas hidup tanpa aturan moral",
+      "Ibadah hanya dilakukan di dalam masjid pada waktu tertentu dan tidak berkaitan dengan kehidupan sosial",
+      "Manusia diciptakan untuk menandingi kekuasaan penciptanya di alam semesta"
+    ],
+    answer: 1,
+    explanation: "QS. Adz-Dzariyat: 56 menegaskan bahwa inti penciptaan manusia dan jin adalah beribadah kepada Allah Swt., yang mencakup ketundukan ritual maupun ketaatan hidup sehari-hari."
+  },
+  {
+    number: 17,
+    type: "pg",
+    subMateri: "Evaluasi Tujuan Utama Penyajian Kisah dalam Al-Qur'an",
+    question: "Al-Qur'an menyajikan banyak kisah umat terdahulu dan para nabi bukan sekadar sebagai buku sejarah kronologis atau hiburan sastra. Apabila dievaluasi secara mendalam, tujuan utama penyajian kisah dalam Al-Qur'an adalah ....",
+    options: [
+      "Menyajikan kisah fiksi imajinatif untuk mengisi waktu luang pembaca",
+      "Menjadi pelajaran berharga ('ibrah), meneguhkan keimanan, memperlihatkan sunnatullah atas ketaatan dan kedurhakaan umat terdahulu, serta membimbing perilaku masa kini",
+      "Memaparkan data tahun dan nama tempat secara rinci pada setiap peristiwa sejarah",
+      "Menghakimi keturunan suatu bangsa tanpa memberikan hikmah perbaikan diri",
+      "Menggantikan kewajiban manusia untuk meneliti bukti-bukti arkeologis dan ilmiah"
+    ],
+    answer: 1,
+    explanation: "Sebagaimana diisyaratkan dalam QS. Yusuf: 111, kisah dalam Al-Qur'an bukanlah cerita rekaan, melainkan pelajaran ('ibrah) bagi orang-orang berakal untuk meneguhkan iman dan mengambil hikmah."
+  },
+  {
+    number: 18,
+    type: "pg",
+    subMateri: "Hubungan Fungsional Klasifikasi Ibadah dalam Al-Qur'an",
+    question: "Dalam Al-Qur'an, ibadah mencakup ibadah mahdhah (ritual khusus seperti salat, puasa, zakat, haji) dan ibadah ghairu mahdhah (aktivitas sosial, muamalah, menuntut ilmu, dan kebaikan umum yang bernilai ibadah). Hubungan fungsional antara keduanya adalah ....",
+    options: [
+      "Ibadah mahdhah menyucikan jiwa dan menguatkan koneksi spiritual kepada Allah, yang seharusnya membuahkan akhlak mulia dan kepedulian sosial dalam ibadah ghairu mahdhah",
+      "Ibadah ghairu mahdhah menghapuskan kewajiban melaksanakan salat lima waktu dan zakat",
+      "Ibadah mahdhah hanya berlaku bagi ulama, sedangkan masyarakat awam cukup melakukan ibadah sosial",
+      "Keduanya terpisah sama sekali dan tidak saling memengaruhi kualitas keimanan seseorang",
+      "Ibadah mahdhah tidak membutuhkan niat, sedangkan ibadah sosial hanya bernilai jika dipublikasikan"
+    ],
+    answer: 0,
+    explanation: "Ibadah ritual (mahdhah) membina ruhani dan ketakwaan, yang fungsinya tercermin pada perilaku sosial dan tanggung jawab sehari-hari (ghairu mahdhah), seperti salat yang mencegah perbuatan keji dan munkar."
+  },
+  {
+    number: 19,
+    type: "pg",
+    subMateri: "Aktualisasi Akhlak Qur'ani di Era Digital",
+    question: "Al-Qur'an menekankan akhlak mulia seperti kejujuran (shidq), amanah, tabayun, dan menjaga kehormatan diri maupun orang lain. Bentuk aktualisasi akhlak Qur'ani yang paling tepat bagi pelajar di era digital adalah ....",
+    options: [
+      "Menyebarkan ulang setiap isu sensasional tanpa mengecek kebenarannya agar mendapat banyak tayangan",
+      "Melakukan tabayun (klarifikasi/verifikasi) sebelum menyebarkan informasi, bertutur kata santun di kolom komentar, serta menjaga privasi dan hak cipta karya orang lain",
+      "Membuat akun anonim untuk merendahkan pihak yang berbeda pendapat",
+      "Menggunakan identitas palsu untuk melakukan kecurangan tugas daring",
+      "Menghabiskan seluruh waktu malam untuk scrolling media sosial hingga melalaikan kewajiban"
+    ],
+    answer: 1,
+    explanation: "Aktualisasi akhlak Qur'ani di era digital diwujudkan melalui tabayun (QS. Al-Hujurat: 6), qaulan ma'rufan/layyinan, kejujuran akademik, dan penghargaan terhadap hak orang lain."
+  },
+  {
+    number: 20,
+    type: "pg",
+    subMateri: "Tujuan Syariat Ketentuan Hukum Muamalah dalam Al-Qur'an",
+    question: "Al-Qur'an mengatur prinsip-prinsip muamalah seperti larangan riba, kewajiban menepati akad/janji, larangan memakan harta secara batil, serta anjuran pencatatan transaksi utang-piutang (QS. Al-Baqarah: 282). Tujuan syariat (maqashid) dari ketentuan muamalah tersebut adalah ....",
+    options: [
+      "Mewujudkan keadilan ekonomi, mencegah kezaliman dan penipuan, menjaga kejelasan hak-kewajiban, serta menumbuhkan saling rida dan kemaslahatan bersama",
+      "Mempersulit transaksi perdagangan sehingga masyarakat enggan berwirausaha",
+      "Menguntungkan satu pihak pemodal besar dengan mengorbankan pihak yang lemah",
+      "Menghapuskan tanggung jawab moral dalam setiap perjanjian bisnis",
+      "Membatasi aktivitas ekonomi hanya pada pertukaran barang tanpa alat tukar"
+    ],
+    answer: 0,
+    explanation: "Ketentuan muamalah dalam Al-Qur'an bertujuan melindungi harta (hifdz al-mal), menjamin keadilan, menghindari sengketa dan eksploitasi (seperti riba dan gharar), serta menegakkan amanah akad."
+  },
+  {
+    number: 21,
+    type: "pg",
+    subMateri: "Ciri-Ciri Ayat Makkiyah",
+    question: "Ulama membagi ayat dan surah Al-Qur'an menjadi Makkiyah dan Madaniyah berdasarkan waktu, tempat turun, maupun sasaran khitabnya. Narasi yang tepat mengidentifikasi ciri-ciri umum ayat Makkiyah adalah ....",
+    options: [
+      "Umumnya turun sebelum hijrah, ayat-ayatnya cenderung pendek dengan gaya bahasa yang kuat dan puitis, serta banyak menekankan pokok akidah/tauhid, hari akhir, dan kisah umat terdahulu",
+      "Seluruhnya turun setelah Nabi Muhammad saw. hijrah ke Madinah dan berisi rincian hukum waris serta pidana",
+      "Ayat-ayatnya selalu panjang dengan seruan khusus 'Ya ayyuhalladzina amanu' pada setiap awal surah",
+      "Membahas secara rinci tata cara diplomasi negara dan pengelolaan zakat baitul mal",
+      "Hanya terdiri atas surah-surah yang berjumlah lebih dari seratus ayat"
+    ],
+    answer: 0,
+    explanation: "Ayat/surah Makkiyah umumnya turun sebelum hijrah ke Madinah, bertema sentral penguatan tauhid/akidah, keimanan pada hari akhir, dan kisah para nabi, serta lazimnya berayat pendek."
+  },
+  {
+    number: 22,
+    type: "pg",
+    subMateri: "Nilai Keteladanan Kisah Nabi dalam Al-Qur'an",
+    question: "Dalam Al-Qur'an dikisahkan keteguhan para nabi—seperti Nabi Ibrahim a.s. yang tetap berpegang pada tauhid meski menghadapi ujian berat dan perintah menyembelih putranya karena ketaatan kepada Allah, serta Nabi Yusuf a.s. yang menjaga kesucian diri dan memaafkan saudara-saudaranya. Nilai keteladanan utama dari kisah para nabi tersebut adalah ....",
+    options: [
+      "Kepasrahan penuh kepada Allah Swt., kesabaran menghadapi ujian, integritas moral, serta kelapangan jiwa untuk memaafkan",
+      "Kecenderungan membalas dendam ketika mendapatkan perlakuan tidak adil dari keluarga",
+      "Mengutamakan kepentingan pribadi di atas ketaatan kepada perintah Allah Swt.",
+      "Menyerah pada keadaan sulit tanpa berusaha menjaga prinsip kebenaran",
+      "Mengandalkan kepopuleran dan kekuasaan politik sebagai satu-satunya jalan dakwah"
+    ],
+    answer: 0,
+    explanation: "Kisah para nabi dalam Al-Qur'an meneladankan ketaatan kepada Allah, kesabaran dalam ujian, menjaga kehormatan diri, serta pemaafan."
+  },
+  {
+    number: 23,
+    type: "pg",
+    subMateri: "Kandungan Ayat Al-Qur'an tentang Kebenaran dan Hikmah",
+    question: "Perhatikan firman Allah Swt. dalam Surah An-Nahl ayat 125: 'Ud'u ila sabili rabbika bil-hikmati wal-maw'idhatil-hasanati wa jadilhum billati hiya ahsan' (Serulah manusia ke jalan Tuhanmu dengan hikmah, pengajaran yang baik, dan bantahlah mereka dengan cara yang paling baik). Narasi yang sesuai dengan kandungan ayat tersebut adalah ....",
+    options: [
+      "Menyampaikan kebenaran dan nasihat kepada sesama harus dilakukan secara bijaksana, menyentuh hati, dan berdialog secara santun tanpa kekerasan maupun penghinaan",
+      "Dakwah dan penyampaian nasihat hanya boleh dilakukan dengan cara memaksa dan mengancam pihak yang berbeda",
+      "Perdebatan harus dimenangkan dengan segala cara meskipun harus merendahkan martabat lawan bicara",
+      "Mengajak kepada kebaikan cukup dilakukan di dalam hati tanpa pernah menyampaikannya",
+      "Nasihat yang baik hanya ditujukan kepada orang yang sudah sependapat dengan kita"
+    ],
+    answer: 0,
+    explanation: "QS. An-Nahl: 125 mengajarkan metodologi mengajak pada kebaikan melalui pendekatan hikmah (kebijaksanaan), mau'idhah hasanah (nasihat yang baik), dan mujadalah billati hiya ahsan (diskusi/bantahan yang terbaik dan santun)."
+  },
+  {
+    number: 24,
+    type: "pg",
+    subMateri: "Pengamalan Akidah dalam Aspek Ibadah",
+    question: "Akidah merupakan keyakinan dasar yang kokoh dalam hati seorang muslim terhadap Allah Swt., malaikat, kitab-kitab, rasul, hari akhir, serta qada dan qadar. Contoh pengamalan akidah yang berkaitan langsung dengan aspek ibadah adalah ....",
+    options: [
+      "Melaksanakan salat lima waktu dengan khusyuk, ikhlas, dan tepat waktu karena meyakini bahwa Allah Swt. Maha Mengetahui, Maha Melihat, dan tempat bergantung segala urusan",
+      "Menghitung keuntungan dagang dengan cara curang karena menganggap rezeki semata-mata hasil tipu daya",
+      "Melakukan ritual tertentu hanya agar dipuji masyarakat sekitar tanpa niat karena Allah Swt.",
+      "Mengabaikan kewajiban ibadah karena merasa sudah cukup dengan berbuat baik secara sosial",
+      "Menunda seluruh ibadah hingga usia lanjut karena menganggap masa muda hanya untuk bersenang-senang"
+    ],
+    answer: 0,
+    explanation: "Akidah yang benar menjadi fondasi ibadah: keyakinan kepada Allah menggerakkan seseorang untuk beribadah secara ikhlas, khusyuk, dan konsisten."
+  },
+  {
+    number: 25,
+    type: "pg",
+    subMateri: "Penegasan Al-Qur'an terhadap Pihak yang Meragukan (QS. Al-Baqarah: 2)",
+    question: "Surah Al-Baqarah ayat 2 diawali dengan penegasan: 'Dzalikal-kitabu la raiba fihi hudal lil-muttaqin' (Kitab [Al-Qur'an] ini tidak ada keraguan di dalamnya; menjadi petunjuk bagi mereka yang bertakwa). Penegasan Al-Qur'an terhadap pihak yang meragukan kebenarannya adalah ....",
+    options: [
+      "Al-Qur'an merupakan firman Allah yang kebenarannya pasti dan bebas dari keraguan yang beralasan, sehingga berfungsi sebagai petunjuk hidup bagi orang-orang yang bertakwa",
+      "Keraguan terhadap Al-Qur'an merupakan sikap yang paling dianjurkan bagi setiap muslim untuk menggugurkan kewajiban syariat",
+      "Petunjuk Al-Qur'an hanya dapat dirasakan oleh orang yang tidak mau bertakwa dan menolak kebenaran",
+      "Kebenaran Al-Qur'an bersifat sementara dan akan gugur apabila bertentangan dengan opini sesaat",
+      "Al-Qur'an hanya berisi informasi ilmiah tanpa memuat petunjuk akidah dan moral"
+    ],
+    answer: 0,
+    explanation: "QS. Al-Baqarah: 2 menegaskan bahwa Al-Qur'an adalah kitab yang pasti kebenarannya (la raiba fihi) dan menjadi huda (petunjuk) bagi orang-orang yang bertakwa."
+  },
+
+  // PILIHAN GANDA KOMPLEKS (26 - 30)
+  {
+    number: 26,
+    type: "pgk",
+    subMateri: "Wahyu dan Nama-Nama Al-Qur'an",
+    question: "Dalam sebuah diskusi keislaman mengenai kaidah 'Ulumul Qur'an tentang wahyu dan nama-nama Al-Qur'an, beberapa peserta menyampaikan pendapat. Pilih tiga pernyataan yang benar berdasarkan kaidah 'Ulumul Qur'an!",
+    options: [
+      "Al-Qur'an memiliki beberapa nama yang mencerminkan fungsi dan sifatnya, seperti Al-Furqan (pembeda), Adz-Dzikr (peringatan), dan Asy-Syifa' (penyembuh)",
+      "Wahyu secara bahasa memiliki makna isyarat yang cepat, pemberitahuan tersembunyi, atau ilham, dan secara istilah berarti kalam Allah yang disampaikan kepada nabi/rasul-Nya",
+      "Setiap nama Al-Qur'an menunjukkan bahwa Al-Qur'an adalah karya sastra manusia yang disusun pada abad ketiga Hijriah",
+      "Penamaan Al-Qur'an dengan sifat-sifat mulia seperti An-Nur (cahaya) menunjukkan perannya dalam menerangi akal dan hati manusia dari kegelapan jahiliah",
+      "Istilah wahyu hanya berlaku untuk mimpi biasa orang awam yang tidak berkaitan dengan kenabian"
+    ],
+    answers: [0, 1, 3],
+    explanation: "Pernyataan 1, 2, dan 4 tepat sesuai kaidah 'Ulumul Qur'an mengenai makna wahyu dan nama-nama Al-Qur'an."
+  },
+  {
+    number: 27,
+    type: "pgk",
+    subMateri: "Sejarah Penulisan Al-Qur'an dan Otentisitasnya",
+    question: "Berdasarkan fakta sejarah kodifikasi Al-Qur'an sejak masa Rasulullah saw., masa Abu Bakar Ash-Shiddiq, hingga penyeragaman mushaf pada masa Utsman bin Affan, pilih tiga kesimpulan yang tepat terkait otentisitas Al-Qur'an!",
+    options: [
+      "Proses penulisan dan penghafalan Al-Qur'an berlangsung sejak masa Nabi saw. melalui penulis wahyu dan hafalan para sahabat, lalu dihimpun dan diseragamkan secara sistematis pada masa Khulafaur Rasyidin",
+      "Keseragaman Mushaf Utsmani yang dikirim ke berbagai wilayah Islam menjaga kesatuan teks rasm sehingga tidak terjadi perpecahan teks di kalangan umat",
+      "Adanya perbedaan sejarah penghimpunan antara masa Abu Bakar dan Utsman membuktikan bahwa teks Al-Qur'an yang ada sekarang tidak sama dengan yang turun kepada Nabi saw.",
+      "Tradisi hafalan (hifdz) yang berkesinambungan dari generasi ke generasi (sanad mutawatir) melengkapi kodifikasi tertulis dalam menjaga keotentikan Al-Qur'an",
+      "Kodifikasi Al-Qur'an dilakukan dengan mencampuradukkan ayat Al-Qur'an dan catatan harian para panglima perang"
+    ],
+    answers: [0, 1, 3],
+    explanation: "Pernyataan 1, 2, dan 4 menyimpulkan sejarah kodifikasi dan sanad hafalan yang mengokohkan otentisitas Al-Qur'an."
+  },
+  {
+    number: 28,
+    type: "pgk",
+    subMateri: "Dimensi Kemukjizatan Al-Qur'an",
+    question: "Al-Qur'an turun di tengah masyarakat Arab yang sangat menjunjung tinggi balaghah (keindahan bahasa dan sastra), sekaligus memuat isyarat ilmiah serta berita gaib. Pilih tiga pernyataan yang benar mengenai dimensi kemukjizatan Al-Qur'an!",
+    options: [
+      "Kemukjizatan balaghah/bahasa tampak pada ketepatan diksi, irama, kedalaman makna, dan gaya bahasa yang melampaui kemampuan sastrawan Arab terbaik sekalipun",
+      "Kemukjizatan 'ilmiyah (isyarat ilmiah) mendorong manusia berpikir kritis dan meneliti alam semesta tanpa memaksakan Al-Qur'an sebagai buku teks sains teknis yang kaku",
+      "Kemukjizatan berita gaib mencakup pemberitaan hal-hal yang belum diketahui manusia pada saat turunnya maupun peristiwa masa depan yang terbukti sesuai kenyataan",
+      "Kemukjizatan Al-Qur'an berarti seluruh kata dalam Al-Qur'an tidak boleh diterjemahkan ke bahasa mana pun agar tidak kehilangan mukjizatnya",
+      "Kemukjizatan Al-Qur'an hanya diakui oleh masyarakat Mekkah pada tahun pertama kenabian saja"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Dimensi utama kemukjizatan Al-Qur'an meliputi aspek kebahasaan/balaghah (1), isyarat ilmiah/'ilmiyah (2), dan pemberitaan gaib/ghaybiyyah (3)."
+  },
+  {
+    number: 29,
+    type: "pgk",
+    subMateri: "Fungsi Al-Qur'an dalam Menghadapi Problematika Sosial Remaja",
+    question: "Di lingkungan remaja masa kini sering muncul persoalan seperti krisis identitas, pergaulan yang kurang sehat, ketidakjujuran akademik, dan kecemasan menghadapi masa depan. Pilih tiga langkah implementasi fungsi Al-Qur'an yang tepat dalam mengatasi problematika tersebut!",
+    options: [
+      "Menjadikan nilai-nilai Al-Qur'an sebagai pedoman (huda) dalam bersikap jujur, amanah, dan menjaga kehormatan diri di sekolah maupun pergaulan",
+      "Membangun kebiasaan tadabbur dan membaca Al-Qur'an secara teratur sebagai penenang jiwa (syifa'/rahmat) saat menghadapi tekanan emosi atau masalah hidup",
+      "Membiasakan sikap saling menasihati dalam kebenaran dan kesabaran bersama teman sebaya sesuai spirit amar ma'ruf nahi munkar",
+      "Menggunakan ayat Al-Qur'an untuk membenarkan perilaku menyontek demi mengejar nilai tinggi",
+      "Menjauhi seluruh kegiatan belajar dan sosial karena menganggap cukup mengandalkan bacaan doa tanpa ikhtiar"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Implementasi fungsi Al-Qur'an bagi remaja mencakup pedoman etika/kejujuran (1), ketenangan batin/penguatan mental (2), serta saling menguatkan dalam kebaikan (3)."
+  },
+  {
+    number: 30,
+    type: "pgk",
+    subMateri: "Pokok-Pokok Isi Al-Qur'an dan Keterkaitan Antar-Unsurnya",
+    question: "Pokok-pokok kandungan Al-Qur'an meliputi akidah, ibadah, muamalah/hukum, akhlak, kisah-kisah umat terdahulu, serta isyarat ilmu pengetahuan/janji dan ancaman. Pilih tiga pernyataan yang benar mengenai keterkaitan antar-unsur pokok isi Al-Qur'an!",
+    options: [
+      "Akidah menjadi fondasi utama yang mengarahkan pelaksanaan ibadah dan membentuk akhlak mulia dalam kehidupan sehari-hari",
+      "Hukum muamalah dan aturan sosial dalam Al-Qur'an bertujuan menata hubungan antarmanusia agar tercipta keadilan dan ketertiban bermasyarakat",
+      "Kisah-kisah dalam Al-Qur'an berfungsi menguatkan pesan akidah dan akhlak melalui teladan serta pelajaran dari sejarah umat terdahulu",
+      "Akhlak dalam Al-Qur'an merupakan bagian terpisah yang tidak memerlukan dasar keimanan (akidah)",
+      "Isyarat ilmu pengetahuan dalam Al-Qur'an bertentangan dengan perintah ibadah ritual"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Unsur-unsur pokok isi Al-Qur'an saling terintegrasi: akidah mendasari ibadah dan akhlak, muamalah mengatur relasi sosial yang adil, dan kisah memberikan 'ibrah/pelajaran."
+  },
+
+  // BENAR / SALAH (31 - 35)
+  {
+    number: 31,
+    type: "bs",
+    subMateri: "Evaluasi Konsep Wahyu dan Nama Al-Qur'an",
+    question: "Evaluasilah kebenaran pernyataan-pernyataan berikut terkait konsep wahyu dan nama-nama Al-Qur'an!",
+    statements: [
+      {
+        text: "Al-Qur'an bukan sekadar nama diri, melainkan juga mengandung makna bacaan yang dibaca dan menghimpun berbagai petunjuk kehidupan.",
+        answer: true
+      },
+      {
+        text: "Istilah Al-Kitab dalam Al-Qur'an menunjukkan bahwa wahyu tersebut terhimpun secara kukuh dan terjaga keutuhannya.",
+        answer: true
+      },
+      {
+        text: "Wahyu dalam istilah Islam sama artinya dengan bisikan hawa nafsu atau dugaan pikiran manusia yang tidak berasal dari Allah Swt.",
+        answer: false
+      },
+      {
+        text: "Nama Asy-Syifa' menunjukkan bahwa Al-Qur'an mengandung petunjuk dan penyembuh bagi penyakit-penyakit hati maupun batin manusia.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena wahyu berasal dari Allah Swt. kepada nabi/rasul, bukan hawa nafsu atau dugaan manusia."
+  },
+  {
+    number: 32,
+    type: "bs",
+    subMateri: "Evaluasi Sejarah Penurunan dan Penulisan Al-Qur'an",
+    question: "Tentukan apakah pernyataan-pernyataan berikut mengenai sejarah penurunan dan penulisan Al-Qur'an bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Wahyu pertama yang turun kepada Nabi Muhammad saw. adalah Surah Al-'Alaq ayat 1–5 di Gua Hira.",
+        answer: true
+      },
+      {
+        text: "Penghimpunan Al-Qur'an pada masa Khalifah Abu Bakar Ash-Shiddiq r.a. diprakarsai setelah terjadinya Perang Yamamah yang menewaskan banyak penghafal Al-Qur'an.",
+        answer: true
+      },
+      {
+        text: "Pada masa Rasulullah saw., ayat-ayat Al-Qur'an tidak pernah dihafal oleh para sahabat dan baru mulai dihafalkan seratus tahun setelah Nabi wafat.",
+        answer: false
+      },
+      {
+        text: "Penyeragaman mushaf pada masa Khalifah Utsman bin Affan r.a. bertujuan meredam perbedaan bacaan yang memicu perselisihan di berbagai wilayah Islam.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena tradisi menghafal dan mencatat wahyu sudah berjalan kuat sejak masa Rasulullah saw."
+  },
+  {
+    number: 33,
+    type: "bs",
+    subMateri: "Evaluasi Analitis Kemukjizatan Al-Qur'an",
+    question: "Evaluasilah kebenaran pernyataan-pernyataan analitis berikut mengenai konsep kemukjizatan Al-Qur'an!",
+    statements: [
+      {
+        text: "Ketidakmampuan bangsa Arab yang terkenal fasih berbahasa untuk menandingi susunan ayat Al-Qur'an merupakan bukti kemukjizatan Al-Qur'an dari segi bahasa/sastra.",
+        answer: true
+      },
+      {
+        text: "Kemukjizatan Al-Qur'an bersifat statis dan hanya berlaku pada masa Nabi Muhammad saw. hidup sehingga tidak lagi relevan bagi manusia modern.",
+        answer: false
+      },
+      {
+        text: "Isyarat-isyarat tentang penciptaan alam semesta dan fenomena alam dalam Al-Qur'an mendorong umat manusia untuk mengembangkan ilmu pengetahuan.",
+        answer: true
+      },
+      {
+        text: "Tantangan Al-Qur'an (tahaddi) membuktikan kelemahan pihak-pihak yang meragukan keilahian Al-Qur'an karena tidak mampu membuat yang semisal dengannya.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah karena kemukjizatan Al-Qur'an bersifat abadi dan terus relevan sepanjang zaman."
+  },
+  {
+    number: 34,
+    type: "bs",
+    subMateri: "Evaluasi Kedudukan dan Fungsi Al-Qur'an",
+    question: "Tentukan apakah pernyataan-pernyataan berikut mengenai kedudukan dan fungsi Al-Qur'an serta hubungannya dengan sumber ajaran Islam bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Al-Qur'an berkedudukan sebagai sumber utama dan pertama ajaran serta hukum Islam bagi umat muslim.",
+        answer: true
+      },
+      {
+        text: "Hadis/Sunnah berfungsi menjelaskan, merinci, dan menguatkan ketentuan yang terdapat dalam Al-Qur'an, bukan bertentangan dengannya.",
+        answer: true
+      },
+      {
+        text: "Kedudukan Al-Qur'an berada di bawah pendapat pribadi setiap individu sehingga boleh diabaikan apabila tidak sesuai dengan keinginan sesaat.",
+        answer: false
+      },
+      {
+        text: "Sebagai kitab petunjuk (huda), Al-Qur'an membimbing manusia dalam urusan akidah, ibadah, akhlak, dan kehidupan sosial.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena Al-Qur'an adalah sumber utama yang wajib dijadikan pedoman, bukan ditundukkan pada keinginan sesaat."
+  },
+  {
+    number: 35,
+    type: "bs",
+    subMateri: "Evaluasi Pokok-Pokok Isi Al-Qur'an",
+    question: "Evaluasilah kebenaran pernyataan-pernyataan berikut mengenai pokok-pokok kandungan dan tujuan diturunkannya Al-Qur'an!",
+    statements: [
+      {
+        text: "Pengesaan Allah Swt. (tauhid) dan keimanan kepada hal-hal gaib merupakan inti dari aspek akidah dalam Al-Qur'an.",
+        answer: true
+      },
+      {
+        text: "Ajaran akhlak dalam Al-Qur'an menuntun manusia untuk berbuat baik kepada Allah Swt., diri sendiri, sesama manusia, dan alam lingkungan.",
+        answer: true
+      },
+      {
+        text: "Al-Qur'an tidak memuat aturan mengenai keadilan sosial, kejujuran, maupun tata hubungan bermasyarakat.",
+        answer: false
+      },
+      {
+        text: "Pemberitaan janji pahala bagi orang bertakwa dan ancaman balasan bagi kezaliman berfungsi menumbuhkan kesadaran moral dan tanggung jawab atas setiap perbuatan.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena Al-Qur'an memuat prinsip keadilan, kejujuran, dan muamalah sosial secara jelas."
+  }
+];
+
+/* ==========================================================================
+   BANK SOAL SEJARAH KEBUDAYAAN ISLAM (SKI) KELAS X (35 SOAL: 25 PG, 5 PGK, 5 B-S)
+   ========================================================================== */
+window.QUIZ_BANK.SKI = [
+  // PILIHAN GANDA (1 - 25)
+  {
+    number: 1,
+    type: "pg",
+    subMateri: "Kondisi Bangsa Arab Sebelum Islam",
+    question: "Masyarakat Arab pra-Islam dikenal memiliki berbagai kondisi sosial-budaya seperti fanatisme kesukuan (ashabiyah) yang memicu perang antarkabilah berkepanjangan, praktik perbudakan serta perendahan martabat perempuan, dan penyembahan berhala di sekitar Ka'bah. Akar masalah utama yang melatarbelakangi berbagai kondisi jahiliyah tersebut adalah ....",
+    options: [
+      "Ketidakstabilan iklim gurun yang membuat masyarakat tidak pernah melakukan perdagangan antardaerah",
+      "Ketiadaan otoritas pemerintahan pusat yang menyatukan seluruh kabilah serta rusaknya nilai tauhid dan tatanan moral kemanusiaan",
+      "Terlalu ketatnya sistem hukum negara yang membatasi kebebasan suku-suku Arab",
+      "Kelebihan sumber daya alam yang membuat masyarakat Arab enggan bekerja keras",
+      "Dominasi kekuasaan pemerintahan Islam yang baru terbentuk di Yasrib"
+    ],
+    answer: 1,
+    explanation: "Akar persoalan masyarakat Arab jahiliyah terletak pada absennya otoritas penyatu antarsuku yang kuat, menguatnya fanatisme kabilah sempit, serta penyimpangan tauhid dan nilai etika kemanusiaan."
+  },
+  {
+    number: 2,
+    type: "pg",
+    subMateri: "Dakwah Nabi Muhammad saw. Periode Mekah",
+    question: "Pada tiga tahun pertama masa kenabian di Mekah, Nabi Muhammad saw. berdakwah secara sembunyi-sembunyi (sirriyah), kemudian beralih menjadi dakwah secara terang-terangan (jahriyah) setelah turun perintah Allah Swt. Penyebab utama perubahan strategi dakwah tersebut adalah ....",
+    options: [
+      "Turunnya perintah wahyu untuk menyampaikan ajaran Islam secara terbuka serta terbentuknya inti kader sahabat yang kokoh keimanannya",
+      "Seluruh penduduk Kota Mekah telah menyatakan masuk Islam pada tahun kedua kenabian",
+      "Kaum kafir Quraisy menawarkan kekuasaan pemerintahan Kota Mekah kepada Nabi Muhammad saw.",
+      "Nabi Muhammad saw. ingin segera memindahkan pusat dakwah ke Kota Thaif",
+      "Persediaan logistik makanan di rumah Darul Arqam telah habis"
+    ],
+    answer: 0,
+    explanation: "Dakwah terang-terangan dimulai setelah turun wahyu (seperti QS. Al-Hijr: 94) dan setelah kelompok awal muslim (Assabiqunal Awwalun) memiliki fondasi akidah yang cukup kuat untuk menghadapi tantangan terbuka."
+  },
+  {
+    number: 3,
+    type: "pg",
+    subMateri: "Perbedaan Hijrah ke Habasyah dan Hijrah ke Madinah",
+    question: "Umat Islam pada masa Mekah melakukan dua gelombang hijrah yang besar, yaitu hijrah ke Habasyah (Ethiopia) dan hijrah ke Madinah (Yasrib). Perbedaan tujuan utama antara kedua peristiwa hijrah tersebut adalah ....",
+    options: [
+      "Hijrah ke Habasyah bertujuan menaklukkan wilayah Afrika, sedangkan hijrah ke Madinah bertujuan berdagang rempah-rempah",
+      "Hijrah ke Habasyah lebih fokus menyelamatkan diri dari penyiksaan berat di bawah perlindungan Raja Najasyi yang adil, sedangkan hijrah ke Madinah bertujuan membangun masyarakat dan tatanan sosial-politik Islam yang berdaulat",
+      "Hijrah ke Madinah dilakukan secara sembunyi-sembunyi karena tidak ada yang mengundang, sedangkan hijrah ke Habasyah dilakukan atas undangan resmi suku Aus dan Khazraj",
+      "Hijrah ke Habasyah terjadi setelah Perang Badar, sedangkan hijrah ke Madinah terjadi sebelum turunnya wahyu pertama",
+      "Keduanya memiliki tujuan yang identik tanpa perbedaan peran strategis dalam sejarah dakwah"
+    ],
+    answer: 1,
+    explanation: "Hijrah ke Habasyah bersifat perlindungan/penyelamatan iman dari penindasan Quraisy, sementara hijrah ke Madinah merupakan langkah strategis membangun komunitas dan tatanan masyarakat Islam yang aman dan terorganisasi."
+  },
+  {
+    number: 4,
+    type: "pg",
+    subMateri: "Fungsi Isra' Mi'raj pada Tahun Kesepuluh Kenabian",
+    question: "Tahun kesepuluh kenabian dikenal sebagai 'Amul Huzni (Tahun Kesedihan) karena wafatnya Abu Thalib dan Khadijah r.a. serta penolakan keras yang dialami Nabi Muhammad saw. saat berdakwah ke Thaif. Dalam rangkaian peristiwa tersebut, fungsi utama Isra' Mi'raj adalah ....",
+    options: [
+      "Menghibur, meneguhkan, dan menguatkan batin Nabi Muhammad saw. dari Allah Swt. sekaligus menetapkan kewajiban salat sebagai sarana mi'raj spiritual orang beriman",
+      "Menghapuskan kewajiban berdakwah di Kota Mekah dan membatalkan rencana hijrah",
+      "Mengubah arah kiblat dari Ka'bah ke Baitul Maqdis secara permanen",
+      "Menjadikan Nabi Muhammad saw. sebagai penguasa ekonomi di wilayah Syam",
+      "Mengakhiri seluruh bentuk ujian dan penentangan dari kaum kafir Quraisy"
+    ],
+    answer: 0,
+    explanation: "Isra' Mi'raj hadir sebagai penguatan spiritual dan penghiburan ilahiah bagi Nabi Muhammad saw. setelah masa duka dan penolakan di Thaif, sekaligus menjadi momentum penetapan salat lima waktu."
+  },
+  {
+    number: 5,
+    type: "pg",
+    subMateri: "Dasar Persatuan Masyarakat Madinah dalam Piagam Madinah",
+    question: "Piagam Madinah (Shahifah al-Madinah) disusun oleh Nabi Muhammad saw. untuk menata kehidupan masyarakat Madinah yang terdiri atas kaum Muhajirin, Anshar, serta berbagai kabilah Yahudi dan kelompok lain. Dasar persatuan masyarakat Madinah yang tercermin dalam piagam tersebut adalah ....",
+    options: [
+      "Kesamaan garis keturunan suku Arab asli saja dan penghapusan hak hidup kelompok nonmuslim",
+      "Konsep ummah (kesatuan komunitas politik-sosial) berdasarkan keadilan, kebebasan beragama, saling menghormati hak-kewajiban, serta tanggung jawab bersama menjaga keamanan kota",
+      "Dominasi kekuasaan ekonomi mutlak bagi satu kabilah tertentu tanpa mekanisme musyawarah",
+      "Pemisahan wilayah secara mutlak tanpa adanya aturan penyelesaian sengketa bersama",
+      "Kewajiban seluruh penduduk Madinah menyerahkan seluruh harta pribadinya kepada kepala suku"
+    ],
+    answer: 1,
+    explanation: "Piagam Madinah merumuskan persatuan berbasis keadilan, kebebasan berkeyakinan, kewajiban membela kota bersama, dan rujukan penyelesaian konflik kepada kepemimpinan Nabi Muhammad saw."
+  },
+  {
+    number: 6,
+    type: "pg",
+    subMateri: "Faktor Diterimanya Nabi Muhammad saw. sebagai Pemersatu Aus dan Khazraj",
+    question: "Sebelum kedatangan Islam, suku Aus dan suku Khazraj di Yasrib (Madinah) sering terlibat konflik dan peperangan panjang yang melelahkan. Faktor utama yang mendorong masyarakat Madinah menerima Nabi Muhammad saw. sebagai tokoh pemersatu dan penengah adalah ....",
+    options: [
+      "Reputasi kejujuran dan amanah beliau (Al-Amin), kebijaksanaan mendamaikan konflik, serta kehadiran ajaran Islam yang melampaui fanatisme kesukuan lama",
+      "Tekanan militer pasukan Quraisy yang memaksa penduduk Yasrib memilih pemimpin dari Mekah",
+      "Janji pembagian harta rampasan perang secara tidak adil kepada salah satu suku saja",
+      "Kesamaan ikatan darah langsung antara seluruh penduduk Yasrib dengan keluarga Bani Hasyim",
+      "Keinginan penduduk Yasrib untuk memutuskan seluruh hubungan perdagangan dengan luar kota"
+    ],
+    answer: 0,
+    explanation: "Integritas pribadi Nabi Muhammad saw. sebagai penengah yang adil dan tidak terikat fanatisme suku lokal menjadikan beliau diterima sebagai figur pemersatu di tengah konflik Aus dan Khazraj."
+  },
+  {
+    number: 7,
+    type: "pg",
+    subMateri: "Faktor Kemenangan Pasukan Muslim pada Perang Badar",
+    question: "Pada Perang Badar (2 H), jumlah pasukan kaum muslimin jauh lebih sedikit dan perlengkapannya lebih terbatas dibandingkan pasukan Quraisy Mekah, namun justru meraih kemenangan besar. Faktor utama kemenangan pasukan muslim pada Perang Badar adalah ....",
+    options: [
+      "Jumlah pasukan muslim yang dua kali lipat lebih banyak daripada pasukan Quraisy",
+      "Pertolongan Allah Swt., keimanan dan kekompakan barisan yang tinggi, kepemimpinan strategis Nabi Muhammad saw. dalam memilih posisi medan dan sumber air, serta keteguhan mental pasukan",
+      "Pasukan Quraisy menolak berperang sejak awal dan langsung mundur sebelum bertempur",
+      "Penggunaan senjata artileri modern yang tidak dimiliki oleh bangsa Arab",
+      "Keterlibatan pasukan sekutu Romawi yang membantu kaum muslimin di Badar"
+    ],
+    answer: 1,
+    explanation: "Kemenangan di Badar merupakan perpaduan pertolongan Allah Swt., soliditas keimanan pasukan, ketepatan taktik dan penguasaan medan oleh Nabi Muhammad saw., serta tekad kuat membela kebenaran."
+  },
+  {
+    number: 8,
+    type: "pg",
+    subMateri: "Pelajaran Utama dari Peristiwa Perang Uhud",
+    question: "Pada Perang Uhud (3 H), pasukan muslim sempat unggul pada fase awal, namun keadaan berbalik ketika sebagian pasukan pemanah meninggalkan posisi bukit karena mengira perang telah usai dan ingin mengambil ganimah sehingga dimanfaatkan oleh pasukan berkuda Khalid bin Walid. Pelajaran utama dari peristiwa Perang Uhud adalah ....",
+    options: [
+      "Kemenangan selalu dapat diraih meskipun mengabaikan instruksi pemimpin dan meninggalkan pos pertahanan",
+      "Kedisiplinan menjalankan perintah komando, fokus pada tujuan perjuangan melebihi kepentingan materi sesaat, serta kewaspadaan taktis sangat menentukan hasil akhir",
+      "Pasukan pemanah tidak diperlukan lagi dalam strategi pertahanan perbukitan",
+      "Kekalahan dalam suatu pertempuran menandakan hilangnya pertolongan Allah Swt. secara permanen",
+      "Musyawarah sebelum peperangan tidak perlu dilakukan oleh pemimpin pasukan"
+    ],
+    answer: 1,
+    explanation: "Perang Uhud menjadi pelajaran penting tentang bahaya ketidakdisiplinan terhadap instruksi komando, godaan harta rampasan yang memecah fokus, dan pentingnya kewaspadaan hingga situasi benar-benar aman."
+  },
+  {
+    number: 9,
+    type: "pg",
+    subMateri: "Alasan Efektivitas Strategi Parit (Khandaq)",
+    question: "Menghadapi koalisi pasukan Ahzab (Quraisy dan sekutunya) yang berjumlah sekitar sepuluh ribu personel saat mengepung Madinah (5 H), atas usul Salman Al-Farisi r.a., kaum muslimin menggali parit pertahanan yang luas di sisi utara kota. Alasan utama efektivitas strategi parit tersebut adalah ....",
+    options: [
+      "Menghambat pergerakan pasukan infanteri dan kavaleri kuda dalam jumlah besar secara mendadak karena taktik tersebut belum lazim digunakan dalam perang terbuka Arab saat itu",
+      "Membuat pasukan musuh dapat menyeberang dengan mudah menggunakan jembatan kayu yang telah disiapkan kaum muslimin",
+      "Mengalihkan seluruh aliran sungai di Madinah untuk menenggelamkan Kota Mekah",
+      "Menghilangkan kebutuhan kaum muslimin untuk berjaga dan melakukan pertahanan kota",
+      "Memaksa pasukan Ahzab menyerah tanpa melakukan pengepungan sama sekali"
+    ],
+    answer: 0,
+    explanation: "Parit (khandaq) efektif menahan laju serangan mendadak pasukan besar dan kuda musuh sehingga memaksa mereka melakukan pengepungan panjang yang menguras logistik, cuaca, dan kohesi koalisi."
+  },
+  {
+    number: 10,
+    type: "pg",
+    subMateri: "Maksud Keputusan Abu Bakar Memberangkatkan Pasukan Usamah",
+    question: "Segera setelah diangkat menjadi khalifah di tengah situasi dalam negeri yang diguncang kemurtadan (riddah) dan penolakan zakat, Abu Bakar Ash-Shiddiq r.a. tetap memutuskan memberangkatkan pasukan yang dipimpin Usamah bin Zaid ke wilayah perbatasan Syam sesuai rencana yang telah disiapkan pada akhir hayat Rasulullah saw. Maksud keputusan tersebut adalah ....",
+    options: [
+      "Menunjukkan kontinuitas kepemimpinan dan ketaatan pada amanah Rasulullah saw. sekaligus memperlihatkan kewibawaan serta kekuatan negara Islam kepada pihak luar di tengah gejolak internal",
+      "Mengosongkan Kota Madinah dari seluruh pasukan agar musuh mudah masuk ke ibu kota",
+      "Membatalkan seluruh upaya penertiban pembangkang zakat di jazirah Arab",
+      "Menghindari tanggung jawab menyelesaikan persoalan sosial di dalam negeri",
+      "Menguji kemampuan logistik pasukan dengan mengirim mereka tanpa perbekalan"
+    ],
+    answer: 0,
+    explanation: "Memberangkatkan pasukan Usamah menegaskan keberlanjutan amanah Nabi saw., menjaga stabilitas dan wibawa pemerintahan di mata kekuatan luar, serta menunjukkan keteguhan prinsip negara."
+  },
+  {
+    number: 11,
+    type: "pg",
+    subMateri: "Hubungan Sebab-Akibat Perang Yamamah dan Penghimpunan Al-Qur'an",
+    question: "Pada masa pemerintahan Khalifah Abu Bakar Ash-Shiddiq r.a., terjadi Perang Yamamah melawan pasukan nabi palsu Musailamah Al-Kadzdzab yang menewaskan banyak sahabat penghafal Al-Qur'an. Hubungan sebab-akibat antara peristiwa tersebut dan penghimpunan Al-Qur'an adalah ....",
+    options: [
+      "Gugurnya banyak penghafal Al-Qur'an di Perang Yamamah memicu kekhawatiran hilangnya hafalan wahyu apabila penghafal lainnya wafat, sehingga mendorong penghimpunan mushaf secara resmi",
+      "Kemenangan di Perang Yamamah menyebabkan seluruh naskah tulisan Al-Qur'an dibakar oleh pasukan musuh",
+      "Penghimpunan Al-Qur'an dilakukan sebelum Perang Yamamah untuk dijadikan kitab strategi militer",
+      "Perang Yamamah terjadi karena perselisihan mengenai tanda titik harakat pada mushaf cetak",
+      "Gugurnya sahabat di Yamamah menghentikan seluruh kegiatan penulisan ayat Al-Qur'an selamanya"
+    ],
+    answer: 0,
+    explanation: "Banyaknya huffaz yang gugur di Perang Yamamah menjadi pemicu langsung kesadaran pentingnya membukukan/menghimpun lembaran-lembaran Al-Qur'an agar terjaga keutuhannya."
+  },
+  {
+    number: 12,
+    type: "pg",
+    subMateri: "Akibat Peristiwa Tahkim pada Perang Shiffin",
+    question: "Peristiwa tahkim (arbitrase) terjadi setelah Perang Shiffin antara pihak Khalifah Ali bin Abi Thalib r.a. dan kelompok Muawiyah bin Abi Sufyan. Akibat peristiwa tahkim tersebut bagi persatuan umat Islam adalah ....",
+    options: [
+      "Menyatukan seluruh kelompok politik umat Islam kembali ke dalam satu pemerintahan yang damai tanpa perpecahan lanjutan",
+      "Memperdalam polarisasi politik di kalangan umat Islam dan melahirkan kelompok Khawarij yang memisahkan diri serta menentang kedua pihak yang berarbitrase",
+      "Menghapuskan seluruh perbedaan pandangan politik hingga akhir masa Khulafaur Rasyidin",
+      "Mengakhiri seluruh konflik internal di wilayah Syam dan Irak secara permanen",
+      "Memindahkan pusat pemerintahan Islam ke wilayah Andalusia"
+    ],
+    answer: 1,
+    explanation: "Tahkim tidak menyelesaikan akar konflik politik secara tuntas, justru memicu perpecahan lanjutan dan kemunculan golongan Khawarij di samping kelompok pendukung Ali dan pendukung Muawiyah."
+  },
+  {
+    number: 13,
+    type: "pg",
+    subMateri: "Alasan Sikap Tegas Abu Bakar terhadap Pembangkang Zakat",
+    question: "Setelah wafatnya Rasulullah saw., sebagian kabilah bersedia menunaikan salat namun menolak membayar zakat kepada pemerintahan pusat. Sikap tegas Khalifah Abu Bakar Ash-Shiddiq r.a. memerangi pembangkang zakat didasarkan pada alasan ....",
+    options: [
+      "Zakat merupakan kewajiban fundamental syariat sekaligus pilar jaminan sosial-ekonomi umat yang tidak boleh dipisahkan dari salat dan ketaatan kepada syariat",
+      "Kekayaan pribadi pembangkang zakat ingin diambil seluruhnya untuk memperkaya keluarga khalifah",
+      "Pembayaran zakat hanya bersifat anjuran sukarela yang boleh diabaikan kapan saja",
+      "Zakat hanya berlaku bagi penduduk Kota Mekah dan tidak berlaku di luar Mekah",
+      "Pemerintah ingin menghapuskan hak delapan golongan penerima zakat (asnaf)"
+    ],
+    answer: 0,
+    explanation: "Bagi Abu Bakar, zakat adalah kewajiban agama yang setara prinsipnya dengan salat dan menopang keadilan sosial serta ketahanan baitul mal, sehingga membiarkannya berarti melemahkan fondasi syariat dan negara."
+  },
+  {
+    number: 14,
+    type: "pg",
+    subMateri: "Menilai Pernyataan bahwa Hijrah Adalah Bentuk Menyerah",
+    question: "Sebagian orang keliru menganggap bahwa hijrah Nabi Muhammad saw. ke Madinah merupakan bentuk kekalahan atau menyerah kalah menghadapi tekanan kafir Quraisy di Mekah. Penilaian yang tepat berdasarkan fakta sejarah dan nilai persiapan hijrah adalah ....",
+    options: [
+      "Pendapat tersebut keliru karena hijrah merupakan strategi terencana, penuh perhitungan risiko, dan langkah proaktif untuk membangun basis masyarakat merdeka serta melanjutkan dakwah secara lebih luas",
+      "Pendapat tersebut benar karena Nabi Muhammad saw. menghentikan seluruh aktivitas dakwah setelah tiba di Madinah",
+      "Pendapat tersebut benar karena hijrah dilakukan tanpa perencanaan, tanpa peta rute, dan tanpa dukungan sahabat",
+      "Pendapat tersebut benar karena kaum muslimin menyerahkan seluruh hak kebebasan beragama kepada Quraisy",
+      "Pendapat tersebut tepat karena hijrah bertujuan melarikan diri dari tanggung jawab membina umat"
+    ],
+    answer: 0,
+    explanation: "Hijrah bukanlah pelarian pasif atau menyerah, melainkan langkah strategis yang dipersiapkan matang (pemilihan rute, pemandu jalan, logistik, dan pembagian tugas) demi keberlangsungan dan perkembangan dakwah."
+  },
+  {
+    number: 15,
+    type: "pg",
+    subMateri: "Ketepatan Pembagian Peran pada Malam Hijrah",
+    question: "Pada malam keberangkatan hijrah ke Madinah, Nabi Muhammad saw. membagi peran secara cermat kepada para sahabat, seperti Ali bin Abi Thalib r.a. yang tidur di ranjang beliau untuk mengelabui pengepungan dan mengembalikan barang titipan, Asma binti Abu Bakar yang menyuplai perbekalan, serta Abdullah bin Abu Bakar yang memantau informasi intelijen kota. Ketepatan pembagian peran tersebut menunjukkan ....",
+    options: [
+      "Manajemen risiko, koordinasi tim yang terstruktur, keamanan informasi, serta tanggung jawab moral (mengembalikan amanah) dalam menghadapi ancaman nyata",
+      "Ketergantungan pada kebetulan tanpa pembagian tugas yang jelas antaranggota tim",
+      "Pengabaian terhadap keselamatan jiwa dan kerahasiaan rute perjalanan",
+      "Pemusatan seluruh tugas logistik, intelijen, dan keamanan pada satu orang saja",
+      "Penundaan pengembalian barang titipan warga Mekah hingga bertahun-tahun kemudian"
+    ],
+    answer: 0,
+    explanation: "Pembagian peran pada malam hijrah mencerminkan perencanaan matang, pembagian tugas spesifik (keamanan/amanah, logistik, intelijen), dan manajemen risiko yang sangat efektif."
+  },
+  {
+    number: 16,
+    type: "pg",
+    subMateri: "Menilai Penilaian Kritikus terhadap Perjalanan Dakwah ke Thaif",
+    question: "Perjalanan dakwah Nabi Muhammad saw. ke Thaif diwarnai penolakan dan lemparan batu oleh penduduk setempat hingga beliau terluka, namun beliau tetap mendoakan kebaikan bagi keturunan mereka dan tidak membalas dengan keburukan. Apabila seorang kritikus menilai bahwa perjalanan ke Thaif adalah kegagalan total tanpa dampak apa pun, penilaian tersebut ....",
+    options: [
+      "Tidak tepat karena meskipun mendapat penolakan keras saat itu, perjalanan ke Thaif memperlihatkan keteguhan akhlak pemaaf, menjadi titik balik spiritual menjelang Isra' Mi'raj, serta menanam benih dakwah jangka panjang",
+      "Sangat tepat karena penduduk Thaif seluruhnya memusuhi Islam selamanya tanpa ada yang menerima kebenaran",
+      "Tepat karena Nabi Muhammad saw. mendoakan kehancuran total bagi seluruh penduduk Thaif",
+      "Tepat karena setelah dari Thaif Nabi Muhammad saw. tidak lagi melanjutkan dakwah di mana pun",
+      "Tidak tepat karena Nabi Muhammad saw. membalas serangan warga Thaif dengan pasukan bersenjata pada hari yang sama"
+    ],
+    answer: 0,
+    explanation: "Secara historis dan nilai, perjalanan ke Thaif menunjukkan keluhuran akhlak Nabi saw. yang mendoakan hidayah serta menjadi bagian penting dari proses penguatan dakwah menuju fase berikutnya."
+  },
+  {
+    number: 17,
+    type: "pg",
+    subMateri: "Sikap Abdurrahman bin Auf terhadap Tawaran Sa'ad bin Rabi'",
+    question: "Ketika dipersaudarakan oleh Rasulullah saw. di Madinah, Sa'ad bin Rabi' r.a. (kaum Anshar) menawarkan setengah dari harta dan tanah miliknya kepada Abdurrahman bin Auf r.a. (kaum Muhajirin). Abdurrahman bin Auf mendoakan keberkahan bagi harta Sa'ad dan meminta ditunjukkan letak pasar untuk berdagang secara mandiri. Sikap Abdurrahman bin Auf tersebut ....",
+    options: [
+      "Sangat tepat dan terpuji karena menghargai kemuliaan persaudaraan Anshar sekaligus menjaga kemandirian, etos kerja, dan harga diri dalam berusaha secara halal",
+      "Kurang tepat karena menolak kebaikan saudara sesama muslim secara kasar",
+      "Menunjukkan keengganan untuk bekerja keras dan memilih bergantung pada bantuan sosial terus-menerus",
+      "Bertentangan dengan semangat ukhuwah karena tidak mau menerima pemberian sama sekali",
+      "Menunjukkan sikap tidak peduli terhadap kondisi ekonomi masyarakat Madinah"
+    ],
+    answer: 0,
+    explanation: "Sikap Abdurrahman bin Auf memadukan rasa syukur atas ukhuwah Anshar dengan etos kemandirian ekonomi melalui usaha halal di pasar."
+  },
+  {
+    number: 18,
+    type: "pg",
+    subMateri: "Relevansi Piagam Madinah bagi Indonesia",
+    question: "Seseorang berpendapat bahwa Piagam Madinah tidak memiliki relevansi apa pun bagi bangsa Indonesia karena Indonesia bukan negara monarki Arab abad ke-7 melainkan negara kesatuan yang majemuk suku, agama, dan budaya. Penilaian yang tepat terhadap pendapat tersebut adalah ....",
+    options: [
+      "Kurang tepat karena prinsip-prinsip dasar Piagam Madinah—seperti keadilan, toleransi antarumat beragama, kesetaraan hak dan kewajiban, serta musyawarah/konsensus bersama—relevan dengan semangat kebinekaan dan persatuan Indonesia",
+      "Sangat tepat karena masyarakat Indonesia tidak membutuhkan nilai keadilan dan kerukunan antarwarga",
+      "Tepat karena Piagam Madinah melarang kerja sama sosial antara pemeluk agama yang berbeda",
+      "Kurang tepat karena Piagam Madinah mewajibkan penyeragaman budaya suku di seluruh dunia",
+      "Tepat karena nilai sejarah masa lalu tidak dapat dijadikan inspirasi kehidupan berbangsa modern"
+    ],
+    answer: 0,
+    explanation: "Meskipun konteks sejarahnya berbeda, substansi nilai Piagam Madinah tentang hidup rukun dalam kemajemukan, keadilan, dan komitmen bersama sejalan dengan nilai persatuan dalam keberagaman di Indonesia."
+  },
+  {
+    number: 19,
+    type: "pg",
+    subMateri: "Alasan Kebijakan Suksesi Penunjukan Umar bin Khattab oleh Abu Bakar",
+    question: "Menjelang akhir hayatnya, Khalifah Abu Bakar Ash-Shiddiq r.a. bermusyawarah dengan para sahabat senior lalu menunjuk Umar bin Khattab r.a. sebagai penggantinya. Alasan utama kebijakan suksesi tersebut adalah ....",
+    options: [
+      "Menjaga stabilitas pemerintahan, mencegah potensi perebutan kekuasaan atau perpecahan internal, serta mempertimbangkan ketegasan, keadilan, dan kecakapan administrasi Umar dalam mengelola wilayah yang semakin luas",
+      "Menjadikan jabatan khalifah sebagai warisan keluarga sedarah secara otomatis tanpa musyawarah",
+      "Melemahkan kewibawaan pemerintahan pusat agar daerah-daerah memisahkan diri",
+      "Menghindari kewajiban bermusyawarah dengan para tokoh sahabat",
+      "Mengurangi peran penegakan hukum dan keadilan sosial di masyarakat"
+    ],
+    answer: 0,
+    explanation: "Penunjukan Umar bin Khattab didahului konsultasi/musyawarah dengan para sahabat dan bertujuan menjaga kesinambungan stabilitas negara serta ketegasan hukum dan tata kelola pemerintahan."
+  },
+  {
+    number: 20,
+    type: "pg",
+    subMateri: "Alasan Pemindahan Ibu Kota ke Kufah oleh Ali bin Abi Thalib",
+    question: "Pada masa kekhalifahannya, Ali bin Abi Thalib r.a. memindahkan pusat pemerintahan dari Madinah ke Kufah (di wilayah Irak). Penilaian yang tepat mengenai alasan kebijakan tersebut adalah ....",
+    options: [
+      "Strategis secara geografis dan politis karena Kufah berada lebih dekat dengan pusat dinamika politik serta basis dukungan dan pergerakan masyarakat di wilayah Irak dan sekitarnya",
+      "Bertujuan melupakan sejarah perjuangan umat Islam di Kota Madinah dan Mekah",
+      "Dilakukan karena Kota Madinah mengalami kekeringan abadi sehingga tidak ada lagi penduduknya",
+      "Bertujuan mempersempit komunikasi antara khalifah dan para gubernur di berbagai daerah",
+      "Merupakan perintah untuk membubarkan sistem pemerintahan kekhalifahan"
+    ],
+    answer: 0,
+    explanation: "Pemindahan pusat pemerintahan ke Kufah dilatarbelakangi pertimbangan letak strategis dan pusat pergerakan sosial-politik pada masa itu guna memudahkan koordinasi pemerintahan."
+  },
+  {
+    number: 21,
+    type: "pg",
+    subMateri: "Menilai Anggapan Bahwa Abu Bakar Tidak Toleran",
+    question: "Muncul anggapan bahwa Khalifah Abu Bakar Ash-Shiddiq r.a. bersikap tidak toleran karena bertindak tegas terhadap kelompok pembangkang zakat dan nabi palsu. Penilaian yang tepat terhadap anggapan tersebut adalah ....",
+    options: [
+      "Keliru, karena ketegasan Abu Bakar ditujukan kepada pelanggaran syariat, pengkhianatan amanah publik, dan pemberontakan yang merusak ketertiban umum, sedangkan terhadap masyarakat sipil dan nonmuslim yang damai beliau menjunjung tinggi keadilan dan perlindungan",
+      "Tepat, karena Abu Bakar memerangi seluruh penduduk nonmuslim tanpa memandang sikap mereka",
+      "Tepat, karena toleransi berarti membiarkan segala bentuk pelanggaran hukum dan kekacauan sosial tanpa aturan",
+      "Keliru, karena Abu Bakar tidak pernah mengambil keputusan tegas selama menjabat",
+      "Tepat, karena setiap kebijakan pemerintahan yang tegas selalu bertentangan dengan toleransi"
+    ],
+    answer: 0,
+    explanation: "Ketegasan penegakan hukum dan ketertiban terhadap pembangkangan/kekacauan tidak sama dengan intoleransi; Abu Bakar tetap menjaga keadilan, amanah, dan perlindungan hak warga yang damai."
+  },
+  {
+    number: 22,
+    type: "pg",
+    subMateri: "Merancang Program 'Pekan Toleransi' Meneladani Piagam Madinah",
+    question: "OSIS/MPK madrasah merencanakan program 'Pekan Toleransi' di sekolah yang terinspirasi dari nilai-nilai Piagam Madinah. Rancangan program yang paling tepat untuk mewujudkan nilai tersebut adalah ....",
+    options: [
+      "Mengadakan forum dialog lintas minat/latar belakang, menyusun kesepakatan etika pergaulan yang saling menghormati, serta kegiatan bakti sosial bersama yang menekankan keadilan dan kerja sama",
+      "Membentuk kelompok eksklusif yang hanya mengizinkan satu pandangan tertentu berbicara dalam forum",
+      "Melarang siswa dari latar belakang berbeda untuk terlibat dalam kegiatan kepanitiaan sekolah",
+      "Menyelenggarakan lomba debat yang bertujuan menjatuhkan kehormatan kelompok lain",
+      "Membuat aturan sepihak tanpa melibatkan perwakilan siswa"
+    ],
+    answer: 0,
+    explanation: "Program yang meneladani Piagam Madinah menekankan dialog saling menghormati, kesepakatan bersama yang adil, dan kolaborasi sosial lintas latar belakang."
+  },
+  {
+    number: 23,
+    type: "pg",
+    subMateri: "Urutan Kronologis Peristiwa Hijrah dari Mekah ke Madinah",
+    question: "Seorang siswa merancang infografis perjalanan hijrah Nabi Muhammad saw. dari Mekah ke Madinah. Urutan peristiwa yang paling tepat secara kronologis adalah ....",
+    options: [
+      "Baiat Aqabah -> Rencana pengepungan Quraisy & malam hijrah -> Bersembunyi di Gua Tsur -> Singgah di Quba dan mendirikan Masjid Quba -> Tiba di Madinah dan membangun Masjid Nabawi",
+      "Tiba di Madinah -> Baiat Aqabah -> Bersembunyi di Gua Hira -> Melakukan Isra' Mi'raj -> Membangun Masjid Quba",
+      "Bersembunyi di Gua Tsur -> Baiat Aqabah -> Tiba di Madinah -> Membaiat kaum Quraisy di Mekah",
+      "Membangun Masjid Nabawi -> Bersembunyi di Gua Tsur -> Baiat Aqabah -> Keluar dari Mekah",
+      "Baiat Aqabah -> Tiba di Madinah -> Bersembunyi di Gua Tsur -> Keluar dari Mekah"
+    ],
+    answer: 0,
+    explanation: "Kronologi yang runtut diawali kesepakatan Baiat Aqabah, ancaman Quraisy dan malam hijrah, berlindung sementara di Gua Tsur, singgah di Quba (membangun Masjid Quba), lalu tiba di Madinah dan membangun Masjid Nabawi."
+  },
+  {
+    number: 24,
+    type: "pg",
+    subMateri: "Merumuskan Kode Etik Ketua OSIS Meneladani Khulafaur Rasyidin",
+    question: "Dalam menyusun kode etik calon ketua OSIS yang meneladani kepemimpinan Khulafaur Rasyidin, rumusan prinsip yang paling tepat dan komprehensif adalah ....",
+    options: [
+      "Mengutamakan amanah, musyawarah (syura), keadilan tanpa diskriminasi, transparansi pengelolaan dana kegiatan, serta kesiapan menerima kritik konstruktif demi kepentingan bersama",
+      "Mengutamakan loyalitas kepada teman dekat dan menggunakan kas organisasi untuk kepentingan pribadi pengurus",
+      "Memutuskan seluruh kebijakan secara sepihak tanpa mendengar aspirasi anggota",
+      "Menghindari pertanggungjawaban laporan kegiatan di akhir periode kepengurusan",
+      "Menjadikan jabatan sebagai sarana menuntut keistimewaan aturan sekolah"
+    ],
+    answer: 0,
+    explanation: "Kepemimpinan Khulafaur Rasyidin meneladankan amanah, syura/musyawarah, keadilan, akuntabilitas, dan keterbukaan terhadap nasihat kebenaran."
+  },
+  {
+    number: 25,
+    type: "pg",
+    subMateri: "Merancang Fungsi Masjid Madrasah Meneladani Masjid Nabawi",
+    question: "Madrasah merencanakan optimalisasi fungsi masjid sekolah agar tidak hanya menjadi tempat salat semata, melainkan meneladani peran multifungsi Masjid Nabawi pada masa Rasulullah saw. Rancangan fungsi masjid yang paling tepat adalah ....",
+    options: [
+      "Menjadikannya pusat ibadah ritual sekaligus pusat pembelajaran/kajian ilmu, pembinaan karakter dan ukhuwah, musyawarah kegiatan positif siswa, serta simpul kepedulian sosial dengan tetap menjaga kesucian dan adab masjid",
+      "Membatasi penggunaan masjid hanya selama 15 menit saat azan berkumandang dan menguncinya di luar jam tersebut",
+      "Menjadikan ruang utama masjid sebagai tempat jual beli komersial dan aktivitas yang gaduh serta tidak senonoh",
+      "Mengalihkan fungsi masjid menjadi ruang penyimpanan barang bekas yang tidak terawat",
+      "Memisahkan kegiatan pembinaan akhlak siswa dari nilai-nilai ibadah di masjid"
+    ],
+    answer: 0,
+    explanation: "Masjid Nabawi berfungsi sebagai pusat ibadah, pendidikan/halaqah ilmu, pembinaan sosial-kemasyarakatan, dan musyawarah dengan tetap memelihara kemuliaan dan adab masjid."
+  },
+
+  // PILIHAN GANDA KOMPLEKS (26 - 30)
+  {
+    number: 26,
+    type: "pgk",
+    subMateri: "Rancangan Program Adaptasi Siswa Baru Meneladani Muhajirin dan Anshar",
+    question: "Untuk membantu siswa baru beradaptasi dengan lingkungan madrasah secara cepat dan ramah, panitia merancang program yang meneladani persaudaraan kaum Muhajirin dan Anshar. Pilih tiga rancangan program yang paling tepat!",
+    options: [
+      "Program pendampingan kakak asuh (buddy system) yang membantu siswa baru mengenal lingkungan, tata tertib, dan budaya belajar madrasah secara hangat",
+      "Gerakan berbagi perlengkapan belajar atau bantuan nyata bagi siswa baru yang mengalami kendala ekonomi atau penyesuaian awal",
+      "Kegiatan pengenalan yang menumbuhkan sikap saling menolong, menghargai perbedaan asal daerah, dan membangun rasa kekeluargaan tanpa perundungan",
+      "Membentuk sistem senioritas yang mewajibkan siswa baru memenuhi perintah pribadi senior di luar aturan sekolah",
+      "Memisahkan siswa baru dari kegiatan bersama agar tidak berbaur dengan warga madrasah lainnya"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Ukhuwah Muhajirin-Anshar tercermin dalam pendampingan saling menguatkan (1), dukungan solidaritas/bantuan (2), dan integrasi inklusif tanpa diskriminasi/perundungan (3)."
+  },
+  {
+    number: 27,
+    type: "pgk",
+    subMateri: "Mekanisme Pemilihan Ketua Organisasi Meneladani Musyawarah Saqifah",
+    question: "Dalam merancang mekanisme pemilihan ketua organisasi siswa yang meneladani semangat musyawarah di Saqifah Bani Sa'idah, pilih tiga unsur mekanisme yang tepat!",
+    options: [
+      "Mengedepankan dialog dan musyawarah terbuka untuk mencari kemaslahatan bersama daripada sekadar perebutan ambisi kekuasaan",
+      "Menilai calon berdasarkan rekam jejak amanah, integritas, dan kemampuan memimpin, bukan sekadar asal kelompok atau popularitas semu",
+      "Menghormati hasil kesepakatan bersama dan mendukung kepemimpinan yang terpilih secara sportif demi keutuhan organisasi",
+      "Memaksakan satu calon tertentu dengan mengabaikan suara dan pertimbangan seluruh anggota",
+      "Menolak seluruh proses musyawarah dan menyelesaikan perbedaan dengan konflik terbuka"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Semangat musyawarah Saqifah menekankan orientasi kemaslahatan umat (1), pertimbangan kapasitas/amanah (2), dan komitmen menjaga persatuan setelah tercapai kesepakatan (3)."
+  },
+  {
+    number: 28,
+    type: "pgk",
+    subMateri: "Rancangan Strategi Mitigasi Banjir Sekolah Meneladani Strategi Khandaq",
+    question: "Lingkungan sekolah menghadapi ancaman genangan/banjir saat musim hujan tiba. Tim adiwiyata merancang strategi mitigasi yang meneladani spirit dan kecerdasan taktis strategi Khandaq (menggali parit pertahanan secara kolektif dan preventif). Pilih tiga rancangan strategi yang tepat!",
+    options: [
+      "Melakukan pemetaan titik rawan genangan dan membuat/membersihkan saluran drainase atau parit resapan secara gotong royong sebelum puncak musim hujan",
+      "Membagi tugas kerja bakti dan pemantauan kondisi saluran air secara terorganisasi agar seluruh warga sekolah berperan aktif",
+      "Menyiapkan langkah pencegahan dini dan jalur aman warga sekolah secara terencana sebagaimana strategi preventif menghadapi ancaman besar",
+      "Menunggu hingga air menggenangi seluruh ruang kelas baru memikirkan solusi tanpa persiapan awal",
+      "Menutup seluruh saluran pembuangan air di halaman sekolah agar air tertahan di permukaan"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Spirit strategi Khandaq dalam konteks mitigasi bencana adalah kesiapsiagaan dini, rekayasa pengamanan/saluran yang terukur, dan kerja sama kolektif sebelum ancaman memuncak."
+  },
+  {
+    number: 29,
+    type: "pgk",
+    subMateri: "Poin Hikmah Hijrah dalam Pidato Peringatan 1 Muharram",
+    question: "Seorang siswa menyusun naskah pidato bertema hijrah untuk peringatan 1 Muharram. Pilih tiga poin hikmah hijrah yang tepat untuk dicantumkan dalam pidato tersebut!",
+    options: [
+      "Hijrah mendorong perubahan diri dari kebiasaan kurang baik menuju perilaku yang lebih bertakwa, disiplin, dan bermanfaat (hijrah maknawiyah/akhlak)",
+      "Kemajuan dan perubahan besar membutuhkan perencanaan yang matang, kesabaran, serta kerja sama tim yang solid",
+      "Keberhasilan hijrah tidak terlepas dari tawakal kepada Allah Swt. setelah menempuh ikhtiar terbaik",
+      "Hijrah berarti meninggalkan seluruh tanggung jawab belajar dan kewajiban sosial di tempat asal tanpa alasan yang benar",
+      "Peringatan 1 Muharram cukup dimaknai dengan pergantian angka tahun tanpa perubahan sikap dan karakter"
+    ],
+    answers: [0, 1, 2],
+    explanation: "Hikmah hijrah yang relevan mencakup perbaikan sikap/akhlak (1), perencanaan dan kolaborasi (2), serta keseimbangan ikhtiar dan tawakal (3)."
+  },
+  {
+    number: 30,
+    type: "pgk",
+    subMateri: "Perbedaan Strategi Dakwah Nabi Muhammad saw. di Mekah dan Madinah",
+    question: "Dakwah Nabi Muhammad saw. pada periode Mekah dan periode Madinah memiliki penyesuaian strategi sesuai kondisi sosial-politik masyarakat. Pilih tiga pernyataan yang benar mengenai perbedaan kedua periode tersebut!",
+    options: [
+      "Periode Mekah lebih menekankan penguatan akidah/tauhid, pembinaan mental keimanan, dan kesabaran menghadapi penindasan ketika umat Islam masih minoritas dan belum berdaulat secara politik",
+      "Periode Madinah mengembangkan pembinaan masyarakat Islam secara lebih terbuka dan terlembaga, meliputi pembangunan masjid, persaudaraan Muhajirin-Anshar, Piagam Madinah, serta penataan hukum sosial-kemasyarakatan",
+      "Pada periode Mekah, kaum muslimin telah mendirikan pemerintahan berdaulat lengkap dengan perjanjian lintas kabilah di Madinah",
+      "Kedua periode dakwah tetap berlandaskan misi tauhid dan akhlak yang sama, namun menyesuaikan pendekatan taktis dengan situasi umat",
+      "Periode Madinah menghapuskan seluruh nilai tauhid yang telah diajarkan selama tiga belas tahun di Mekah"
+    ],
+    answers: [0, 1, 3],
+    explanation: "Pernyataan 1, 2, dan 4 tepat menggambarkan kesinambungan misi dasar dan perbedaan penekanan strategi antara fase Mekah dan fase Madinah."
+  },
+
+  // BENAR / SALAH (31 - 35)
+  {
+    number: 31,
+    type: "bs",
+    subMateri: "Perbandingan Tantangan Pemerintahan Abu Bakar dan Ali",
+    question: "Tentukan apakah pernyataan-pernyataan berikut mengenai perbandingan tantangan pemerintahan Khalifah Abu Bakar Ash-Shiddiq dan Khalifah Ali bin Abi Thalib bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Pada awal pemerintahan Abu Bakar, tantangan besar yang dihadapi antara lain gerakan kemurtadan (riddah), kemunculan nabi palsu, dan penolakan membayar zakat.",
+        answer: true
+      },
+      {
+        text: "Pada masa pemerintahan Ali bin Abi Thalib, negara menghadapi gejolak politik internal, pergolakan pasca-terbunuhnya Utsman bin Affan, serta perpecahan faksi politik di kalangan umat.",
+        answer: true
+      },
+      {
+        text: "Khalifah Abu Bakar dan Khalifah Ali sama-sama menghadapi situasi pemerintahan yang sepenuhnya tanpa tantangan, konflik, maupun perbedaan pendapat.",
+        answer: false
+      },
+      {
+        text: "Baik Abu Bakar maupun Ali berupaya mempertahankan keutuhan prinsip keadilan, amanah, dan persatuan umat sesuai kapasitas dan situasi zamannya.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena kedua khalifah menghadapi ujian besar dalam menjaga stabilitas dan persatuan umat."
+  },
+  {
+    number: 32,
+    type: "bs",
+    subMateri: "Evaluasi Faktor Kemenangan Perang Badar",
+    question: "Evaluasilah kebenaran pernyataan-pernyataan berikut mengenai faktor kemenangan kaum muslimin pada Perang Badar!",
+    statements: [
+      {
+        text: "Kemenangan pada Perang Badar menunjukkan bahwa kekuatan iman, ketabahan, dan pertolongan Allah Swt. dapat mengalahkan keunggulan jumlah pasukan materi.",
+        answer: true
+      },
+      {
+        text: "Penguasaan lokasi strategis dekat sumber air oleh pasukan muslim atas pertimbangan taktis turut memperkuat posisi pertahanan mereka.",
+        answer: true
+      },
+      {
+        text: "Kemenangan Perang Badar terjadi karena pasukan muslim memiliki jumlah tentara dan persenjataan yang jauh melampaui pasukan Quraisy.",
+        answer: false
+      },
+      {
+        text: "Doa, tawakal, dan kesatuan komando di bawah bimbingan Nabi Muhammad saw. menjadi penguat moral pasukan muslim sepanjang pertempuran.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena jumlah dan perlengkapan pasukan muslim pada Perang Badar jauh lebih sedikit dibanding pasukan Quraisy."
+  },
+  {
+    number: 33,
+    type: "bs",
+    subMateri: "Evaluasi Relevansi Piagam Madinah bagi Masyarakat Indonesia yang Majemuk",
+    question: "Tentukan apakah pernyataan-pernyataan berikut mengenai relevansi Piagam Madinah bagi masyarakat Indonesia yang majemuk bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Prinsip hidup berdampingan secara damai dan saling menghormati hak beribadah dalam Piagam Madinah sejalan dengan semangat kerukunan dalam masyarakat majemuk.",
+        answer: true
+      },
+      {
+        text: "Komitmen bersama menjaga keamanan dan ketertiban wilayah dalam Piagam Madinah relevan dengan semangat bela negara dan tanggung jawab warga negara.",
+        answer: true
+      },
+      {
+        text: "Piagam Madinah mengajarkan bahwa kelompok mayoritas berhak menindas dan merampas hak kelompok minoritas tanpa proses hukum yang adil.",
+        answer: false
+      },
+      {
+        text: "Penyelesaian perselisihan melalui aturan dan kesepakatan bersama dalam Piagam Madinah menginspirasi pentingnya tertib hukum dan musyawarah.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena Piagam Madinah justru melindungi hak dan keadilan bersama lintas golongan."
+  },
+  {
+    number: 34,
+    type: "bs",
+    subMateri: "Fakta Sejarah Malam Hijrah untuk Naskah Drama",
+    question: "Dalam menyusun naskah drama 'Malam Hijrah', tentukan apakah pernyataan-pernyataan berikut sesuai dengan fakta sejarah (BENAR) atau keliru (SALAH)!",
+    statements: [
+      {
+        text: "Pemuda-pemuda dari berbagai kabilah Quraisy mengepung rumah Nabi Muhammad saw. pada malam hari dengan rencana melakukan penyerangan serentak.",
+        answer: true
+      },
+      {
+        text: "Ali bin Abi Thalib r.a. bersedia menggantikan posisi tidur di ranjang Nabi Muhammad saw. pada malam genting tersebut.",
+        answer: true
+      },
+      {
+        text: "Nabi Muhammad saw. dan Abu Bakar Ash-Shiddiq r.a. langsung menuju Kota Madinah melalui jalur utama yang paling ramai dan terang benderang pada malam pertama.",
+        answer: false
+      },
+      {
+        text: "Abu Bakar Ash-Shiddiq r.a. menemani perjalanan hijrah Nabi Muhammad saw. hingga bersembunyi sementara di Gua Tsur.",
+        answer: true
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena Nabi saw. dan Abu Bakar menempuh rute terselubung/arah selatan ke Gua Tsur terlebih dahulu untuk menghindari kejaran."
+  },
+  {
+    number: 35,
+    type: "bs",
+    subMateri: "Pasangan Tokoh Khulafaur Rasyidin dan Keteladanannya",
+    question: "Untuk penyusunan poster 'Keteladanan Khulafaur Rasyidin', tentukan apakah pasangan tokoh dan keteladanannya berikut bernilai BENAR atau SALAH!",
+    statements: [
+      {
+        text: "Abu Bakar Ash-Shiddiq r.a. — Keteguhan memegang amanah, kejujuran, dan inisiatif penghimpunan mushaf Al-Qur'an.",
+        answer: true
+      },
+      {
+        text: "Umar bin Khattab r.a. — Ketegasan menegakkan keadilan, kedisiplinan administrasi negara, dan kepekaan terhadap kondisi rakyat kecil.",
+        answer: true
+      },
+      {
+        text: "Utsman bin Affan r.a. — Kedermawanan besar serta penyatuan dan penggandaan mushaf standar (Mushaf Utsmani).",
+        answer: true
+      },
+      {
+        text: "Ali bin Abi Thalib r.a. — Sikap enggan menuntut ilmu dan menghindari tanggung jawab dalam membela kebenaran.",
+        answer: false
+      }
+    ],
+    explanation: "Pernyataan 1, 2, dan 3 Benar. Pernyataan 4 Salah karena Ali bin Abi Thalib r.a. dikenal luas sebagai sahabat yang berilmu tinggi, berani, dan penuh tanggung jawab."
+  }
 ];
