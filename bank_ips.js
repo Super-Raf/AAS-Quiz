@@ -1375,1591 +1375,1961 @@ window.QUIZ_BANK.PPN = [
 
 window.QUIZ_BANK = window.QUIZ_BANK || {};
 
+/* ==========================================================================
+   EKONOMI KELAS X (EKO — 30 SOAL: 15 PG, 8 PGK, 7 B-S)
+   Sesuai Kisi-Kisi Resmi AAS Ganjil MAN 2 Kota Kediri 2026/2027
+   ========================================================================== */
 window.QUIZ_BANK.EKO = [
-  // ==========================================
-  // PILIHAN GANDA (Nomor 1 - 15)
-  // ==========================================
+  // ================= PILIHAN GANDA (1 - 15) =================
   {
-    number: 1,
-    type: "pg",
-    subMateri: "Kelangkaan",
-    question: "Perhatikan beberapa permasalahan ekonomi yang dihadapi masyarakat berikut:\n1) Menipisnya cadangan bahan bakar fosil akibat tingginya konsumsi kendaraan bermotor.\n2) Berkurangnya lahan pertanian produktif karena alih fungsi menjadi kawasan permukiman.\n3) Meningkatnya kebutuhan energi listrik rumah tangga dan industri setiap tahun.\n\nUpaya paling tepat yang dapat dilakukan masyarakat untuk mengatasi kelangkaan sumber daya tersebut adalah ....",
-    options: [
-      "meningkatkan subsidi bahan bakar fosil agar harga tetap terjangkau oleh seluruh lapisan masyarakat",
-      "menghemat penggunaan energi serta mengembangkan energi terbarukan seperti tenaga surya dan biogas",
-      "membuka seluruh kawasan hutan lindung untuk dijadikan lahan pertanian dan permukiman baru",
-      "menghentikan seluruh aktivitas industri manufaktur agar cadangan energi tidak cepat habis",
-      "meningkatkan impor bahan bakar minyak secara besar-besaran tanpa membatasi pemakaiannya"
+    "id": "EKO-1",
+    "no": 1,
+    "topic": "Upaya Mengatasi Kelangkaan Sumber Daya",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan beberapa masalah yang dihadapi masyarakat, peserta didik dapat menentukan upaya masyarakat mengatasi kelangkaan dengan tepat.",
+    "stimulus": "<p>Menjelang musim kemarau panjang, beberapa wilayah pertanian mengalami penurunan debit air irigasi dan keterbatasan pasokan pupuk bersubsidi, sementara kebutuhan pangan masyarakat terus meningkat setiap tahunnya.</p>",
+    "question": "Upaya yang paling tepat dan rasional dilakukan oleh masyarakat serta pelaku usaha untuk mengatasi masalah kelangkaan sumber daya tersebut adalah ....",
+    "options": [
+      "Meningkatkan eksploitasi air tanah secara besar-besaran tanpa memedulikan daya dukung lingkungan",
+      "Menimbun pasokan pupuk bersubsidi di gudang pribadi agar harga jualnya naik tinggi",
+      "Menggunakan sumber daya secara hemat, efisien, serta mengembangkan teknologi irigasi tetes dan pupuk organik alternatif",
+      "Menghentikan seluruh aktivitas pertanian hingga bantuan dari luar negeri tiba",
+      "Membeli seluruh kebutuhan pangan dari luar daerah tanpa membatasi tingkat konsumsi"
     ],
-    answer: 1,
-    explanation: "Kelangkaan sumber daya tak terbarukan diatasi dengan efisiensi (penghematan pemakaian) serta mencari dan mengembangkan sumber daya alternatif/terbarukan seperti panel surya dan biogas tanpa merusak kelestarian lingkungan."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Kelangkaan diatasi melalui efisiensi penggunaan sumber daya yang ada (hemat air/pupuk) serta inovasi teknologi atau pencarian barang substitusi seperti pupuk organik."
   },
   {
-    number: 2,
-    type: "pg",
-    subMateri: "Skala Prioritas",
-    question: "Rafi adalah siswa kelas X yang menerima uang saku bulanan terbatas. Pada awal bulan, ia mencatat beberapa kebutuhan berikut:\n1) Membeli paket kuota internet untuk mengakses materi dan tugas sekolah daring.\n2) Membeli sepatu sekolah baru karena sepatu lamanya sudah robek dan tidak layak pakai.\n3) Membeli item kosmetik (skin) pada gim daring kesukaannya.\n4) Menabung sebagian uang untuk dana darurat dan perlengkapan ujian akhir.\n5) Membeli kaus tim sepak bola edisi terbaru.\n\nUrutan skala prioritas pemenuhan kebutuhan Rafi dari yang paling mendesak hingga yang dapat ditunda adalah ....",
-    options: [
-      "(1), (2), (3), (4), dan (5)",
-      "(2), (1), (4), (5), dan (3)",
-      "(2), (4), (1), (3), dan (5)",
-      "(3), (5), (1), (2), dan (4)",
-      "(4), (3), (2), (1), dan (5)"
+    "id": "EKO-2",
+    "no": 2,
+    "topic": "Penyusunan Skala Prioritas Kebutuhan Siswa",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan beberapa kebutuhan siswa, peserta didik dapat menentukan skala prioritas dengan tepat.",
+    "stimulus": "<p>Sebagai pelajar kelas X, Dafa memperoleh uang saku bulanan sebesar Rp450.000,00. Pada awal bulan ini ia memiliki beberapa daftar kebutuhan dan keinginan:<br>(1) Membeli buku paket pendamping ujian seharga Rp120.000,00.<br>(2) Membeli kuota internet belajar daring seharga Rp80.000,00.<br>(3) Membeli sepatu olahraga baru seharga Rp300.000,00 meskipun sepatu lamanya masih layak pakai.<br>(4) Membeli tiket konser musik akhir pekan seharga Rp250.000,00.<br>(5) Membayar iuran kas kelas dan perlengkapan alat tulis ujian sebesar Rp50.000,00.</p>",
+    "question": "Berdasarkan skala prioritas kebutuhan seorang pelajar, urutan pemenuhan yang paling tepat dilakukan Dafa adalah ....",
+    "options": [
+      "(3), (4), dan (1)",
+      "(4), (3), dan (2)",
+      "(1), (3), dan (4)",
+      "(1), (2), dan (5)",
+      "(2), (4), dan (5)"
     ],
-    answer: 1,
-    explanation: "Skala prioritas disusun berdasarkan tingkat urgensi dan manfaat: sepatu sekolah yang rusak (2) dan kuota belajar (1) merupakan kebutuhan primer/mendesak pelajar, disusul tabungan dana darurat/ujian (4), sedangkan kaus bola (5) dan item gim (3) tergolong keinginan yang dapat ditunda."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> Skala prioritas mendahulukan kebutuhan yang paling mendesak dan menunjang aktivitas utama pelajar, yaitu buku ujian (1), kuota belajar (2), dan alat tulis/kas kelas (5) dengan total biaya Rp250.000,00 sehingga masih menyisakan tabungan."
   },
   {
-    number: 3,
-    type: "pg",
-    subMateri: "Biaya Peluang",
-    question: "Perhatikan pernyataan mengenai aktivitas dan transaksi ekonomi berikut:\n1) Ibu Sinta membayar tagihan listrik dan air bulanan sebesar Rp450.000,00.\n2) Pak Budi memilih membuka usaha bengkel di ruko miliknya sendiri sehingga melepaskan tawaran sewa ruko dari pihak lain sebesar Rp3.000.000,00 per bulan.\n3) Dinda membeli buku pelajaran ekonomi seharga Rp85.000,00 di toko buku.\n4) Seorang lulusan SMA memutuskan langsung bekerja dengan gaji Rp2.800.000,00 per bulan daripada melanjutkan kuliah.\n5) Koperasi sekolah membeli stok alat tulis kantor senilai Rp2.000.000,00 untuk dijual kembali.\n\nPernyataan yang menunjukkan konsep biaya peluang (opportunity cost) secara tepat ditunjukkan oleh nomor ....",
-    options: [
-      "(1) dan (2)",
-      "(1) dan (3)",
-      "(2) dan (4)",
-      "(3) dan (5)",
-      "(4) dan (5)"
+    "id": "EKO-3",
+    "no": 3,
+    "topic": "Analisis Biaya Peluang (Opportunity Cost)",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan pernyataan tentang kegiatan transaksi yang terjadi di masyarakat, peserta didik dapat menganalisis yang termasuk biaya peluang dengan tepat.",
+    "stimulus": "<p>Setelah lulus dari jenjang pendidikan menengah, Nabila memperoleh tiga tawaran peluang kerja sekaligus: bekerja sebagai staf administrasi di perusahaan swasta dengan gaji Rp3.200.000,00 per bulan, menjadi kasir di minimarket dengan gaji Rp2.400.000,00 per bulan, atau menjadi penjaga toko buku dengan gaji Rp2.100.000,00 per bulan. Namun, Nabila memutuskan menolak seluruh tawaran kerja tersebut untuk melanjutkan kuliah.</p>",
+    "question": "Besarnya biaya peluang (<em>opportunity cost</em>) per bulan yang ditanggung Nabila atas keputusannya untuk berkuliah adalah ....",
+    "options": [
+      "Rp2.100.000,00",
+      "Rp3.200.000,00",
+      "Rp2.400.000,00",
+      "Rp5.600.000,00",
+      "Rp7.700.000,00"
     ],
-    answer: 2,
-    explanation: "Biaya peluang adalah nilai kesempatan terbaik yang dikorbankan akibat memilih suatu alternatif lain. Pendapatan sewa ruko Rp3.000.000,00 yang dilepaskan Pak Budi (2) dan kesempatan menempuh pendidikan tinggi yang ditinggalkan lulusan SMA (4) merupakan biaya peluang, sedangkan (1), (3), dan (5) adalah biaya eksplisit/transaksi biasa."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Biaya peluang diukur dari <strong>satu nilai alternatif terbaik tertinggi yang dikorbankan</strong> akibat memilih pilihan lain. Dari tiga tawaran kerja yang ditinggalkan, nilai tertinggi adalah Rp3.200.000,00 per bulan."
   },
   {
-    number: 4,
-    type: "pg",
-    subMateri: "Ekonomi Mikro",
-    question: "Perhatikan pernyataan-pernyataan kajian ilmu ekonomi berikut! Kajian yang termasuk ruang lingkup ekonomi mikro adalah ....",
-    options: [
-      "Bank Indonesia menaikkan suku bunga acuan untuk menekan laju inflasi nasional",
-      "Pemerintah menyusun kebijakan fiskal guna mengurangi tingkat pengangguran terbuka",
-      "Badan Pusat Statistik merilis data pertumbuhan Produk Domestik Bruto (PDB) triwulanan",
-      "Produsen tekstil menentukan kombinasi tenaga kerja dan mesin untuk meminimalkan biaya produksi serta menetapkan harga jual kain",
-      "Kementerian Keuangan mengatur penerimaan pajak dan belanja negara dalam APBN"
+    "id": "EKO-4",
+    "no": 4,
+    "topic": "Ruang Lingkup Ekonomi Mikro dan Makro",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan beberapa pernyataan, peserta didik dapat menentukan yang termasuk ekonomi mikro dengan tepat.",
+    "stimulus": "<p>Perhatikan beberapa fenomena kajian ilmu ekonomi berikut:<br>(1) Penentuan harga jual beras di tingkat petani dan pedagang pasar tradisional.<br>(2) Kebijakan Bank Indonesia menaikkan suku bunga acuan untuk menekan laju inflasi nasional.<br>(3) Perilaku rumah tangga konsumen dalam mengalokasikan anggaran belanja bulanan.<br>(4) Pertumbuhan Produk Domestik Bruto (PDB) Indonesia pada triwulan ketiga.<br>(5) Keputusan perusahaan konveksi menambah jumlah mesin jahit untuk meningkatkan kapasitas produksi.</p>",
+    "question": "Fenomena yang termasuk dalam kajian <strong>ekonomi mikro</strong> ditunjukkan oleh nomor ....",
+    "options": [
+      "(1), (2), dan (4)",
+      "(2), (3), dan (4)",
+      "(2), (4), dan (5)",
+      "(1), (3), dan (5)",
+      "(3), (4), dan (5)"
     ],
-    answer: 3,
-    explanation: "Ekonomi mikro mempelajari perilaku unit-unit ekonomi individual seperti rumah tangga konsumen, produsen/perusahaan, biaya produksi, dan pembentukan harga di pasar tertentu. Pilihan lainnya merupakan kajian ekonomi makro (agregat)."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> Ekonomi mikro membahas unit ekonomi individual seperti pembentukan harga di pasar tertentu (1), perilaku konsumen (3), dan keputusan produksi perusahaan (5). Nomor (2) dan (4) adalah kajian ekonomi makro."
   },
   {
-    number: 5,
-    type: "pg",
-    subMateri: "Masalah Ekonomi",
-    question: "Di suatu daerah, jumlah penduduk terus bertambah setiap tahun dan ragam kebutuhan masyarakat semakin berkembang, sementara ketersediaan lahan pertanian, air bersih, dan bahan baku industri jumlahnya relatif tetap bahkan berkurang. Kondisi tersebut menunjukkan bahwa penyebab utama munculnya masalah pokok ekonomi adalah ....",
-    options: [
-      "distribusi pendapatan masyarakat yang belum merata di seluruh wilayah",
-      "kebutuhan manusia yang tidak terbatas berhadapan dengan alat pemuas kebutuhan yang terbatas",
-      "rendahnya tingkat konsumsi masyarakat terhadap barang dan jasa lokal",
-      "terlalu banyaknya pilihan barang substitusi yang tersedia di pasar modern",
-      "campur tangan pemerintah dalam menetapkan harga maksimum barang pokok"
+    "id": "EKO-5",
+    "no": 5,
+    "topic": "Penyebab Utama Munculnya Masalah Ekonomi",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan beberapa kondisi tentang kebutuhan dan sumber daya, peserta didik dapat menentukan penyebab utama munculnya masalah ekonomi.",
+    "stimulus": "<p>Setiap manusia memiliki beragam kebutuhan mulai dari sandang, pangan, papan, pendidikan, hingga hiburan yang terus berkembang seiring kemajuan peradaban. Di sisi lain, ketersediaan sumber daya alam, modal, dan tenaga ahli untuk memproduksi pemuas kebutuhan memiliki batas jumlah tertentu.</p>",
+    "question": "Berdasarkan kondisi tersebut, inti penyebab utama munculnya masalah pokok ekonomi dalam kehidupan masyarakat adalah ....",
+    "options": [
+      "Ketidakseimbangan antara kebutuhan manusia yang tidak terbatas dengan alat pemuas kebutuhan yang terbatas",
+      "Terlalu banyaknya jumlah barang mewah dibandingkan dengan jumlah penduduk di suatu negara",
+      "Pemerataan distribusi pendapatan masyarakat yang sudah tercapai secara sempurna",
+      "Ketersediaan sumber daya alam yang melimpah melebihi seluruh keinginan manusia",
+      "Menurunnya tingkat kebutuhan hidup masyarakat modern dari waktu ke waktu"
     ],
-    answer: 1,
-    explanation: "Masalah pokok ekonomi (kelangkaan) muncul karena adanya kesenjangan antara kebutuhan manusia yang sifatnya tidak terbatas dengan ketersediaan sumber daya/alat pemuas kebutuhan yang terbatas."
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> Inti masalah ekonomi adalah kelangkaan (<em>scarcity</em>), yaitu ketimpangan antara kebutuhan manusia yang tidak terbatas dengan ketersediaan alat pemuas kebutuhan yang terbatas."
   },
   {
-    number: 6,
-    type: "pg",
-    subMateri: "Prinsip Ekonomi",
-    question: "Koperasi Siswa 'Maju Bersama' memiliki dana terbatas sebesar Rp10.000.000,00 untuk pengembangan usaha pada semester ini. Pengurus koperasi menghadapi beberapa alternatif penggunaan dana:\n- Alternatif A: Membeli mesin fotokopi bekas tanpa garansi yang biaya perawatannya tinggi.\n- Alternatif B: Mengadakan seragam atribut sekolah dan alat tulis yang dibutuhkan seluruh siswa setiap hari dengan margin keuntungan terukur serta perputaran kas cepat.\n- Alternatif C: Membeli dekorasi ruang koperasi mewah yang tidak menambah kapasitas layanan.\n- Alternatif D: Menyimpan seluruh dana di laci kas tanpa diputar untuk kegiatan usaha.\n\nBerdasarkan prinsip ekonomi, keputusan paling tepat yang harus diambil pengurus koperasi adalah ....",
-    options: [
-      "memilih Alternatif A karena harga mesin bekas lebih murah di awal meskipun biaya perawatannya besar",
-      "memilih Alternatif B karena dengan modal terbatas mampu memaksimalkan perputaran usaha dan memenuhi kebutuhan utama anggota",
-      "memilih Alternatif C agar tampilan koperasi terlihat menarik meskipun tidak menghasilkan pendapatan",
-      "memilih Alternatif D agar dana Rp10.000.000,00 tetap utuh tanpa risiko kerugian usaha",
-      "membagi dana secara merata ke keempat alternatif tanpa mempertimbangkan tingkat kebutuhan siswa"
+    "id": "EKO-6",
+    "no": 6,
+    "topic": "Penerapan Prinsip Ekonomi dalam Pengambilan Keputusan",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi koperasi dengan dana terbatas dan beberapa alternatif penggunaan dana, peserta didik dapat menentukan keputusan paling tepat berdasarkan prinsip ekonomi.",
+    "stimulus": "<p>Koperasi Sekolah MAN 2 memiliki sisa dana kas sebesar Rp4.000.000,00. Pengurus koperasi dihadapkan pada tiga alternatif penggunaan dana tersebut:<br>• <strong>Alternatif I:</strong> Membeli mesin fotokopi bekas berkualitas baik seharga Rp3.800.000,00 yang diproyeksikan menghasilkan keuntungan bersih Rp900.000,00 per bulan dari kebutuhan cetak siswa.<br>• <strong>Alternatif II:</strong> Membeli etalase kaca mewah seharga Rp4.000.000,00 yang tidak menambah kapasitas penjualan barang.<br>• <strong>Alternatif III:</strong> Menyimpan seluruh dana di brankas sekolah tanpa diputar sehingga tidak memberikan tambahan pendapatan sama sekali.</p>",
+    "question": "Berdasarkan prinsip ekonomi, keputusan paling tepat yang harus diambil pengurus koperasi sekolah adalah ....",
+    "options": [
+      "Memilih Alternatif II agar tampilan ruang koperasi terlihat mewah meskipun tidak menghasilkan keuntungan",
+      "Memilih Alternatif III agar jumlah uang kas tetap utuh dan terhindar dari risiko pengelolaan usaha",
+      "Membagi dana untuk membeli etalase mewah terlebih dahulu lalu meminjam bank untuk mesin fotokopi",
+      "Menunda seluruh penggunaan dana hingga akhir tahun ajaran tanpa melakukan analisis kebutuhan siswa",
+      "Memilih Alternatif I karena dengan pengorbanan modal terbatas mampu memberikan manfaat dan keuntungan maksimal"
     ],
-    answer: 1,
-    explanation: "Prinsip ekonomi menuntut penggunaan pengorbanan/sumber daya tertentu (modal Rp10.000.000,00) untuk memperoleh hasil atau manfaat yang maksimal. Alternatif B memberikan perputaran kas cepat, keuntungan terukur, dan manfaat langsung bagi anggota."
+    "answer": "E",
+    "explanation": "<strong>Analisis Kunci:</strong> Prinsip ekonomi mengarahkan pelaku ekonomi untuk memperoleh hasil atau manfaat maksimal dengan pengorbanan modal tertentu. Alternatif I menjawab kebutuhan nyata siswa sekaligus menghasilkan keuntungan tertinggi."
   },
   {
-    number: 7,
-    type: "pg",
-    subMateri: "Skala Prioritas",
-    question: "Nadia memiliki uang sebesar Rp300.000,00, sedangkan ia harus memenuhi beberapa kebutuhan sekaligus: membayar iuran praktik laboratorium sebesar Rp120.000,00, membeli buku referensi ujian sebesar Rp130.000,00, dan membeli tas selempang model baru seharga Rp200.000,00. Dalam menyusun urutan kebutuhan tersebut, dasar utama yang digunakan Nadia adalah ....",
-    options: [
-      "meniru tren gaya hidup teman sebaya agar tidak tertinggal pergaulan",
-      "mendahulukan barang yang memiliki harga jual paling mahal",
-      "tingkat kepentingan dan urgensi kebutuhan terhadap kelangsungan aktivitas belajarnya",
-      "membeli semua barang secara kredit meskipun melebihi kemampuan membayar",
-      "memilih barang berdasarkan potongan harga terbesar yang ditawarkan toko"
+    "id": "EKO-7",
+    "no": 7,
+    "topic": "Dasar Penyusunan Skala Prioritas",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi keterbatasan uang untuk memenuhi beberapa kebutuhan, peserta didik dapat menentukan dasar penyusunan urutan kebutuhan berdasarkan tingkat kepentingan.",
+    "stimulus": "<p>Pak Roni menerima bonus akhir tahun sebesar Rp3.000.000,00. Pada saat bersamaan, keluarganya memerlukan biaya perbaikan atap rumah yang bocor, biaya pemeriksaan kesehatan istri, pembelian sepeda listrik baru, serta rencana liburan ke luar kota.</p>",
+    "question": "Faktor utama yang harus dijadikan dasar oleh Pak Roni dalam menyusun urutan skala prioritas pemenuhan kebutuhan keluarganya adalah ....",
+    "options": [
+      "Tingkat gengsi sosial di lingkungan tempat tinggal",
+      "Tren gaya hidup yang sedang populer di media sosial",
+      "Tingkat urgensi atau kepentingan dan dampak jika kebutuhan tersebut ditunda",
+      "Besarnya potongan harga diskon yang ditawarkan pusat perbelanjaan",
+      "Keinginan untuk menghabiskan seluruh uang bonus dalam waktu singkat"
     ],
-    answer: 2,
-    explanation: "Penyusunan skala prioritas didasarkan pada tingkat kepentingan (urgensi) dan manfaatnya bagi pemenuhan kebutuhan pokok/utama, bukan berdasarkan harga termahal, diskon, atau tren."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Dasar utama penyusunan skala prioritas adalah <strong>tingkat urgensi (kepentingan dan kemendesakan)</strong> serta dampak negatif apabila pemenuhannya ditunda (seperti kesehatan dan atap rumah bocor)."
   },
   {
-    number: 8,
-    type: "pg",
-    subMateri: "Kelangkaan",
-    question: "Musim kemarau panjang menyebabkan debit air sumur warga di Kelurahan Sukamaju menurun drastis sehingga terjadi kelangkaan air bersih. Tindakan paling rasional dan berkelanjutan yang dapat dilakukan warga dalam menghadapi kondisi tersebut adalah ....",
-    options: [
-      "menggunakan air bersih hanya untuk mencuci kendaraan agar terlihat bersih setiap hari",
-      "menerapkan penghematan pemakaian air, menampung air hujan, dan memanfaatkan kembali air bekas cucian untuk menyiram tanaman",
-      "membiarkan keran air terus mengalir agar pipa saluran tidak tersumbat udara",
-      "menimbun air bersih dalam jumlah berlebihan sehingga warga lain tidak kebagian",
-      "mengandalkan pembelian air kemasan untuk seluruh keperluan mandi dan mencuci setiap hari"
+    "id": "EKO-8",
+    "no": 8,
+    "topic": "Tindakan Menghadapi Kelangkaan Air Bersih",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi keterbatasan air bersih, peserta didik dapat menentukan tindakan yang tepat dalam menghadapi kelangkaan.",
+    "stimulus": "<p>Pencemaran limbah industri dan menyusutnya daerah resapan air menyebabkan ketersediaan air bersih layak konsumsi di kawasan perkotaan semakin menipis dan biaya pengolahannya semakin mahal.</p>",
+    "question": "Tindakan konsumen yang paling mencerminkan sikap rasional dalam menghadapi kelangkaan air bersih tersebut adalah ....",
+    "options": [
+      "Menggunakan air bersih hanya untuk kebutuhan utama secara hemat serta mendaur ulang air bekas cucian untuk menyiram tanaman",
+      "Membiarkan keran air mengalir terus-menerus karena merasa sudah membayar tagihan bulanan",
+      "Mencuci kendaraan setiap hari menggunakan air minum kemasan galon",
+      "Membuang limbah rumah tangga ke saluran sungai karena menganggap air akan selalu tersedia",
+      "Menolak seluruh aturan penghematan air dari perusahaan daerah air minum"
     ],
-    answer: 1,
-    explanation: "Menghemat pemakaian air, memanen air hujan, dan mendaur ulang air limbah ringan (greywater) untuk menyiram tanaman merupakan langkah adaptif dan efisien untuk mengatasi kelangkaan air bersih."
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> Sikap rasional menghadapi kelangkaan air bersih diwujudkan dengan menghemat pemakaian air untuk kebutuhan esensial dan memanfaatkan ulang air (<em>reuse</em>) untuk keperluan non-konsumsi."
   },
   {
-    number: 9,
-    type: "pg",
-    subMateri: "Kegiatan Ekonomi (Produsen)",
-    question: "Dalam kegiatan ekonomi, aktivitas mengolah kayu gelondongan menjadi meja dan kursi belajar sehingga memiliki nilai guna bentuk yang lebih tinggi serta menciptakan barang baru untuk memenuhi kebutuhan manusia disebut kegiatan ....",
-    options: [
-      "konsumsi",
-      "distribusi",
-      "produksi",
-      "retribusi",
-      "akumulasi"
+    "id": "EKO-9",
+    "no": 9,
+    "topic": "Pengertian dan Tujuan Kegiatan Produksi",
+    "level": "C1",
+    "type": "PG",
+    "indicator": "Disajikan definisi mengenai kegiatan menambah nilai guna suatu benda atau menciptakan benda baru untuk memenuhi kebutuhan, murid dapat mengidentifikasi istilah produksi secara tepat.",
+    "stimulus": "<p>Pengrajin kayu di Jepara mengolah batang kayu jati gelondongan menjadi satu set meja dan kursi ukir yang memiliki nilai jual jauh lebih tinggi serta bermanfaat bagi rumah tangga.</p>",
+    "question": "Kegiatan ekonomi yang bertujuan menciptakan barang baru atau menambah nilai guna suatu benda untuk memenuhi kebutuhan manusia tersebut disebut ....",
+    "options": [
+      "Distribusi",
+      "Produksi",
+      "Konsumsi",
+      "Retribusi",
+      "Spekulasi"
     ],
-    answer: 2,
-    explanation: "Produksi adalah setiap kegiatan ekonomi yang bertujuan menciptakan benda baru atau menambah nilai guna (utility) suatu barang/jasa untuk memenuhi kebutuhan manusia."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Produksi</strong> adalah setiap kegiatan menciptakan barang/jasa baru maupun meningkatkan nilai guna (<em>utility</em>) suatu benda—dalam ilustrasi ini berupa nilai guna bentuk (<em>form utility</em>)."
   },
   {
-    number: 10,
-    type: "pg",
-    subMateri: "Pelaku Ekonomi",
-    question: "Dalam perekonomian nasional, terdapat pelaku ekonomi yang berperan sebagai pemilik sekaligus penyedia faktor-faktor produksi berupa sumber daya alam (tanah), tenaga kerja, modal, dan kewirausahaan bagi sektor usaha, serta menerima balas jasa berupa sewa, upah, bunga, dan laba. Pelaku ekonomi yang dimaksud adalah ....",
-    options: [
+    "id": "EKO-10",
+    "no": 10,
+    "topic": "Peran Rumah Tangga Konsumen (RTK)",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan peran pelaku ekonomi yang bertindak sebagai penyedia faktor produksi (alam, tenaga kerja, modal, dan kewirausahaan), murid dapat mengidentifikasi Rumah Tangga Konsumen (RTK) secara tepat.",
+    "stimulus": "<p>Dalam arus kegiatan perekonomian nasional, terdapat pelaku ekonomi yang berperan sebagai pemilik sekaligus penyedia faktor-faktor produksi berupa tanah, tenaga kerja, modal, dan keahlian kewirausahaan untuk digunakan dalam proses produksi.</p>",
+    "question": "Pelaku ekonomi yang menjalankan peran sebagai pemilik dan penyedia faktor-faktor produksi tersebut adalah ....",
+    "options": [
       "Rumah Tangga Produsen (RTP)",
+      "Rumah Tangga Pemerintah (RTN)",
+      "Masyarakat Luar Negeri (MLN)",
       "Rumah Tangga Konsumen (RTK)",
-      "Rumah Tangga Negara (RTN)",
-      "Masyarakat Luar Negeri (RTLN)",
-      "Lembaga Keuangan Internasional"
+      "Lembaga Perbankan Internasional"
     ],
-    answer: 1,
-    explanation: "Rumah Tangga Konsumen (RTK) merupakan pemilik asli faktor produksi (alam, tenaga kerja, modal, kewirausahaan) yang menyerahkannya kepada RTP dan memperoleh balas jasa berupa sewa (rent), upah (wage), bunga (interest), dan laba (profit)."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Rumah Tangga Konsumen (RTK)</strong> adalah pemilik asli faktor produksi (alam, tenaga kerja, modal, kewirausahaan) yang menyerahkannya kepada RTP untuk memperoleh balas jasa sewa, upah, bunga, dan laba."
   },
   {
-    number: 11,
-    type: "pg",
-    subMateri: "Kegiatan Ekonomi (Distributor)",
-    question: "Seorang petani stroberi di kawasan pegunungan memetik hasil panennya pada pagi hari dan langsung menjualnya sendiri di kios kebun kepada wisatawan tanpa melalui tengkulak, agen, maupun pedagang pengecer. Berdasarkan panjang pendeknya mata rantai penyaluran, kegiatan tersebut termasuk saluran distribusi ....",
-    options: [
-      "distribusi langsung",
-      "distribusi semi langsung",
-      "distribusi tidak langsung",
-      "distribusi intensif berjenjang",
-      "distribusi melalui grosir"
+    "id": "EKO-11",
+    "no": 11,
+    "topic": "Klasifikasi Saluran Distribusi Langsung",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan deskripsi penyaluran barang dari produsen langsung ke tangan konsumen tanpa perantara, murid dapat mengklasifikasikan saluran distribusi langsung secara tepat.",
+    "stimulus": "<p>Seorang pembuat roti rumahan menjajakan hasil panggangannya sendiri di kedai depan rumahnya sehingga pembeli dapat langsung memesan dan menerima roti hangat dari pembuatnya tanpa melalui agen maupun pedagang eceran.</p>",
+    "question": "Sistem penyaluran barang dari produsen langsung kepada konsumen akhir tanpa melibatkan lembaga perantara tersebut diklasifikasikan sebagai ....",
+    "options": [
+      "Distribusi tidak langsung panjang",
+      "Distribusi semi langsung",
+      "Distribusi eksklusif berjenjang",
+      "Distribusi grosir nasional",
+      "Distribusi langsung"
     ],
-    answer: 0,
-    explanation: "Distribusi langsung adalah penyaluran barang atau jasa dari produsen langsung ke tangan konsumen akhir tanpa menggunakan jasa perantara."
+    "answer": "E",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Distribusi langsung</strong> terjadi apabila produsen menyalurkan barang atau jasa secara langsung kepada konsumen akhir tanpa menggunakan perantara pihak ketiga."
   },
   {
-    number: 12,
-    type: "pg",
-    subMateri: "Kegiatan Ekonomi (Konsumen)",
-    question: "Ketika harga daging ayam di pasar tradisional mengalami kenaikan cukup tajam menjelang hari raya, banyak rumah tangga mengurangi jumlah pembelian daging ayam dan beralih membeli telur atau tahu sebagai lauk alternatif. Faktor eksternal yang memengaruhi pola belanja masyarakat pada ilustrasi tersebut adalah ....",
-    options: [
-      "selera dan kebiasaan konsumen",
-      "tingkat harga barang",
-      "usia dan jenis kelamin anggota keluarga",
-      "tingkat pendidikan masyarakat",
-      "motivasi pribadi konsumen"
+    "id": "EKO-12",
+    "no": 12,
+    "topic": "Faktor Eksternal Perilaku Konsumsi",
+    "level": "C1",
+    "type": "PG",
+    "indicator": "Disajikan faktor eksternal yang memengaruhi pola belanja masyarakat, murid dapat mengidentifikasi faktor tingkat harga barang dengan tepat.",
+    "stimulus": "<p>Ketika harga cabai rawit dan bawang merah melonjak tajam di pasar tradisional, ibu-ibu rumah tangga langsung mengurangi takaran pembelian kedua komoditas tersebut dan menggantinya dengan bumbu alternatif yang lebih terjangkau.</p>",
+    "question": "Faktor eksternal utama yang memengaruhi perubahan pola belanja konsumen dalam ilustrasi tersebut adalah ....",
+    "options": [
+      "Tingkat harga barang",
+      "Selera dan hobi pribadi",
+      "Tingkat pendidikan konsumen",
+      "Usia dan jenis kelamin",
+      "Sikap hemat dari dalam diri"
     ],
-    answer: 1,
-    explanation: "Perubahan jumlah barang yang dibeli masyarakat akibat naik atau turunnya harga di pasar mencerminkan pengaruh faktor tingkat harga barang terhadap perilaku konsumsi."
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> Perubahan jumlah pembelian masyarakat yang dipicu langsung oleh kenaikan atau penurunan harga barang di pasar menunjukkan pengaruh faktor eksternal berupa <strong>tingkat harga barang</strong>."
   },
   {
-    number: 13,
-    type: "pg",
-    subMateri: "Permintaan Potensial",
-    question: "Perhatikan ilustrasi perilaku beberapa konsumen berikut:\n1) Andi membeli dua tiket konser musik seharga Rp500.000,00 melalui aplikasi resmi.\n2) Siska memiliki tabungan sebesar Rp15.000.000,00 dan berencana membeli laptop baru bulan depan, tetapi saat ini belum melakukan transaksi pembelian.\n3) Bima sangat ingin membeli sepeda balap seharga Rp8.000.000,00, namun uang tabungannya baru terkumpul Rp500.000,00.\n4) Bu Rina membayar belanjaan kebutuhan pokok di kasir supermarket.\n5) Doni menginginkan jam tangan mewah, tetapi ia belum memiliki penghasilan maupun tabungan.\n\nIlustrasi yang menunjukkan contoh permintaan potensial berdasarkan daya beli adalah ....",
-    options: [
-      "perilaku Andi pada nomor (1)",
-      "perilaku Siska pada nomor (2)",
-      "perilaku Bima pada nomor (3)",
-      "perilaku Bu Rina pada nomor (4)",
-      "perilaku Doni pada nomor (5)"
+    "id": "EKO-13",
+    "no": 13,
+    "topic": "Jenis Permintaan Berdasarkan Daya Beli",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan beberapa ilustrasi jenis-jenis permintaan, peserta didik dapat menentukan contoh permintaan potensial berdasarkan daya beli dengan tepat.",
+    "stimulus": "<p>Perhatikan beberapa situasi konsumen berikut:<br>(1) Rina ingin membeli laptop gaming seharga Rp12.000.000,00 tetapi tabungannya baru terkumpul Rp1.500.000,00.<br>(2) Pak Budi memiliki saldo tabungan Rp45.000.000,00 dan berencana membeli sepeda motor baru bulan depan, namun hingga hari ini belum melakukan transaksi pembelian.<br>(3) Sinta membayar tunai Rp350.000,00 di kasir toko buku untuk membeli kamus bahasa Inggris.<br>(4) Andi menginginkan sepatu bermerek namun belum memiliki uang sama sekali.</p>",
+    "question": "Contoh yang termasuk ke dalam kategori <strong>permintaan potensial</strong> ditunjukkan oleh nomor ....",
+    "options": [
+      "Nomor (1)",
+      "Nomor (2)",
+      "Nomor (3)",
+      "Nomor (4)",
+      "Nomor (1) dan (4)"
     ],
-    answer: 1,
-    explanation: "Permintaan potensial adalah permintaan yang didukung oleh daya beli (kemampuan membayar), tetapi konsumen belum melaksanakan pembelian. Siska memiliki uang Rp15.000.000,00 namun belum membeli laptop. Nomor (1) dan (4) adalah permintaan efektif, sedangkan (3) dan (5) adalah permintaan absolut."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Permintaan potensial</strong> adalah permintaan yang sudah didukung oleh daya beli (memiliki uang yang cukup), tetapi konsumen belum melaksanakan transaksi pembelian—ditunjukkan oleh Pak Budi pada nomor (2). Nomor (3) adalah permintaan efektif, sedangkan (1) dan (4) adalah permintaan absolut."
   },
   {
-    number: 14,
-    type: "pg",
-    subMateri: "Terbentuknya Harga Pasar",
-    question: "Di Pasar Pahing Kota Kediri, para pedagang sayur dan pembeli saling berinteraksi melakukan proses tawar-menawar hingga tercapai kesepakatan harga pada tingkat tertentu yang diterima kedua belah pihak. Ilustrasi tersebut menunjukkan salah satu fungsi utama pasar dalam perekonomian, yaitu fungsi ....",
-    options: [
-      "distribusi fisik barang",
-      "pembentuk harga (price formation)",
-      "promosi produk baru",
-      "penyerapan tenaga kerja formal",
-      "pengawasan mutu barang industri"
+    "id": "EKO-14",
+    "no": 14,
+    "topic": "Fungsi Pasar dalam Pembentukan Harga",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan deskripsi mengenai bertemunya penjual dan pembeli yang melakukan tawar-menawar hingga tercapai kesepakatan harga di pasar, murid dapat mengidentifikasi fungsi utama pasar secara tepat.",
+    "stimulus": "<p>Di pasar induk sayur-mayur, para petani dan pembeli melakukan proses tawar-menawar secara terbuka berdasarkan jumlah pasokan dan permintaan hari itu hingga tercapai kesepakatan nilai tukar yang diterima kedua belah pihak.</p>",
+    "question": "Peristiwa tercapainya kesepakatan harga melalui interaksi penjual dan pembeli tersebut menunjukkan fungsi utama pasar sebagai ....",
+    "options": [
+      "Sarana promosi produk baru",
+      "Lembaga penarik pajak daerah",
+      "Sarana pembentuk harga (harga keseimbangan)",
+      "Gudang penyimpanan cadangan devisa",
+      "Pusat pengendalian kebijakan moneter"
     ],
-    answer: 1,
-    explanation: "Pertemuan antara permintaan pembeli dan penawaran penjual melalui tawar-menawar hingga menghasilkan kesepakatan harga merupakan wujud fungsi pasar sebagai pembentuk harga (harga keseimbangan)."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Pertemuan antara permintaan pembeli dan penawaran penjual melalui tawar-menawar menghasilkan titik kesepakatan yang mencerminkan fungsi pasar sebagai <strong>sarana pembentuk harga</strong>."
   },
   {
-    number: 15,
-    type: "pg",
-    subMateri: "Permintaan dan Penawaran (Faktor yang Memengaruhi Harga Pasar)",
-    question: "Menjelang tahun ajaran baru, permintaan masyarakat terhadap seragam sekolah meningkat tajam hingga dua kali lipat dibandingkan bulan-bulan biasa. Di sisi lain, persediaan kain dan kapasitas produksi konveksi di pasar terbatas sehingga jumlah seragam yang tersedia tidak mencukupi seluruh pesanan. Analisis paling tepat mengenai penyebab kenaikan harga seragam sekolah pada kondisi tersebut adalah ....",
-    options: [
-      "terjadi kelebihan penawaran (excess supply) sehingga produsen menaikkan harga untuk menutupi biaya gudang",
-      "terjadi kelebihan permintaan (excess demand) di mana jumlah permintaan melebihi jumlah penawaran pada harga awal",
-      "kurva permintaan bergeser ke kiri akibat berkurangnya minat siswa membeli seragam baru",
-      "harga bahan baku kain turun drastis sehingga pedagang berlomba-lomba menaikkan harga jual",
-      "keseimbangan pasar bergeser ke titik harga yang lebih rendah akibat melimpahnya stok konveksi"
+    "id": "EKO-15",
+    "no": 15,
+    "topic": "Faktor yang Memengaruhi Harga Pasar",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi mengenai peningkatan permintaan dan keterbatasan persediaan seragam sekolah, peserta didik mampu menganalisis penyebab kenaikan harga barang di pasar.",
+    "stimulus": "<p>Memasuki tahun ajaran baru, permintaan kain dan seragam sekolah melonjak dua kali lipat dibandingkan bulan biasa. Sementara itu, pabrik tekstil mengalami keterbatasan bahan baku benang sehingga persediaan seragam di toko-toko sangat terbatas dan harganya naik signifikan.</p>",
+    "question": "Berdasarkan mekanisme pasar, analisis paling tepat mengenai penyebab terjadinya kenaikan harga seragam sekolah tersebut adalah ....",
+    "options": [
+      "Terjadi kelebihan penawaran (surplus) seragam di gudang sehingga penjual menaikkan harga untuk menutup biaya simpan",
+      "Jumlah permintaan meningkat tajam sementara penawaran terbatas sehingga terjadi kelebihan permintaan (excess demand) yang mendorong harga naik",
+      "Daya beli orang tua siswa menurun drastis sehingga pedagang menaikkan harga secara sepihak",
+      "Kurva permintaan bergeser ke kiri bawah akibat berkurangnya jumlah peserta didik baru",
+      "Harga bahan baku benang turun drastis sehingga biaya produksi seragam menjadi jauh lebih murah"
     ],
-    answer: 1,
-    explanation: "Lonjakan permintaan (kurva permintaan bergeser ke kanan) yang tidak diimbangi penambahan pasokan menimbulkan kelebihan permintaan (excess demand). Persaingan pembeli untuk memperoleh barang yang terbatas mendorong harga keseimbangan pasar naik."
-  },
-
-  // ==========================================
-  // PILIHAN GANDA KOMPLEKS (Nomor 16 - 23)
-  // ==========================================
-  {
-    number: 16,
-    type: "pgk",
-    subMateri: "Kebutuhan dan Keinginan",
-    question: "Perhatikan pernyataan-pernyataan mengenai pemenuhan hidup sehari-hari berikut! Manakah pernyataan yang termasuk kategori **kebutuhan** (bukan sekadar keinginan)? (Pilih lebih dari satu jawaban yang benar)",
-    options: [
-      "Seorang pelajar membeli buku paket dan alat tulis wajib untuk mengikuti pembelajaran di kelas.",
-      "Seseorang membeli ponsel flagship keluaran terbaru demi gengsi meskipun ponsel lamanya masih berfungsi sangat baik.",
-      "Keluarga Pak Hasan membeli bahan pangan bergizi dan membayar biaya pemeriksaan kesehatan di puskesmas.",
-      "Seorang pengendara motor membeli helm berstandar SNI untuk keselamatan berkendara ke tempat kerja.",
-      "Remaja mengoleksi berbagai merek sepatu edisi terbatas sebagai pajangan di lemari kamar."
-    ],
-    answers: [0, 2, 3],
-    explanation: "Kebutuhan adalah hal-hal yang harus dipenuhi agar manusia dapat hidup layak, sehat, dan menjalankan fungsinya (buku belajar, pangan/kesehatan, helm keselamatan). Membeli ponsel demi gengsi dan mengoleksi sepatu edisi terbatas merupakan keinginan."
-  },
-  {
-    number: 17,
-    type: "pgk",
-    subMateri: "Literasi Keuangan Digital",
-    question: "Penggunaan layanan keuangan digital seperti mobile banking, dompet digital, dan QRIS memudahkan transaksi masyarakat, namun tetap memiliki risiko keamanan siber. Langkah-langkah tepat untuk menjaga keamanan transaksi keuangan digital ditunjukkan oleh pernyataan .... (Pilih lebih dari satu jawaban yang benar)",
-    options: [
-      "Menjaga kerahasiaan kode OTP, PIN, dan kata sandi akun serta tidak pernah membagikannya kepada pihak mana pun.",
-      "Menggunakan jaringan Wi-Fi publik terbuka tanpa pengaman saat melakukan transfer dana antarbank.",
-      "Mengaktifkan fitur autentikasi dua faktor (2FA) atau verifikasi biometrik pada aplikasi keuangan.",
-      "Memeriksa keaslian alamat situs/aplikasi resmi dan nama merchant sebelum mengonfirmasi pembayaran QRIS.",
-      "Menyimpan tangkapan layar berisi nomor kartu, masa berlaku, dan kode CVV di album foto media sosial."
-    ],
-    answers: [0, 2, 3],
-    explanation: "Keamanan transaksi digital dijaga dengan merahasiakan OTP/PIN, mengaktifkan autentikasi dua faktor/biometrik, serta memverifikasi keaslian kanal/merchant. Menggunakan Wi-Fi publik tanpa pengaman untuk transfer dan menyebarkan data CVV sangat berbahaya."
-  },
-  {
-    number: 18,
-    type: "pgk",
-    subMateri: "Kegiatan Ekonomi (Produsen)",
-    question: "Perhatikan data hasil produksi sebuah konveksi berikut dengan asumsi jumlah mesin jahit tetap:\n- 1 tenaga kerja menghasilkan total produk (TP) = 20 potong\n- 2 tenaga kerja menghasilkan total produk (TP) = 50 potong\n- 3 tenaga kerja menghasilkan total produk (TP) = 85 potong\n- 4 tenaga kerja menghasilkan total produk (TP) = 110 potong\n- 5 tenaga kerja menghasilkan total produk (TP) = 125 potong\n\nBerdasarkan data tersebut, pernyataan yang benar mengenai Produk Marginal (Marginal Product / MP) adalah .... (Pilih lebih dari satu jawaban yang benar)",
-    options: [
-      "Penambahan tenaga kerja dari 1 menjadi 2 orang menghasilkan produk marginal sebesar 30 potong.",
-      "Produk marginal tertinggi dicapai pada saat jumlah tenaga kerja sebanyak 3 orang, yakni sebesar 35 potong.",
-      "Penambahan tenaga kerja dari 3 menjadi 4 orang menghasilkan produk marginal sebesar 110 potong.",
-      "Hukum hasil lebih yang semakin berkurang (Law of Diminishing Returns) mulai berlaku saat tenaga kerja ditambah dari 3 menjadi 4 orang karena produk marginal turun menjadi 25 potong.",
-      "Pada penggunaan 5 tenaga kerja, produk marginal meningkat menjadi 15 potong dibandingkan tahap sebelumnya."
-    ],
-    answers: [0, 1, 3],
-    explanation: "Rumus MP = ΔTP / ΔL. Untuk L=2: MP = 50 - 20 = 30 potong. Untuk L=3: MP = 85 - 50 = 35 potong (tertinggi). Untuk L=4: MP = 110 - 85 = 25 potong (mulai menurun/Diminishing Returns). Untuk L=5: MP = 125 - 110 = 15 potong (menurun, bukan meningkat)."
-  },
-  {
-    number: 19,
-    type: "pgk",
-    subMateri: "Kegiatan Ekonomi (Distributor)",
-    question: "Produsen perlu menyesuaikan strategi saluran distribusi berdasarkan karakteristik barang konsumsi yang dipasarkan. Manakah **tiga pasangan** jenis barang dan strategi distribusi yang tepat? (Pilih tiga jawaban yang benar)",
-    options: [
-      "Barang kebutuhan sehari-hari (seperti sabun mandi dan mi instan) — Distribusi intensif melalui sebanyak mungkin toko dan warung pengecer.",
-      "Barang mewah eksklusif (seperti mobil sport edisi terbatas) — Distribusi intensif di seluruh warung kelontong desa.",
-      "Barang elektronik dan peralatan rumah tangga (seperti laptop dan televisi) — Distribusi selektif melalui gerai resmi atau distributor terpilih.",
-      "Barang mewah bermerek (seperti jam tangan mewah berlian) — Distribusi eksklusif hanya melalui butik resmi tertentu.",
-      "Barang kebutuhan pokok harian (seperti garam dapur) — Distribusi eksklusif hanya di satu gerai tunggal per provinsi."
-    ],
-    answers: [0, 2, 3],
-    explanation: "Barang kebutuhan sehari-hari memerlukan distribusi intensif agar mudah dijangkau konsumen di mana saja; barang elektronik/shopping goods cocok dengan distribusi selektif pada gerai terpilih; dan barang mewah/specialty goods menggunakan distribusi eksklusif untuk menjaga citra dan layanan purnajual."
-  },
-  {
-    number: 20,
-    type: "pgk",
-    subMateri: "Pilihan Ekonomi",
-    question: "Sebuah perusahaan makanan ringan memiliki modal kerja terbatas sebesar Rp50.000.000,00. Survei pasar menunjukkan bahwa selera konsumen saat ini bergeser cepat ke arah camilan rendah gula dan berbahan baku lokal, sementara penjualan produk lama yang tinggi gula terus menurun. Keputusan produksi paling rasional yang harus diambil perusahaan tersebut adalah .... (Pilih lebih dari satu jawaban yang benar)",
-    options: [
-      "Mengalokasikan sebagian besar modal untuk memproduksi varian camilan rendah gula sesuai tren permintaan konsumen.",
-      "Mengurangi kapasitas produksi varian lama yang tinggi gula agar tidak terjadi penumpukan stok yang merugikan.",
-      "Memanfaatkan bahan baku lokal yang berkualitas dan efisien biayanya untuk menjaga margin keuntungan.",
-      "Memaksakan produksi massal produk tinggi gula dengan seluruh modal karena mesin sudah terlanjur diatur untuk produk lama.",
-      "Menghabiskan seluruh modal untuk iklan besar-besaran tanpa memperbaiki komposisi produk yang dijauhi konsumen."
-    ],
-    answers: [0, 1, 2],
-    explanation: "Dalam menghadapi keterbatasan modal dan pergeseran permintaan konsumen, produsen rasional menyesuaikan jenis barang yang diproduksi (what) mengikuti selera pasar, memangkas produksi barang yang lesu, dan mengoptimalkan efisiensi biaya bahan baku (how)."
-  },
-  {
-    number: 21,
-    type: "pgk",
-    subMateri: "Kelangkaan dan Skala Prioritas",
-    question: "Fajar menerima uang sebesar Rp250.000,00 dari orang tuanya untuk keperluan sekolah. Ia mencatat tiga kebutuhan belajar: (1) membeli kalkulator saintifik untuk ujian praktik seharga Rp180.000,00, (2) membeli buku modul wajib seharga Rp70.000,00, dan (3) membeli satu set spidol warna estetis untuk menghias catatan seharga Rp60.000,00. Analisis yang tepat mengenai kondisi kelangkaan dan skala prioritas Fajar adalah .... (Pilih lebih dari satu jawaban yang benar)",
-    options: [
-      "Fajar mengalami kelangkaan alat pemuas kebutuhan karena dana Rp250.000,00 tidak cukup untuk memenuhi seluruh kebutuhan yang totalnya Rp310.000,00.",
-      "Kalkulator saintifik dan buku modul wajib harus ditempatkan pada prioritas utama karena total biayanya tepat Rp250.000,00 dan mendukung kelancaran ujian.",
-      "Spidol warna estetis dapat ditunda pembeliannya karena tingkat urgensinya lebih rendah dibandingkan kalkulator ujian dan buku modul.",
-      "Fajar sebaiknya membeli spidol warna dan buku modul terlebih dahulu, lalu membiarkan ujian praktik berlangsung tanpa kalkulator saintifik.",
-      "Tidak terjadi masalah ekonomi pada Fajar karena seluruh barang tersebut berkaitan dengan kegiatan sekolah."
-    ],
-    answers: [0, 1, 2],
-    explanation: "Total biaya ketiga barang adalah Rp310.000,00, sedangkan dana yang tersedia hanya Rp250.000,00 sehingga terjadi kelangkaan dana. Prioritas rasional adalah mendahulukan kalkulator saintifik dan buku modul (Rp180.000 + Rp70.000 = Rp250.000) serta menunda pembelian spidol estetis."
-  },
-  {
-    number: 22,
-    type: "pgk",
-    subMateri: "Fungsi Permintaan",
-    question: "Diketahui fungsi permintaan suatu barang dinyatakan dengan persamaan $Q_d = 120 - 3P$, di mana $Q_d$ merupakan jumlah barang yang diminta (unit) dan $P$ merupakan tingkat harga per unit (dalam ribuan rupiah). Pernyataan yang tepat berdasarkan fungsi permintaan tersebut adalah .... (Pilih lebih dari satu jawaban yang benar)",
-    options: [
-      "Pada tingkat harga Rp20.000,00 per unit ($P = 20$), jumlah barang yang diminta konsumen adalah 60 unit.",
-      "Jika harga barang naik menjadi Rp30.000,00 per unit ($P = 30$), jumlah barang yang diminta berkurang menjadi 30 unit.",
-      "Konsumen tetap membeli sebanyak 30 unit meskipun harga naik hingga Rp40.000,00 per unit ($P = 40$).",
-      "Tanda negatif pada koefisien $-3P$ menunjukkan hubungan berbanding terbalik antara harga dan jumlah barang yang diminta sesuai hukum permintaan.",
-      "Apabila barang dibagikan secara gratis ($P = 0$), jumlah maksimal yang diminta konsumen adalah 40 unit."
-    ],
-    answers: [0, 1, 3],
-    explanation: "Substitusi nilai P ke Q_d = 120 - 3P: saat P = 20, Q_d = 120 - 60 = 60 unit; saat P = 30, Q_d = 120 - 90 = 30 unit; saat P = 40, Q_d = 0 unit; dan saat P = 0, Q_d = 120 unit. Koefisien -3 mencerminkan hukum permintaan (hubungan negatif antara P dan Q_d)."
-  },
-  {
-    number: 23,
-    type: "pgk",
-    subMateri: "Permintaan dan Penawaran (Faktor yang Memengaruhi Penawaran)",
-    question: "Pada awal musim hujan, curah hujan ekstrem merusak tanaman cabai di sentra pertanian sehingga hasil panen turun drastis. Tiga bulan kemudian, kondisi cuaca kembali normal dan panen raya cabai berhasil meningkatkan pasokan secara signifikan. Analisis yang tepat mengenai pengaruh perubahan hasil produksi terhadap penawaran dan harga cabai di pasar adalah .... (Pilih lebih dari satu jawaban yang benar)",
-    options: [
-      "Penurunan hasil panen akibat cuaca ekstrem menggeser kurva penawaran cabai ke kiri sehingga harga keseimbangan pasar naik.",
-      "Peningkatan hasil panen saat cuaca membaik menggeser kurva penawaran cabai ke kanan sehingga harga keseimbangan pasar cenderung turun.",
-      "Perubahan kondisi alam dan hasil panen merupakan faktor non-harga yang memengaruhi pergeseran kurva penawaran.",
-      "Saat panen raya melimpah, jumlah cabai yang ditawarkan berkurang drastis sehingga harga melonjak tajam.",
-      "Cuaca ekstrem menyebabkan kurva penawaran bergeser ke kanan karena petani menaikkan harga jual."
-    ],
-    answers: [0, 1, 2],
-    explanation: "Faktor alam/cuaca memengaruhi kapasitas produksi (non-harga). Gagal panen menurunkan penawaran (kurva S bergeser ke kiri, harga naik, kuantitas turun), sedangkan panen raya meningkatkan penawaran (kurva S bergeser ke kanan, harga turun, kuantitas naik)."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Lonjakan permintaan (kurva permintaan bergeser ke kanan) yang tidak diimbangi peningkatan pasokan menyebabkan kelangkaan sesaat (<em>excess demand</em>), sehingga harga keseimbangan pasar terdorong naik."
   },
 
-  // ==========================================
-  // BENAR / SALAH (Nomor 24 - 30)
-  // ==========================================
+  // ================= PILIHAN GANDA KOMPLEKS (16 - 23) =================
   {
-    number: 24,
-    type: "bs",
-    subMateri: "Kelangkaan",
-    question: "Bacalah ilustrasi berikut dengan cermat!\n\nPertumbuhan kawasan industri dan permukiman padat penduduk di sekitar daerah aliran sungai menyebabkan berkurangnya daerah resapan air serta pencemaran sumber air tanah. Akibatnya, persediaan air bersih layak konsumsi semakin langka dan biaya pengolahan air meningkat.\n\nTentukan apakah pernyataan-pernyataan mengenai penyebab dan upaya mengatasi kelangkaan berikut **Benar** atau **Salah**!",
-    statements: [
-      {
-        text: "Alih fungsi lahan resapan air menjadi kawasan padat bangunan dan pencemaran lingkungan merupakan faktor penyebab terjadinya kelangkaan air bersih.",
-        answer: true
-      },
-      {
-        text: "Kelangkaan air bersih hanya dapat diatasi dengan mengeksploitasi air tanah dalam secara terus-menerus tanpa pembatasan izin.",
-        answer: false
-      },
-      {
-        text: "Pembuatan biopori, sumur resapan, dan pengetatan pengolahan limbah industri merupakan upaya nyata memulihkan ketersediaan air bersih.",
-        answer: true
-      },
-      {
-        text: "Meningkatnya biaya pengolahan air bersih menunjukkan bahwa air bersih di wilayah tersebut tetap berstatus sebagai barang bebas tanpa biaya peluang.",
-        answer: false
-      }
+    "id": "EKO-16",
+    "no": 16,
+    "topic": "Perbedaan Kebutuhan dan Keinginan",
+    "level": "C2",
+    "type": "PGK",
+    "indicator": "Disajikan beberapa pernyataan tentang kebutuhan dan keinginan, peserta didik dapat menentukan yang termasuk kebutuhan dengan tepat.",
+    "stimulus": "<p>Membedakan antara <strong>kebutuhan</strong> (sesuatu yang harus dipenuhi demi kelangsungan hidup dan fungsi dasar manusia) dengan <strong>keinginan</strong> (hasrat tambahan yang jika tidak dipenuhi tidak mengancam kelangsungan hidup) merupakan langkah awal pengelolaan keuangan yang sehat.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang termasuk ke dalam kategori <strong>kebutuhan</strong>!",
+    "options": [
+      "Keluarga Pak Hasan membeli beras, lauk-pauk bergizi, dan air minum untuk konsumsi harian",
+      "Siska membeli tas tangan edisi terbatas seharga puluhan juta rupiah demi pamer di media sosial",
+      "Seorang pasien penderita infeksi membeli obat antibiotik sesuai resep dokter di apotek",
+      "Riko membeli seragam sekolah standar agar dapat mengikuti kegiatan belajar di kelas",
+      "Dani mengganti ponsel pintarnya yang masih berfungsi normal hanya karena muncul seri warna baru"
     ],
-    explanation: "Pernyataan 1 dan 3 benar karena alih fungsi lahan serta pencemaran memicu kelangkaan air, yang harus diatasi melalui konservasi resapan dan pengendalian limbah. Pernyataan 2 salah karena eksploitasi berlebihan memperparah krisis air, dan pernyataan 4 salah karena air bersih sudah berubah menjadi barang ekonomi yang memerlukan pengorbanan biaya."
+    "answers": ["A", "C", "D"],
+    "explanation": "<strong>Analisis Kunci:</strong> Makanan pokok/air minum (A), obat-obatan saat sakit (C), dan seragam sekolah untuk belajar (D) merupakan kebutuhan dasar/fungsional, sedangkan opsi B dan E merupakan keinginan."
   },
   {
-    number: 25,
-    type: "bs",
-    subMateri: "Skala Prioritas dan Biaya Peluang",
-    question: "Cermati ilustrasi berikut!\n\nSetelah lulus SMA, Dika memiliki dana tabungan terbatas yang hanya cukup untuk satu pilihan utama: mengikuti kursus keterampilan teknisi jaringan selama 6 bulan dengan biaya Rp4.000.000,00, atau membuka usaha kecil-kecilan konter pulsa dan aksesori dengan modal Rp4.000.000,00 yang diperkirakan menghasilkan laba bersih Rp1.200.000,00 per bulan. Dika akhirnya memilih mengikuti kursus keterampilan teknisi jaringan.\n\nTentukan nilai **Benar** atau **Salah** dari pernyataan berikut!",
-    statements: [
-      {
-        text: "Keterbatasan dana tabungan Dika sehingga ia tidak dapat menjalankan kedua pilihan secara bersamaan mencerminkan inti masalah ekonomi berupa kelangkaan dan pilihan.",
-        answer: true
-      },
-      {
-        text: "Keputusan Dika memilih kursus teknisi jaringan berarti ia menyusun skala prioritas berdasarkan investasi peningkatan keahlian jangka panjang.",
-        answer: true
-      },
-      {
-        text: "Biaya peluang yang dikorbankan Dika karena memilih kursus adalah potensi keuntungan bersih usaha konter pulsa sebesar Rp1.200.000,00 per bulan.",
-        answer: true
-      },
-      {
-        text: "Jika Dika memilih kursus teknisi jaringan, maka ia tidak menanggung biaya peluang sama sekali karena kedua pilihan membutuhkan modal awal yang sama besar.",
-        answer: false
-      }
+    "id": "EKO-17",
+    "no": 17,
+    "topic": "Literasi Keuangan Digital dan Keamanan Transaksi",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan beberapa pernyataan tentang layanan keuangan digital, peserta didik dapat menentukan cara yang tepat menjaga keamanan transaksi digital dengan tepat.",
+    "stimulus": "<p>Penggunaan dompet digital (<em>e-wallet</em>), QRIS, dan <em>mobile banking</em> semakin memudahkan transaksi harian pelajar maupun masyarakat, namun juga diiringi risiko kejahatan siber seperti <em>phishing</em> dan rekayasa sosial.</p>",
+    "question": "Pilih <strong>TIGA</strong> langkah yang tepat untuk menjaga keamanan dalam bertransaksi menggunakan layanan keuangan digital!",
+    "options": [
+      "Menjaga kerahasiaan kode OTP (One-Time Password), PIN, dan kata sandi akun serta tidak pernah memberikannya kepada siapa pun termasuk pihak yang mengaku petugas bank",
+      "Mengaktifkan autentikasi dua faktor (2FA) dan memperbarui kata sandi secara berkala dengan kombinasi karakter yang kuat",
+      "Mengklik tautan hadiah atau file aplikasi (.apk) yang dikirim oleh nomor tidak dikenal melalui pesan singkat",
+      "Memeriksa nama penerima dan nominal pembayaran secara teliti sebelum memindai atau mengonfirmasi pembayaran QRIS",
+      "Menggunakan jaringan Wi-Fi publik terbuka tanpa pengaman saat melakukan login ke aplikasi perbankan"
     ],
-    explanation: "Pernyataan 1, 2, dan 3 benar. Pernyataan 4 salah karena biaya peluang diukur dari nilai manfaat/keuntungan alternatif terbaik yang dikorbankan (laba usaha konter pulsa Rp1.200.000,00/bulan), bukan selisih modal awalnya."
+    "answers": ["A", "B", "D"],
+    "explanation": "<strong>Analisis Kunci:</strong> Keamanan transaksi digital dijaga dengan merahasiakan OTP/PIN (A), mengaktifkan 2FA (B), serta memverifikasi identitas penerima dan nominal transaksi sebelum bayar (D)."
   },
   {
-    number: 26,
-    type: "bs",
-    subMateri: "Biaya Peluang",
-    question: "Perhatikan ilustrasi pilihan kegiatan seorang mahasiswa berikut!\n\nRaka adalah mahasiswa tingkat akhir yang memiliki waktu luang pada sore hari dan memperoleh tiga tawaran kegiatan yang tidak dapat dijalankan secara bersamaan: (1) bekerja paruh waktu sebagai staf administrasi dengan gaji Rp1.800.000,00 per bulan, (2) menjadi asisten praktikum kampus dengan honor Rp1.200.000,00 per bulan, atau (3) menjadi tutor privat dengan penghasilan Rp1.500.000,00 per bulan. Setelah mempertimbangkan pengalaman kerja, Raka memutuskan menerima tawaran sebagai staf administrasi.\n\nTentukan nilai **Benar** atau **Salah** untuk setiap analisis biaya peluang berikut!",
-    statements: [
-      {
-        text: "Biaya peluang (opportunity cost) yang ditanggung Raka atas keputusannya adalah sebesar Rp1.500.000,00 per bulan karena menjadi tutor privat merupakan alternatif terbaik yang dikorbankan.",
-        answer: true
-      },
-      {
-        text: "Total biaya peluang Raka merupakan penjumlahan dari seluruh tawaran yang tidak dipilih, yaitu sebesar Rp2.700.000,00 per bulan.",
-        answer: false
-      },
-      {
-        text: "Apabila Raka mengubah pilihannya menjadi tutor privat, maka biaya peluang yang ditanggungnya adalah penghasilan sebagai staf administrasi sebesar Rp1.800.000,00 per bulan.",
-        answer: true
-      },
-      {
-        text: "Honor asisten praktikum sebesar Rp1.200.000,00 per bulan menjadi biaya peluang utama Raka karena nilainya paling kecil di antara pilihan yang ada.",
-        answer: false
-      }
+    "id": "EKO-18",
+    "no": 18,
+    "topic": "Produk Marginal dan Hukum Hasil Lebih yang Semakin Berkurang",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan data penambahan tenaga kerja dan total output produksi, murid dapat menentukan jumlah produk marginal (Marginal Product) secara tepat.",
+    "stimulus": "<p>Perhatikan tabel data produksi konveksi tas sekolah dengan jumlah mesin jahit tetap berikut ini:</p><table><thead><tr><th>Jumlah Tenaga Kerja (L)</th><th>Total Produksi / TP (unit)</th></tr></thead><tbody><tr><td>1 orang</td><td>12 unit</td></tr><tr><td>2 orang</td><td>28 unit</td></tr><tr><td>3 orang</td><td>48 unit</td></tr><tr><td>4 orang</td><td>60 unit</td></tr><tr><td>5 orang</td><td>65 unit</td></tr></tbody></table>",
+    "question": "Berdasarkan data tabel produksi tersebut, pilih <strong>TIGA</strong> pernyataan yang benar mengenai nilai Produk Marginal (<em>Marginal Product</em> / MP)!",
+    "options": [
+      "Produk Marginal (MP) pada saat tenaga kerja ditambah dari 1 orang menjadi 2 orang adalah sebesar 16 unit",
+      "Produk Marginal (MP) mencapai titik tertinggi sebesar 20 unit pada saat penggunaan tenaga kerja ke-3",
+      "Produk Marginal (MP) pada tenaga kerja ke-4 adalah sebesar 60 unit",
+      "Gejala <em>The Law of Diminishing Returns</em> mulai bekerja sejak penambahan tenaga kerja ke-4 karena MP turun dari 20 unit menjadi 12 unit",
+      "Produk Marginal (MP) pada tenaga kerja ke-5 meningkat menjadi 15 unit"
     ],
-    explanation: "Biaya peluang adalah nilai satu alternatif terbaik yang dikorbankan, bukan penjumlahan semua alternatif. Saat Raka memilih gaji Rp1.800.000,00, alternatif terbaik yang dikorbankan adalah Rp1.500.000,00. Jika ia memilih tutor privat (Rp1.500.000,00), maka alternatif terbaik yang dikorbankan adalah Rp1.800.000,00."
+    "answers": ["A", "B", "D"],
+    "explanation": "<strong>Analisis Kunci:</strong> Rumus $MP = \\Delta TP / \\Delta L$. MP ke-2 = $28 - 12 = 16$ (A benar); MP ke-3 = $48 - 28 = 20$ tertinggi (B benar); MP ke-4 = $60 - 48 = 12$ sehingga mulai turun (D benar); MP ke-5 = $65 - 60 = 5$."
   },
   {
-    number: 27,
-    type: "bs",
-    subMateri: "Masalah Pokok Ekonomi Modern",
-    question: "Perhatikan ilustrasi penyelesaian masalah ekonomi dalam sistem ekonomi pasar berikut!\n\nSebuah perusahaan pakaian mengamati tingginya minat konsumen terhadap jaket olahraga berbahan ramah lingkungan. Untuk menekan biaya produksi agar mampu bersaing di pasar, perusahaan menggunakan mesin jahit otomatis berteknologi hemat energi dan memasarkan produknya melalui lokapasar daring untuk segmen pembeli usia produktif berdaya beli menengah ke atas.\n\nTentukan **Benar** atau **Salah** pernyataan mengenai keterkaitan masalah pokok ekonomi modern dan sistem ekonomi pasar berikut!",
-    statements: [
-      {
-        text: "Keputusan perusahaan memproduksi jaket olahraga ramah lingkungan berdasarkan minat konsumen merupakan penyelesaian masalah pokok ekonomi modern 'What' (barang apa yang diproduksi).",
-        answer: true
-      },
-      {
-        text: "Penggunaan mesin jahit otomatis berteknologi hemat energi untuk menekan biaya merupakan penyelesaian masalah pokok ekonomi modern 'How' (bagaimana cara memproduksi).",
-        answer: true
-      },
-      {
-        text: "Penentuan segmen pembeli usia produktif berdaya beli menengah ke atas merupakan penyelesaian masalah pokok ekonomi modern 'For Whom' (untuk siapa barang diproduksi).",
-        answer: true
-      },
-      {
-        text: "Dalam sistem ekonomi pasar murni, seluruh keputusan 'What, How, dan For Whom' ditetapkan secara mutlak oleh pemerintah pusat melalui rencana pembangunan lima tahunan.",
-        answer: false
-      }
+    "id": "EKO-19",
+    "no": 19,
+    "topic": "Strategi Saluran Distribusi Berdasarkan Karakteristik Produk",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan berbagai jenis barang konsumsi (kebutuhan sehari-hari, barang elektronik, barang mewah), murid dapat menentukan tiga pasangan strategi distribusi yang sesuai.",
+    "stimulus": "<p>Setiap jenis barang memiliki sifat keawetan, harga satuan, dan frekuensi pembelian konsumen yang berbeda sehingga memerlukan strategi saluran distribusi (intensif, selektif, atau eksklusif) yang tepat.</p>",
+    "question": "Pilih <strong>TIGA</strong> pasangan jenis produk dan strategi saluran distribusi yang paling sesuai!",
+    "options": [
+      "Barang kebutuhan sehari-hari (sabun, air mineral, mi instan) → <strong>Distribusi intensif</strong> melalui sebanyak mungkin warung, minimarket, dan toko kelontong agar mudah dijangkau konsumen",
+      "Barang elektronik dan peralatan rumah tangga (kulkas, mesin cuci, televisi) → <strong>Distribusi selektif</strong> melalui penyalur resmi terpilih yang mampu memberikan layanan purnajual dan garansi",
+      "Barang mewah edisi terbatas (mobil sport mewah, jam tangan koleksi) → <strong>Distribusi eksklusif</strong> dengan menunjuk satu atau sangat sedikit diler resmi guna menjaga citra merek dan pelayanan premium",
+      "Sayuran segar dan ikan tangkapan laut tanpa pendingin → <strong>Distribusi tidak langsung sangat panjang</strong> melewati enam tingkat tengkulak selama berminggu-minggu",
+      "Mobil mewah berharga miliaran rupiah → <strong>Distribusi intensif</strong> dijual bebas di setiap warung pinggir jalan"
     ],
-    explanation: "Pernyataan 1, 2, dan 3 tepat mencerminkan masalah pokok ekonomi modern (What, How, For Whom). Pernyataan 4 salah karena penetapan mutlak oleh pemerintah pusat merupakan ciri sistem ekonomi komando/terpusat, bukan sistem ekonomi pasar."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Distribusi intensif cocok untuk barang konsumsi harian (A), distribusi selektif cocok untuk barang elektronik/<em>shopping goods</em> (B), dan distribusi eksklusif cocok untuk barang mewah/<em>specialty goods</em> (C)."
   },
   {
-    number: 28,
-    type: "bs",
-    subMateri: "Kegiatan Ekonomi (Konsumen)",
-    question: "Cermati ilustrasi perilaku konsumsi berikut!\n\nSetelah selesai berlatih sepak bola di lapangan yang panas, Dimas meminum segelas air mineral dingin dan merasakan kesegaran yang sangat tinggi. Ia kemudian meminum gelas kedua, ketiga, hingga gelas keempat secara berturut-turut sampai rasa hausnya hilang sepenuhnya dan perutnya mulai terasa penuh.\n\nTentukan nilai **Benar** atau **Salah** dari keempat pernyataan mengenai konsumsi air minum tersebut berdasarkan Hukum Gossen I!",
-    statements: [
-      {
-        text: "Tambahan kepuasan (Marginal Utility) yang dirasakan Dimas pada gelas pertama lebih besar dibandingkan tambahan kepuasan pada gelas kedua dan ketiga.",
-        answer: true
-      },
-      {
-        text: "Ketika Dimas terus meminum air secara berturut-turut, nilai guna marginal (Marginal Utility) akan semakin menurun hingga mencapai titik nol pada titik jenuh.",
-        answer: true
-      },
-      {
-        text: "Apabila Dimas tetap memaksakan diri meminum gelas kelima setelah melewati titik jenuh, nilai guna total (Total Utility) akan mengalami penurunan.",
-        answer: true
-      },
-      {
-        text: "Menurut Hukum Gossen I, semakin banyak gelas air yang diminum secara terus-menerus, tambahan kepuasan per gelas akan terus meningkat tanpa batas.",
-        answer: false
-      }
+    "id": "EKO-20",
+    "no": 20,
+    "topic": "Pengambilan Keputusan Ekonomi Produsen",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan ilustrasi perusahaan dengan modal terbatas dan perubahan permintaan konsumen, peserta didik dapat menentukan keputusan produksi yang tepat.",
+    "stimulus": "<p>Sebuah pabrik minuman kemasan memiliki modal kerja terbatas di tengah pergeseran tren konsumen yang mulai mengurangi minuman tinggi gula dan beralih ke minuman rendah kalori berbasis teh herbal.</p>",
+    "question": "Pilih <strong>TIGA</strong> keputusan ekonomi yang rasional dan tepat dilakukan oleh produsen minuman tersebut!",
+    "options": [
+      "Mengalihkan sebagian besar alokasi bahan baku dan kapasitas mesin untuk memproduksi varian teh herbal rendah kalori sesuai permintaan pasar",
+      "Melakukan efisiensi biaya produksi melalui pemilihan pemasok bahan baku berkualitas dengan harga kompetitif tanpa menurunkan standar mutu",
+      "Memproduksi minuman tinggi gula dalam jumlah maksimal tanpa riset pasar meskipun stok menumpuk di gudang",
+      "Menetapkan target segmen pasar (<em>for whom</em>) yang jelas bagi konsumen muda dan pekerja yang peduli kesehatan",
+      "Mengabaikan perhitungan titik impas (<em>break-even point</em>) dan menjual produk jauh di bawah biaya produksi"
     ],
-    explanation: "Hukum Gossen I (Law of Diminishing Marginal Utility) menyatakan bahwa pemenuhan kebutuhan atas suatu barang secara terus-menerus akan menyebabkan tambahan kepuasan (MU) semakin berkurang, mencapai nol saat titik jenuh (TU maksimum), dan menjadi negatif (TU turun) jika diteruskan."
+    "answers": ["A", "B", "D"],
+    "explanation": "<strong>Analisis Kunci:</strong> Produsen rasional menyesuaikan jenis/jumlah output (<em>what</em>) mengikuti permintaan pasar (A), menekan biaya produksi secara efisien/<em>how</em> (B), dan membidik target konsumen yang tepat/<em>for whom</em> (D)."
   },
   {
-    number: 29,
-    type: "bs",
-    subMateri: "Pelaku Ekonomi",
-    question: "Perhatikan interaksi timbal balik antara Rumah Tangga Konsumen (RTK) dan Rumah Tangga Produsen (RTP) dalam diagram interaksi pelaku ekonomi 2 sektor (Circular Flow Diagram)!\n\nTentukan nilai **Benar** atau **Salah** untuk keempat pernyataan analitis mengenai arus barang/jasa dan arus uang berikut!",
-    statements: [
-      {
-        text: "Pada pasar faktor produksi (pasar input), terjadi arus penyerahan tenaga kerja, tanah, modal, dan kewirausahaan dari RTK kepada RTP.",
-        answer: true
-      },
-      {
-        text: "Sebagai balas jasa atas penggunaan faktor produksi milik RTK, RTP mengalirkan arus uang berupa sewa, upah, bunga, dan laba kepada RTK.",
-        answer: true
-      },
-      {
-        text: "Pada pasar barang dan jasa (pasar output), RTP menyalurkan produk barang dan jasa kepada RTK, sedangkan RTK membayar sejumlah uang sebagai pengeluaran konsumsi.",
-        answer: true
-      },
-      {
-        text: "Dalam perekonomian 2 sektor, pendapatan yang diterima RTK dari penjualan faktor produksi mengalir seluruhnya ke kas negara dalam bentuk pajak penghasilan.",
-        answer: false
-      }
+    "id": "EKO-21",
+    "no": 21,
+    "topic": "Analisis Kelangkaan dan Skala Prioritas Belajar",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan ilustrasi keterbatasan uang untuk memenuhi beberapa kebutuhan belajar, peserta didik dapat menganalisis pernyataan yang tepat tentang kelangkaan dan skala prioritas.",
+    "stimulus": "<p>Menjelang ujian akhir semester, uang saku Fajar tersisa Rp150.000,00 untuk dua minggu ke depan. Ia membutuhkan pembelian buku catatan/alat tulis Rp35.000,00, biaya cetak rangkuman materi Rp25.000,00, uang makan siang di sekolah Rp70.000,00, serta ingin membeli aksesori gim daring seharga Rp60.000,00.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan analitis yang tepat mengenai kondisi kelangkaan dan skala prioritas Fajar!",
+    "options": [
+      "Total seluruh kebutuhan dan keinginan Fajar mencapai Rp190.000,00 sehingga melebihi anggaran yang tersedia sebesar Rp150.000,00",
+      "Fajar menghadapi masalah kelangkaan alat pemuas kebutuhan berupa keterbatasan dana sehingga wajib menyusun skala prioritas",
+      "Kebutuhan makan siang sekolah, alat tulis, dan cetak rangkuman (total Rp130.000,00) harus didahulukan karena bersifat mendesak dan penting",
+      "Fajar sebaiknya membeli aksesori gim daring terlebih dahulu lalu meminjam uang teman untuk makan siang selama dua minggu",
+      "Sisa dana Rp20.000,00 setelah memenuhi kebutuhan utama sebaiknya disimpan sebagai dana cadangan darurat"
     ],
-    explanation: "Pernyataan 1, 2, dan 3 menggambarkan arus barang/jasa (arus riil) dan arus uang dalam model 2 sektor secara tepat. Pernyataan 4 salah karena sektor pemerintah (RTN) dan pajak baru muncul pada model perekonomian 3 sektor."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Total keinginan/kebutuhan Rp190.000,00 > dana Rp150.000,00 (A & B benar), sehingga kebutuhan pokok belajar dan makan siang senilai Rp130.000,00 wajib diprioritaskan di atas aksesori gim (C benar). Opsi E juga bijak namun C lebih langsung menjawab penentuan skala prioritas utama."
   },
   {
-    number: 30,
-    type: "bs",
-    subMateri: "Kegiatan Ekonomi (Konsumen)",
-    question: "Perhatikan fenomena perubahan pendapatan masyarakat berikut!\n\nPeningkatan investasi dan produktivitas industri di Kota Kediri mendorong kenaikan pendapatan rata-rata rumah tangga sebesar 25% dibandingkan tahun sebelumnya. Perubahan daya beli ini memengaruhi komposisi permintaan masyarakat terhadap berbagai kategori barang konsumsi.\n\nTentukan nilai **Benar** atau **Salah** untuk keempat pernyataan kritis mengenai respons permintaan masyarakat saat pendapatan naik berikut!",
-    statements: [
+    "id": "EKO-22",
+    "no": 22,
+    "topic": "Analisis Fungsi Permintaan",
+    "level": "C2",
+    "type": "PGK",
+    "indicator": "Disajikan data fungsi permintaan, peserta didik dapat menentukan pernyataan yang tepat sesuai data tersebut.",
+    "stimulus": "<p>Diketahui fungsi permintaan suatu barang dinyatakan dalam persamaan matematika: $$Q_d = 120 - 4P$$ dengan $Q_d$ adalah jumlah barang yang diminta (unit) dan $P$ adalah harga barang per unit (dalam ribuan rupiah).</p>",
+    "question": "Berdasarkan fungsi permintaan $Q_d = 120 - 4P$ tersebut, pilih <strong>TIGA</strong> pernyataan yang benar!",
+    "options": [
+      "Tanda negatif pada koefisien harga ($-4P$) menunjukkan hubungan berbanding terbalik antara harga dan jumlah barang yang diminta sesuai Hukum Permintaan",
+      "Apabila harga barang ($P$) sebesar Rp10.000,00 ($P = 10$), maka jumlah barang yang diminta ($Q_d$) adalah sebanyak 80 unit",
+      "Jumlah permintaan maksimum ketika barang diberikan secara gratis ($P = 0$) adalah sebanyak 120 unit",
+      "Apabila harga barang naik dari $P = 10$ menjadi $P = 15$, maka jumlah barang yang diminta meningkat menjadi 100 unit",
+      "Barang tidak akan diminta lagi oleh konsumen ($Q_d = 0$) apabila harga mencapai Rp50.000,00 ($P = 50$)"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Koefisien negatif menunjukkan hukum permintaan (A benar); saat $P = 10$, $Q_d = 120 - 4(10) = 80$ unit (B benar); saat $P = 0$, $Q_d = 120$ unit (C benar). Saat $P = 15$, $Q_d = 60$ unit (D salah), dan $Q_d = 0$ terjadi pada $P = 30$ (E salah)."
+  },
+  {
+    "id": "EKO-23",
+    "no": 23,
+    "topic": "Pengaruh Perubahan Produksi terhadap Penawaran dan Harga Pasar",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan ilustrasi mengenai penurunan hasil panen cabai akibat perubahan cuaca dan peningkatan hasil panen setelah kondisi cuaca membaik, peserta didik mampu menganalisis pengaruh perubahan jumlah hasil produksi terhadap penawaran dan harga barang di pasar serta menentukan pernyataan yang tepat.",
+    "stimulus": "<p>Pada bulan pertama, curah hujan ekstrem menyebabkan banyak tanaman cabai membusuk sehingga hasil panen petani anjlok tajam. Dua bulan kemudian, cuaca kembali cerah dan panen raya cabai berlangsung serentak di berbagai sentra pertanian.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang tepat menganalisis perubahan penawaran dan harga pasar cabai pada kedua periode tersebut!",
+    "options": [
+      "Pada bulan pertama saat gagal panen, kurva penawaran cabai bergeser ke kiri sehingga harga keseimbangan cabai di pasar melonjak naik",
+      "Pada saat panen raya berlangsung serentak, pasokan cabai meningkat tajam sehingga kurva penawaran bergeser ke kanan",
+      "Pergeseran kurva penawaran ke kanan saat panen raya menyebabkan harga keseimbangan cabai turun dan kuantitas transaksi meningkat",
+      "Gagal panen pada bulan pertama menggeser kurva penawaran ke kanan bawah sehingga harga cabai menjadi sangat murah",
+      "Perubahan cuaca dan hasil panen memengaruhi pergeseran kurva penawaran karena faktor non-harga (kondisi alam/biaya dan kapasitas produksi)"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Gagal panen menurunkan penawaran (kurva bergeser ke kiri) dan menaikkan harga (A benar); panen raya meningkatkan penawaran (kurva bergeser ke kanan) (B benar) sehingga harga pasar turun dan kuantitas keseimbangan naik (C benar)."
+  },
+
+  // ================= BENAR / SALAH (24 - 30) =================
+  {
+    "id": "EKO-24",
+    "no": 24,
+    "topic": "Evaluasi Penyebab dan Upaya Mengatasi Kelangkaan Air Bersih",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan ilustrasi berkurangnya persediaan air bersih, peserta didik dapat menentukan benar atau salah pernyataan tentang penyebab dan upaya mengatasi kelangkaan.",
+    "stimulus": "<p>Pertumbuhan kawasan permukiman dan industri yang pesat tanpa diimbangi pelestarian daerah resapan air mengakibatkan persediaan air bersih di beberapa kota besar semakin langka.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai penyebab dan upaya mengatasi kelangkaan air bersih berikut!",
+    "statements": [
       {
-        text: "Permintaan masyarakat terhadap barang normal (seperti daging segar, pakaian berkualitas, dan layanan pendidikan) cenderung meningkat ketika pendapatan naik.",
-        answer: true
+        "text": "Alih fungsi lahan hijau menjadi beton perkotaan mengurangi daya serap tanah terhadap air hujan sehingga memicu kelangkaan air tanah.",
+        "answer": true
       },
       {
-        text: "Permintaan terhadap barang inferior (seperti beras kualitas rendah atau pakaian bekas murah) cenderung menurun karena konsumen beralih ke barang yang lebih bermutu.",
-        answer: true
+        "text": "Pembuatan sumur resapan dan biopori di lingkungan rumah tangga merupakan upaya efektif menjaga cadangan air bersih jangka panjang.",
+        "answer": true
       },
       {
-        text: "Hubungan antara tingkat pendapatan dan jumlah permintaan pada barang inferior bersifat negatif (berbanding terbalik).",
-        answer: true
+        "text": "Kelangkaan air bersih hanya terjadi karena jumlah penduduk menurun drastis setiap tahunnya.",
+        "answer": false
       },
       {
-        text: "Kenaikan pendapatan rumah tangga selalu menyebabkan permintaan seluruh jenis barang di pasar meningkat dalam proporsi yang sama tanpa kecuali.",
-        answer: false
+        "text": "Pengolahan limbah cair industri sebelum dibuang ke sungai membantu mencegah pencemaran sumber air baku masyarakat.",
+        "answer": true
       }
     ],
-    explanation: "Saat pendapatan naik, permintaan barang normal meningkat (elastisitas pendapatan positif), sedangkan permintaan barang inferior turun karena konsumen mampu membeli substitusi yang lebih berkualitas (elastisitas pendapatan negatif). Oleh karena itu, pernyataan keempat salah."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar karena menjelaskan faktor kerusakan resapan serta upaya konservasi dan pengendalian limbah. Pernyataan 3 Salah karena kelangkaan justru dipicu pertambahan penduduk."
+  },
+  {
+    "id": "EKO-25",
+    "no": 25,
+    "topic": "Analisis Masalah Ekonomi, Skala Prioritas, dan Biaya Peluang",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan ilustrasi pilihan kebutuhan dengan keterbatasan uang, peserta didik dapat menentukan benar atau salah pernyataan tentang masalah ekonomi, skala prioritas, dan biaya peluang.",
+    "stimulus": "<p>Nadia memiliki uang tabungan sebesar Rp500.000,00. Ia dihadapkan pada dua pilihan: mengikuti kursus keterampilan desain grafis selama liburan seharga Rp500.000,00 atau membeli jaket baru seharga Rp500.000,00. Nadia akhirnya memilih mengikuti kursus desain grafis.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai keputusan ekonomi Nadia berikut!",
+    "statements": [
+      {
+        "text": "Keterbatasan uang Rp500.000,00 yang memaksa Nadia memilih salah satu dari dua alternatif mencerminkan inti masalah ekonomi berupa kelangkaan.",
+        "answer": true
+      },
+      {
+        "text": "Keputusan Nadia memilih kursus desain grafis yang bermanfaat bagi keterampilan masa depannya menunjukkan penerapan skala prioritas yang rasional.",
+        "answer": true
+      },
+      {
+        "text": "Biaya peluang yang dikorbankan Nadia dalam keputusan tersebut adalah kesempatan memiliki jaket baru senilai Rp500.000,00.",
+        "answer": true
+      },
+      {
+        "text": "Karena Nadia sudah membayar biaya kursus sebesar Rp500.000,00, maka ia tidak menanggung biaya peluang apa pun.",
+        "answer": false
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 3 Benar. Pernyataan 4 Salah karena setiap pilihan yang diambil dalam kondisi keterbatasan sumber daya selalu menimbulkan biaya peluang berupa alternatif terbaik yang dilepaskan."
+  },
+  {
+    "id": "EKO-26",
+    "no": 26,
+    "topic": "Evaluasi Konsep Biaya Peluang Mahasiswa",
+    "level": "C2",
+    "type": "BS",
+    "indicator": "Disajikan pernyataan alternatif pilihan seorang mahasiswa, peserta didik dapat menganalisis yang termasuk biaya peluang dengan tepat.",
+    "stimulus": "<p>Rizky adalah seorang mahasiswa tingkat akhir yang memiliki waktu luang setiap sore. Ia dapat bekerja paruh waktu sebagai barista dengan penghasilan Rp1.500.000,00/bulan atau menjadi tutor privat dengan penghasilan Rp1.800.000,00/bulan. Rizky memilih menggunakan waktu sorenya untuk mengerjakan skripsi tanpa bekerja paruh waktu.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai biaya peluang Rizky berikut!",
+    "statements": [
+      {
+        "text": "Biaya peluang yang dikorbankan Rizky adalah penghasilan sebagai tutor privat sebesar Rp1.800.000,00 per bulan karena merupakan alternatif terbaik tertinggi yang dilepaskan.",
+        "answer": true
+      },
+      {
+        "text": "Biaya peluang Rizky dihitung dengan menjumlahkan seluruh gaji yang tidak diambil, yaitu Rp1.500.000,00 + Rp1.800.000,00 = Rp3.300.000,00.",
+        "answer": false
+      },
+      {
+        "text": "Biaya peluang selalu berkaitan dengan pengorbanan alternatif pilihan terbaik yang tidak dipilih akibat keterbatasan waktu maupun dana.",
+        "answer": true
+      },
+      {
+        "text": "Apabila Rizky memilih menjadi tutor privat, maka biaya peluang yang dikorbankannya adalah penghasilan barista sebesar Rp1.500.000,00 per bulan.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah karena biaya peluang tidak menjumlahkan semua alternatif yang ditinggalkan, melainkan hanya nilai tertinggi dari satu alternatif terbaik yang dikorbankan."
+  },
+  {
+    "id": "EKO-27",
+    "no": 27,
+    "topic": "Masalah Pokok Ekonomi Modern dan Sistem Ekonomi Pasar",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan beberapa ilustrasi masalah ekonomi modern, peserta didik dapat menentukan masalah ekonomi dikaitkan dengan sistem ekonomi pasar dengan tepat.",
+    "stimulus": "<p>Dalam perekonomian modern, setiap masyarakat menghadapi tiga masalah pokok ekonomi: <em>What</em> (barang apa yang diproduksi), <em>How</em> (bagaimana cara memproduksi), dan <em>For Whom</em> (untuk siapa barang diproduksi).</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai masalah pokok ekonomi modern dan sistem ekonomi pasar berikut!",
+    "statements": [
+      {
+        "text": "Keputusan perusahaan otomotif untuk memproduksi mobil listrik ramah lingkungan guna merespons tren konsumen menjawab masalah pokok <em>What</em>.",
+        "answer": true
+      },
+      {
+        "text": "Pemilihan penggunaan teknologi robotik otomatis dibandingkan padat karya untuk menekan biaya produksi menjawab masalah pokok <em>How</em>.",
+        "answer": true
+      },
+      {
+        "text": "Dalam sistem ekonomi pasar murni (liberal), seluruh jawaban atas masalah <em>What, How,</em> dan <em>For Whom</em> ditentukan sepenuhnya oleh komando pemerintah pusat tanpa mekanisme harga.",
+        "answer": false
+      },
+      {
+        "text": "Penentuan segmen pembeli produk perumahan bersubsidi bagi masyarakat berpenghasilan rendah menjawab masalah pokok <em>For Whom</em>.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena dalam sistem ekonomi pasar murni, masalah pokok ekonomi diselesaikan melalui mekanisme harga (permintaan dan penawaran) oleh pihak swasta, bukan komando pemerintah."
+  },
+  {
+    "id": "EKO-28",
+    "no": 28,
+    "topic": "Penerapan Hukum Gossen I pada Perilaku Konsumen",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan 4 pernyataan mengenai konsumsi air minum secara terus-menerus hingga titik jenuh, murid dapat menentukan nilai Benar/Salah secara tepat.",
+    "stimulus": "<p>Setelah berlari maraton di siang hari yang terik, Bima merasa sangat haus dan meminum air mineral secara berturut-turut dari gelas pertama hingga gelas kelima dalam satu waktu.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai konsumsi air minum Bima berdasarkan Hukum Gossen I berikut!",
+    "statements": [
+      {
+        "text": "Kepuasan tambahan (<em>Marginal Utility</em>) tertinggi dirasakan Bima pada tegukan gelas pertama saat rasa hausnya berada di puncak.",
+        "answer": true
+      },
+      {
+        "text": "Tambahan kepuasan dari gelas kedua dan ketiga semakin berkurang dibandingkan gelas pertama seiring meredanya rasa haus.",
+        "answer": true
+      },
+      {
+        "text": "Ketika Bima mencapai titik jenuh (<em>saturation point</em>), nilai kepuasan total (<em>Total Utility</em>) berada pada titik maksimum dan kepuasan marginal (MU) bernilai nol.",
+        "answer": true
+      },
+      {
+        "text": "Jika Bima terus dipaksa minum melewati titik jenuh hingga merasa mual, maka nilai kepuasan tambahan (MU) akan terus meningkat tajam.",
+        "answer": false
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 3 Benar sesuai Hukum Gossen I (<em>Law of Diminishing Marginal Utility</em>). Pernyataan 4 Salah karena konsumsi melewati titik jenuh membuat MU bernilai negatif dan menurunkan kepuasan total."
+  },
+  {
+    "id": "EKO-29",
+    "no": 29,
+    "topic": "Interaksi Circular Flow Diagram 2 Sektor",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan 4 pernyataan mengenai arus barang/jasa dan arus balas jasa uang antara RTK dan RTP, murid dapat menentukan nilai Benar/Salah secara analitis.",
+    "stimulus": "<p>Dalam model perekonomian sederhana dua sektor (<em>Circular Flow Diagram</em> 2 Sektor), interaksi ekonomi berlangsung antara Rumah Tangga Konsumen (RTK) dan Rumah Tangga Produsen (RTP) melalui pasar input dan pasar output.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai arus perputaran ekonomi 2 sektor berikut!",
+    "statements": [
+      {
+        "text": "Di pasar faktor produksi (pasar input), RTK menyerahkan tanah, tenaga kerja, modal, dan kewirausahaan kepada RTP.",
+        "answer": true
+      },
+      {
+        "text": "Sebagai balas jasa atas penggunaan faktor produksi milik RTK, RTP membayarkan sewa, upah/gaji, bunga modal, dan laba kepada RTK.",
+        "answer": true
+      },
+      {
+        "text": "Di pasar barang dan jasa (pasar output), arus uang mengalir dari RTP kepada RTK sebagai pembayaran pembelian barang konsumsi.",
+        "answer": false
+      },
+      {
+        "text": "Pendapatan yang diterima RTK dari pasar faktor produksi digunakan kembali untuk membelanjakan barang dan jasa yang dihasilkan RTP.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena di pasar output, arus uang mengalir dari <strong>RTK kepada RTP</strong> sebagai belanja konsumen, sedangkan barang/jasa mengalir dari RTP ke RTK."
+  },
+  {
+    "id": "EKO-30",
+    "no": 30,
+    "topic": "Respons Permintaan Barang Normal dan Barang Inferior",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan 4 pernyataan mengenai respons permintaan masyarakat saat pendapatan naik, murid dapat menganalisis nilai Benar/Salah secara kritis.",
+    "stimulus": "<p>Kenaikan pendapatan per kapita masyarakat di suatu daerah mendorong perubahan pola konsumsi rumah tangga terhadap berbagai kategori barang, baik barang normal maupun barang inferior.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai respons permintaan saat pendapatan masyarakat naik berikut!",
+    "statements": [
+      {
+        "text": "Permintaan terhadap barang normal (seperti daging segar, susu, dan pakaian berkualitas) cenderung meningkat seiring naiknya pendapatan masyarakat.",
+        "answer": true
+      },
+      {
+        "text": "Permintaan terhadap barang inferior (seperti sandal jepit murahan atau beras kualitas rendah) cenderung menurun karena konsumen beralih ke barang yang lebih bermutu.",
+        "answer": true
+      },
+      {
+        "text": "Barang normal memiliki koefisien elastisitas pendapatan yang bernilai positif, sedangkan barang inferior memiliki elastisitas pendapatan bernilai negatif.",
+        "answer": true
+      },
+      {
+        "text": "Kenaikan pendapatan masyarakat menyebabkan permintaan seluruh jenis barang tanpa terkecuali naik dalam persentase yang sama besar.",
+        "answer": false
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 3 Benar. Pernyataan 4 Salah karena setiap kategori barang (normal, mewah, kebutuhan pokok, dan inferior) memiliki respons perubahan permintaan yang berbeda ketika pendapatan naik."
   }
 ];
 
 window.QUIZ_BANK = window.QUIZ_BANK || {};
 
 /* ==========================================================================
-   BANK SOAL GEOGRAFI KELAS X (30 SOAL: 15 PG, 8 PGK, 7 B-S)
+   GEOGRAFI KELAS X (GEO — 30 SOAL: 15 PG, 8 PGK, 7 B-S)
+   Sesuai Kisi-Kisi & Analisis Bank Soal AAS Ganjil MAN 2 Kota Kediri 2026/2027
    ========================================================================== */
 window.QUIZ_BANK.GEO = [
+  // ================= PILIHAN GANDA (1 - 15) =================
   {
-    number: 1,
-    type: "pg",
-    subMateri: "Konsep Esensial Geografi",
-    question: "Pengembangan kawasan industri terpadu di wilayah Gresik dan Sidoarjo dirancang mengelompok pada satu zona khusus yang berdekatan dengan akses pelabuhan serta jalan tol untuk menekan biaya logistik dan memudahkan pengolahan limbah terpusat. Konsep esensial geografi yang paling tepat untuk mengkaji fenomena pemusatan aktivitas tersebut adalah ....",
-    options: [
-      "Konsep morfologi",
-      "Konsep nilai kegunaan",
-      "Konsep aglomerasi",
-      "Konsep diferensiasi area",
-      "Konsep keterjangkauan"
+    "id": "GEO-1",
+    "no": 1,
+    "topic": "Interpretasi Citra: Rona dan Tekstur Permukiman",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi perbedaan karakteristik fisik atap permukiman pada citra penginderaan jauh, peserta didik dapat menentukan unsur interpretasi rona dan pola kawasan elite dengan tepat.",
+    "stimulus": "<p>Seorang analis penginderaan jauh membandingkan dua kawasan permukiman di wilayah perkotaan melalui citra satelit resolusi tinggi. Kawasan pertama menggunakan atap genteng keramik glasir baru, beton bersih, serta dilengkapi halaman luas, sedangkan kawasan kedua berupa permukiman padat dengan atap seng tua berkarat dan genteng kusam.</p>",
+    "question": "Kecenderungan kenampakan kawasan permukiman mewah (elite) pada citra penginderaan jauh tersebut adalah ....",
+    "options": [
+      "Rona sangat gelap, ukuran petak kecil tidak beraturan, dan pola mengelompok rapat",
+      "Rona cenderung terang/cerah, ukuran bangunan besar, tekstur atap halus seragam, dan pola tertata rapi",
+      "Rona kelabu kehitaman akibat daya pantul cahaya matahari yang sangat rendah",
+      "Bentuk memanjang berkelok mengikuti bantaran sungai dengan tekstur sangat kasar",
+      "Rona gelap kebiruan menyerupai tubuh perairan dalam karena penyerapan spektrum tampak"
     ],
-    answer: 2,
-    explanation: "Konsep aglomerasi mengkaji kecenderungan pengelompokan atau pemusatan suatu fenomena maupun aktivitas manusia (seperti kawasan industri atau permukiman) pada wilayah tertentu untuk memperoleh efisiensi dan keuntungan bersama."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Material atap bangunan mewah yang baru dan bersih (keramik glasir, beton terang) memantulkan radiasi matahari lebih tinggi dibandingkan atap tua/kusam, sehingga terekam dengan <strong>rona cerah</strong>, ukuran besar, tekstur halus seragam, serta pola kavling yang teratur."
   },
   {
-    number: 2,
-    type: "pg",
-    subMateri: "Pendekatan Geografi",
-    question: "Bencana banjir bandang dan tanah longsor di kawasan lereng Gunung Wilis, Kabupaten Kediri, dipicu oleh tingginya curah hujan ekstrem yang diperparah oleh pembukaan lahan hutan lindung menjadi perkebunan sayur semusim tanpa terasering oleh warga setempat. Pendekatan geografi yang paling relevan untuk menganalisis hubungan timbal balik antara aktivitas manusia dan kerusakan lingkungan fisik tersebut adalah ....",
-    options: [
-      "Pendekatan keruangan (spasial)",
-      "Pendekatan kelingkungan (ekologi)",
-      "Pendekatan kompleks wilayah (regional)",
-      "Pendekatan kronologis (historis)",
-      "Pendekatan korologi"
+    "id": "GEO-2",
+    "no": 2,
+    "topic": "Pemanfaatan Kecerdasan Buatan (AI) dalam Geografi",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan perkembangan teknologi geospasial modern, peserta didik dapat menganalisis fungsi utama kecerdasan buatan (AI) dalam kajian geografi dan penginderaan jauh.",
+    "stimulus": "<p>Lembaga pemantauan kebencanaan dan tata ruang kini mengintegrasikan algoritma kecerdasan buatan (<em>Machine Learning</em> dan <em>Deep Learning</em>) ke dalam pengolahan ribuan citra satelit multitemporal serta sensor cuaca.</p>",
+    "question": "Fungsi utama pemanfaatan kecerdasan buatan (AI) dalam kajian geografi dan penginderaan jauh tersebut adalah ....",
+    "options": [
+      "Menggantikan seluruh proses pengambilan foto udara tanpa memerlukan sensor satelit maupun wahana",
+      "Menghapus kebutuhan analisis spasial lapangan karena seluruh kondisi geologis pasti identik",
+      "Mengotomatiskan klasifikasi tutupan lahan, mendeteksi perubahan penggunaan lahan secara cepat, serta membangun pemodelan peringatan dini bencana",
+      "Mengubah skala peta secara fisik tanpa mempertimbangkan proyeksi dan sistem koordinat bumi",
+      "Membatasi akses data geospasial agar hanya dapat dibaca secara manual oleh kartografer"
     ],
-    answer: 1,
-    explanation: "Pendekatan kelingkungan (ekologi) berfokus pada interaksi antara organisme hidup (terutama manusia beserta perilakunya) dengan lingkungan alam di sekitarnya."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Dalam geografi modern, AI berperan mempercepat pemrosesan <em>big data</em> spasial melalui klasifikasi otomatis tutupan lahan, deteksi alih fungsi lahan (deforestasi/urbanisasi), hingga pemodelan prediksi banjir, longsor, dan kemacetan secara <em>real-time</em>."
   },
   {
-    number: 3,
-    type: "pg",
-    subMateri: "Prinsip Geografi",
-    question: "Seorang peneliti mengkaji fenomena perbedaan pola tanam padi di Jawa Timur dengan memetakan persebaran curah hujan, menganalisis keterkaitannya dengan ketinggian tempat serta jenis tanah aluvial, lalu membandingkan hasilnya antarwilayah kabupaten. Prinsip geografi yang diterapkan secara menyeluruh dalam kajian tersebut adalah ....",
-    options: [
-      "Prinsip distribusi",
-      "Prinsip interelasi",
-      "Prinsip deskripsi",
-      "Prinsip korologi",
-      "Prinsip eksklusi"
+    "id": "GEO-3",
+    "no": 3,
+    "topic": "Sistem Koordinat Kartesius dan Sudut Azimuth",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan besar sudut azimuth tertentu, peserta didik dapat menentukan posisi kuadran dan tanda sumbu koordinat Kartesius (x, y) secara tepat.",
+    "stimulus": "<p>Dalam pengukuran kompas dan pemetaan lapangan, sudut <strong>azimuth</strong> diukur searah jarum jam dimulai dari arah Utara geografis (sumbu $+y = 0^\\circ$). Seorang surveyor membidik titik patok batas wilayah dengan sudut azimuth sebesar $225^\\circ$.</p>",
+    "question": "Apabila diproyeksikan ke dalam bidang koordinat Kartesius $(x, y)$, letak sudut azimuth $225^\\circ$ berada pada posisi ....",
+    "options": [
+      "Kuadran I (Timur Laut) dengan nilai $x$ positif dan $y$ positif",
+      "Kuadran II (Tenggara) dengan nilai $x$ positif dan $y$ negatif",
+      "Kuadran IV (Barat Laut) dengan nilai $x$ negatif dan $y$ positif",
+      "Kuadran III (Barat Daya) dengan nilai $x$ negatif ($-x$) dan $y$ negatif ($-y$) serta besar $|x| = |y|$",
+      "Tepat pada sumbu $+x$ (arah Timur) dengan nilai koordinat $y = 0$"
     ],
-    answer: 3,
-    explanation: "Prinsip korologi merupakan perpaduan dari prinsip persebaran (distribusi), interelasi, dan deskripsi dalam suatu ruang wilayah tertentu untuk melihat karakteristik khas wilayah tersebut."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> Utara ($+y$) $= 0^\\circ$, Timur ($+x$) $= 90^\\circ$, Selatan ($-y$) $= 180^\\circ$, dan Barat ($-x$) $= 270^\\circ$. Sudut $225^\\circ$ berada tepat di tengah antara $180^\\circ$ dan $270^\\circ$, yakni di <strong>Kuadran III (Barat Daya)</strong> di mana koordinat $x$ dan $y$ keduanya bernilai negatif dengan besar mutlak sama."
   },
   {
-    number: 4,
-    type: "pg",
-    subMateri: "Objek Studi Geografi",
-    question: "Kemacetan lalu lintas di kawasan Simpang Lima Gumul Kediri dapat dikaji oleh berbagai disiplin ilmu. Geografi membedakan dirinya dari ilmu ekonomi maupun teknik sipil karena memandang fenomena tersebut melalui sudut pandang organisasi ruang, pola jaringan jalan, dan keterjangkauan antarwilayah. Sudut pandang khas geografi ini disebut ....",
-    options: [
-      "Objek formal geografi",
-      "Objek material antroposfer",
-      "Objek material litosfer",
-      "Aspek fisik nonbiotik",
-      "Determinisme fisis"
+    "id": "GEO-4",
+    "no": 4,
+    "topic": "Generalisasi Peta dan Risiko Navigasi",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan konsep penyederhanaan unsur peta akibat pengecilan skala, peserta didik dapat menganalisis wilayah yang paling berisiko apabila mengalami generalisasi berlebihan.",
+    "stimulus": "<p>Saat menyusun peta berskala kecil dari peta berskala besar, kartografer melakukan proses <strong>generalisasi peta</strong> berupa penyederhanaan lekukan garis maupun penghilangan kenampakan berukuran kecil agar peta tetap terbaca.</p>",
+    "question": "Bagian permukaan Bumi yang paling berbahaya dan berisiko tinggi apabila mengalami generalisasi peta secara berlebihan adalah ....",
+    "options": [
+      "Wilayah gurun pasir datar yang luas dan tidak berpenghuni",
+      "Wilayah pesisir dengan banyak pulau kecil, terumbu karang dangkal, jalur navigasi laut/udara, serta pegunungan terjal",
+      "Kawasan padang rumput sabana di bagian tengah benua yang jauh dari jalur transportasi",
+      "Hamparan dataran rendah pertanian homogen di pedalaman daratan",
+      "Wilayah tundra bersalju yang tidak dilalui jalur pelayaran maupun penerbangan"
     ],
-    answer: 0,
-    explanation: "Objek formal geografi adalah cara pandang atau metode berpikir keruangan, kelingkungan, dan kompleks wilayah yang digunakan untuk menganalisis gejala pada geosfer (objek material)."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Generalisasi berlebihan pada wilayah pesisir berkarang, kepulauan kecil, jalur pelayaran/penerbangan, atau lereng curam dapat menghilangkan informasi pulau karang dangkal dan kontur jurang, sehingga membahayakan keselamatan navigasi kapal dan pesawat."
   },
   {
-    number: 5,
-    type: "pg",
-    subMateri: "Skala dan Perhitungan Peta",
-    question: "Jarak antara Kota Kediri dan Kota Surabaya pada sebuah peta provinsi berskala 1 : 250.000 terukur sepanjang 48 cm. Apabila peta tersebut diperbesar dua kali lipat dari ukuran semula menggunakan mesin fotokopi, skala baru peta dan jarak sebenarnya kedua kota adalah ....",
-    options: [
-      "1 : 500.000 dan 120 km",
-      "1 : 125.000 dan 240 km",
-      "1 : 125.000 dan 120 km",
-      "1 : 500.000 dan 60 km",
-      "1 : 250.000 dan 120 km"
+    "id": "GEO-5",
+    "no": 5,
+    "topic": "Penentuan Batas Wilayah pada Peta Topografi",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan karakteristik garis kontur pada peta topografi, peserta didik dapat menentukan cara menarik garis batas wilayah agar perpotongan kontur seminimal mungkin.",
+    "stimulus": "<p>Sebuah tim pemetaan wilayah administratif diminta menetapkan garis batas dua kecamatan pada peta topografi berbukit agar batas tersebut mengikuti bentang alam sekaligus meminimalkan jumlah garis kontur yang terpotong.</p>",
+    "question": "Langkah penarikan garis batas wilayah pada peta topografi yang paling tepat memenuhi kriteria tersebut adalah ....",
+    "options": [
+      "Menarik garis lurus vertikal dari utara ke selatan memotong tegak lurus seluruh lereng bukit",
+      "Menarik garis batas mengikuti punggung bukit/igir pemisah aliran (<em>watershed divide</em>) atau sejajar arah memanjang garis kontur di lembah sungai utama",
+      "Membuat garis batas berbentuk lingkaran simetris di tengah lereng curam",
+      "Menghubungkan titik-titik kontur rapat secara menyilang dari lembah ke puncak",
+      "Menarik garis batas memotong seluruh anak sungai secara tegak lurus pada kontur rapat"
     ],
-    answer: 2,
-    explanation: "Jika peta diperbesar 2 kali lipat, penyebut skala dibagi 2 menjadi 250.000 / 2 = 125.000 (skala 1 : 125.000). Jarak sebenarnya di lapangan tetap: 48 cm × 250.000 = 12.000.000 cm = 120 km."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Garis kontur menghubungkan titik berketinggian sama. Menarik batas mengikuti garis igir/punggung bukit (batas DAS) atau sejajar arah memanjang lembah/kontur menjadikan batas bersifat alami sekaligus meminimalkan perpotongan garis kontur."
   },
   {
-    number: 6,
-    type: "pg",
-    subMateri: "Peta Topografi dan Garis Kontur",
-    question: "Pada sebuah peta topografi berskala 1 : 50.000, titik A terletak pada garis kontur 250 meter dan titik B terletak pada garis kontur 375 meter. Jarak mendatar antara titik A dan titik B pada peta adalah 5 cm. Besar kemiringan lereng dari titik A menuju titik B adalah ....",
-    options: [
-      "2,5%",
-      "5,0%",
-      "12,5%",
-      "25,0%",
-      "50,0%"
+    "id": "GEO-6",
+    "no": 6,
+    "topic": "Distorsi Geometris pada Sudut Pandang Satelit (Off-Nadir)",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan mekanisme perekaman sensor satelit penginderaan jauh, peserta didik dapat menentukan sudut kemiringan (off-nadir) yang memicu distorsi geometris signifikan.",
+    "stimulus": "<p>Perekaman citra satelit yang paling ideal secara geometris terjadi ketika sensor berada tepat tegak lurus di atas objek permukaan Bumi (posisi <em>nadir</em> $= 0^\\circ$). Namun, satelit tertentu sering memiringkan sensornya ke samping (<em>off-nadir</em>) untuk mempercepat waktu liputan ulang.</p>",
+    "question": "Pada sudut pandang kemiringan (<em>off-nadir angle</em>) berapa derajat objek tinggi di permukaan Bumi mulai mengalami distorsi geometris dan pergeseran relief (<em>relief displacement</em>) yang signifikan?",
+    "options": [
+      "Tepat pada sudut $0^\\circ$ hingga $2^\\circ$ dari garis vertikal nadir",
+      "Hanya pada sudut $180^\\circ$ ketika sensor membelakangi permukaan Bumi",
+      "Pada sudut kemiringan besar di atas $15^\\circ$ hingga $30^\\circ$ dari garis tegak lurus nadir",
+      "Pada sudut $5^\\circ$ saat satelit melintasi garis ekuator",
+      "Distorsi geometris tidak pernah dipengaruhi oleh sudut kemiringan sensor"
     ],
-    answer: 1,
-    explanation: "Beda tinggi (Δh) = 375 m - 250 m = 125 m. Jarak datar sebenarnya = 5 cm × 50.000 = 250.000 cm = 2.500 m. Kemiringan lereng = (125 / 2.500) × 100% = 5,0%."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Ketika sudut kemiringan sensor ke samping (<em>off-nadir</em>) melebihi $15^\\circ\\text{--}30^\\circ$, objek vertikal seperti gedung bertingkat dan gunung tampak miring/rebah serta skala bagian tepi mengalami pergeseran geometris yang nyata."
   },
   {
-    number: 7,
-    type: "pg",
-    subMateri: "Azimuth dan Koordinat Peta",
-    question: "Dalam praktik pengukuran lapangan, seorang surveyor membidik menara pemancar dengan sudut azimuth sebesar 225° dari titik pengamatan (0° = Utara searah jarum jam). Apabila posisi tersebut dipetakan ke dalam sistem koordinat Kartesius (x, y) dengan titik pengamatan di pusat (0, 0), arah mata angin dan posisi kuadran menara tersebut berada pada ....",
-    options: [
-      "Arah Tenggara pada Kuadran IV (+x, -y)",
-      "Arah Barat Laut pada Kuadran II (-x, +y)",
-      "Arah Timur Laut pada Kuadran I (+x, +y)",
-      "Arah Barat Daya pada Kuadran III (-x, -y)",
-      "Arah Barat pada sumbu negatif (-x, 0)"
+    "id": "GEO-7",
+    "no": 7,
+    "topic": "Jenis Orbit Satelit untuk Resolusi Tinggi dan Cakupan Global",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan kebutuhan pemantauan permukaan Bumi beresolusi tinggi dengan jangkauan luas, peserta didik dapat menentukan karakteristik orbit satelit yang tepat.",
+    "stimulus": "<p>Sebuah badan antariksa merancang satelit pemantau sumber daya alam yang dituntut mampu merekam wilayah sebanyak mungkin negara di dunia dengan tingkat ketajaman gambar (resolusi spasial) yang sangat jelas.</p>",
+    "question": "Konfigurasi posisi dan jenis orbit satelit yang paling tepat untuk memenuhi tujuan perekaman tersebut adalah ....",
+    "options": [
+      "Orbit geostasioner (GEO) pada ketinggian $36.000\\text{ km}$ tepat di atas garis khatulistiwa",
+      "Orbit rendah Bumi (<em>Low Earth Orbit</em> / LEO, ketinggian $500\\text{--}800\\text{ km}$) dengan inklinasi tinggi mendekati kutub (<em>orbit polar / sun-synchronous</em>)",
+      "Orbit elips sangat jauh di luar lintasan Bulan dengan sudut inklinasi $0^\\circ$",
+      "Orbit ekuatorial tinggi yang hanya berputar di atas satu samudra saja",
+      "Orbit stasioner pada ketinggian $100.000\\text{ km}$ tanpa rotasi relatif terhadap bintang"
     ],
-    answer: 3,
-    explanation: "Sudut azimuth 0° = Utara (+y), 90° = Timur (+x), 180° = Selatan (-y), dan 270° = Barat (-x). Sudut 225° berada tepat di tengah antara Selatan dan Barat, yaitu arah Barat Daya pada Kuadran III dengan nilai koordinat x negatif dan y negatif."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Ketinggian rendah (LEO $500\\text{--}800\\text{ km}$) menghasilkan resolusi spasial sangat tajam, sedangkan inklinasi tinggi mendekati kutub (<em>sun-synchronous</em>) memanfaatkan rotasi Bumi di bawahnya sehingga seluruh permukaan negara tersapu pada pencahayaan matahari yang konsisten."
   },
   {
-    number: 8,
-    type: "pg",
-    subMateri: "Generalisasi Peta",
-    question: "Generalisasi kartografis dilakukan dengan menyederhanakan lekukan garis serta menghilangkan detail objek kecil saat peta diperkecil skalanya. Wilayah permukaan Bumi yang paling berisiko menimbulkan bahaya fatal apabila mengalami generalisasi berlebihan pada peta navigasi adalah ....",
-    options: [
-      "Perairan pesisir dengan gugusan pulau karang dangkal dan selat sempit",
-      "Hamparan dataran rendah pedalaman dengan penggunaan lahan homogen",
-      "Kawasan padang rumput sabana luas tanpa permukiman penduduk",
-      "Wilayah gurun pasir datar di bagian tengah benua",
-      "Perkebunan monokultur berskala ribuan hektare"
+    "id": "GEO-8",
+    "no": 8,
+    "topic": "Pengukuran Tinggi Objek pada Foto Udara",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan situasi pengukuran ketinggian objek pada foto udara vertikal, peserta didik dapat menentukan metode fotogrametri selain pengukuran panjang bayangan.",
+    "stimulus": "<p>Seorang interpreter foto udara ingin menghitung tinggi sebuah menara telekomunikasi dan gedung bertingkat dari foto udara vertikal yang direkam saat matahari tepat berada di atas kepala sehingga panjang bayangan objek hampir tidak tampak.</p>",
+    "question": "Metode fotogrametri yang dapat digunakan untuk menentukan tinggi objek tersebut tanpa mengandalkan panjang bayangan adalah ....",
+    "options": [
+      "Menghitung selisih tingkat kecerahan rona atap gedung dengan jalan aspal di sekitarnya",
+      "Mengukur pergeseran letak akibat relief (<em>relief displacement</em>) pada foto udara tunggal atau beda paralaks stereoskopis pada sepasang foto udara yang bertampalan (<em>overlap</em>)",
+      "Menghitung jumlah piksel hijau di sekitar dasar bangunan menggunakan kompas magnetik",
+      "Mengubah skala garis peta menjadi skala angka lalu mengalikannya dengan luas atap",
+      "Mengukur keliling bayangan awan yang melintas di atas kawasan perkotaan"
     ],
-    answer: 0,
-    explanation: "Pada peta navigasi laut, penyederhanaan garis pantai dan penghilangan pulau karang kecil atau gosong pasir dangkal dapat menyesatkan rute kapal sehingga berisiko kandas atau menabrak karang."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Pada foto udara vertikal, puncak objek tinggi mengalami pergeseran radial menjauhi titik pusat foto (<em>relief displacement</em>), dan pada pasangan foto bertampalan (<em>stereo pair</em>) ketinggian dapat dihitung presisi menggunakan rumus <strong>paralaks stereoskopis</strong>."
   },
   {
-    number: 9,
-    type: "pg",
-    subMateri: "Penginderaan Jauh: Interpretasi Citra",
-    question: "Pada citra foto udara pankromatik, kawasan perumahan mewah umumnya tampak memiliki rona yang lebih terang/cerah, ukuran bangunan besar, serta tekstur atap halus dan seragam dibandingkan permukiman padat kumuh. Faktor fisik utama yang menyebabkan perbedaan rona tersebut adalah ....",
-    options: [
-      "Ketinggian terbang wahana pemotret yang berubah di atas permukiman",
-      "Pengaruh kabut asap industri yang hanya menutupi rumah mewah",
-      "Material atap baru dan bersih memantulkan gelombang cahaya matahari lebih tinggi",
-      "Sudut elevasi matahari yang selalu tegak lurus terhadap atap genteng keramik",
-      "Sensor satelit yang secara otomatis mencerahkan bangunan berharga tinggi"
+    "id": "GEO-9",
+    "no": 9,
+    "topic": "Komponen Utama Sistem Informasi Geografis (SIG)",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan proses analisis spasial tumpang susun (overlay) dalam SIG, peserta didik dapat mengidentifikasi komponen SIG yang paling berperan langsung menjalankan proses tersebut.",
+    "stimulus": "<p>Untuk memetakan zona kerawanan tanah longsor di Kabupaten Kediri, analis menggabungkan (<em>overlay</em>) peta kemiringan lereng, peta jenis tanah, peta curah hujan, dan peta penggunaan lahan beserta tabel atributnya menggunakan fungsi <em>intersect</em> dan <em>union</em>.</p>",
+    "question": "Komponen Sistem Informasi Geografis (SIG) yang paling berperan menjalankan komputasi geometris penggabungan lapisan peta tersebut secara langsung adalah ....",
+    "options": [
+      "Perangkat keras (<em>hardware</em>) berupa printer dan meja digitizer",
+      "Jaringan satelit komunikasi lintas benua",
+      "Kertas kalkir dan meja sinar manual",
+      "Perangkat lunak (<em>software</em>) SIG (seperti QGIS atau ArcGIS) melalui modul analisis spasial",
+      "Alat ukur curah hujan manual di stasiun meteorologi"
     ],
-    answer: 2,
-    explanation: "Rona dipengaruhi oleh karakteristik pantulan spektral permukaan objek. Atap baru/berkualitas tinggi (keramik glasir, beton bersih, logam terang) memantulkan energi matahari lebih besar dibanding atap seng berkarat atau genteng tua yang menyerap cahaya."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> Komputasi geometris penggabungan dua atau lebih <em>layer</em> peta beserta penggabungan tabel basis data atributnya (<em>intersect, union, erase</em>) secara langsung dijalankan oleh <strong>perangkat lunak (<em>software</em>) SIG</strong>."
   },
   {
-    number: 10,
-    type: "pg",
-    subMateri: "Penginderaan Jauh: Orbit dan Waktu Perekaman",
-    question: "Untuk memantau perubahan tutupan hutan dan pemekaran kota di seluruh wilayah Indonesia secara berkala dengan ketajaman spasial tinggi serta bayangan objek yang proporsional (minim tutupan awan konvektif), konfigurasi orbit satelit dan waktu perekaman yang paling ideal adalah ....",
-    options: [
-      "Orbit geostasioner (36.000 km) dengan perekaman pukul 14.00 waktu setempat",
-      "Orbit rendah Bumi (LEO) sun-synchronous dengan perekaman pukul 09.00–10.30 waktu setempat",
-      "Orbit elips tinggi dengan perekaman tengah malam menggunakan sensor optik pasif",
-      "Orbit ekuatorial rendah dengan perekaman pukul 12.00 tepat saat matahari di zenit",
-      "Orbit geostasioner dengan perekaman menjelang matahari terbenam pukul 17.30"
+    "id": "GEO-10",
+    "no": 10,
+    "topic": "Perbedaan Bidang Mohorovicic dan Lapisan Astenosfer",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan struktur perlapisan interior Bumi, peserta didik dapat membedakan karakteristik diskontinuitas Mohorovicic (Moho) dengan lapisan Astenosfer.",
+    "stimulus": "<p>Penyelidikan gelombang seismik menunjukkan bahwa bagian dalam Bumi tersusun atas beberapa lapisan dan bidang batas dengan sifat fisik serta kecepatan rambat gelombang yang berbeda-beda.</p>",
+    "question": "Perbedaan mendasar antara bidang diskontinuitas Mohorovicic (Moho) dengan lapisan Astenosfer adalah ....",
+    "options": [
+      "Moho berada di inti dalam Bumi yang padat, sedangkan Astenosfer berada di atmosfer bagian bawah",
+      "Moho adalah bidang batas tipis antara kerak Bumi dan mantel atas tempat kecepatan gelombang seismik melonjak tajam, sedangkan Astenosfer adalah zona tebal di bawah litosfer yang bersifat plastis tempat lempeng bergerak",
+      "Moho tersusun atas logam besi-nikel cair, sedangkan Astenosfer merupakan lapisan kerak benua yang kaku",
+      "Kecepatan gelombang seismik melambat drastis di bidang Moho dan meningkat tajam di lapisan Astenosfer",
+      "Moho hanya terdapat di bawah samudra dalam, sedangkan Astenosfer hanya terdapat di bawah benua"
     ],
-    answer: 1,
-    explanation: "Orbit rendah Bumi (LEO, 500–800 km) menghasilkan resolusi spasial sangat tajam, orbit sun-synchronous menyapu seluruh wilayah pada waktu lokal konsisten, dan pukul 09.00–10.30 pagi memiliki sudut matahari ideal (30°–45°) sebelum awan konvektif siang terbentuk."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Bidang <strong>Moho</strong> adalah garis batas perubahan komposisi kerak ke mantel atas (kedalaman $5\\text{--}70\\text{ km}$) yang ditandai lonjakan kecepatan gelombang P, sedangkan <strong>Astenosfer</strong> (kedalaman $100\\text{--}400\\text{ km}$) bersifat plastis/semi-cair sehingga gelombang seismik melambat (<em>low-velocity zone</em>)."
   },
   {
-    number: 11,
-    type: "pg",
-    subMateri: "Penginderaan Jauh: Distorsi Geometris",
-    question: "Pada beberapa citra satelit resolusi sangat tinggi, gedung pencakar langit dan menara tinggi tampak miring atau rebah menjauhi pusat gambar (relief displacement) sehingga menutupi jalan di sebelahnya. Fenomena distorsi geometris tersebut terutama dipicu oleh ....",
-    options: [
-      "Perekaman dilakukan tepat tegak lurus nadir (0°) di atas pusat kota",
-      "Penggunaan saluran inframerah termal pada malam hari",
-      "Resolusi temporal satelit yang terlalu cepat",
-      "Sudut kemiringan perekaman sensor (off-nadir) yang besar terhadap garis vertikal",
-      "Rendahnya pantulan spektral dari material kaca gedung bertingkat"
+    "id": "GEO-11",
+    "no": 11,
+    "topic": "Perbedaan Karakteristik Kerak Benua dan Kerak Samudra",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan perbandingan dua bagian permukaan kerak Bumi, peserta didik dapat membedakan kerak benua dan kerak samudra berdasarkan ketebalan, komposisi batuan, dan massa jenis.",
+    "stimulus": "<p>Saat terjadi tumbukan konvergen antara dua lempeng tektonik di zona subduksi, salah satu lempeng selalu menunjam masuk ke bawah lempeng lainnya akibat perbedaan ketebalan dan massa jenis batuan penyusunnya.</p>",
+    "question": "Pernyataan yang tepat membedakan kerak benua dengan kerak samudra adalah ....",
+    "options": [
+      "Kerak benua tipis ($5\\text{--}10\\text{ km}$) dan tersusun atas batuan basalt berat, sedangkan kerak samudra tebal ($30\\text{--}70\\text{ km}$) dan tersusun atas granit ringan",
+      "Kerak benua memiliki massa jenis lebih besar ($3,0\\text{ g/cm}^3$) sehingga selalu menunjam di bawah kerak samudra",
+      "Kerak benua tebal ($30\\text{--}70\\text{ km}$), tersusun dominan batuan granit (SiAl) yang lebih ringan ($\\approx 2,7\\text{ g/cm}^3$), sedangkan kerak samudra tipis ($5\\text{--}10\\text{ km}$), tersusun dominan basalt (SiMa) yang lebih berat ($\\approx 3,0\\text{ g/cm}^3$)",
+      "Keduanya memiliki ketebalan, elevasi, dan komposisi mineral silika-magnesium yang identik",
+      "Kerak samudra tersusun atas batuan sedimen kapur murni tanpa unsur magnesium maupun besi"
     ],
-    answer: 3,
-    explanation: "Perekaman miring (off-nadir / oblique di atas 20°–30° dari titik nadir 0°) menyebabkan bagian puncak objek tinggi bergeser secara radial dibanding bagian dasarnya, menimbulkan efek gedung tampak miring."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Kerak benua didominasi batuan granit (SiAl: Silika-Aluminium) yang tebal namun lebih ringan ($\\approx 2,7\\text{ g/cm}^3$), sedangkan kerak samudra didominasi batuan basalt (SiMa: Silika-Magnesium) yang tipis namun lebih padat ($\\approx 3,0\\text{ g/cm}^3$) sehingga menunjam saat bertumbukan."
   },
   {
-    number: 12,
-    type: "pg",
-    subMateri: "Sistem Informasi Geografis (SIG)",
-    question: "Badan Penanggulangan Bencana Daerah (BPBD) menyusun peta zonasi rawan tanah longsor dengan menggabungkan peta curah hujan, peta jenis tanah, peta kemiringan lereng, dan peta penggunaan lahan beserta bobot skor masing-masing parameter. Teknik analisis SIG dan komponen utama yang menjalankan proses komputasi geometris tersebut adalah ....",
-    options: [
-      "Analisis tumpang susun (overlay) yang dijalankan oleh perangkat lunak (software) SIG",
-      "Analisis jaringan (network) yang dijalankan oleh perangkat keras (hardware) digitizer",
-      "Analisis penyangga (buffering) yang dijalankan oleh alat plotter pencetak peta",
-      "Interpolasi kontur yang dijalankan oleh kompas geologi lapangan",
-      "Generalisasi kartografis yang dijalankan oleh pemindai (scanner)"
+    "id": "GEO-12",
+    "no": 12,
+    "topic": "Migrasi Fluida dan Jebakan Minyak Bumi (Antiklin)",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi struktur cekungan jebakan hidrokarbon berbentuk kubah/antiklin, peserta didik dapat menentukan posisi akumulasi gas alam beserta alasannya.",
+    "stimulus": "<p>Dalam eksplorasi geologi energi, pengeboran sering diarahkan pada struktur lipatan batuan berbentuk kubah atau antiklin tertutup (<em>structural trap</em>) yang menyimpan air formasi, minyak bumi, dan gas alam secara bersamaan.</p>",
+    "question": "Di bagian manakah letak lapisan gas alam pada struktur antiklin jebakan migas tersebut dan mengapa demikian?",
+    "options": [
+      "Di bagian paling bawah di bawah lapisan air formasi karena gas alam memiliki massa jenis paling besar",
+      "Tercampur merata di seluruh lapisan batuan tudung kedap air tanpa pemisahan",
+      "Di bagian tengah di antara lapisan batuan dasar dan air laut dalam",
+      "Di bagian paling atas/puncak struktur antiklin (<em>gas cap</em>) di atas lapisan minyak bumi dan air karena massa jenisnya paling ringan",
+      "Di luar cekungan antiklin pada lapisan tanah permukaan yang gembur"
     ],
-    answer: 0,
-    explanation: "Penggabungan dua atau lebih lapisan peta (layer) beserta tabel atributnya disebut overlay (intersect/union), dan perhitungan geometrisnya dijalankan langsung oleh perangkat lunak (software) SIG."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> Berdasarkan perbedaan densitas (massa jenis), fluida dalam batuan reservoir terpisah oleh gravitasi: <strong>gas alam</strong> yang paling ringan naik menempati puncak kubah antiklin, minyak bumi di tengah, dan air formasi yang terberat di bagian dasar."
   },
   {
-    number: 13,
-    type: "pg",
-    subMateri: "Penelitian Geografi",
-    question: "Sebuah tim peneliti menemukan gejala penurunan muka tanah (land subsidence) di kawasan permukiman dan industri pesisir yang banyak menggunakan sumur bor dalam. Rumusan masalah penelitian yang paling mencerminkan karakter kajian geografi adalah ....",
-    options: [
-      "Berapa harga mesin pompa air tanah dalam yang digunakan oleh pabrik di kawasan pesisir?",
-      "Bagaimana komposisi kimia air sumur bor dibandingkan dengan air kemasan komersial?",
-      "Bagaimana pola persebaran spasial dan pengaruh tingkat penyedotan air tanah terhadap laju amblesan tanah di kawasan pesisir?",
-      "Siapa pejabat daerah yang memberikan izin pendirian bangunan di pesisir sejak sepuluh tahun lalu?",
-      "Mengapa masyarakat pesisir lebih menyukai tinggal di rumah bertingkat dibanding rumah panggung?"
+    "id": "GEO-13",
+    "no": 13,
+    "topic": "Proses Pembentukan Gurun dan Efek Bayangan Hujan",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan analogi fisik bentang darat, peserta didik dapat menganalisis mekanisme klimatologis yang mengubah suatu daratan menjadi wilayah gurun.",
+    "stimulus": "<p>Seorang guru mengibaratkan permukaan meja di depan kelas sebagai sebuah daratan luas yang awalnya subur, lalu meminta siswa merancang kondisi geografis yang dapat mengubah daratan tersebut menjadi sebuah gurun kering.</p>",
+    "question": "Langkah analogi paling tepat yang menggambarkan penyebab terbentuknya gurun pada daratan tersebut adalah ....",
+    "options": [
+      "Meletakkan penghalang tinggi (pegunungan) di sisi datangnya angin lembap sehingga sisi baliknya mengalami efek bayangan hujan dan defisit air ekstrem",
+      "Menyiram permukaan meja secara terus-menerus menggunakan kipas angin basah sepanjang tahun",
+      "Menempatkan daratan tersebut tepat di zona konvergensi antar-tropis (ITCZ) yang bercurah hujan tinggi",
+      "Mengelilingi daratan dengan arus laut hangat yang kaya penguapan dan awan konvektif",
+      "Menurunkan suhu udara hingga membeku sepanjang tahun tanpa menghalangi uap air"
     ],
-    answer: 2,
-    explanation: "Rumusan masalah geografi wajib memuat aspek keruangan (pola persebaran spasial) serta hubungan kausalitas antara faktor geosfer/aktivitas manusia dengan fenomena di ruang tersebut."
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> Syarat utama gurun adalah defisit air (presipitasi $< 250\\text{ mm/tahun}$). Penghalang pegunungan memaksa angin lembap naik dan menjatuhkan hujan di sisi depan (<em>windward</em>), sehingga sisi baliknya (<em>leeward</em>) menjadi daerah <strong>bayangan hujan</strong> yang kering kerontang."
   },
   {
-    number: 14,
-    type: "pg",
-    subMateri: "Dinamika Litosfer dan Tektonik Lempeng",
-    question: "Deretan Pegunungan Bukit Barisan di sepanjang Pulau Sumatra serta terbentuknya palung laut dalam di sebelah barat Sumatra merupakan bentang alam yang dihasilkan oleh dinamika batas lempeng tektonik berupa ....",
-    options: [
-      "Gerak divergen antara Lempeng Eurasia dan Lempeng Pasifik di tengah samudra",
-      "Gerak konvergen subduksi Lempeng Indo-Australia yang menunjam ke bawah Lempeng Eurasia",
-      "Gerak transform mendatar sepanjang Sesar Semangko tanpa aktivitas magmatisme",
-      "Proses sedimentasi sungai purba yang terangkat oleh gelombang pasang surut laut",
-      "Pemekaran lantai samudra akibat arus konveksi divergen di Selat Sunda"
+    "id": "GEO-14",
+    "no": 14,
+    "topic": "Identifikasi Arus Pecah (Rip Current) di Wilayah Pesisir",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan fenomena dinamika gelombang pantai, peserta didik dapat mengidentifikasi tanda-tanda visual kemunculan arus pecah (rip current) yang berbahaya bagi perenang.",
+    "stimulus": "<p>Pantai selatan Jawa memiliki gelombang samudra yang besar dan sering memunculkan <em>rip current</em> (arus pecah) yang mampu menyeret perenang ke tengah laut dalam hitungan detik.</p>",
+    "question": "Tanda-tanda visual di permukaan laut yang menunjukkan keberadaan jalur arus pecah (<em>rip current</em>) adalah ....",
+    "options": [
+      "Deretan ombak pecah putih yang sangat tinggi dan rapat sejajar garis pantai",
+      "Celah air yang tampak tenang tanpa ombak pecah di antara deretan ombak kanan-kirinya, disertai warna air lebih keruh/kecokelatan dan buih yang bergerak cepat menjauhi pantai",
+      "Permukaan air laut yang surut total hingga dasar karang kering sejauh ratusan meter",
+      "Gelombang pasang berwarna biru jernih yang bergerak lambat menuju daratan",
+      "Pusaran angin puting beliung kecil yang berputar di atas bukit pasir pantai"
     ],
-    answer: 1,
-    explanation: "Tumbukan (konvergensi) antara kerak samudra Indo-Australia yang lebih padat dengan kerak benua Eurasia memicu penunjaman (subduksi), membentuk palung laut dan busur pegunungan vulkanik Bukit Barisan."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> <em>Rip current</em> merupakan arus balik kuat tegak lurus pantai menuju laut lepas yang meredam gelombang datang, sehingga jalurnya justru tampak sebagai <strong>celah tenang di antara ombak pecah</strong> dengan aliran keruh berbusa yang bergerak menjauh ke laut."
   },
   {
-    number: 15,
-    type: "pg",
-    subMateri: "Struktur Lapisan Bumi dan Sumber Daya",
-    question: "Pada struktur geologi cekungan jebakan hidrokarbon berbentuk lipatan antiklin (kubah) yang terisi oleh air formasi, minyak bumi, dan gas alam secara bersamaan, lapisan gas alam selalu terkumpul di bagian paling puncak struktur karena ....",
-    options: [
-      "Gas alam terbentuk paling akhir setelah lapisan minyak bumi membeku",
-      "Tekanan gravitasi mendorong gas alam menjauhi batuan induk di bagian bawah",
-      "Batuan penutup (cap rock) hanya mampu menahan fluida berwujud gas di dasar cekungan",
-      "Massa jenis (densitas) gas alam lebih ringan dibandingkan minyak bumi dan air formasi",
-      "Suhu di bagian puncak antiklin selalu lebih dingin sehingga gas mengembun"
+    "id": "GEO-15",
+    "no": 15,
+    "topic": "Geografi Transportasi dan Biaya Perjalanan",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan dinamika pergerakan komuter perkotaan, peserta didik dapat menganalisis faktor spasial dan geografis yang menyebabkan lonjakan tarif transportasi daring.",
+    "stimulus": "<p>Pada pukul 17.00 WIB saat hujan deras mengguyur kawasan pusat perkantoran dan stasiun kereta api, tarif layanan transportasi daring melonjak hingga dua kali lipat dibandingkan siang hari yang cerah.</p>",
+    "question": "Faktor geografis dan spasial utama yang menjelaskan fenomena kenaikan tarif transportasi tersebut adalah ....",
+    "options": [
+      "Berkurangnya jarak fisik antara stasiun kereta api dan kawasan permukiman pada sore hari",
+      "Tingginya rasio permintaan terhadap ketersediaan pengemudi (<em>surge pricing</em>) di titik pusat keramaian akibat hujan deras, jam sibuk komuter, kemacetan, serta hambatan aksesibilitas rute",
+      "Hilangnya seluruh jaringan jalan raya utama akibat pergeseran lempeng tektonik lokal",
+      "Menurunnya jumlah penduduk komuter yang melakukan mobilitas harian di perkotaan",
+      "Penggunaan bahan bakar alternatif gratis oleh seluruh armada transportasi perkotaan"
     ],
-    answer: 3,
-    explanation: "Di dalam batuan reservoir berpori, fluida terpisah secara gravitasi berdasarkan perbedaan densitas: air (terberat) di bawah, minyak bumi di tengah, dan gas alam (terringan) naik ke puncak antiklin."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Dalam geografi transportasi, biaya perjalanan dipengaruhi friksi jarak (waktu tempuh dan kemacetan) serta ketimpangan suplai-permintaan spasial di titik bangkitan perjalanan (stasiun/perkantoran) saat cuaca buruk atau jam pulang kerja."
+  },
+
+  // ================= PILIHAN GANDA KOMPLEKS (16 - 23) =================
+  {
+    "id": "GEO-16",
+    "no": 16,
+    "topic": "Unsur Interpretasi Citra dan Kemiripan Spektral",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan fenomena kemiripan spektral (spectral confusion) pada foto udara, peserta didik dapat menentukan tiga pernyataan yang tepat mengenai penyebab dan cara membedakan objek pada citra.",
+    "stimulus": "<p>Pada foto udara pankromatik hitam-putih, objek atap pabrik berbahan asbes baru, jalan raya beton, dan hamparan pasir pantai kering sering kali tampak memiliki rona cerah yang hampir sama.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang benar mengenai fenomena interpretasi citra penginderaan jauh tersebut!",
+    "options": [
+      "Kemiripan rona tersebut disebabkan oleh <em>spectral confusion</em> karena beberapa material berbeda memiliki daya pantul spektral yang serupa pada panjang gelombang tertentu",
+      "Rona/warna dan bentuk merupakan unsur interpretasi citra yang paling cepat membantu deteksi awal objek secara visual",
+      "Untuk membedakan jalan beton dan atap pabrik yang ronanya mirip, interpreter dapat memanfaatkan unsur bentuk (memanjang lurus vs persegi panjang), ukuran, serta asosiasi",
+      "Waktu perekaman foto udara yang paling ideal untuk meminimalkan gangguan awan dan menghasilkan bayangan proporsional adalah tengah malam pukul 00.00 WIB",
+      "Pada citra inframerah dekat (<em>false color</em>), sawah yang subur dan sehat akan memantulkan gelombang NIR tinggi sehingga tampak merah cerah"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Pernyataan A, B, dan C benar (dan E juga fakta benar, sementara D salah karena waktu ideal perekaman citra adalah pagi hari sekitar pukul 09.00–10.30 waktu setempat)."
   },
   {
-    number: 16,
-    type: "pgk",
-    subMateri: "Konsep dan Pendekatan Geografi",
-    question: "Pembangunan jalan tol trans-Jawa menghubungkan sentra pertanian di Jawa Timur dengan kawasan industri dan pelabuhan ekspor di Surabaya. Pilih tiga pernyataan yang benar mengenai analisis geografi atas proyek infrastruktur tersebut!",
-    options: [
-      "Peningkatan kelancaran arus distribusi hasil panen antardaerah mencerminkan konsep keterjangkauan dan interaksi interdependensi",
-      "Perubahan waktu tempuh yang semakin singkat menghilangkan konsep jarak relatif dalam kajian transportasi",
-      "Pembukaan lahan sawah produktif menjadi badan jalan tol yang memicu berkurangnya daerah resapan air dikaji melalui pendekatan kelingkungan",
-      "Analisis dampak jalan tol cukup menggunakan pendekatan keruangan tanpa mempertimbangkan kondisi sosial ekonomi warga sekitar",
-      "Perencanaan koridor tol yang memadukan kondisi topografi, kepadatan penduduk, dan konektivitas antarprovinsi menerapkan pendekatan kompleks wilayah"
+    "id": "GEO-17",
+    "no": 17,
+    "topic": "Jejak Morfologi Tektonik dan Prediksi Batas Lempeng",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan dinamika pergerakan lempeng tektonik, peserta didik dapat menganalisis tiga bentukan muka Bumi hasil interaksi batas lempeng.",
+    "stimulus": "<p>Pergerakan lempeng tektonik di atas lapisan astenosfer meninggalkan jejak bentang alam linier berskala regional di berbagai belahan dunia.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang benar mengenai deteksi dan prediksi bentukan permukaan Bumi akibat pergerakan lempeng tektonik!",
+    "options": [
+      "Batas konvergen antara lempeng samudra dan lempeng benua (zona subduksi) membentuk palung laut dalam di sisi samudra dan deretan pegunungan vulkanik di tepi benua",
+      "Tumbukan antara dua lempeng benua (kolisi), seperti lempeng India dan Eurasia, membentuk pegunungan lipatan raksasa non-vulkanik seperti Pegunungan Himalaya",
+      "Batas divergen di dasar samudra membentuk tanggul dasar samudra (<em>mid-ocean ridge</em>), sedangkan di daratan benua membentuk lembah retakan (<em>rift valley</em>)",
+      "Batas sesar geser mendatar (<em>transform</em>) seperti Sesar San Andreas selalu membentuk deretan gunung api strato yang sangat aktif",
+      "Keberadaan jalur gunung api aktif memanjang, palung laut dalam, dan kelurusan zona gempa merupakan penciri utama wilayah tektonik aktif"
     ],
-    answers: [0, 2, 4],
-    explanation: "Pernyataan 1 benar (keterjangkauan dan interaksi antarwilayah meningkat); pernyataan 3 benar (perubahan fungsi lahan terhadap ekosistem dikaji dengan pendekatan ekologi); pernyataan 5 benar (integrasi faktor fisik-sosial lintas wilayah memakai pendekatan kompleks wilayah). Pernyataan 2 salah karena jarak relatif justru memendek, bukan hilang; pernyataan 4 salah karena pendekatan kompleks wilayah justru menggabungkan aspek fisik dan sosial."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Pernyataan A, B, dan C (serta E) benar. Pernyataan D salah karena batas <em>transform</em> bergerak berpapasan mendatar sehingga tidak menghasilkan aktivitas vulkanisme besar."
   },
   {
-    number: 17,
-    type: "pgk",
-    subMateri: "Kartografi dan Interpretasi Peta Topografi",
-    question: "Perhatikan prinsip pembacaan peta topografi dan penarikan batas wilayah! Pilih tiga pernyataan yang benar terkait karakteristik garis kontur pada peta topografi!",
-    options: [
-      "Garis kontur yang digambarkan sangat rapat menunjukkan kondisi topografi berlereng curam atau terjal",
-      "Garis kontur pada kondisi alam normal tidak pernah saling berpotongan karena setiap garis mewakili satu nilai ketinggian tertentu",
-      "Semakin besar angka penyebut skala peta topografi, semakin kecil nilai interval kontur (CI) yang digunakan",
-      "Penarikan batas wilayah yang mengikuti punggung bukit (igir) atau sejajar lembah sungai akan meminimalkan jumlah garis kontur yang terpotong",
-      "Garis kontur yang membentuk lekukan huruf V terbalik dengan ujung runcing mengarah ke ketinggian lebih tinggi menandakan punggung bukit"
+    "id": "GEO-18",
+    "no": 18,
+    "topic": "Rekonstruksi Superbenua Laurasia dan Gondwana",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan teori apungan benua (Continental Drift), peserta didik dapat menentukan tiga pernyataan yang tepat mengenai pecahan benua Laurasia dan Gondwana.",
+    "stimulus": "<p>Menurut teori rekonstruksi superbenua Pangaea yang dikemukakan Alfred Wegener, daratan purba terbelah menjadi dua massa benua besar, yakni <strong>Laurasia</strong> di utara dan <strong>Gondwana</strong> di selatan.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang benar mengenai pecahan daratan Laurasia dan Gondwana!",
+    "options": [
+      "Benua Amerika Utara, Eropa, dan sebagian besar Asia bagian utara merupakan daratan yang berasal dari pecahan Laurasia",
+      "Amerika Selatan, Afrika, Antarktika, Australia, Madagaskar, serta anak benua India dan Jazirah Arab berasal dari pecahan Gondwana",
+      "Kesamaan sebaran fosil tumbuhan paku purba <em>Glossopteris</em> dan reptil <em>Mesosaurus</em> ditemukan secara konsisten pada daratan pecahan Gondwana",
+      "Benua Australia dan Antarktika merupakan pecahan utama dari benua utara Laurasia",
+      "Kesesuaian garis pantai timur Amerika Selatan dengan pantai barat Afrika menjadi salah satu bukti geologis keterpisahan daratan Gondwana"
     ],
-    answers: [0, 1, 3],
-    explanation: "Pernyataan 1, 2, dan 4 benar. Pernyataan 3 salah karena CI = (1/2000) × penyebut skala, sehingga semakin besar penyebut skala (skala makin kecil), nilai CI justru semakin besar. Pernyataan 5 salah karena huruf V mengarah ke bagian lebih tinggi menandakan lembah/aliran sungai, sedangkan V mengarah ke bagian lebih rendah menandakan punggung bukit."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Pernyataan A, B, dan C benar (D salah karena Australia dan Antarktika berasal dari Gondwana)."
   },
   {
-    number: 18,
-    type: "pgk",
-    subMateri: "Penginderaan Jauh: Interpretasi Citra",
-    question: "Seorang analis citra melakukan interpretasi objek tutupan lahan perkotaan dan pertanian menggunakan foto udara. Pilih tiga pernyataan yang tepat mengenai penerapan unsur interpretasi citra!",
-    options: [
-      "Lapangan sepak bola dikenali dari bentuk persegi panjang dengan ukuran standar dan asosiasi keberadaan gawang di kedua ujungnya",
-      "Permukiman transmigrasi di dataran rendah umumnya memperlihatkan pola teratur memanjang mengikuti jaringan jalan atau saluran irigasi",
-      "Fenomena spectral confusion terjadi ketika dua objek berbeda (seperti atap asbes baru dan jalan beton) memiliki rona cerah yang mirip pada citra",
-      "Sawah irigasi teknis yang sedang ditanami padi subur akan memantulkan gelombang inframerah dekat (NIR) sangat rendah sehingga tampak gelap",
-      "Unsur bayangan pada foto udara pagi hari bermanfaat untuk memperkirakan tinggi relatif objek vertikal seperti menara atau tebing"
+    "id": "GEO-19",
+    "no": 19,
+    "topic": "Dampak Intrusi Magma, Intrusi Air Laut, dan Amblesan Tanah",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan berbagai permasalahan hidrogeologi dan vulkanik, peserta didik dapat menentukan tiga analisis yang tepat mengenai kondisi dampak terparah.",
+    "stimulus": "<p>Aktivitas manusia yang tidak memperhatikan daya dukung geologi dan hidrogeologi sering memperparah risiko bencana bawah permukaan.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang tepat menganalisis faktor penyebab dampak terparah pada fenomena geologi dan hidrologi berikut!",
+    "options": [
+      "Intrusi air laut mencapai dampak terparah pada musim kemarau panjang di wilayah pesisir yang mengalami penyedotan air tanah (sumur bor) secara berlebihan",
+      "Intrusi magma menimbulkan bahaya terparah apabila menembus batuan kerak dangkal yang kaya air tanah di bawah kawasan padat penduduk karena memicu letusan freatomagmatik eksplosif",
+      "Amblesan tanah (<em>land subsidence</em>) di permukiman dipercepat oleh penyedotan air tanah dalam melampaui imbuhan alami disertai beban bangunan berat di atas sedimen lunak",
+      "Penyedotan air tanah dalam secara masif di kawasan pesisir justru mencegah masuknya air laut ke dalam akuifer tawar",
+      "Wilayah berbatuan cadas yang kaku dan getas mudah mengalami rekahan mendadak dan runtuhan batu (<em>rockfall</em>) saat energi gelombang gempa melampaui batas elastisnya"
     ],
-    answers: [0, 1, 2],
-    explanation: "Pernyataan 1, 2, dan 3 benar (perhatikan pernyataan 5 juga benar secara konsep, namun pada opsi ini mari cek: 1, 2, 3 semuanya akurat! Wait: pernyataan 4 salah karena vegetasi sehat justru memantulkan gelombang NIR sangat tinggi, sehingga tampak merah cerah pada citra false color)."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Pernyataan A, B, dan C benar. Pernyataan D salah karena penyedotan air tanah justru menurunkan tekanan hidrostatis tawar dan mempercepat intrusi air asin."
   },
   {
-    number: 19,
-    type: "pgk",
-    subMateri: "Sistem Informasi Geografis (SIG) dan AI Spasial",
-    question: "Perkembangan teknologi geospasial memadukan Sistem Informasi Geografis (SIG) dengan kecerdasan buatan (Artificial Intelligence). Pilih tiga pernyataan yang benar mengenai sistem kerja SIG dan pemanfaatan AI dalam geografi!",
-    options: [
-      "Subsistem input data dalam SIG berfungsi memasukkan dan mengonversi data spasial maupun data atribut dari peta analog, citra satelit, atau survei GPS",
-      "Data atribut dalam SIG menyimpan informasi koordinat lintang, bujur, serta bentuk poligon wilayah secara geometris",
-      "Analisis buffering dalam SIG digunakan untuk menggabungkan dua lapisan peta berbeda guna mencari irisan wilayah yang sama",
-      "Machine learning dan deep learning dalam penginderaan jauh mempercepat klasifikasi tutupan lahan secara otomatis dari ribuan citra satelit",
-      "Komponen brainware (manusia/analis) tetap krusial untuk merancang model spasial, memvalidasi hasil klasifikasi AI, dan mengambil keputusan tata ruang"
+    "id": "GEO-20",
+    "no": 20,
+    "topic": "Mitigasi Bencana Tsunami dan Literasi Kebencanaan",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan skenario penataan wilayah pesisir rawan tsunami, peserta didik dapat menentukan tiga langkah mitigasi struktural dan nonstruktural yang tepat.",
+    "stimulus": "<p>Wilayah pesisir selatan Jawa memiliki tingkat kerawanan tinggi terhadap bencana gempa megathrust dan tsunami sehingga memerlukan penataan ruang permukiman yang adaptif.</p>",
+    "question": "Pilih <strong>TIGA</strong> strategi penataan ruang dan kesiapsiagaan yang tepat untuk meminimalkan korban jiwa saat terjadi tsunami!",
+    "options": [
+      "Menata pola permukiman menyebar/klaster mundur di luar zona sempadan pantai dengan sabuk hijau (hutan mangrove) di garis depan",
+      "Membangun jaringan jalan evakuasi yang lurus tegak lurus garis pantai (pola sirip ikan) menuju dataran tinggi atau <em>shelter</em> vertikal",
+      "Membangun deretan rumah rapat menempel langsung di bibir pantai sejajar garis pantai untuk memecah gelombang tsunami",
+      "Meningkatkan literasi kesadaran risiko bencana masyarakat agar mampu mengenali tanda awal bahaya (seperti gempa kuat/surut air laut mendadak) dan segera evakuasi tanpa panik",
+      "Menunggu bantuan perahu karet dari luar kota di dalam rumah pinggir pantai setelah sirine peringatan tsunami berbunyi"
     ],
-    answers: [0, 3, 4],
-    explanation: "Pernyataan 1, 4, dan 5 benar. Pernyataan 2 salah karena koordinat dan poligon adalah data spasial, sedangkan data atribut menyimpan keterangan deskriptif/tabel. Pernyataan 3 salah karena buffering membuat zona radius jarak tertentu di sekitar objek, sedangkan irisan dua peta adalah overlay (intersect)."
+    "answers": ["A", "B", "D"],
+    "explanation": "<strong>Analisis Kunci:</strong> Pola klaster mundur dari sempadan pantai (A), jalur evakuasi tegak lurus pantai (B), dan literasi kesadaran tanda bahaya masyarakat (D) merupakan kunci keselamatan dari tsunami."
   },
   {
-    number: 20,
-    type: "pgk",
-    subMateri: "Langkah-Langkah Penelitian Geografi",
-    question: "Dalam menyusun karya ilmiah penelitian geografi tentang kerentanan banjir perkotaan, peneliti harus menerapkan metode ilmiah secara runtut. Pilih tiga pernyataan yang benar mengenai tahapan penelitian geografi!",
-    options: [
-      "Observasi lapangan dan pengambilan titik koordinat menggunakan GPS termasuk teknik pengumpulan data primer spasial",
-      "Hipotesis penelitian dirumuskan setelah seluruh data lapangan dianalisis secara statistik dan peta hasil selesai dicetak",
-      "Pemetaan sebaran titik genangan banjir dan ketinggian muka air merupakan bentuk penyajian data khas geografi",
-      "Studi dokumentasi terhadap data curah hujan BMKG selama 10 tahun terakhir tergolong pengumpulan data sekunder",
-      "Penelitian geografi bersifat murni kuantitatif sehingga data hasil wawancara mendalam dengan warga terdampak tidak dapat digunakan"
+    "id": "GEO-21",
+    "no": 21,
+    "topic": "Teknologi Modifikasi Cuaca (TMC / Penyemaian Awan)",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan prinsip kerja teknologi modifikasi cuaca (cloud seeding), peserta didik dapat menentukan tiga pernyataan yang benar mengenai syarat keberhasilannya.",
+    "stimulus": "<p>Teknologi Modifikasi Cuaca (TMC) sering diterapkan pemerintah baik untuk mengisi waduk saat kekeringan maupun mempercepat jatuhnya hujan di laut sebelum awan mencapai daratan rawan banjir.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang benar mengenai prinsip dan syarat keberhasilan Teknologi Modifikasi Cuaca (TMC)!",
+    "options": [
+      "TMC bekerja paling efektif pada wilayah yang sudah memiliki pertumbuhan awan kumulus (<em>Cumulus congestus</em>) jenuh uap air dengan arus udara naik (<em>updraft</em>) aktif",
+      "Penyemaian bahan higroskopis seperti garam halus (NaCl) bertujuan mempercepat penggabungan butir-butir air awan agar mencapai ukuran berat dan jatuh sebagai hujan",
+      "TMC mampu menciptakan hujan lebat di atas langit yang cerah sempurna tanpa keberadaan awan maupun uap air sama sekali",
+      "Kelembapan udara yang tinggi di lapisan atmosfer bawah hingga menengah sangat mendukung proses kondensasi selama penyemaian awan",
+      "TMC dilakukan dengan memanaskan permukaan laut menggunakan sinar laser dari satelit geostasioner"
     ],
-    answers: [0, 2, 3],
-    explanation: "Pernyataan 1, 3, dan 4 benar. Pernyataan 2 salah karena hipotesis dirumuskan setelah kajian pustaka sebelum pengumpulan/analisis data. Pernyataan 5 salah karena penelitian geografi dapat menggunakan metode kuantitatif, kualitatif, maupun campuran (mixed methods)."
+    "answers": ["A", "B", "D"],
+    "explanation": "<strong>Analisis Kunci:</strong> TMC tidak bisa menciptakan awan dari langit cerah, melainkan hanya mempercepat presipitasi pada awan kumulus matang yang kaya uap air dan memiliki <em>updraft</em> aktif (A, B, D benar)."
   },
   {
-    number: 21,
-    type: "pgk",
-    subMateri: "Teori Pergeseran Benua (Laurasia dan Gondwana)",
-    question: "Berdasarkan teori pergeseran benua yang dikemukakan Alfred Wegener, superbenua Pangaea terpecah menjadi dua massa daratan besar yaitu Laurasia di utara dan Gondwana di selatan. Pilih tiga pernyataan yang benar mengenai rekonstruksi benua purba tersebut!",
-    options: [
-      "Benua Amerika Utara, Eropa, dan sebagian besar Asia bagian utara merupakan daratan yang berasal dari pecahan Gondwana",
-      "Benua Amerika Selatan, Afrika, Antarktika, Australia, serta anak benua India merupakan bagian dari superbenua Gondwana",
-      "Kesamaan sebaran fosil tumbuhan paku purba Glossopteris dan reptil air tawar Mesosaurus di Amerika Selatan dan Afrika menjadi bukti penyatuan Gondwana",
-      "Garis tepi pantai timur Amerika Selatan dan pantai barat Afrika tidak memiliki kecocokan bentuk maupun struktur batuan purba",
-      "Pergerakan anak benua India ke arah utara menumbuk lempeng Eurasia membentuk jajaran Pegunungan Himalaya"
+    "id": "GEO-22",
+    "no": 22,
+    "topic": "Tata Ruang Transportasi dan Dampak Ekologis Lahan",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan permasalahan transportasi perkotaan dan alih fungsi lahan perkebunan, peserta didik dapat menentukan tiga analisis geografis yang tepat.",
+    "stimulus": "<p>Perencanaan tata ruang wilayah harus menyeimbangkan efisiensi mobilitas energi penduduk dengan kelestarian ekosistem daratan.</p>",
+    "question": "Pilih <strong>TIGA</strong> analisis geografis yang tepat terkait efisiensi energi transportasi dan dampak ekologis alih fungsi lahan!",
+    "options": [
+      "Penerapan konsep kota kompak berbasis transit (<em>Transit-Oriented Development</em> / TOD) dan transportasi massal berbasis rel/listrik secara radikal menekan konsumsi BBM per kapita",
+      "Digitalisasi sistem kerja dan pembelajaran jarak jauh mengurangi kebutuhan perjalanan fisik komuter sehingga menghemat konsumsi energi fosil",
+      "Ekspansi perkebunan monokultur skala besar melalui pembukaan hutan primer dan lahan gambut menurunkan keanekaragaman hayati serta merusak daya serap air tanah",
+      "Pola pengembangan kota menyebar tidak terkendali (<em>urban sprawl</em>) tanpa angkutan umum merupakan cara paling hemat untuk menekan pemakaian BBM",
+      "Penggantian ekosistem hutan hujan heterogen menjadi tanaman monokultur tunggal meningkatkan kapasitas penyerapan karbon dan mencegah kebakaran gambut"
     ],
-    answers: [1, 2, 4],
-    explanation: "Pernyataan 2, 3, dan 5 benar. Pernyataan 1 salah karena Amerika Utara, Eropa, dan Asia bagian utara adalah pecahan Laurasia. Pernyataan 4 salah karena kecocokan garis tepi benua (continental fit) dan kesamaan formasi batuan adalah bukti utama Wegener."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Kota kompak TOD/angkutan massal (A), pengurangan perjalanan melalui digitalisasi (B), dan dampak negatif monokultur terhadap biodiversitas/gambut (C) adalah analisis spasial-ekologis yang tepat."
   },
   {
-    number: 22,
-    type: "pgk",
-    subMateri: "Struktur Lapisan Dalam Bumi",
-    question: "Lapisan litosfer dan selubung Bumi memiliki karakteristik fisik serta komposisi mineral yang berbeda pada setiap kedalaman. Pilih tiga pernyataan yang benar mengenai struktur internal Bumi!",
-    options: [
-      "Kerak benua tersusun dominan oleh batuan granit (SiAl: Silika-Aluminium) yang lebih tebal namun memiliki massa jenis lebih ringan dibanding kerak samudra",
-      "Kerak samudra memiliki ketebalan 30–70 km dengan densitas sekitar 2,7 g/cm³ sehingga selalu mengapung di atas kerak benua saat bertumbukan",
-      "Diskontinuitas Mohorovicic (Moho) merupakan bidang batas antara kerak Bumi dan mantel atas yang ditandai lonjakan kecepatan gelombang seismik",
-      "Lapisan astenosfer di bawah litosfer bersifat plastis dan semi-cair sehingga menjadi tempat mengapung serta bergeraknya lempeng tektonik",
-      "Pada lapisan astenosfer, kecepatan gelombang seismik meningkat sangat drastis karena seluruh batuannya berwujud padat kristal keras"
+    "id": "GEO-23",
+    "no": 23,
+    "topic": "Geografi Kesehatan dan Difusi Penyakit Menular",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan fenomena penyebaran wabah penyakit menular di suatu wilayah, peserta didik dapat menentukan tiga karakteristik wilayah yang mempercepat laju penularan.",
+    "stimulus": "<p>Dalam kajian geografi kesehatan, kecepatan penyebaran wabah penyakit menular saluran pernapasan sangat dipengaruhi oleh struktur ruang dan jaringan mobilitas penduduk.</p>",
+    "question": "Pilih <strong>TIGA</strong> karakteristik wilayah yang menyebabkan wabah penyakit menular menyebar sangat cepat!",
+    "options": [
+      "Kepadatan penduduk yang sangat tinggi di kawasan permukiman kumuh dengan sirkulasi ventilasi udara yang buruk",
+      "Konektivitas dan mobilitas transportasi yang sangat intens sebagai simpul transit (<em>hub</em>) bandara internasional, stasiun, dan terminal",
+      "Tingginya frekuensi interaksi tatap muka penduduk di ruang publik tertutup yang padat",
+      "Wilayah pegunungan terpencil dengan jarak antar-rumah berjauhan dan akses transportasi sangat terbatas",
+      "Kawasan hutan lindung tidak berpenghuni dengan tingkat kelembapan udara rendah"
     ],
-    answers: [0, 2, 3],
-    explanation: "Pernyataan 1, 3, dan 4 benar. Pernyataan 2 salah karena kerak samudra tipis (5–10 km), tersusun atas basalt (SiMa), dan lebih berat (~3,0 g/cm³) sehingga menunjam di bawah kerak benua. Pernyataan 5 salah karena astenosfer bersifat plastis sehingga gelombang seismik melambat (low-velocity zone)."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Difusi spasial penyakit menular melonjak cepat pada wilayah berkepadatan tinggi/ventilasi buruk (A), pusat transit mobilitas tinggi (B), dan interaksi ruang tertutup yang padat (C)."
   },
+
+  // ================= BENAR / SALAH (24 - 30) =================
   {
-    number: 23,
-    type: "pgk",
-    subMateri: "Mitigasi Bencana dan Penataan Ruang Pesisir",
-    question: "Wilayah pesisir selatan Jawa memiliki potensi bahaya gelombang tinggi, arus pecah (rip current), serta ancaman gempa megathrust dan tsunami. Pilih tiga pernyataan yang benar terkait mitigasi bencana pesisir!",
-    options: [
-      "Celah permukaan air yang tampak lebih tenang di antara deretan ombak pecah disertai aliran air keruh menjauhi pantai merupakan tanda bahaya rip current",
-      "Penataan permukiman pesisir dengan pola klaster mundur di belakang sabuk hijau mangrove serta jalur evakuasi tegak lurus pantai mempercepat penyelamatan saat tsunami",
-      "Saat terjebak arus pecah (rip current), perenang harus berenang lurus melawan arus menuju bibir pantai sekuat tenaga",
-      "Wilayah berbatuan cadas kaku di lereng curam aman dari kerusakan gempa karena tidak mengalami amplifikasi gelombang seperti tanah aluvial",
-      "Kemampuan mengenali tanda awal bahaya alam serta mengetahui jalur dan titik evakuasi merupakan kunci utama keselamatan saat bencana datang mendadak"
-    ],
-    answers: [0, 1, 4],
-    explanation: "Pernyataan 1, 2, dan 5 benar. Pernyataan 3 salah karena berenang melawan rip current menguras tenaga; cara menyelamatkan diri adalah berenang sejajar garis pantai keluar dari jalur arus. Pernyataan 4 salah karena batuan cadas getas di lereng curam rentan retak mendadak dan memicu runtuhan batu (rockfall)."
-  },
-  {
-    number: 24,
-    type: "bs",
-    subMateri: "Konsep, Prinsip, dan Pendekatan Geografi",
-    question: "Tentukan apakah setiap pernyataan berikut mengenai konsep, prinsip, dan pendekatan geografi bernilai BENAR atau SALAH!",
-    statements: [
+    "id": "GEO-24",
+    "no": 24,
+    "topic": "Evaluasi Teknik Penginderaan Jauh dan Pemantauan Lahan",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan empat pernyataan mengenai perekaman citra satelit dan deteksi perubahan lahan, peserta didik dapat menentukan kebenaran setiap pernyataan.",
+    "stimulus": "<p>Kualitas data penginderaan jauh sangat dipengaruhi oleh waktu perekaman, resolusi, serta selang waktu pembandingan peta/citra.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai penginderaan jauh dan pemantauan perubahan bentang lahan berikut!",
+    "statements": [
       {
-        text: "Nilai sebidang lahan di lereng pegunungan berbeda antara petani sayuran dengan pengembang wisata alam, yang dalam geografi dijelaskan melalui konsep nilai kegunaan.",
-        answer: true
+        "text": "Waktu perekaman foto udara dan citra optis yang paling ideal adalah pagi hari sekitar pukul 09.00–10.30 waktu setempat karena tutupan awan masih minim dan sudut elevasi matahari memberikan bayangan yang proporsional.",
+        "answer": true
       },
       {
-        text: "Prinsip distribusi dalam geografi hanya berfokus pada penjelasan sebab-akibat terjadinya fenomena alam tanpa memperhatikan lokasi persebarannya di permukaan Bumi.",
-        answer: false
+        "text": "Rentang waktu minimal antara dua peta atau citra agar perubahan tata guna lahan perkotaan dan hutan tampak jelas umumnya berkisar 5 hingga 10 tahun (atau 1–2 tahun pada wilayah bencana/pembangunan sangat pesat).",
+        "answer": true
       },
       {
-        text: "Kajian penyebaran wabah penyakit menular yang dipicu oleh kepadatan penduduk tinggi dan konektivitas transportasi antarkota merupakan penerapan geografi kesehatan.",
-        answer: true
+        "text": "Kualitas kesuburan lahan sawah pada citra hanya dapat dikenali dengan melihat keberadaan saluran irigasi tanpa bisa dideteksi dari indeks kehijauan vegetasi maupun keseragaman tekstur tanaman.",
+        "answer": false
       },
       {
-        text: "Pendekatan keruangan (spasial) melarang peneliti menggunakan peta tematik karena analisisnya cukup dilakukan melalui wawancara naratif.",
-        answer: false
+        "text": "Perekaman citra pada sudut pandang tegak lurus di bawah sensor (<em>nadir</em> $= 0^\\circ$) menghasilkan distorsi geometris paling minimal dibandingkan perekaman sudut miring (<em>off-nadir</em> $> 25^\\circ$).",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar (manfaat suatu wilayah bersifat relatif sesuai kebutuhan pengguna). Pernyataan 2 Salah (prinsip distribusi fokus pada persebaran fenomena di ruang Bumi, sedangkan sebab-akibat adalah prinsip interelasi). Pernyataan 3 Benar (difusi penyakit dipengaruhi kepadatan dan jaringan mobilitas ruang). Pernyataan 4 Salah (peta justru instrumen utama pendekatan keruangan)."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena kualitas lahan sawah dapat dideteksi langsung dari indeks vegetasi (NDVI/NIR), keseragaman petakan, serta tekstur permukaan tanaman."
   },
   {
-    number: 25,
-    type: "bs",
-    subMateri: "Pemetaan, Proyeksi, dan Garis Kontur",
-    question: "Evaluasilah kebenaran pernyataan-pernyataan berikut mengenai kaidah kartografi, proyeksi peta, dan interpretasi peta topografi!",
-    statements: [
+    "id": "GEO-25",
+    "no": 25,
+    "topic": "Evaluasi Kartografi, Azimuth, dan Garis Kontur",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan empat pernyataan mengenai sistem koordinat azimuth, generalisasi peta, dan pembacaan garis kontur, peserta didik dapat menentukan kebenaran setiap pernyataan.",
+    "stimulus": "<p>Ketelitian membaca simbol, garis kontur, dan arah azimuth menjadi syarat mutlak dalam penggunaan peta topografi maupun peta navigasi.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai kartografi dan pembacaan peta berikut!",
+    "statements": [
       {
-        text: "Proyeksi silinder normal sangat cocok digunakan untuk memetakan wilayah kutub karena distorsi luas di daerah lintang tinggi bernilai nol.",
-        answer: false
+        "text": "Sudut azimuth $225^\\circ$ menunjukkan arah Barat Daya yang terletak pada Kuadran III bidang Kartesius dengan nilai koordinat $x$ negatif dan $y$ negatif.",
+        "answer": true
       },
       {
-        text: "Pada peta topografi berskala 1 : 100.000, besar interval kontur (CI) standar yang digunakan adalah 50 meter.",
-        answer: true
+        "text": "Garis kontur yang digambarkan sangat rapat pada peta topografi menunjukkan wilayah dataran rendah landai yang aman untuk landasan pacu pesawat.",
+        "answer": false
       },
       {
-        text: "Simbol garis pada peta tematik digunakan untuk merepresentasikan fenomena memanjang seperti jaringan sungai, jalan raya, dan batas administrasi.",
-        answer: true
+        "text": "Menarik batas wilayah mengikuti garis punggung bukit (<em>watershed divide</em>) membantu meminimalkan jumlah garis kontur yang terpotong.",
+        "answer": true
       },
       {
-        text: "Semakin jarang jarak antargaris kontur pada suatu wilayah, semakin terjal dan curam kemiringan lereng wilayah tersebut.",
-        answer: false
+        "text": "Generalisasi berlebihan pada peta navigasi laut sangat berbahaya karena dapat menghilangkan simbol pulau kecil dan karang dangkal.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Salah (proyeksi silinder normal cocok untuk wilayah ekuator/tropis; wilayah kutub cocok menggunakan proyeksi azimutal/zenital). Pernyataan 2 Benar (CI = 1/2000 × 100.000 = 50 m). Pernyataan 3 Benar. Pernyataan 4 Salah (kontur jarang menandakan lereng landai)."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah karena garis kontur yang rapat justru menandakan lereng yang sangat curam/terjal."
   },
   {
-    number: 26,
-    type: "bs",
-    subMateri: "Sistem Penginderaan Jauh",
-    question: "Tentukan kebenaran setiap pernyataan berikut terkait komponen dan mekanisme kerja penginderaan jauh!",
-    statements: [
+    "id": "GEO-26",
+    "no": 26,
+    "topic": "Evaluasi Struktur Interior Bumi dan Tektonik Lempeng",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan empat pernyataan mengenai perlapisan Bumi, kerak benua/samudra, dan pergerakan lempeng, peserta didik dapat menentukan kebenaran setiap pernyataan.",
+    "stimulus": "<p>Dinamika litosfer dikendalikan oleh interaksi antara lapisan kerak Bumi yang kaku dengan lapisan astenosfer yang plastis di bawahnya.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai struktur Bumi dan tektonik lempeng berikut!",
+    "statements": [
       {
-        text: "Sensor radar (SAR) termasuk sistem penginderaan jauh aktif yang mampu menembus tutupan awan tebal dan merekam permukaan Bumi pada malam hari.",
-        answer: true
+        "text": "Diskontinuitas Mohorovicic (Moho) merupakan bidang batas antara kerak Bumi dan mantel atas di mana kecepatan rambat gelombang seismik meningkat tajam.",
+        "answer": true
       },
       {
-        text: "Unsur asosiasi dalam interpretasi citra digunakan saat mengenali stasiun kereta api melalui keterkaitannya dengan jalur rel yang bercabang banyak.",
-        answer: true
+        "text": "Kerak samudra tersusun atas batuan basalt (SiMa) yang lebih tipis namun memiliki massa jenis lebih besar daripada kerak benua yang tersusun atas batuan granit (SiAl).",
+        "answer": true
       },
       {
-        text: "Jendela atmosfer (atmospheric window) adalah bagian spektrum elektromagnetik yang seluruh energinya diserap habis oleh gas rumah kaca sehingga tidak mencapai Bumi.",
-        answer: false
+        "text": "Tumbukan antara dua lempeng samudra tidak pernah membentuk palung laut maupun busur kepulauan vulkanik.",
+        "answer": false
       },
       {
-        text: "Resolusi spasial menunjukkan seberapa sering satelit melewati dan merekam kembali lokasi yang sama di permukaan Bumi dalam satuan hari.",
-        answer: false
+        "text": "Wilayah berbatuan cadas yang kaku dan getas di zona sesar mudah mengalami rekahan mendadak dan runtuhan batu (<em>rockfall</em>) saat diguncang gempa kuat.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar (radar memancarkan gelombang mikro sendiri dan menembus awan). Pernyataan 2 Benar (asosiasi = keterkaitan objek dengan objek lain di sekitarnya). Pernyataan 3 Salah (jendela atmosfer adalah spektrum yang dapat lolos menembus atmosfer menuju permukaan Bumi). Pernyataan 4 Salah (frekuensi perekaman ulang adalah resolusi temporal, sedangkan resolusi spasial adalah ukuran objek terkecil/piksel yang dapat direkam)."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena konvergensi lempeng samudra dengan lempeng samudra membentuk palung laut dalam dan busur kepulauan vulkanik (seperti Kepulauan Mariana dan Jepang)."
   },
   {
-    number: 27,
-    type: "bs",
-    subMateri: "Sistem Informasi Geografis (SIG)",
-    question: "Analisislah kebenaran pernyataan berikut mengenai pengelolaan data dan analisis dalam Sistem Informasi Geografis (SIG)!",
-    statements: [
+    "id": "GEO-27",
+    "no": 27,
+    "topic": "Evaluasi Geologi Sumber Daya Energi dan Kontinental",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan empat pernyataan mengenai jebakan hidrokarbon dan evolusi benua purba, peserta didik dapat menentukan kebenaran setiap pernyataan.",
+    "stimulus": "<p>Pemahaman sejarah geologi benua dan struktur lipatan batuan sedimen membantu ahli kebumian memetakan persebaran sumber daya energi fosil.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai geologi sumber daya energi dan evolusi benua berikut!",
+    "statements": [
       {
-        text: "Model data raster merepresentasikan permukaan Bumi dalam bentuk susunan sel grid (piksel) yang sangat efektif untuk memodelkan fenomena kontinu seperti elevasi dan suhu.",
-        answer: true
+        "text": "Pada struktur jebakan minyak bumi berbentuk antiklin tertutup, gas alam selalu berada di bagian puncak kubah di atas lapisan minyak bumi dan air formasi.",
+        "answer": true
       },
       {
-        text: "Model data vektor menyimpan informasi geografis secara eksklusif dalam bentuk matriks piksel tanpa menggunakan titik, garis, maupun poligon.",
-        answer: false
+        "text": "Anak benua India dan Jazirah Arab pada awalnya merupakan bagian dari superbenua selatan Gondwana sebelum bergerak ke utara menumbuk Eurasia.",
+        "answer": true
       },
       {
-        text: "Teknologi modifikasi cuaca (penyemaian awan) hanya efektif dilakukan pada wilayah yang telah memiliki pertumbuhan awan kumulus jenuh uap air dengan arus udara naik aktif.",
-        answer: true
+        "text": "Air formasi di dalam batuan reservoir berada di lapisan paling atas di atas gas alam karena massa jenis air paling ringan.",
+        "answer": false
       },
       {
-        text: "Keunggulan utama SIG dibanding peta cetak konvensional adalah kemampuannya memperbarui basis data spasial dan memodelkan berbagai skenario analisis secara cepat.",
-        answer: true
+        "text": "Pergerakan lempeng tektonik menghasilkan kenampakan morfologi linier berskala regional seperti deretan pegunungan lipatan, palung, dan lembah retakan.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Salah (data vektor menggunakan titik, garis, dan poligon, sedangkan matriks piksel adalah data raster). Pernyataan 3 Benar. Pernyataan 4 Benar."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena air formasi memiliki massa jenis paling berat sehingga selalu berada di lapisan paling bawah di bawah minyak dan gas."
   },
   {
-    number: 28,
-    type: "bs",
-    subMateri: "Metode Penelitian Geografi",
-    question: "Tentukan apakah pernyataan-pernyataan mengenai penelitian geografi berikut bernilai BENAR atau SALAH!",
-    statements: [
+    "id": "GEO-28",
+    "no": 28,
+    "topic": "Evaluasi Dinamika Hidrosfer dan Hidrogeologi",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan empat pernyataan mengenai arus pecah (rip current), intrusi air laut, dan amblesan tanah, peserta didik dapat menentukan kebenaran setiap pernyataan.",
+    "stimulus": "<p>Interaksi antara dinamika perairan laut dan eksploitasi air tanah di daratan memengaruhi tingkat kerawanan wilayah pesisir dan perkotaan.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai dinamika hidrosfer dan hidrogeologi berikut!",
+    "statements": [
       {
-        text: "Penelitian geografi tidak memerlukan batasan wilayah kajian karena seluruh fenomena di permukaan Bumi harus diteliti secara serentak dalam satu laporan.",
-        answer: false
+        "text": "Jalur <em>rip current</em> di pantai ditandai oleh celah air tampak tenang di antara deretan ombak pecah dengan aliran keruh berbusa yang bergerak cepat menuju laut lepas.",
+        "answer": true
       },
       {
-        text: "Pertanyaan 5W + 1H dalam penelitian geografi selalu diarahkan untuk mengungkap lokasi (where), pola persebaran, serta keterkaitan antarfenomena di ruang tersebut.",
-        answer: true
+        "text": "Apabila terjebak dalam tarikan <em>rip current</em>, perenang harus berenang melawan arus langsung menuju pantai sekuat tenaga.",
+        "answer": false
       },
       {
-        text: "Penggunaan kuesioner (angket) hanya boleh dilakukan untuk mengukur suhu udara dan kecepatan angin di stasiun meteorologi.",
-        answer: false
+        "text": "Penyedotan air tanah dalam secara berlebihan pada musim kemarau panjang memperparah intrusi air laut di wilayah pesisir serta memicu amblesan tanah (<em>land subsidence</em>).",
+        "answer": true
       },
       {
-        text: "Validasi lapangan (ground check) diperlukan untuk mencocokkan hasil interpretasi citra satelit dengan kondisi objek sebenarnya di permukaan Bumi.",
-        answer: true
+        "text": "Pembuatan sumur resapan dan pembatasan pengambilan air tanah dalam membantu menjaga tekanan hidrostatis akuifer tawar.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Salah (pembatasan ruang/wilayah kajian wajib dilakukan agar penelitian fokus). Pernyataan 2 Benar. Pernyataan 3 Salah (kuesioner digunakan untuk menggali data sosial dari responden manusia, bukan instrumen meteorologi). Pernyataan 4 Benar."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah karena berenang melawan arus <em>rip current</em> akan menguras tenaga; cara menyelamatkan diri adalah berenang menyamping sejajar garis pantai keluar dari jalur arus sempit tersebut."
   },
   {
-    number: 29,
-    type: "bs",
-    subMateri: "Dinamika Litosfer dan Tektonik",
-    question: "Evaluasilah kebenaran pernyataan berikut mengenai dinamika litosfer dan pergerakan lempeng tektonik!",
-    statements: [
+    "id": "GEO-29",
+    "no": 29,
+    "topic": "Evaluasi Dinamika Atmosfer, Iklim, dan Astronomi Dasar",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan empat pernyataan mengenai pembentukan gurun, modifikasi cuaca, dan struktur galaksi, peserta didik dapat menentukan kebenaran setiap pernyataan.",
+    "stimulus": "<p>Fenomena atmosfer seperti distribusi curah hujan dan efek bayangan hujan menentukan persebaran bioma kering maupun basah di permukaan Bumi.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai dinamika atmosfer dan astronomi berikut!",
+    "statements": [
       {
-        text: "Pergerakan dua lempeng tektonik yang saling menjauh (divergen) di dasar samudra membentuk tanggul dasar samudra (mid-ocean ridge).",
-        answer: true
+        "text": "Efek bayangan hujan di balik pegunungan tinggi menghalangi suplai uap air sehingga menciptakan wilayah kering dengan curah hujan di bawah $250\\text{ mm/tahun}$ yang berkembang menjadi gurun.",
+        "answer": true
       },
       {
-        text: "Intrusi magma dapat menimbulkan dampak paling berbahaya apabila menembus lapisan batuan dangkal yang kaya air tanah di bawah wilayah berpenduduk padat karena berpotensi memicu letusan freatomagmatik.",
-        answer: true
+        "text": "Penyemaian awan dalam Teknologi Modifikasi Cuaca (TMC) hanya efektif dilakukan pada awan kumulus yang sudah jenuh uap air dan memiliki arus udara naik aktif.",
+        "answer": true
       },
       {
-        text: "Batas lempeng transform yang saling berpapasan mendatar selalu menghasilkan deretan gunung api strato raksasa di sepanjang garis sesarnya.",
-        answer: false
+        "text": "Lubang hitam supermasif Sagittarius A* di pusat Galaksi Bima Sakti baru terbentuk pada abad ke-20 akibat tabrakan komet di tata surya.",
+        "answer": false
       },
       {
-        text: "Efek bayangan hujan (orografis) di balik pegunungan tinggi dapat menciptakan zona defisit air ekstrem yang memicu terbentuknya ekosistem gurun.",
-        answer: true
+        "text": "Sabuk gurun subtropis dunia umumnya terbentuk di sekitar lintang $20^\\circ\\text{--}30^\\circ$ LU/LS akibat zona tekanan tinggi udara kering yang turun (subsiden).",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Benar. Pernyataan 3 Salah (batas transform menghasilkan sesar geser mendatar dan gempa dangkal tanpa pembentukan gunung api besar). Pernyataan 4 Benar."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena lubang hitam supermasif Sagittarius A* di pusat Galaksi Bima Sakti telah terbentuk sejak awal evolusi galaksi miliaran tahun lalu."
   },
   {
-    number: 30,
-    type: "bs",
-    subMateri: "Kebencanaan Geosfer dan Tata Ruang",
-    question: "Tentukan apakah pernyataan berikut mengenai dampak perubahan lahan, sumber daya, dan tata ruang bernilai BENAR atau SALAH!",
-    statements: [
+    "id": "GEO-30",
+    "no": 30,
+    "topic": "Evaluasi Geografi Manusia, Tata Ruang, dan Mitigasi",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan empat pernyataan mengenai tata ruang pesisir, transportasi hemat energi, dan geografi kesehatan, peserta didik dapat menentukan kebenaran setiap pernyataan.",
+    "stimulus": "<p>Pendekatan keruangan dan kewilayahan dalam geografi manusia memberikan solusi nyata dalam penataan kota hemat energi, pengendalian wabah, dan mitigasi bencana.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai geografi manusia dan tata ruang berikut!",
+    "statements": [
       {
-        text: "Ekspansi perkebunan monokultur skala besar dengan membakar lahan gambut berdampak pada hilangnya keanekaragaman hayati serta meningkatnya emisi karbon.",
-        answer: true
+        "text": "Penataan rumah pesisir dengan pola menyebar mundur dari sempadan pantai serta dilengkapi koridor evakuasi tegak lurus pantai meminimalkan jumlah korban jiwa saat tsunami.",
+        "answer": true
       },
       {
-        text: "Penerapan konsep kota kompak berbasis transit massal (Transit-Oriented Development) justru meningkatkan pemborosan BBM karena memperpanjang jarak perjalanan harian warga.",
-        answer: false
+        "text": "Pengembangan kota kompak berorientasi transit (TOD) dan angkutan massal berbasis rel/listrik mampu menekan pemborosan BBM secara signifikan.",
+        "answer": true
       },
       {
-        text: "Selang waktu pengamatan minimal 5 hingga 10 tahun pada dua citra satelit umumnya dibutuhkan untuk melihat perubahan tata guna lahan perkotaan secara jelas.",
-        answer: true
+        "text": "Wabah penyakit menular paling lambat menyebar di kota metropolitan berpenduduk sangat padat yang memiliki bandara dan stasiun transit internasional.",
+        "answer": false
       },
       {
-        text: "Penyedotan air tanah dalam secara berlebihan di wilayah pesisir pada musim kemarau dapat mencegah masuknya air asin ke dalam akuifer tawar.",
-        answer: false
+        "text": "Kemampuan membaca tanda awal bahaya alam dan mengetahui jalur evakuasi merupakan faktor kunci keselamatan individu sebelum tim penyelamat tiba di lokasi bencana.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Salah (TOD justru mendekatkan hunian ke angkutan massal sehingga memangkas konsumsi BBM). Pernyataan 3 Benar. Pernyataan 4 Salah (over-pumping air tanah justru menurunkan muka air tawar dan memicu intrusi air laut)."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena kepadatan tinggi dan simpul transit internasional justru mempercepat penyebaran wabah penyakit menular."
   }
 ];
 
 /* ==========================================================================
-   BANK SOAL SOSIOLOGI KELAS X (30 SOAL: 15 PG, 8 PGK, 7 B-S)
+   SOSIOLOGI KELAS X (SOS — 30 SOAL: 15 PG, 8 PGK, 7 B-S)
+   Sesuai Kisi-Kisi Resmi AAS Ganjil MAN 2 Kota Kediri 2026/2027
    ========================================================================== */
 window.QUIZ_BANK.SOS = [
+  // ================= PILIHAN GANDA (1 - 15) =================
   {
-    number: 1,
-    type: "pg",
-    subMateri: "Objek Kajian Sosiologi",
-    question: "Sosiologi mengkaji masyarakat beserta seluruh proses hubungan timbal balik antarmanusia di dalamnya. Dalam kajian ilmiah sosiologi, gejala sosial seperti kerja sama gotong royong, persaingan antarkelompok, dan perubahan norma keluarga merupakan wujud dari ....",
-    options: [
-      "Objek material geografi",
-      "Objek kajian sosiologi dalam masyarakat",
-      "Objek formal ilmu psikologi klinis",
-      "Fenomena biologis individu semata",
-      "Kajian normatif hukum pidana"
+    "id": "SOS-1",
+    "no": 1,
+    "topic": "Objek Kajian Sosiologi",
+    "level": "C1",
+    "type": "PG",
+    "indicator": "Mengidentifikasi objek kajian sosiologi dalam masyarakat.",
+    "stimulus": "<p>Sebagai ilmu pengetahuan yang mempelajari kehidupan bersama manusia, sosiologi memusatkan perhatian pada pola hubungan timbal balik antarindividu, antarkelompok, serta proses sosial yang lahir dari interaksi di dalam masyarakat.</p>",
+    "question": "Objek utama kajian ilmu sosiologi dalam kehidupan bersama tersebut adalah ....",
+    "options": [
+      "Struktur anatomi otak manusia dan mekanisme saraf motorik individu",
+      "Masyarakat beserta hubungan timbal balik antarmanusia dan proses interaksi yang timbul darinya",
+      "Persebaran flora dan fauna purba pada lapisan batuan sedimen",
+      "Mekanisme pembentukan harga keseimbangan barang dan jasa di pasar modal",
+      "Proses reaksi kimiawi yang terjadi pada pencemaran limbah industri"
     ],
-    answer: 1,
-    explanation: "Objek kajian sosiologi adalah masyarakat dan hubungan sosial timbal balik antarindividu, antarkelompok, serta proses-proses sosial yang lahir dari interaksi tersebut."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Objek kajian sosiologi adalah <strong>masyarakat</strong> yang dilihat dari sudut hubungan antarmanusia (interaksi sosial) serta proses-proses sosial yang timbul dari hubungan tersebut."
   },
   {
-    number: 2,
-    type: "pg",
-    subMateri: "Identitas Diri dan Sosial",
-    question: "Algoritma media sosial cenderung menyajikan konten yang seragam dengan minat dan pandangan penggunanya sehingga membentuk ruang gema (echo chamber). Akibatnya, sekelompok remaja menjadi mudah melabeli kelompok lain di luar lingkarannya sebagai pihak yang keliru dan sulit diajak berdialog. Dampak sosiologis dari fenomena pembentukan identitas tersebut adalah ....",
-    options: [
-      "Terciptanya integrasi sosial yang merata di seluruh lapisan masyarakat digital",
-      "Hilangnya seluruh perbedaan budaya lokal di lingkungan sekolah",
-      "Menguatnya polarisasi sosial dan sikap etnosentrisme/fanatisme kelompok (in-group vs out-group)",
-      "Meningkatnya mobilitas sosial vertikal secara otomatis bagi seluruh pengguna media sosial",
-      "Berkurangnya kebutuhan individu terhadap interaksi sosial di dunia nyata"
+    "id": "SOS-2",
+    "no": 2,
+    "topic": "Dampak Identitas Diri dan Sosial di Masyarakat",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan studi kasus mengenai identitas di masyarakat, peserta didik dapat menganalisis dampak dari fenomena tersebut.",
+    "stimulus": "<p>Di sebuah lingkungan perumahan majemuk, warga membentuk komunitas hobi bersepeda lintas usia dan profesi. Namun di sisi lain, muncul kelompok warga tertentu yang menganggap identitas kelompok asalnya paling unggul sehingga enggan berbaur dan kerap merendahkan kelompok warga pendatang.</p>",
+    "question": "Berdasarkan studi kasus tersebut, analisis yang paling tepat mengenai dampak penguatan identitas sosial di masyarakat adalah ....",
+    "options": [
+      "Identitas sosial selalu menimbulkan perpecahan sosial tanpa pernah menghasilkan solidaritas kelompok",
+      "Identitas sosial hanya terbentuk melalui garis keturunan biologis dan tidak dapat berubah sepanjang hidup",
+      "Identitas sosial dapat mempererat solidaritas internal (<em>in-group</em>), tetapi jika disertai etnosentrisme berlebihan berpotensi memicu eksklusivisme dan konflik antarkelompok (<em>out-group</em>)",
+      "Perbedaan identitas sosial otomatis menghilangkan seluruh norma dan nilai yang berlaku di masyarakat",
+      "Komunitas hobi tidak termasuk bentuk identitas sosial karena tidak memiliki ikatan darah"
     ],
-    answer: 2,
-    explanation: "Ruang gema mempersempit paparan keragaman sudut pandang sehingga memperkuat identitas kelompok dalam (in-group) secara berlebihan dan memicu prasangka serta polarisasi terhadap kelompok luar (out-group)."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Identitas sosial memiliki dua sisi dampak: memperkuat kohesi/solidaritas dalam kelompok (<em>in-group solidarity</em>), namun apabila disikapi secara eksklusif dan etnosentris akan melahirkan prasangka dan segregasi sosial terhadap kelompok luar."
   },
   {
-    number: 3,
-    type: "pg",
-    subMateri: "Ciri-Ciri Sosiologi",
-    question: "Seorang sosiolog meneliti fenomena meningkatnya angka putus sekolah di kawasan pinggiran kota dengan mengumpulkan data observasi lapangan dan wawancara secara objektif, tanpa memberikan penilaian moral bahwa warga setempat malas atau tidak bermoral. Praktik penelitian tersebut mencerminkan ciri sosiologi sebagai ilmu pengetahuan yang bersifat ....",
-    options: [
-      "Empiris dan non-etis",
+    "id": "SOS-3",
+    "no": 3,
+    "topic": "Ciri-Ciri Sosiologi sebagai Ilmu Pengetahuan",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan pernyataan fenomena sosial, peserta didik menjelaskan sosiologi sebagai ilmu pengetahuan.",
+    "stimulus": "<p>Dalam menyusun laporan penelitian mengenai fenomena perundungan siber (<em>cyberbullying</em>) di kalangan remaja, seorang sosiolog tidak menghakimi perilaku pelaku sebagai tindakan 'jahat' atau 'baik', melainkan menjelaskan faktor penyebab, pola interaksi, dan dampaknya berdasarkan data wawancara serta observasi lapangan.</p>",
+    "question": "Ciri utama sosiologi sebagai ilmu pengetahuan yang tercermin dalam sikap penelitian tersebut adalah ....",
+    "options": [
       "Spekulatif dan normatif",
-      "Kumulatif dan subjektif",
+      "Empiris dan non-etis",
       "Teoretis dan dogmatis",
-      "Preskriptif dan menghakimi"
+      "Kumulatif dan mistis",
+      "Subjektif dan preskriptif"
     ],
-    answer: 0,
-    explanation: "Sosiologi bersifat empiris (didasarkan pada observasi kenyataan lapangan, bukan spekulasi) dan non-etis (tidak mempersoalkan baik-buruk moral suatu fakta, melainkan menjelaskan penyebabnya secara analitis)."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Mengandalkan data observasi/wawancara nyata mencerminkan ciri <strong>empiris</strong>, sedangkan tidak menghakimi baik-buruknya suatu fakta sosial melainkan menjelaskan penyebabnya secara analitis mencerminkan ciri <strong>non-etis</strong>."
   },
   {
-    number: 4,
-    type: "pg",
-    subMateri: "Peran Sosiologi",
-    question: "Pemerintah daerah menggandeng seorang sosiolog untuk menganalisis dampak sosial rencana relokasi pedagang kaki lima ke pasar terpadu serta merumuskan skema pendampingan agar tidak memicu penolakan warga. Dalam ilustrasi kasus tersebut, sosiolog menjalankan perannya sebagai ....",
-    options: [
-      "Guru atau pendidik di sekolah",
-      "Hakim pemutus sengketa hukum",
-      "Konsultan kebijakan",
-      "Pelaku usaha komersial",
-      "Teknisi infrastruktur bangunan"
+    "id": "SOS-4",
+    "no": 4,
+    "topic": "Peran Sosiologi dalam Masyarakat",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi kasus, peserta didik menentukan peran sosiologi.",
+    "stimulus": "<p>Pemerintah daerah menggandeng tim sosiolog untuk memetakan struktur sosial warga, pola mata pencaharian, serta potensi penolakan masyarakat sebelum menetapkan lokasi pembangunan kawasan industri baru agar program berjalan tepat sasaran dan minim gesekan sosial.</p>",
+    "question": "Peran sosiolog yang dijalankan dalam ilustrasi kasus tersebut adalah sebagai ....",
+    "options": [
+      "Pendidik dan pengajar ilmu sosial di sekolah menengah",
+      "Teknisi mesin konstruksi dan perancang arsitektur pabrik",
+      "Peneliti pembuat Undang-Undang Dasar negara",
+      "Konsultan kebijakan dan perencana pembangunan sosial",
+      "Hakim pemutus sengketa perdata di pengadilan negeri"
     ],
-    answer: 2,
-    explanation: "Sosiolog sebagai konsultan kebijakan berperan membantu memprediksi dampak sosial suatu program/kebijakan publik dan memberikan rekomendasi solusi berbasis data sosial."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> Sosiolog berperan sebagai <strong>konsultan kebijakan dan perencana pembangunan</strong> ketika memberikan analisis sosial serta rekomendasi dampak sebelum suatu program atau kebijakan publik dilaksanakan."
   },
   {
-    number: 5,
-    type: "pg",
-    subMateri: "Syarat Interaksi Sosial",
-    question: "Raka mengirimkan pesan panjang berisi ajakan kerja kelompok melalui aplikasi pesan instan kepada teman barunya yang berasal dari luar negeri menggunakan bahasa daerah Kediri. Temannya hanya membaca pesan tersebut tanpa membalas karena sama sekali tidak memahami maksud bahasanya. Berdasarkan analisis syarat interaksi sosial, peristiwa tersebut belum memenuhi syarat interaksi sosial yang utuh karena ....",
-    options: [
-      "Tidak terjadi kontak sosial sekunder karena menggunakan perangkat telepon pintar",
-      "Kontak sosial telah terjadi, tetapi komunikasi gagal karena simbol bahasa tidak dipahami bersama",
-      "Interaksi sosial hanya dapat berlangsung apabila kedua pelaku bertatap muka secara fisik",
-      "Pesan tertulis tidak dapat dikategorikan sebagai bentuk kontak sosial dalam sosiologi",
-      "Syarat interaksi sosial menuntut adanya kesamaan kewarganegaraan antarpelaku"
+    "id": "SOS-5",
+    "no": 5,
+    "topic": "Syarat Terjadinya Interaksi Sosial",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi, peserta didik dapat menganalisis syarat interaksi sosial.",
+    "stimulus": "<p>Ardi mengirimkan pesan suara melalui aplikasi percakapan kepada gurunya untuk menanyakan jadwal pengumpulan tugas akhir. Beberapa menit kemudian, gurunya membalas pesan tersebut dengan memberikan jadwal resmi beserta panduan pengerjaannya.</p>",
+    "question": "Berdasarkan ilustrasi tersebut, analisis yang tepat mengenai terpenuhinya syarat interaksi sosial adalah ....",
+    "options": [
+      "Belum terjadi interaksi sosial karena kedua pihak tidak bertemu dan bersentuhan fisik secara langsung",
+      "Hanya terpenuhi syarat kontak sosial primer tanpa adanya proses komunikasi dua arah",
+      "Telah terjadi interaksi sosial karena terpenuhi kontak sosial sekunder tidak langsung melalui media digital serta komunikasi timbal balik yang dipahami kedua belah pihak",
+      "Interaksi sosial gagal berlangsung karena pesan dikirim menggunakan media perantara elektronik",
+      "Peristiwa tersebut hanya merupakan tindakan sosial sepihak tanpa adanya respons balik"
     ],
-    answer: 1,
-    explanation: "Syarat interaksi sosial ada dua: kontak sosial dan komunikasi. Pengiriman pesan sudah membentuk kontak sosial sekunder tidak langsung, tetapi komunikasi belum tercapai karena tidak ada kesamaan pemahaman makna atas pesan yang disampaikan."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Interaksi sosial mensyaratkan dua hal: <strong>kontak sosial</strong> (dapat berupa kontak sekunder tidak langsung lewat gawai) dan <strong>komunikasi</strong> (penyampaian pesan yang ditafsirkan dan direspons balik oleh lawan bicara)."
   },
   {
-    number: 6,
-    type: "pg",
-    subMateri: "Perolehan Status",
-    question: "Perhatikan pernyataan mengenai kedudukan seseorang dalam masyarakat berikut: (1) Raden Mas Suryo menyandang gelar kebangsawanan sejak lahir; (2) dr. Nabila meraih gelar dokter setelah menempuh pendidikan kedokteran dan uji kompetensi; (3) Pak Harjo dianugerahi gelar tokoh pelestari lingkungan oleh pemerintah daerah atas jasanya menghijaukan lahan kritis. Klasifikasi cara perolehan status ketiganya secara berurutan adalah ....",
-    options: [
-      "Achieved status, ascribed status, dan assigned status",
-      "Assigned status, achieved status, dan ascribed status",
-      "Ascribed status, assigned status, dan achieved status",
-      "Ascribed status, achieved status, dan assigned status",
-      "Achieved status, assigned status, dan ascribed status"
+    "id": "SOS-6",
+    "no": 6,
+    "topic": "Cara Perolehan Status Sosial",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan pernyataan, peserta didik dapat mengklasifikasikan perolehan status.",
+    "stimulus": "<p>Setelah menempuh pendidikan kedokteran selama bertahun-tahun dan lulus uji kompetensi nasional, dr. Farhan resmi menyandang gelar dokter spesialis bedah di rumah sakit umum daerah.</p>",
+    "question": "Kedudukan (status) sosial yang diperoleh dr. Farhan berdasarkan cara perolehannya diklasifikasikan sebagai ....",
+    "options": [
+      "<em>Ascribed status</em>",
+      "<em>Assigned status</em>",
+      "<em>Achieved status</em>",
+      "<em>Inherent status</em>",
+      "<em>Symbolic status</em>"
     ],
-    answer: 3,
-    explanation: "Ascribed status diperoleh otomatis sejak lahir/keturunan (gelar bangsawan); achieved status diraih melalui usaha dan pendidikan (gelar dokter); assigned status diberikan oleh masyarakat/negara sebagai penghargaan atas jasa tertentu."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong><em>Achieved status</em></strong> adalah kedudukan yang dicapai seseorang melalui usaha, kerja keras, dan kualifikasi yang disengaja (seperti menempuh pendidikan dokter). <em>Ascribed status</em> diperoleh sejak lahir, sedangkan <em>assigned status</em> diberikan karena jasa tertentu."
   },
   {
-    number: 7,
-    type: "pg",
-    subMateri: "Sejarah Munculnya Sosiologi (Revolusi Prancis dan Industri)",
-    question: "Lahirnya sosiologi sebagai ilmu pengetahuan modern pada abad ke-19 di Eropa tidak terlepas dari guncangan besar akibat Revolusi Prancis dan Revolusi Industri. Faktor utama yang mendorong para pemikir seperti Auguste Comte merumuskan ilmu sosiologi pada masa itu adalah ....",
-    options: [
-      "Runtuhnya tatanan feodal lama serta munculnya kesenjangan kelas pekerja dan krisis keteraturan sosial",
-      "Kebutuhan kerajaan Eropa untuk memetakan jalur pelayaran rempah-rempah menuju Asia Tenggara",
-      "Penemuan teknologi komputer dan internet yang mengubah pola komunikasi masyarakat pedesaan",
-      "Keinginan menggantikan seluruh ilmu alam seperti fisika dan kimia dengan filsafat spekulatif",
-      "Hilangnya seluruh lembaga keagamaan dan sistem perdagangan di benua Eropa"
+    "id": "SOS-7",
+    "no": 7,
+    "topic": "Latar Belakang Munculnya Ilmu Sosiologi",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan pemahaman konsep, peserta didik dapat menganalisis munculnya ilmu sosiologi.",
+    "stimulus": "<p>Pada akhir abad ke-18 hingga abad ke-19, Eropa mengalami guncangan sosial besar akibat Revolusi Prancis dan Revolusi Industri. Runtuhnya sistem feodalisme monarki, urbanisasi massal ke kota-kota industri, kemiskinan buruh, dan meningkatnya kriminalitas membuat para pemikir menyadari perlunya ilmu khusus yang mengkaji keteraturan dan perubahan masyarakat secara ilmiah.</p>",
+    "question": "Analisis yang paling tepat mengenai hubungan antara Revolusi Prancis serta Revolusi Industri dengan lahirnya ilmu sosiologi adalah ....",
+    "options": [
+      "Kedua revolusi tersebut menciptakan stabilitas sosial sempurna sehingga masyarakat membutuhkan ilmu untuk merayakan kemakmuran",
+      "Perubahan struktur kekuasaan, ekonomi, dan tatanan nilai yang sangat cepat menimbulkan disorganisasi sosial yang tidak lagi cukup dijelaskan oleh filsafat spekulatif semata",
+      "Revolusi Industri menghapus seluruh perbedaan kelas sosial sehingga sosiologi lahir untuk mengembalikan sistem kerajaan",
+      "Sosiologi lahir semata-mata untuk menggantikan ilmu fisika dan kimia dalam merancang mesin pabrik uap",
+      "Revolusi Prancis membatasi kebebasan berpikir ilmiah sehingga memaksa ilmuwan menciptakan ilmu tersembunyi"
     ],
-    answer: 0,
-    explanation: "Revolusi Prancis meruntuhkan sistem monarki-feodal dan Revolusi Industri memicu urbanisasi massal, kemiskinan buruh, serta konflik sosial baru, sehingga dibutuhkan ilmu khusus yang mengkaji keteraturan dan perubahan masyarakat."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Revolusi Prancis (perubahan politik/nilai) dan Revolusi Industri (perubahan ekonomi/urbanisasi/konflik buruh-majikan) memicu pergolakan dan krisis sosial mendalam yang mendorong Auguste Comte merumuskan sosiologi sebagai ilmu positif tentang masyarakat."
   },
   {
-    number: 8,
-    type: "pg",
-    subMateri: "Tindakan Sosial",
-    question: "Setiap pagi sebelum berangkat sekolah, Zahra menyisihkan sebagian uang sakunya untuk dimasukkan ke kotak infak masjid madrasah karena meyakini bahwa bersedekah merupakan perintah agama dan wujud ketakwaan, tanpa mengharapkan pujian dari teman-temannya. Menurut klasifikasi Max Weber, tindakan Zahra termasuk jenis ....",
-    options: [
-      "Tindakan rasional instrumental (zweckrational)",
-      "Tindakan rasional berorientasi nilai (wertrational)",
-      "Tindakan afektif (affectual action)",
-      "Tindakan tradisional (traditional action)",
-      "Tindakan irasional impulsif"
+    "id": "SOS-8",
+    "no": 8,
+    "topic": "Jenis-Jenis Tindakan Sosial Max Weber",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan kasus, peserta didik dapat menentukan jenis tindakan sosial.",
+    "stimulus": "<p>Menjelang ujian seleksi olimpiade sains, Rafa menyusun jadwal belajar terstruktur, memilih buku referensi paling relevan, serta mengerjakan latihan soal secara rutin karena mempertimbangkan kesesuaian antara sarana belajar dengan target kelulusan yang ingin dicapainya.</p>",
+    "question": "Berdasarkan tipologi tindakan sosial menurut Max Weber, perilaku Rafa tersebut termasuk kategori ....",
+    "options": [
+      "Tindakan tradisional",
+      "Tindakan afektif",
+      "Tindakan rasional berorientasi nilai (<em>wertrational</em>)",
+      "Tindakan rasional instrumental (<em>zweckrational</em>)",
+      "Tindakan irasional spontan"
     ],
-    answer: 1,
-    explanation: "Tindakan rasional berorientasi nilai (wertrational) dilakukan berdasarkan keyakinan sadar terhadap nilai-nilai luhur (agama, etika, moral) sebagai tujuan utama tanpa memperhitungkan untung-rugi materi."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Tindakan rasional instrumental (<em>zweckrational</em>)</strong> dilakukan dengan perhitungan matang mengenai efisiensi cara/sarana terbaik untuk mencapai tujuan praktis yang telah ditetapkan secara sadar."
   },
   {
-    number: 9,
-    type: "pg",
-    subMateri: "Bentuk Interaksi Sosial Asosiatif",
-    question: "Arsitektur Masjid Menara Kudus memadukan struktur menara bergaya candi Hindu-Jawa dengan fungsi masjid sebagai tempat ibadah umat Islam tanpa menghilangkan unsur kepribadian asli dari kedua kebudayaan tersebut. Bentuk interaksi sosial asosiatif yang tercermin pada fenomena tersebut adalah ....",
-    options: [
-      "Asimilasi",
-      "Kooptasi",
-      "Akulturasi",
-      "Kontravensi",
-      "Ajudikasi"
+    "id": "SOS-9",
+    "no": 9,
+    "topic": "Bentuk Interaksi Sosial Asosiatif",
+    "level": "C1",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi kasus, peserta didik menentukan bentuk interaksi pada peristiwa tersebut.",
+    "stimulus": "<p>Dua kelompok remaja karang taruna yang sempat berselisih paham mengenai jadwal penggunaan lapangan olahraga desa sepakat bertemu di balai desa dengan dimediasi oleh kepala dusun sebagai pihak ketiga yang netral untuk menghasilkan kesepakatan damai.</p>",
+    "question": "Bentuk interaksi sosial akomodatif yang berlangsung pada peristiwa tersebut adalah ....",
+    "options": [
+      "Arbitrase",
+      "Mediasi",
+      "Koersi",
+      "Ajudikasi",
+      "Stalemate"
     ],
-    answer: 2,
-    explanation: "Akulturasi adalah perpaduan dua unsur kebudayaan atau lebih yang menghasilkan bentuk budaya baru tanpa menghilangkan kepribadian asli masing-masing kebudayaan pembentuknya."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Mediasi</strong> adalah penyelesaian konflik menggunakan pihak ketiga yang netral sebagai penasihat/fasilitator tanpa memiliki wewenang mengambil keputusan yang mengikat kedua belah pihak (berbeda dengan arbitrase yang keputusannya mengikat)."
   },
   {
-    number: 10,
-    type: "pg",
-    subMateri: "Bentuk Interaksi Sosial Disosiatif",
-    question: "Dalam pemilihan ketua organisasi siswa, salah satu kubu tidak melakukan bentrokan terbuka, melainkan diam-diam menyebarkan rumor negatif, menghasut pemilih secara tersembunyi, dan menghambat penyebaran informasi kandidat lawan. Bentuk interaksi sosial disosiatif yang terjadi adalah ....",
-    options: [
-      "Persaingan sehat (competition)",
-      "Akomodasi mediasi",
-      "Koalisi strategis",
-      "Kontravensi (contravention)",
-      "Asimilasi struktural"
+    "id": "SOS-10",
+    "no": 10,
+    "topic": "Identifikasi Bentuk Interaksi Sosial Disosiatif",
+    "level": "C1",
+    "type": "PG",
+    "indicator": "Mengidentifikasi bentuk interaksi sosial di masyarakat.",
+    "stimulus": "<p>Dalam sebuah pemilihan ketua OSIS, dua pasangan calon bersaing secara sehat memaparkan visi, misi, dan program kerja di hadapan seluruh warga sekolah tanpa menjatuhkan maupun mencelakai pihak lawan.</p>",
+    "question": "Bentuk interaksi sosial yang ditunjukkan dalam kegiatan pemilihan ketua OSIS tersebut adalah ....",
+    "options": [
+      "Persaingan (<em>competition</em>)",
+      "Kontravensi (<em>contravention</em>)",
+      "Pertentangan atau konflik terbuka (<em>conflict</em>)",
+      "Asimilasi budaya (<em>assimilation</em>)",
+      "Kooptasi (<em>cooptation</em>)"
     ],
-    answer: 3,
-    explanation: "Kontravensi berada di antara persaingan dan konflik terbuka, ditandai oleh sikap menentang secara tersembunyi seperti fitnah, hasutan, penyebaran rumor, dan sabotase halus."
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Persaingan (<em>competition</em>)</strong> adalah proses sosial di mana individu atau kelompok berjuang memperebutkan tujuan yang terbatas secara sportif tanpa menggunakan ancaman maupun kekerasan."
   },
   {
-    number: 11,
-    type: "pg",
-    subMateri: "Pemikiran Tokoh Klasik Sosiologi",
-    question: "Sebuah laporan sosiologis menyoroti meningkatnya kerentanan depresi dan kasus bunuh diri di kota besar akibat melemahnya ikatan solidaritas keluarga serta memudarnya pegangan norma sosial bersama saat krisis ekonomi melanda (kondisi tanpa norma/anomie). Pemikiran tokoh sosiologi klasik yang paling tepat untuk menganalisis fenomena tersebut adalah ....",
-    options: [
-      "Karl Marx tentang pertentangan kelas antara pemilik modal dan kaum proletar",
-      "Émile Durkheim tentang fakta sosial, solidaritas sosial, dan gejala anomie dalam studi Suicide",
-      "Max Weber tentang metode pemahaman interpretatif (Verstehen) terhadap motif individu",
-      "Auguste Comte tentang tahap teologis dalam hukum tiga tahap perkembangan pemikiran",
-      "Herbert Spencer tentang evolusi organik masyarakat tanpa intervensi norma"
+    "id": "SOS-11",
+    "no": 11,
+    "topic": "Analisis Fenomena Menggunakan Pemikiran Tokoh Klasik Sosiologi",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan kutipan berita, peserta didik menganalisis fenomena tersebut menggunakan pemikiran tokoh sosiologi yang sesuai.",
+    "stimulus": "<p><em>Kutipan Berita:</em> \"Survei menunjukkan tingkat kepatuhan pengendara sepeda motor memakai helm di jalan protokol kota tetap tinggi bahkan ketika tidak ada polisi berjaga. Kebiasaan ini telah menjadi kesadaran kolektif dan aturan sosial yang menekan individu dari luar dirinya agar tunduk demi keselamatan bersama.\"</p>",
+    "question": "Fenomena sosial dalam kutipan berita tersebut paling tepat dianalisis menggunakan konsep pemikiran tokoh sosiologi klasik ....",
+    "options": [
+      "Karl Marx tentang pertentangan kelas borjuis dan proletar dalam penguasaan alat produksi",
+      "Max Weber tentang tindakan afektif yang didorong luapan emosi sesaat",
+      "Émile Durkheim tentang <strong>fakta sosial</strong> yang berada di luar individu dan memiliki daya paksa (<em>coercive power</em>) terhadap perilaku individu",
+      "Auguste Comte tentang tahap teologis di mana manusia menjelaskan fenomena lewat kekuatan gaib",
+      "Herbert Spencer tentang seleksi alamiah dalam evolusi organisme biologis"
     ],
-    answer: 1,
-    explanation: "Émile Durkheim dalam karya klasiknya Suicide menganalisis bahwa tingkat bunuh diri dipengaruhi oleh fakta sosial berupa tingkat integrasi dan regulasi sosial (termasuk kondisi anomie atau kekaburan norma)."
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Menurut <strong>Émile Durkheim</strong>, norma hukum dan kesadaran kolektif merupakan <strong>fakta sosial</strong>—kenyataan objektif di luar kesadaran individu yang memiliki daya paksa untuk mengatur cara bertindak warga masyarakat."
   },
   {
-    number: 12,
-    type: "pg",
-    subMateri: "Ragam Gejala dan Permasalahan Sosial",
-    question: "Maraknya kasus perundungan siber (cyberbullying) di kalangan pelajar tidak hanya merusak kesehatan mental korban, tetapi juga menciptakan iklim belajar yang tidak aman. Upaya pemecahan masalah sosial yang menggabungkan langkah preventif dan rehabilitatif secara tepat adalah ....",
-    options: [
-      "Mengadakan literasi etika digital berkala, membuka kanal aduan aman, serta memberikan konseling pemulihan bagi korban dan pembinaan perilaku pelaku",
-      "Melarang seluruh siswa menggunakan gawai seumur hidup tanpa memberikan edukasi literasi digital",
-      "Membiarkan kasus perundungan selesai sendiri di media sosial karena dianggap urusan pribadi siswa",
-      "Mengeluarkan korban dari sekolah agar tidak lagi menjadi sasaran perundungan teman-temannya",
-      "Menyebarkan identitas pelaku ke publik secara luas agar mendapat perundungan balasan"
+    "id": "SOS-12",
+    "no": 12,
+    "topic": "Solusi Mengatasi Permasalahan Sosial di Masyarakat",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Menerapkan solusi yang sesuai untuk mengatasi masalah sosial yang ada di masyarakat.",
+    "stimulus": "<p>Meningkatnya angka putus sekolah dan pengangguran usia muda di suatu kelurahan pinggiran kota dipicu oleh keterbatasan biaya pendidikan orang tua serta minimnya keterampilan kerja yang sesuai dengan kebutuhan industri lokal.</p>",
+    "question": "Penerapan solusi sosiologis yang paling komprehensif dan berkelanjutan untuk mengatasi masalah sosial tersebut adalah ....",
+    "options": [
+      "Memberikan bantuan uang tunai satu kali tanpa pendampingan keterampilan maupun akses pendidikan",
+      "Menyelenggarakan pelatihan vokasi berbasis kebutuhan industri lokal disertai program beasiswa pendidikan kesetaraan dan akses permodalan UMKM",
+      "Melarang remaja pinggiran kota melamar pekerjaan di kawasan industri pusat kota",
+      "Menyalahkan karakter malas para remaja tanpa memperbaiki akses pendidikan dan lapangan kerja",
+      "Merelokasi seluruh warga kelurahan ke daerah terpencil agar angka pengangguran kota terlihat turun"
     ],
-    answer: 0,
-    explanation: "Penanganan masalah sosial yang solutif memadukan pencegahan (edukasi literasi digital dan sistem pengaduan) serta rehabilitasi/pembinaan bagi korban maupun pelaku."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Masalah struktural berupa putus sekolah dan pengangguran membutuhkan solusi pemberdayaan jangka panjang melalui peningkatan kapasitas sumber daya manusia (pelatihan vokasi dan beasiswa) serta pembukaan akses ekonomi produktif."
   },
   {
-    number: 13,
-    type: "pg",
-    subMateri: "Ragam Gejala Sosial (Konsumerisme dan Flexing)",
-    question: "Fenomena pamer gaya hidup mewah (flexing) oleh pemengaruh (influencer) di media sosial mendorong sebagian pelajar memaksakan diri berutang demi membeli barang bermerek agar diakui pergaulannya. Jika dikritisi secara sosiologis, akar persoalan dari gejala sosial tersebut adalah ....",
-    options: [
-      "Meningkatnya daya beli masyarakat secara merata di seluruh lapisan ekonomi",
-      "Keberhasilan pendidikan karakter dalam menekan budaya materialisme remaja",
-      "Pergeseran orientasi nilai konsumsi dari fungsi guna menjadi simbol status sosial semu akibat konstruksi media",
-      "Berkurangnya variasi produk lokal di pasar tradisional Indonesia",
-      "Kewajiban hukum bagi setiap pelajar untuk mengikuti tren mode global"
+    "id": "SOS-13",
+    "no": 13,
+    "topic": "Kritik Terhadap Fenomena Gejala Sosial Digital",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan suatu studi kasus, peserta didik diminta untuk mengkritisi fenomena tersebut.",
+    "stimulus": "<p><em>Studi Kasus:</em> Tren pamer gaya hidup mewah (<em>flexing</em>) di media sosial oleh sejumlah pemengaruh (<em>influencer</em>) mendorong banyak remaja melakukan pinjaman daring ilegal demi membeli barang bermerek agar diakui dalam pergaulan sebayanya.</p>",
+    "question": "Kritik sosiologis yang paling tajam terhadap fenomena gejala sosial dalam studi kasus tersebut adalah ....",
+    "options": [
+      "Pinjaman daring ilegal merupakan solusi tepat untuk meningkatkan daya beli generasi muda secara instan",
+      "Konsumerisme simbolik yang dibangun melalui konstruksi citra semu di media sosial telah menggeser orientasi nilai dari kebutuhan fungsional menuju validasi status semu yang menjerumuskan remaja pada kerentanan ekonomi",
+      "Media sosial sepenuhnya bertanggung jawab sehingga seluruh akses internet bagi remaja harus ditutup permanen",
+      "Perilaku konsumtif remaja tidak berkaitan dengan tekanan konformitas kelompok sebaya maupun algoritma media",
+      "Membeli barang bermerek dengan berutang merupakan bentuk tindakan rasional instrumental paling efisien"
     ],
-    answer: 2,
-    explanation: "Secara kritis, konsumerisme dan flexing menunjukkan pergeseran makna konsumsi: barang tidak lagi dibeli berdasarkan nilai guna, melainkan sebagai penanda status sosial yang direproduksi media."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Secara kritis-sosiologis, fenomena <em>flexing</em> menciptakan standar status simbolik yang tidak realistis; tekanan konformitas kelompok sebaya membuat remaja terjebak perilaku konsumtif berisiko tinggi (utang ilegal) demi pengakuan sosial semu."
   },
   {
-    number: 14,
-    type: "pg",
-    subMateri: "Faktor Pendorong Interaksi Sosial",
-    question: "Saat mendengar berita bencana banjir bandang yang menimpa warga di kabupaten tetangga, Nadia tidak hanya merasa prihatin, tetapi juga ikut merasakan kepedihan para korban sehingga segera menggalang donasi logistik dan turun langsung menjadi relawan dapur umum. Faktor pendorong interaksi sosial yang melandasi tindakan Nadia adalah ....",
-    options: [
+    "id": "SOS-14",
+    "no": 14,
+    "topic": "Faktor Pendorong Interaksi Sosial",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan ilustrasi, peserta didik dapat menjelaskan faktor pendorong interaksi sosial.",
+    "stimulus": "<p>Melihat warga di kabupaten tetangga terdampak bencana banjir bandang hingga kehilangan tempat tinggal, para siswa OSIS merasa sangat terenyuh dan langsung menggalang donasi pakaian layak pakai, obat-obatan, serta mengirim relawan dapur umum ke lokasi bencana.</p>",
+    "question": "Faktor pendorong interaksi sosial yang paling dominan menggerakkan tindakan nyata para siswa tersebut adalah ....",
+    "options": [
       "Imitasi",
       "Sugesti",
       "Identifikasi",
-      "Simpati",
-      "Empati"
+      "Empati",
+      "Motivasi kompetitif"
     ],
-    answer: 4,
-    explanation: "Empati merupakan ketertarikan emosional yang mendalam hingga ikut merasakan apa yang dialami orang lain dan diwujudkan dalam tindakan nyata membantu sesama (berbeda dengan simpati yang berhenti pada rasa iba/tertarik)."
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Empati</strong> merupakan simpati mendalam yang tidak hanya berhenti pada perasaan iba di dalam hati, tetapi mendorong seseorang melakukan tindakan nyata untuk membantu meringankan penderitaan pihak lain."
   },
   {
-    number: 15,
-    type: "pg",
-    subMateri: "Identitas Sosial",
-    question: "Seorang siswa di sekolah multikultural memiliki identitas sebagai bagian dari tim olimpiade sains, anggota klub sepak bola daerah, sekaligus berasal dari suku Jawa. Ketika berkompetisi di tingkat nasional, ia menunjukkan solidaritas tinggi bersama rekan setimnya yang berbeda suku. Fenomena tersebut menunjukkan bahwa identitas sosial bersifat ....",
-    options: [
-      "Tunggal dan tidak pernah berubah sepanjang hidup manusia",
-      "Majemuk, kontekstual, dan terbentuk melalui keanggotaan individu dalam berbagai kelompok sosial",
-      "Ditentukan sepenuhnya oleh faktor genetik tanpa pengaruh lingkungan sosial",
-      "Selalu menimbulkan konflik terbuka apabila individu bergabung dalam lebih dari satu kelompok",
-      "Hanya berlaku pada masyarakat tradisional yang tertutup dari perubahan"
+    "id": "SOS-15",
+    "no": 15,
+    "topic": "Analisis Pembentukan dan Negosiasi Identitas Sosial",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Disajikan kasus, peserta didik dapat menganalisis identitas sosial.",
+    "stimulus": "<p>Sebagai pelajar madrasah asal Kediri yang aktif di tim olimpiade sains sekaligus anggota klub sepak bola lokal, Rendra menampilkan sikap santun dan religius saat di madrasah, berpikir analitis saat berdiskusi di laboratorium, serta berkomunikasi lugas penuh semangat saat berlatih di lapangan bola.</p>",
+    "question": "Berdasarkan kasus tersebut, analisis sosiologis yang paling tepat mengenai identitas sosial Rendra adalah ....",
+    "options": [
+      "Rendra mengalami krisis kepribadian ganda karena tidak memiliki satu identitas tunggal yang kaku",
+      "Identitas sosial bersifat majemuk (<em>multiple identities</em>) dan dinamis karena dibentuk melalui keanggotaan individu dalam berbagai kelompok sosial dengan tuntutan peran yang berbeda",
+      "Identitas sosial seseorang hanya ditentukan oleh satu kelompok asal dan tidak dipengaruhi lingkungan pergaulan baru",
+      "Keikutsertaan dalam klub olahraga menghapus identitas pelajar madrasah yang melekat pada diri individu",
+      "Perubahan gaya komunikasi menyesuaikan konteks sosial menunjukkan ketiadaan nilai diri"
     ],
-    answer: 1,
-    explanation: "Identitas sosial terbentuk dari rasa memiliki terhadap kelompok sosial (social categorization) dan bersifat majemuk serta kontekstual sesuai peran sosial yang sedang dijalankan individu."
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Dalam masyarakat modern, setiap individu memiliki <strong>identitas sosial majemuk</strong> yang terbentuk dari keanggotaannya di berbagai kelompok sosial (sekolah, tim akademik, klub olahraga) dan diekspresikan secara kontekstual sesuai peran sosial masing-masing."
+  },
+
+  // ================= PILIHAN GANDA KOMPLEKS (16 - 23) =================
+  {
+    "id": "SOS-16",
+    "no": 16,
+    "topic": "Ciri-Ciri Interaksi Sosial",
+    "level": "C1",
+    "type": "PGK",
+    "indicator": "Mengidentifikasi ciri interaksi sosial yang sesuai.",
+    "stimulus": "<p>Tidak semua aktivitas manusia yang berada di tempat umum dapat dikategorikan sebagai interaksi sosial apabila tidak memenuhi karakteristik dasarnya.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang merupakan ciri-ciri utama terjadinya interaksi sosial!",
+    "options": [
+      "Jumlah pelaku lebih dari satu orang (minimal dua orang atau lebih)",
+      "Terjadi komunikasi antarpelaku melalui penggunaan simbol-simbol yang saling dipahami (bahasa, isyarat, atau tulisan)",
+      "Memiliki dimensi waktu (masa lampau, masa kini, dan masa mendatang) yang menentukan sifat hubungan yang berlangsung",
+      "Selalu harus dilakukan melalui kontak fisik langsung tanpa boleh menggunakan media perantara apa pun",
+      "Adanya tujuan-tujuan tertentu yang ingin dicapai oleh para pihak yang berinteraksi"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Menurut Charles P. Loomis, ciri interaksi sosial meliputi: pelaku lebih dari satu orang (A), ada komunikasi lewat simbol bersama (B), ada dimensi waktu (C), dan ada tujuan tertentu (E). Kontak fisik langsung tidak mutlak karena bisa melalui media (D salah)."
   },
   {
-    number: 16,
-    type: "pgk",
-    subMateri: "Ciri Interaksi Sosial",
-    question: "Menurut sosiolog Charles P. Loomis, suatu hubungan sosial dapat dikategorikan sebagai interaksi sosial apabila memenuhi ciri-ciri tertentu. Pilih tiga pernyataan yang benar mengenai ciri-ciri interaksi sosial!",
-    options: [
-      "Jumlah pelaku interaksi minimal dua orang atau lebih yang saling memberikan aksi dan reaksi",
-      "Terjadi komunikasi di antara para pelaku melalui penggunaan simbol-simbol yang maknanya dipahami bersama",
-      "Selalu berlangsung dalam bentuk kerja sama yang harmonis tanpa pernah menimbulkan pertentangan",
-      "Memiliki dimensi waktu yang meliputi masa lampau, masa kini, dan masa mendatang yang menentukan sifat aksi",
-      "Hanya terjadi apabila para pelaku berada dalam satu ruangan fisik tanpa perantara teknologi"
+    "id": "SOS-17",
+    "no": 17,
+    "topic": "Pemikiran Max Weber tentang Rasionalisasi Tindakan",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan ilustrasi kasus, peserta didik dapat menganalisis dengan pemikiran Max Weber.",
+    "stimulus": "<p>Perusahaan transportasi modern kini mengganti sistem pemesanan tiket manual berbasis kebiasaan lokal dengan aplikasi digital terintegrasi, algoritma perhitungan tarif otomatis, serta evaluasi kinerja pegawai berbasis indikator kuantitatif yang terukur.</p>",
+    "question": "Pilih <strong>TIGA</strong> analisis yang tepat mengenai fenomena tersebut berdasarkan pemikiran Max Weber tentang rasionalisasi!",
+    "options": [
+      "Fenomena tersebut menunjukkan proses <strong>rasionalisasi</strong>, yaitu pergeseran orientasi tindakan masyarakat dari tradisi dan emosi menuju efisiensi, kalkulasi matematis, dan aturan formal",
+      "Penggunaan algoritma tarif dan indikator kerja mencerminkan dominasi tindakan <strong>rasional instrumental (<em>zweckrational</em>)</strong> dalam organisasi modern",
+      "Menurut Weber, birokrasi modern bekerja berdasarkan aturan tertulis yang baku, pembagian kerja jelas, dan hierarki wewenang yang rasional",
+      "Max Weber berpendapat bahwa rasionalisasi penuh selalu membebaskan manusia dari aturan birokrasi tanpa risiko \"kerangkeng besi\" (<em>iron cage</em>)",
+      "Pemahaman tindakan aktor dalam organisasi tetap memerlukan metode <em>Verstehen</em> untuk menangkap makna subjektif di balik keputusan mereka"
     ],
-    answers: [0, 1, 3],
-    explanation: "Empat ciri interaksi sosial menurut Charles P. Loomis adalah: (1) jumlah pelaku dua orang atau lebih, (2) ada komunikasi antar-pelaku menggunakan simbol, (3) ada dimensi waktu (lampau, kini, mendatang), dan (4) ada tujuan tertentu yang hendak dicapai."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Pernyataan A, B, dan C (serta E) tepat sesuai sosiologi Weberian. Pernyataan D salah karena Weber justru memperingatkan bahwa rasionalisasi berlebihan dapat menjebak manusia dalam 'kerangkeng besi' (<em>iron cage</em>) birokrasi yang kaku."
   },
   {
-    number: 17,
-    type: "pgk",
-    subMateri: "Pemikiran Max Weber: Rasionalisasi Tindakan dan Verstehen",
-    question: "Max Weber mengembangkan sosiologi interpretatif untuk memahami makna subjektif di balik tindakan aktor sosial serta proses rasionalisasi masyarakat modern. Pilih tiga pernyataan yang sesuai dengan kerangka pemikiran Max Weber!",
-    options: [
-      "Metode Verstehen menuntut peneliti memahami motif batin dan makna subjektif yang diberikan aktor terhadap tindakannya",
-      "Tindakan manusia dapat dijelaskan sepenuhnya hanya melalui pengamatan gerakan fisik luar dan statistik angka seperti benda mati",
-      "Tindakan rasional instrumental (zweckrational) dilakukan dengan memperhitungkan kesesuaian antara cara yang paling efisien dan tujuan yang ingin dicapai",
-      "Dua orang yang melakukan gerakan fisik sama persis pasti memiliki motif dan makna sosial yang identik",
-      "Rasionalisasi dalam masyarakat modern ditandai dengan menguatnya perhitungan efisiensi, aturan birokrasi formal, dan perencanaan rasional"
+    "id": "SOS-18",
+    "no": 18,
+    "topic": "Pengaruh Sistem Nilai terhadap Masyarakat Modern (Max Weber)",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan pernyataan mengenai kajian sosiologi klasik Max Weber tentang pengaruh sistem nilai terhadap perkembangan masyarakat modern, peserta didik dapat menganalisis keterkaitannya dengan pemikiran Max Weber.",
+    "stimulus": "<p>Dalam karya klasiknya <em>The Protestant Ethic and the Spirit of Capitalism</em>, Max Weber meneliti bagaimana keyakinan nilai dan etos kerja keagamaan mendorong lahirnya budaya menabung, disiplin waktu, dan investasi produktif di Eropa Barat.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan yang tepat menganalisis tesis Max Weber mengenai pengaruh sistem nilai terhadap perkembangan masyarakat modern!",
+    "options": [
+      "Sistem nilai dan gagasan budaya dapat menjadi kekuatan penggerak (<em>driving force</em>) perubahan struktur ekonomi dan sosial masyarakat, bukan sekadar cerminan pasif dari materi",
+      "Etos asketisme duniawi—bekerja keras secara disiplin, hidup hemat, dan menginvestasikan kembali hasil usaha—mendorong akumulasi modal bagi kapitalisme modern",
+      "Tindakan kerja keras yang dilandasi keyakinan etis dan panggilan moral mencerminkan bentuk tindakan <strong>rasional berorientasi nilai (<em>wertrational</em>)</strong>",
+      "Max Weber sepakat sepenuhnya dengan determinisme ekonomi Karl Marx bahwa gagasan dan agama sama sekali tidak berpengaruh terhadap perubahan ekonomi",
+      "Setelah sistem kapitalisme modern mapan, orientasi kerja bergeser dari motivasi nilai keagamaan menjadi rasionalitas instrumental demi mengejar efisiensi dan keuntungan"
     ],
-    answers: [0, 2, 4],
-    explanation: "Pernyataan 1, 3, dan 5 benar sesuai metodologi Verstehen, tindakan zweckrational, dan tesis rasionalisasi Max Weber. Pernyataan 2 dan 4 bertentangan dengan kritik Weber terhadap positivisme ekstrem."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Pernyataan A, B, dan C (serta E) merupakan inti tesis Weber. Pernyataan D salah karena Weber justru mengkritik determinisme ekonomi tunggal Marx dengan menunjukkan peran otonom nilai dan gagasan budaya."
   },
   {
-    number: 18,
-    type: "pgk",
-    subMateri: "Pemikiran Max Weber: Sistem Nilai dan Masyarakat Modern",
-    question: "Dalam karya klasiknya 'The Protestant Ethic and the Spirit of Capitalism', Max Weber menganalisis keterkaitan antara sistem nilai budaya/keagamaan dengan perkembangan ekonomi modern. Pilih tiga pernyataan yang tepat mengenai analisis Weber tersebut!",
-    options: [
-      "Gagasan, nilai etika, dan pandangan dunia (worldview) masyarakat mampu mendorong perubahan struktur ekonomi modern",
-      "Etos kerja keras, hidup hemat (asketisme duniawi), disiplin waktu, dan kejujuran berperan penting dalam akumulasi modal produktif",
-      "Sistem nilai keagamaan dan budaya mendorong lahirnya semangat rasionalisasi pengelolaan usaha yang terencana",
-      "Perkembangan ekonomi kapitalisme modern semata-mata ditentukan oleh faktor iklim dan letak geografis tanpa pengaruh nilai sosial",
-      "Weber menyimpulkan bahwa faktor ekonomi material merupakan satu-satunya penggerak sejarah yang meniadakan peran nilai budaya"
+    "id": "SOS-19",
+    "no": 19,
+    "topic": "Cara Memperoleh Kedudukan (Status) dalam Identitas Sosial",
+    "level": "C2",
+    "type": "PGK",
+    "indicator": "Disajikan pernyataan mengenai konsep kedudukan (status) dalam identitas sosial, peserta didik dapat menentukan beberapa contoh cara memperoleh status sosial tertentu di masyarakat dengan tepat.",
+    "stimulus": "<p>Dalam struktur masyarakat, setiap individu menyandang berbagai kedudukan (status) sosial yang diperoleh melalui mekanisme berbeda, baik secara otomatis sejak lahir, melalui perjuangan pribadi, maupun pemberian masyarakat atas jasa tertentu.</p>",
+    "question": "Pilih <strong>TIGA</strong> pasangan contoh kedudukan (status) sosial dan cara perolehannya yang tepat!",
+    "options": [
+      "Gelar bangsawan keraton dan jenis kelamin yang melekat sejak lahir → <strong><em>Ascribed status</em></strong>",
+      "Menjadi juara olimpiade sains nasional dan meraih gelar sarjana teknik melalui ketekunan belajar → <strong><em>Achieved status</em></strong>",
+      "Penganugerahan gelar Pahlawan Nasional atau gelar adat kehormatan atas jasa besar bagi masyarakat → <strong><em>Assigned status</em></strong>",
+      "Menjadi pengusaha sukses setelah merintis usaha dari nol selama sepuluh tahun → <strong><em>Ascribed status</em></strong>",
+      "Kasta keturunan dalam sistem stratifikasi tertutup yang diwariskan orang tua sejak bayi → <strong><em>Achieved status</em></strong>"
     ],
-    answers: [0, 1, 2],
-    explanation: "Pernyataan 1, 2, dan 3 merangkum tesis utama Weber bahwa sistem nilai dan etos kerja rasional (asketisme duniawi) berkontribusi melahirkan semangat kapitalisme modern."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Status keturunan/lahir adalah <em>ascribed status</em> (A), status hasil usaha/prestasi adalah <em>achieved status</em> (B), dan status penghargaan atas jasa adalah <em>assigned status</em> (C). Opsi D dan E terbalik."
   },
   {
-    number: 19,
-    type: "pgk",
-    subMateri: "Identitas Sosial: Perolehan Status",
-    question: "Kedudukan (status) sosial memengaruhi posisi dan peran individu dalam struktur masyarakat. Pilih tiga contoh perolehan status sosial yang termasuk kategori achieved status (diperoleh melalui usaha dan prestasi)!",
-    options: [
-      "Seseorang menjadi juara nasional Olimpiade Sains Kimia setelah berlatih intensif dan lolos seleksi bertahap",
-      "Seorang anak mewarisi gelar kebangsawanan keraton secara otomatis dari garis keturunan ayahnya",
-      "Seorang lulusan sarjana teknik berhasil diterima menjadi insinyur proses setelah mengikuti rangkaian seleksi kompetensi",
-      "Seseorang terlahir sebagai anak sulung dalam keluarga besar di lingkungan adat tertentu",
-      "Seorang atlet daerah berhasil meraih medali emas pada pekan olahraga nasional berkat latihan rutin"
+    "id": "SOS-20",
+    "no": 20,
+    "topic": "Analisis Objek Formal Sosiologi dalam Studi Kasus",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Disajikan suatu studi kasus, peserta didik menganalisis objek formal sosiologi.",
+    "stimulus": "<p><em>Studi Kasus:</em> Relokasi pedagang kaki lima (PKL) ke pasar terpadu yang baru dibangun pemerintah daerah memunculkan dinamika relasi antara paguyuban pedagang, petugas ketertiban, pembeli, serta perubahan pola solidaritas antarpedagang.</p>",
+    "question": "Pilih <strong>TIGA</strong> fokus kajian dalam studi kasus tersebut yang merupakan bagian dari <strong>objek formal sosiologi</strong>!",
+    "options": [
+      "Pola interaksi sosial, negosiasi, dan kerja sama yang terbangun antara paguyuban PKL dengan pemerintah daerah",
+      "Perubahan bentuk solidaritas sosial dan jaringan sosial antarpedagang setelah berpindah ke lokasi pasar baru",
+      "Proses adaptasi nilai dan norma sosial baru dalam mengatur pembagian lapak di pasar terpadu",
+      "Perhitungan struktur beban beton dan kekuatan fondasi bangunan gedung pasar terpadu",
+      "Analisis kandungan gizi dan komposisi kimiawi bahan pangan yang dijual oleh para pedagang"
     ],
-    answers: [0, 2, 4],
-    explanation: "Juara olimpiade (1), insinyur melalui seleksi kompetensi (3), dan peraih medali emas olahraga (5) semuanya diraih melalui usaha sadar dan prestasi (achieved status), sedangkan gelar keturunan dan urutan kelahiran adalah ascribed status."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Objek material sosiologi adalah masyarakat/gejala sosial, sedangkan <strong>objek formalnya</strong> adalah sudut pandang hubungan antarmanusia, interaksi sosial, struktur/solidaritas sosial, serta proses sosial yang terjadi di dalamnya (A, B, C)."
   },
   {
-    number: 20,
-    type: "pgk",
-    subMateri: "Objek Kajian Sosiologi (Objek Formal)",
-    question: "Sebuah pasar tradisional dikaji oleh berbagai ilmu sosial. Pilih tiga pernyataan yang menunjukkan analisis melalui objek formal sosiologi!",
-    options: [
-      "Mengkaji pola hubungan kepercayaan (trust) dan jaringan sosial langganan antara pedagang dan pembeli",
-      "Menganalisis interaksi sosial, solidaritas paguyuban pedagang, serta mekanisme penyelesaian konflik antarkios",
-      "Menghitung elastisitas harga permintaan cabai dan tingkat margin keuntungan bersih pedagang harian",
-      "Menelaah perubahan peran sosial perempuan pedagang pasar dalam menopang ekonomi keluarga",
-      "Memetakan koordinat geografis lokasi pasar terhadap jalur distribusi jalan raya provinsi"
+    "id": "SOS-21",
+    "no": 21,
+    "topic": "Implementasi Pemikiran Tokoh Klasik Karl Marx",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan suatu pernyataan, peserta didik mengimplementasikan pernyataan tersebut dengan konsep pemikiran Karl Marx.",
+    "stimulus": "<p>Karl Marx memandang sejarah masyarakat manusia sebagai sejarah perjuangan kelas yang berakar pada ketimpangan penguasaan alat-alat produksi (<em>means of production</em>) antara kelas pemilik modal dan kelas pekerja.</p>",
+    "question": "Pilih <strong>TIGA</strong> fenomena sosial yang dapat dianalisis menggunakan konsep pemikiran Karl Marx!",
+    "options": [
+      "Ketimpangan relasi kerja antara pemilik pabrik (kelas borjuis) yang menguasai mesin serta modal dengan buruh (kelas proletar) yang hanya memiliki tenaga kerja",
+      "Munculnya gerakan serikat pekerja yang menuntut upah layak dan pembagian hasil produksi yang lebih adil",
+      "Terjadinya keterasingan (<em>alienasi</em>) pekerja dari produk yang dihasilkannya sendiri akibat sistem kerja pabrik yang eksploitatif",
+      "Keselarasan fungsi seluruh lembaga sosial layaknya organ tubuh manusia yang selalu menjaga stabilitas tanpa konflik",
+      "Tindakan individu menyalakan lilin doa berdasarkan tradisi turun-temurun keluarga"
     ],
-    answers: [0, 1, 3],
-    explanation: "Pernyataan 1, 2, dan 4 berfokus pada hubungan timbal balik antarmanusia, solidaritas, konflik, dan peran sosial (objek formal sosiologi). Pernyataan 3 adalah kajian ilmu ekonomi, sedangkan pernyataan 5 adalah kajian geografi."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Polarisasi kelas borjuis-proletar (A), perjuangan kelas lewat serikat pekerja (B), dan konsep alienasi kerja (C) merupakan pilar pemikiran konflik Karl Marx. Opsi D adalah fungsionalisme struktural, dan E adalah tindakan tradisional Weber."
   },
   {
-    number: 21,
-    type: "pgk",
-    subMateri: "Pemikiran Tokoh Klasik: Karl Marx",
-    question: "Karl Marx merupakan salah satu tokoh klasik sosiologi yang menganalisis struktur masyarakat industri kapitalis. Pilih tiga pernyataan yang sesuai dengan konsep pemikiran Karl Marx!",
-    options: [
-      "Masyarakat modern terbagi ke dalam dua kelas utama yang saling bertentangan kepentingannya, yaitu kelas borjuis (pemilik alat produksi) dan kelas proletar (pekerja/buruh)",
-      "Ketimpangan penguasaan alat produksi oleh segelintir pemilik modal memicu eksploitasi tenaga kerja dan konflik kelas",
-      "Keteraturan masyarakat semata-mata dijaga oleh konsensus nilai moral tanpa pernah dipengaruhi ketimpangan ekonomi",
-      "Alienasi (keterasingan) terjadi ketika buruh terpisah dari hasil kerja, proses produksi, dan potensi kemanusiaannya sendiri",
-      "Perubahan sejarah masyarakat digerakkan oleh dinamika hubungan produksi material (materialisme historis)"
+    "id": "SOS-22",
+    "no": 22,
+    "topic": "Perubahan Alat Telekomunikasi dan Syarat Interaksi Sosial",
+    "level": "C3",
+    "type": "PGK",
+    "indicator": "Disajikan pernyataan mengenai perubahan alat telekomunikasi, peserta didik menganalisis syarat interaksi sosial akibat perubahan tersebut.",
+    "stimulus": "<p>Perkembangan teknologi telekomunikasi mulai dari surat pos konvensional hingga panggilan video (<em>video call</em>) beresolusi tinggi memungkinkan dua orang di benua berbeda berdiskusi secara langsung pada waktu yang bersamaan.</p>",
+    "question": "Pilih <strong>TIGA</strong> analisis yang tepat mengenai pengaruh perubahan alat telekomunikasi terhadap syarat interaksi sosial!",
+    "options": [
+      "Alat telekomunikasi modern memperluas jangkauan <strong>kontak sosial sekunder tidak langsung</strong> melampaui batas jarak geografis",
+      "Fitur panggilan video langsung (<em>real-time</em>) mempercepat terjadinya proses <strong>komunikasi</strong> timbal balik sehingga pesan verbal maupun ekspresi wajah dapat langsung ditafsirkan",
+      "Meskipun menggunakan gawai canggih, interaksi sosial tetap tidak terjadi apabila pesan yang dikirim tidak direspons atau tidak dipahami maknanya oleh penerima",
+      "Kemajuan telekomunikasi menghapus kebutuhan akan syarat komunikasi karena sinyal internet otomatis menggantikan pemahaman makna antarmanusia",
+      "Kontak sosial masa kini hanya dapat terjadi secara primer apabila kedua pihak berada dalam satu ruangan fisik"
     ],
-    answers: [0, 1, 4],
-    explanation: "Pernyataan 1, 2, dan 5 (serta 4) merupakan konsep inti Karl Marx mengenai konflik kelas borjuis-proletar, penguasaan alat produksi, alienasi, dan materialisme historis. Pernyataan 3 mencerminkan perspektif fungsionalisme, bukan Marx."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Teknologi memperluas kontak sekunder tidak langsung (A) dan mempercepat umpan balik komunikasi (B), namun syarat terjadinya interaksi tetap bergantung pada adanya respons dan pemaknaan pesan (C)."
   },
   {
-    number: 22,
-    type: "pgk",
-    subMateri: "Syarat Interaksi Sosial dan Perubahan Telekomunikasi",
-    question: "Perkembangan teknologi telekomunikasi seperti panggilan video (video call), konferensi daring, dan media sosial mengubah pola interaksi masyarakat modern. Pilih tiga pernyataan yang benar mengenai syarat interaksi sosial di era digital!",
-    options: [
-      "Percakapan tatap muka secara real-time melalui panggilan video termasuk bentuk kontak sosial sekunder langsung",
-      "Pengiriman pesan melalui perantara admin atau surat elektronik yang dibalas kemudian termasuk kontak sosial primer",
-      "Interaksi sosial di ruang digital tetap mensyaratkan adanya aksi-reaksi dan kesamaan pemahaman makna simbol/pesan",
-      "Perubahan alat telekomunikasi memperluas jangkauan kontak sosial melampaui batas jarak geografis fisik",
-      "Kehadiran teknologi komunikasi digital menghapus seluruh syarat komunikasi dalam terjadinya interaksi sosial"
+    "id": "SOS-23",
+    "no": 23,
+    "topic": "Faktor Pendorong Terbentuknya Identitas Diri",
+    "level": "C1",
+    "type": "PGK",
+    "indicator": "Faktor pendorong terbentuknya identitas diri.",
+    "stimulus": "<p>Identitas diri seorang remaja tidak muncul secara tiba-tiba, melainkan terbentuk melalui proses panjang pengenalan diri dan interaksi dengan lingkungan sosial di sekitarnya.</p>",
+    "question": "Pilih <strong>TIGA</strong> faktor utama yang mendorong terbentuknya identitas diri individu!",
+    "options": [
+      "Proses sosialisasi nilai, norma, dan teladan perilaku di dalam lingkungan keluarga sejak masa kanak-kanak",
+      "Interaksi dan konformitas dengan kelompok teman sebaya (<em>peer group</em>) di sekolah maupun lingkungan bermain",
+      "Pengalaman hidup pribadi, minat, bakat, serta refleksi diri dalam menghadapi berbagai situasi sosial",
+      "Bentuk awan kumulonimbus di lapisan troposfer pada saat musim penghujan",
+      "Susunan mineral batuan beku di dalam kerak benua"
     ],
-    answers: [0, 2, 3],
-    explanation: "Pernyataan 1, 3, dan 4 benar. Kontak sekunder langsung terjadi melalui alat bantu komunikasi secara langsung (telepon/video call), sedangkan kontak sekunder tidak langsung memakai perantara pihak ketiga/pesan tertunda."
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Identitas diri terbentuk melalui agen sosialisasi utama seperti keluarga (A), kelompok teman sebaya (B), serta pengalaman hidup dan refleksi diri individu dalam lingkungan sosial-budayanya (C)."
   },
+
+  // ================= BENAR / SALAH (24 - 30) =================
   {
-    number: 23,
-    type: "pgk",
-    subMateri: "Identitas Diri: Faktor Pendorong",
-    question: "Identitas diri (self-identity) merupakan kesadaran individu mengenai siapa dirinya yang membedakannya dari orang lain. Pilih tiga faktor utama yang mendorong terbentuknya identitas diri seseorang!",
-    options: [
-      "Proses sosialisasi primer di dalam keluarga yang menanamkan nilai dasar, bahasa, dan konsep diri awal",
-      "Interaksi sosial dengan kelompok sebaya (peer group) dan lingkungan sekolah yang membentuk gambaran diri melalui cerminan sosial",
-      "Bentuk struktur lapisan batuan litosfer di bawah tempat tinggal individu",
-      "Pengalaman hidup personal, refleksi diri, serta pilihan nilai yang dihayati secara sadar oleh individu",
-      "Jumlah cadangan devisa negara yang disimpan di bank sentral"
-    ],
-    answers: [0, 1, 3],
-    explanation: "Identitas diri terbentuk melalui perpaduan proses sosialisasi keluarga (1), interaksi dengan kelompok sebaya/masyarakat (2), serta pengalaman dan refleksi internal individu (4)."
-  },
-  {
-    number: 24,
-    type: "bs",
-    subMateri: "Ragam Gejala Sosial di Masyarakat",
-    question: "Tentukan apakah setiap pernyataan berikut mengenai ragam gejala sosial di masyarakat bernilai BENAR atau SALAH!",
-    statements: [
+    "id": "SOS-24",
+    "no": 24,
+    "topic": "Analisis Bentuk Ragam Gejala Sosial di Masyarakat",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan kasus, peserta didik dapat menganalisis bentuk gejala sosial.",
+    "stimulus": "<p><em>Kasus:</em> Kenaikan harga bahan pangan pokok di perkotaan memicu meningkatnya angka pencurian ringan, menurunnya daya beli keluarga berpenghasilan rendah, serta munculnya gerakan dapur umum solidaritas warga di beberapa kelurahan.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan analisis bentuk gejala sosial dalam kasus tersebut!",
+    "statements": [
       {
-        text: "Arus urbanisasi besar-besaran yang tidak diimbangi ketersediaan lapangan kerja formal dapat memicu gejala sosial berupa munculnya permukiman kumuh dan sektor informal perkotaan.",
-        answer: true
+        "text": "Kenaikan harga pangan dan penurunan daya beli masyarakat merupakan bentuk gejala sosial di bidang ekonomi.",
+        "answer": true
       },
       {
-        text: "Gejala sosial di masyarakat hanya dipicu oleh faktor tunggal (monokausal) sehingga tidak pernah berkaitan dengan aspek ekonomi, budaya, maupun teknologi.",
-        answer: false
+        "text": "Meningkatnya angka pencurian ringan akibat tekanan hidup termasuk gejala sosial yang bersifat disosiatif/patologis (masalah sosial).",
+        "answer": true
       },
       {
-        text: "Kesenjangan literasi digital antara generasi tua dan generasi muda merupakan contoh gejala sosial yang dipengaruhi oleh perkembangan teknologi informasi.",
-        answer: true
+        "text": "Gerakan dapur umum solidaritas warga menunjukkan bahwa gejala sosial hanya selalu berdampak negatif dan merusak tatanan masyarakat.",
+        "answer": false
       },
       {
-        text: "Setiap gejala sosial yang muncul di tengah masyarakat pasti berdampak negatif dan selalu digolongkan sebagai tindak kejahatan kriminal.",
-        answer: false
+        "text": "Kasus tersebut membuktikan bahwa satu gejala sosial (ekonomi) dapat saling berkaitan dan memicu munculnya gejala sosial lain (kriminalitas dan solidaritas).",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Salah (gejala sosial bersifat kompleks/multikausal). Pernyataan 3 Benar. Pernyataan 4 Salah (gejala sosial bisa berdampak positif seperti meningkatnya solidaritas digital, maupun negatif seperti masalah sosial)."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena gejala sosial juga mencakup fenomena positif seperti solidaritas dan gotong royong warga."
   },
   {
-    number: 25,
-    type: "bs",
-    subMateri: "Ciri-Ciri Sosiologi",
-    question: "Evaluasilah kebenaran pernyataan-pernyataan berikut mengenai karakteristik sosiologi sebagai disiplin ilmu!",
-    statements: [
+    "id": "SOS-25",
+    "no": 25,
+    "topic": "Evaluasi Ciri-Ciri Sosiologi sebagai Ilmu Pengetahuan",
+    "level": "C5",
+    "type": "BS",
+    "indicator": "Disajikan pernyataan, peserta didik dapat mengevaluasi ciri-ciri sosiologi.",
+    "stimulus": "<p>Sosiologi memiliki empat ciri utama sebagai disiplin ilmu pengetahuan modern: empiris, teoretis, kumulatif, dan non-etis.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan evaluasi mengenai ciri-ciri sosiologi berikut!",
+    "statements": [
       {
-        text: "Sosiologi bersifat teoretis karena berusaha menyusun abstraksi atau kerangka konsep logis dari hasil pengamatan empiris di lapangan.",
-        answer: true
+        "text": "Ciri <strong>empiris</strong> berarti sosiologi didasarkan pada hasil observasi kenyataan sosial di lapangan dan akal sehat, bukan hasil spekulasi semata.",
+        "answer": true
       },
       {
-        text: "Sosiologi bersifat kumulatif karena teori-teori sosiologi dibentuk berdasarkan teori yang sudah ada sebelumnya dengan memperbaiki, memperluas, dan memperhalus teori lama.",
-        answer: true
+        "text": "Ciri <strong>teoretis</strong> berarti sosiologi selalu berusaha menyusun abstraksi dari hasil-hasil observasi menjadi kerangka hubungan sebab-akibat yang logis.",
+        "answer": true
       },
       {
-        text: "Sifat non-etis dalam sosiologi berarti sosiolog bertugas menjatuhkan vonis moral tentang perilaku masyarakat yang dianggap berdosa atau suci.",
-        answer: false
+        "text": "Ciri <strong>kumulatif</strong> berarti teori-teori sosiologi yang baru harus selalu menghapus dan membuang seluruh teori sosiologi lama tanpa terkecuali.",
+        "answer": false
       },
       {
-        text: "Sosiologi merupakan ilmu pengetahuan umum (bukan khusus) karena mempelajari gejala interaksi manusia secara menyeluruh dalam masyarakat.",
-        answer: true
+        "text": "Ciri <strong>non-etis</strong> berarti sosiologi tidak mempersoalkan baik atau buruknya suatu fakta sosial secara moral, melainkan menjelaskan fakta tersebut secara analitis dan objektif.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Benar. Pernyataan 3 Salah (non-etis berarti tidak menghakimi baik/buruk secara moral, melainkan menjelaskan fakta secara analitis). Pernyataan 4 Benar."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena ciri <em>kumulatif</em> justru berarti teori-teori sosiologi dibentuk atas dasar teori-teori yang sudah ada sebelumnya dalam arti memperbaiki, memperluas, dan memperhalus teori lama."
   },
   {
-    number: 26,
-    type: "bs",
-    subMateri: "Faktor Pendorong Interaksi Sosial",
-    question: "Analisislah kebenaran pernyataan berikut mengenai faktor-faktor pendorong interaksi sosial!",
-    statements: [
+    "id": "SOS-26",
+    "no": 26,
+    "topic": "Analisis Faktor Pendorong Interaksi Sosial",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan kasus, peserta didik dapat menganalisis faktor pendorong interaksi.",
+    "stimulus": "<p><em>Kasus:</em> Seorang pelajar mengagumi seorang ilmuwan muda pemenang penghargaan internasional. Pelajar tersebut tidak sekadar meniru gaya berpakaiannya, tetapi mengubah seluruh kebiasaan belajar, pola pikir kritis, dan etos kerjanya agar kelak menjadi seperti tokoh idolanya tersebut.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan analisis faktor pendorong interaksi sosial dalam kasus tersebut!",
+    "statements": [
       {
-        text: "Imitasi merupakan proses meniru seluruh pola pikir, nilai, dan kepribadian tokoh idola secara mendalam hingga mengubah jati diri seseorang secara permanen.",
-        answer: false
+        "text": "Perilaku pelajar tersebut lebih tepat dikategorikan sebagai proses <strong>identifikasi</strong> daripada sekadar imitasi karena terjadi pendalaman sikap, nilai, dan keinginan menjadi sama persis dengan tokoh idolanya.",
+        "answer": true
       },
       {
-        text: "Sugesti terjadi ketika seseorang menerima pandangan atau sikap dari pihak lain yang memiliki otoritas atau pengaruh kuat tanpa melalui pemikiran kritis yang panjang.",
-        answer: true
+        "text": "Imitasi bersifat lebih dangkal dan sementara dibandingkan identifikasi karena hanya meniru tampilan atau tindakan luar secara sebagian.",
+        "answer": true
       },
       {
-        text: "Identifikasi memiliki tingkat pengaruh yang lebih mendalam daripada imitasi karena mendorong seseorang menjadikan dirinya identik dengan tokoh panutannya.",
-        answer: true
+        "text": "Sugesti terjadi apabila seseorang menerima pandangan atau sikap dari pihak lain yang berwibawa tanpa melalui pertimbangan rasional yang panjang.",
+        "answer": true
       },
       {
-        text: "Simpati hanya dapat tumbuh apabila dua pihak memiliki latar belakang suku, agama, dan status ekonomi yang sama persis.",
-        answer: false
+        "text": "Simpati dan empati memiliki pengertian yang bertolak belakang karena simpati selalu mendorong permusuhan antarindividu.",
+        "answer": false
       }
     ],
-    explanation: "Pernyataan 1 Salah (peniruan mendalam hingga mengubah jati diri adalah identifikasi, sedangkan imitasi hanya meniru gaya/tindakan luar). Pernyataan 2 Benar. Pernyataan 3 Benar. Pernyataan 4 Salah (simpati dapat tumbuh lintas latar belakang sosial)."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 3 Benar. Pernyataan 4 Salah karena simpati justru merupakan rasa tertarik/perasaan sejalan terhadap pihak lain yang menjadi dasar munculnya empati."
   },
   {
-    number: 27,
-    type: "bs",
-    subMateri: "Tindakan Sosial",
-    question: "Tentukan apakah penerapan konsep tipe tindakan sosial Max Weber pada pernyataan berikut bernilai BENAR atau SALAH!",
-    statements: [
+    "id": "SOS-27",
+    "no": 27,
+    "topic": "Penerapan Konsep Tindakan Sosial",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan pernyataan, peserta didik dapat menerapkan konsep tindakan sosial.",
+    "stimulus": "<p>Menurut Max Weber, tidak semua perbuatan manusia merupakan tindakan sosial; suatu tindakan baru disebut tindakan sosial apabila memiliki makna subjektif dan diarahkan kepada perilaku orang lain.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan penerapan konsep tindakan sosial berikut!",
+    "statements": [
       {
-        text: "Seorang siswa menyusun jadwal belajar terstruktur dan memilih jurusan kuliah berdasarkan analisis prospek karier termasuk tindakan rasional instrumental.",
-        answer: true
+        "text": "Seorang siswa melambaikan tangan dan tersenyum kepada temannya di seberang jalan merupakan tindakan sosial karena bermakna dan ditujukan kepada orang lain.",
+        "answer": true
       },
       {
-        text: "Seseorang yang menangis haru saat menyaksikan kemenangan tim nasional di stadion melakukan tindakan tradisional yang diwariskan leluhur.",
-        answer: false
+        "text": "Seseorang yang secara refleks berkedip atau menarik tangan saat tidak sengaja menyentuh panci panas termasuk tindakan sosial rasional.",
+        "answer": false
       },
       {
-        text: "Warga desa melaksanakan tradisi bersih desa secara turun-temurun tanpa mempertanyakan lagi alasan rasionalnya merupakan contoh tindakan tradisional.",
-        answer: true
+        "text": "Menyisihkan sebagian uang saku untuk bersedekah karena keyakinan nilai agama merupakan tindakan rasional berorientasi nilai (<em>wertrational</em>).",
+        "answer": true
       },
       {
-        text: "Seorang saksi mata tetap memberikan kesaksian jujur di pengadilan demi menjunjung tinggi nilai keadilan meskipun berisiko merugikan dirinya sendiri termasuk tindakan rasional berorientasi nilai.",
-        answer: true
+        "text": "Melaksanakan upacara adat bersih desa setiap tahun demi melestarikan warisan leluhur merupakan contoh tindakan tradisional.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Salah (menangis haru merupakan luapan emosi spontan sehingga termasuk tindakan afektif). Pernyataan 3 Benar. Pernyataan 4 Benar."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah karena gerak refleks biologis yang tidak disadari dan tidak berorientasi pada orang lain bukan merupakan tindakan sosial."
   },
   {
-    number: 28,
-    type: "bs",
-    subMateri: "Fungsi Sosiologi",
-    question: "Evaluasilah kebenaran pernyataan-pernyataan berikut mengenai fungsi dan kegunaan sosiologi dalam kehidupan masyarakat!",
-    statements: [
+    "id": "SOS-28",
+    "no": 28,
+    "topic": "Evaluasi Fungsi Sosiologi dalam Pemecahan Masalah Sosial",
+    "level": "C5",
+    "type": "BS",
+    "indicator": "Disajikan kasus, peserta didik dapat mengevaluasi tentang fungsi sosiologi.",
+    "stimulus": "<p><em>Kasus:</em> Pemerintah kota memanfaatkan hasil riset sosiologi mengenai pola kemacetan dan kebiasaan mobilitas warga untuk merancang jalur transportasi publik terpadu, mengevaluasi efektivitas kebijakan ganjil-genap, serta melakukan kampanye perubahan budaya berkendara.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan evaluasi fungsi sosiologi dalam kasus tersebut!",
+    "statements": [
       {
-        text: "Dalam fungsi perencanaan sosial, sosiologi menyediakan data tentang pola perubahan kebutuhan masyarakat agar program pembangunan tepat sasaran.",
-        answer: true
+        "text": "Penggunaan data pola mobilitas warga untuk merancang jalur transportasi publik mencerminkan fungsi sosiologi dalam <strong>perencanaan sosial</strong>.",
+        "answer": true
       },
       {
-        text: "Dalam fungsi penelitian, sosiologi menghasilkan temuan empiris mengenai fenomena sosial yang menjadi dasar pengambilan keputusan publik.",
-        answer: true
+        "text": "Penilaian terhadap keberhasilan dan dampak sosial kebijakan ganjil-genap mencerminkan fungsi sosiologi dalam <strong>pembangunan (tahap evaluasi)</strong>.",
+        "answer": true
       },
       {
-        text: "Dalam fungsi pembangunan, kajian sosiologi hanya diperlukan pada tahap evaluasi akhir setelah seluruh proyek fisik selesai dibangun.",
-        answer: false
+        "text": "Fungsi sosiologi dalam <strong>penelitian</strong> bertujuan menyediakan data empiris yang akurat sebagai dasar pengambilan keputusan publik.",
+        "answer": true
       },
       {
-        text: "Dalam fungsi pemecahan masalah sosial, sosiologi menggunakan pendekatan represif kekerasan fisik sebagai satu-satunya cara mengatasi konflik.",
-        answer: false
+        "text": "Sosiologi hanya berfungsi meramalkan gejala alam seperti gempa bumi tanpa dapat digunakan dalam pemecahan masalah sosial perkotaan.",
+        "answer": false
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Benar. Pernyataan 3 Salah (kajian sosiologi dibutuhkan sejak tahap perencanaan, pelaksanaan, hingga evaluasi pembangunan). Pernyataan 4 Salah (sosiologi menawarkan metode preventif, represif non-kekerasan/hukum, dan persuasif)."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 3 Benar sesuai empat fungsi utama sosiologi (perencanaan sosial, penelitian, pembangunan, dan pemecahan masalah sosial). Pernyataan 4 Salah."
   },
   {
-    number: 29,
-    type: "bs",
-    subMateri: "Tindakan Sosial (Analisis Kasus)",
-    question: "Bacalah kasus berikut: Di sebuah desa wisata, warga tetap mempertahankan ritual sedekah bumi sebagai wujud penghormatan adat (tindakan X), sementara karang taruna mengelola tiket masuk dan pemasaran digital berbasis perhitungan laba-rugi usaha (tindakan Y). Tentukan kebenaran analisis berikut!",
-    statements: [
+    "id": "SOS-29",
+    "no": 29,
+    "topic": "Analisis Kasus Tindakan Sosial",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Disajikan kasus, peserta didik dapat menganalisis pernyataan tentang tindakan sosial.",
+    "stimulus": "<p><em>Kasus:</em> Ketika tim sepak bola kesayangannya mencetak gol kemenangan pada menit terakhir pertandingan final, penonton di stadion serentak melompat kegirangan, berteriak, dan saling berpelukan secara spontan tanpa memikirkan untung-rugi materiil.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan analisis tindakan sosial dalam kasus tersebut!",
+    "statements": [
       {
-        text: "Tindakan X termasuk tindakan afektif karena didorong oleh luapan amarah warga terhadap perubahan zaman.",
-        answer: false
+        "text": "Luapan kegembiraan penonton yang melompat dan berteriak secara spontan tersebut termasuk kategori <strong>tindakan afektif</strong> menurut Max Weber.",
+        "answer": true
       },
       {
-        text: "Tindakan Y termasuk tindakan rasional instrumental karena mempertimbangkan efektivitas sarana dan tujuan keuntungan ekonomi secara terukur.",
-        answer: true
+        "text": "Tindakan afektif didominasi oleh perasaan atau reaksi emosional spontan tanpa melalui perencanaan rasional yang panjang.",
+        "answer": true
       },
       {
-        text: "Menurut Max Weber, tindakan seseorang yang berbicara sendiri di kamar tertutup tanpa ditujukan kepada orang lain tetap dikategorikan sebagai tindakan sosial penuh.",
-        answer: false
+        "text": "Peristiwa tersebut termasuk tindakan rasional instrumental karena penonton menghitung secara matematis efisiensi energi saat melompat.",
+        "answer": false
       },
       {
-        text: "Suatu tindakan dikategorikan sebagai tindakan sosial apabila memiliki makna subjektif bagi pelakunya dan diarahkan atau memperhitungkan perilaku orang lain.",
-        answer: true
+        "text": "Meskipun didorong oleh emosi, perilaku berpelukan dan bersorak bersama penonton lain tetap merupakan bentuk tindakan sosial karena berorientasi pada kebersamaan dengan orang lain.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Salah (tindakan X adalah tindakan tradisional). Pernyataan 2 Benar. Pernyataan 3 Salah (tindakan sosial harus memperhitungkan kehadiran atau perilaku orang lain). Pernyataan 4 Benar."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena reaksi spontan meluapkan kegembiraan merupakan ciri khas tindakan afektif, bukan rasional instrumental."
   },
   {
-    number: 30,
-    type: "bs",
-    subMateri: "Identitas Sosial",
-    question: "Evaluasilah kesesuaian setiap pernyataan berikut mengenai konsep identitas sosial dalam masyarakat multikultural!",
-    statements: [
+    "id": "SOS-30",
+    "no": 30,
+    "topic": "Evaluasi Konsep Identitas Sosial dalam Kasus Masyarakat Multikultural",
+    "level": "C5",
+    "type": "BS",
+    "indicator": "Disajikan kasus, peserta didik dapat mengevaluasi kesesuaian setiap pernyataan konsep identitas sosial.",
+    "stimulus": "<p><em>Kasus:</em> Dalam sebuah festival budaya Nusantara di sekolah, siswa dari berbagai latar belakang suku, bahasa daerah, dan organisasi ekstrakurikuler menampilkan kesenian daerah masing-masing secara kolaboratif sehingga menumbuhkan rasa saling menghargai di tengah keberagaman.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan evaluasi konsep identitas sosial dalam kasus tersebut!",
+    "statements": [
       {
-        text: "Identitas sosial membantu individu menempatkan dirinya dalam struktur sosial sekaligus menumbuhkan rasa memiliki (sense of belonging) terhadap kelompoknya.",
-        answer: true
+        "text": "Identitas sosial merupakan bagian dari konsep diri individu yang bersumber dari pengetahuan dan keanggotaannya dalam suatu kelompok sosial tertentu (seperti suku, sekolah, atau organisasi).",
+        "answer": true
       },
       {
-        text: "Dalam masyarakat multikultural, penguatan identitas kelompok etnis atau agama harus selalu diarahkan untuk meniadakan identitas nasional sebagai warga negara.",
-        answer: false
+        "text": "Keberagaman identitas sosial di masyarakat multikultural dapat dikelola menjadi modal sosial pemersatu apabila dilandasi sikap inklusif dan toleransi.",
+        "answer": true
       },
       {
-        text: "Interseksi (persilangan) keanggotaan kelompok sosial, seperti siswa dari berbagai daerah yang bertemu dalam satu ekstrakurikuler sekolah, dapat memperkuat integrasi sosial.",
-        answer: true
+        "text": "Identitas sosial bersifat statis mutlak sejak manusia lahir sehingga keanggotaan dalam organisasi atau profesi baru tidak pernah menambah identitas sosial seseorang.",
+        "answer": false
       },
       {
-        text: "Stereotip negatif terhadap kelompok luar (out-group) muncul apabila anggota kelompok dalam (in-group) menggeneralisasi sifat buruk secara berlebihan tanpa dasar objektif.",
-        answer: true
+        "text": "Penerapan metode <em>Verstehen</em> membantu seseorang memahami makna budaya dan identitas kelompok lain dari sudut pandang pelakunya sendiri sehingga mengurangi stereotip negatif.",
+        "answer": true
       }
     ],
-    explanation: "Pernyataan 1 Benar. Pernyataan 2 Salah (identitas primordial/kelompok berjalan selaras dengan identitas nasional dalam masyarakat multikultural). Pernyataan 3 Benar. Pernyataan 4 Benar."
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena identitas sosial bersifat dinamis dan terus berkembang seiring interaksi serta keanggotaan individu dalam kelompok-kelompok sosial baru."
   }
 ];
 window.QUIZ_BANK.PPC = window.QUIZ_BANK.PPN;
