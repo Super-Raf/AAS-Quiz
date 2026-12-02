@@ -1161,577 +1161,522 @@ window.QUIZ_BANK.FIS = [
 window.QUIZ_BANK = window.QUIZ_BANK || {};
 
 /* ==========================================================================
-   3. KIMIA (KIM) — 30 INDIKATOR RESMI
+   KIMIA KELAS X (KIM — 25 SOAL: 21 PG, 1 PGK, 3 B-S)
+   Sesuai Kisi-Kisi Resmi PAS/AAS Kimia MAN 2 Kota Kediri 2026/2027
    ========================================================================== */
 window.QUIZ_BANK.KIM = [
-    {
-        id: "KIM-1",
-        no: 1,
-        topic: "Keselamatan Kerja Laboratorium & Simbol Bahan Kimia (B3)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan label piktogram bahaya pada botol reagen kimia beserta prosedur pengenceran asam kuat, peserta didik dapat menentukan makna simbol dan tindakan keselamatan kerja yang tepat.",
-        stimulus: "<p>Pada botol reagen larutan asam sulfat pekat ($\\text{H}_2\\text{SO}_4\\ 98\\%$) tertera simbol bergambar cairan yang menetes mengenai permukaan logam dan telapak tangan hingga berlubang. Seorang praktikan hendak mengencerkan larutan tersebut menggunakan aquades di lemari asam.</p>",
-        question: "Makna piktogram bahaya pada botol tersebut beserta prosedur pengenceran yang paling aman secara berturut-turut adalah ....",
-        options: [
-            "<em>Explosive</em> (mudah meledak); menuangkan aquades secara cepat ke dalam botol asam sulfat pekat",
-            "<em>Corrosive</em> (korosif/merusak jaringan dan logam); menuangkan asam sulfat pekat perlahan melalui dinding gelas kimia berisi aquades sambil diaduk",
-            "<em>Oxidizing</em> (pengoksidasi); memanaskan asam sulfat pekat terlebih dahulu sebelum dicampur air dingin",
-            "<em>Flammable</em> (mudah terbakar); mencampurkan asam sulfat pekat dan air di dekat pembakar spiritus",
-            "<em>Toxic</em> (beracun akut); menyedot asam sulfat pekat menggunakan pipet gondok langsung dengan mulut"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Piktogram tetesan cairan yang melubangi logam dan tangan menandakan sifat <strong>korosif (<em>corrosive</em>)</strong>. Karena pelarutan $\\text{H}_2\\text{SO}_4$ pekat dalam air bersifat sangat eksotermik, pengenceran wajib dilakukan dengan menuangkan <strong>asam ke dalam air</strong> sedikit demi sedikit lewat dinding wadah (bukan air ke asam agar tidak memercik).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E salah mengartikan simbol bahaya dan menyarankan prosedur berbahaya."
-    },
-    {
-        id: "KIM-2",
-        no: 2,
-        topic: "Prinsip Kimia Hijau (Green Chemistry)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan inovasi proses industri atau pengelolaan limbah kimia, peserta didik dapat mengidentifikasi prinsip Kimia Hijau yang diterapkan.",
-        stimulus: "<p>Sebuah industri farmasi mengganti pelarut organik benzena yang bersifat karsinogenik dengan pelarut air superkritis, sekaligus menggunakan katalis enzim spesifik sehingga reaksi berlangsung pada suhu ruang tanpa menghasilkan produk samping beracun.</p>",
-        question: "Kombinasi prinsip Kimia Hijau (<em>Green Chemistry</em>) menurut Paul Anastas dan John Warner yang paling tepat tercermin pada inovasi tersebut adalah ....",
-        options: [
-            "Peningkatan penggunaan bahan baku fosil tak terbarukan dan memaksimalkan limbah akhir untuk diolah ulang",
-            "Penggunaan pelarut yang lebih aman (<em>safer solvents</em>), penggunaan katalis selektif, dan desain efisiensi energi pada suhu ambien",
-            "Penggunaan reagen stoikiometri berlebih dan peningkatan suhu reaksi ekstrem agar waktu produksi singkat",
-            "Pembuangan limbah cair langsung ke perairan terbuka dengan pengenceran volume air sungai",
-            "Penggunaan turunan senyawa terhalogenasi permanen agar produk obat tidak mudah terurai di alam"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Mengganti benzena dengan air memenuhi prinsip <strong>pelarut dan bahan pembantu yang lebih aman</strong>; memakai katalis enzim memenuhi prinsip <strong>katalisis</strong>; dan menjalankan reaksi pada suhu ruang memenuhi prinsip <strong>desain efisiensi energi</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E justru bertentangan dengan 12 prinsip Kimia Hijau."
-    },
-    {
-        id: "KIM-3",
-        no: 3,
-        topic: "Perkembangan Model Atom",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan deskripsi eksperimen penemuan struktur atom (tabung sinar katoda, hamburan sinar alfa, spektrum garis hidrogen), peserta didik dapat mengidentifikasi model atom dan kelemahannya.",
-        stimulus: "<p>Dalam eksperimen penembakan lempeng emas sangat tipis menggunakan partikel alfa ($\\alpha$), sebagian besar partikel diteruskan lurus tanpa pembelokan, sebagian kecil dibelokkan, dan sekitar $1$ dari $20.000$ partikel dipantulkan kembali mendekati sudut datangnya.</p>",
-        question: "Kesimpulan utama mengenai struktur atom dari eksperimen tersebut beserta kelemahan mendasar model atom yang dihasilkannya adalah ....",
-        options: [
-            "Atom berbentuk bola pejal bermuatan positif seragam; tidak dapat menjelaskan keberadaan neutron di dalam inti",
-            "Sebagian besar ruang atom adalah ruang hampa dengan inti bermuatan positif sangat kecil dan padat di pusatnya; tidak dapat menjelaskan mengapa elektron yang mengorbit tidak jatuh ke inti akibat memancarkan energi",
-            "Elektron beredar pada lintasan stasioner dengan tingkat energi tertentu tanpa memancarkan radiasi; hanya berlaku akurat untuk atom berelektron banyak",
-            "Elektron tersebar merata seperti kismis di dalam bola bermuatan positif; gagal menjelaskan peristiwa elektrolisis larutan",
-            "Posisi dan momentum elektron tidak dapat ditentukan secara bersamaan secara pasti; bertentangan dengan mekanika kuantum"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Eksperimen hamburan sinar alfa <strong>Ernest Rutherford</strong> membuktikan bahwa atom sebagian besar berupa ruang hampa dan massanya terpusat pada inti bermuatan positif. Namun, menurut fisika klasik Maxwell, elektron yang bergerak melingkar mengelilingi inti terus memancarkan energi sehingga seharusnya spiral jatuh ke inti.<br><strong>Audit Pengecoh:</strong> Opsi A adalah model Dalton; Opsi C adalah model Niels Bohr; Opsi D adalah model J.J. Thomson; Opsi E adalah prinsip ketidakpastian Heisenberg."
-    },
-    {
-        id: "KIM-4",
-        no: 4,
-        topic: "Partikel Dasar Penyusun Atom & Notasi Nuklida",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan notasi ion kation atau anion lengkap dengan nomor atom dan nomor massa, peserta didik dapat menentukan jumlah proton, elektron, dan neutron.",
-        stimulus: "<p>Diketahui suatu ion dari unsur besi dilambangkan dengan notasi nuklida sebagai berikut:</p><p>$${}^{56}_{26}\\text{Fe}^{3+}$$</p>",
-        question: "Jumlah partikel dasar <strong>proton</strong>, <strong>elektron</strong>, dan <strong>neutron</strong> yang terdapat di dalam ion ${}^{56}_{26}\\text{Fe}^{3+}$ secara berturut-turut adalah ....",
-        options: [
-            "$26$, $26$, dan $30$",
-            "$26$, $23$, dan $30$",
-            "$26$, $29$, dan $30$",
-            "$30$, $23$, dan $26$",
-            "$23$, $26$, dan $33$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Nomor atom $Z = 26 \\implies \\text{jumlah proton} = 26$.<br>• Muatan $+3$ berarti atom netral melepaskan $3\\text{ elektron} \\implies \\text{jumlah elektron} = 26 - 3 = 23$.<br>• Nomor massa $A = 56 \\implies \\text{jumlah neutron} = A - Z = 56 - 26 = 30$.<br><strong>Audit Pengecoh:</strong> Opsi A adalah jumlah untuk atom netral $\\text{Fe}$; Opsi C menambahkan $3\\text{ elektron}$ (keliru menganggap kation menangkap elektron); Opsi D menukar proton dan neutron."
-    },
-    {
-        id: "KIM-5",
-        no: 5,
-        topic: "Isotop, Isobar, Isoton & Isoelektron",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan beberapa notasi nuklida atom dan ion, peserta didik dapat menentukan pasangan yang merupakan isotop, isobar, atau isoton.",
-        stimulus: "<p>Perhatikan lima notasi nuklida unsur berikut: ${}^{14}_{6}\\text{C}$, ${}^{14}_{7}\\text{N}$, ${}^{15}_{7}\\text{N}$, ${}^{16}_{8}\\text{O}$, dan ${}^{24}_{12}\\text{Mg}$.</p>",
-        question: "Pasangan nuklida yang berturut-turut merupakan contoh <strong>isotop</strong>, <strong>isobar</strong>, dan <strong>isoton</strong> adalah ....",
-        options: [
-            "(${}^{14}_{6}\\text{C}$ dan ${}^{14}_{7}\\text{N}$), (${}^{14}_{7}\\text{N}$ dan ${}^{15}_{7}\\text{N}$), serta (${}^{15}_{7}\\text{N}$ dan ${}^{16}_{8}\\text{O}$)",
-            "(${}^{14}_{7}\\text{N}$ dan ${}^{15}_{7}\\text{N}$), (${}^{14}_{6}\\text{C}$ dan ${}^{14}_{7}\\text{N}$), serta (${}^{14}_{6}\\text{C}$ dan ${}^{16}_{8}\\text{O}$)",
-            "(${}^{14}_{6}\\text{C}$ dan ${}^{16}_{8}\\text{O}$), (${}^{15}_{7}\\text{N}$ dan ${}^{16}_{8}\\text{O}$), serta (${}^{14}_{7}\\text{N}$ dan ${}^{15}_{7}\\text{N}$)",
-            "(${}^{14}_{7}\\text{N}$ dan ${}^{15}_{7}\\text{N}$), (${}^{15}_{7}\\text{N}$ dan ${}^{16}_{8}\\text{O}$), serta (${}^{14}_{6}\\text{C}$ dan ${}^{14}_{7}\\text{N}$)",
-            "(${}^{14}_{6}\\text{C}$ dan ${}^{14}_{7}\\text{N}$), (${}^{14}_{6}\\text{C}$ dan ${}^{16}_{8}\\text{O}$), serta (${}^{14}_{7}\\text{N}$ dan ${}^{15}_{7}\\text{N}$)"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• <strong>Isotop</strong> (nomor atom/proton sama): ${}^{14}_{7}\\text{N}$ dan ${}^{15}_{7}\\text{N}$ (sama-sama $Z = 7$).<br>• <strong>Isobar</strong> (nomor massa sama): ${}^{14}_{6}\\text{C}$ dan ${}^{14}_{7}\\text{N}$ (sama-sama $A = 14$).<br>• <strong>Isoton</strong> (jumlah neutron $A - Z$ sama): ${}^{14}_{6}\\text{C}$ ($14 - 6 = 8\\text{ neutron}$) dan ${}^{16}_{8}\\text{O}$ ($16 - 8 = 8\\text{ neutron}$).<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menukar urutan pasangan isotop, isobar, dan isoton."
-    },
-    {
-        id: "KIM-6",
-        no: 6,
-        topic: "Konfigurasi Elektron Subkulit (Aufbau, Hund, Pauli)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan nomor atom unsur transisi atau ionnya, peserta didik dapat menuliskan konfigurasi elektron subkulit dengan memperhatikan kestabilan setengah penuh atau penuh.",
-        stimulus: "<p>Unsur kromium ($\\text{Cr}$) memiliki nomor atom $Z = 24$ dan banyak digunakan sebagai pelapis logam tahan karat serta komponen baja paduan.</p>",
-        question: "Konfigurasi elektron keadaan dasar (<em>ground state</em>) yang paling stabil untuk atom netral ${}_{24}\\text{Cr}$ adalah ....",
-        options: [
-            "$[\\text{Ar}]\\ 4s^2\\ 3d^4$",
-            "$[\\text{Ar}]\\ 4s^1\\ 3d^5$",
-            "$[\\text{Ar}]\\ 4s^0\\ 3d^6$",
-            "$[\\text{Ar}]\\ 4s^2\\ 3d^5$",
-            "$[\\text{Ne}]\\ 3s^2\\ 3p^6\\ 4s^2\\ 3d^4$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Berdasarkan aturan kestabilan subkulit penuh ($d^{10}$) dan setengah penuh ($d^5$), konfigurasi ${}_{24}\\text{Cr}$ mengalami promosi satu elektron dari orbital $4s$ ke $3d$, sehingga berubah dari $[\\text{Ar}]\\ 4s^2\\ 3d^4$ menjadi <strong>$[\\text{Ar}]\\ 4s^1\\ 3d^5$</strong> (memiliki $6$ elektron tak berpasangan yang sangat stabil).<br><strong>Audit Pengecoh:</strong> Opsi A dan E belum menerapkan aturan setengah penuh; Opsi C memindahkan kedua elektron $4s$; Opsi D berjumlah $25$ elektron (atom $\\text{Mn}$)."
-    },
-    {
-        id: "KIM-7",
-        no: 7,
-        topic: "Bilangan Kuantum Elektron Terakhir",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan nomor atom suatu unsur, peserta didik dapat menentukan keempat bilangan kuantum ($n, l, m, s$) dari elektron terakhirnya.",
-        stimulus: "<p>Suatu unsur netral $X$ memiliki nomor atom $Z = 17$ dan dalam sistem periodik tergolong unsur halogen.</p>",
-        question: "Keempat bilangan kuantum ($n, l, m, s$) untuk elektron terakhir yang mengisi orbital atom $X$ adalah ....",
-        options: [
-            "$n = 3, l = 1, m = -1, s = +\\frac{1}{2}$",
-            "$n = 3, l = 1, m = 0, s = -\\frac{1}{2}$",
-            "$n = 3, l = 1, m = +1, s = -\\frac{1}{2}$",
-            "$n = 3, l = 2, m = 0, s = -\\frac{1}{2}$",
-            "$n = 2, l = 1, m = 0, s = -\\frac{1}{2}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Konfigurasi elektron ${}_{17}X$: $1s^2\\ 2s^2\\ 2p^6\\ 3s^2\\ 3p^5$.<br>Elektron terakhir berada pada subkulit $3p^5$: kulit utama $n = 3$, subkulit $p$ memiliki bilangan kuantum azimut $l = 1$ (dengan tiga kotak orbital $m = -1, 0, +1$). Pengisian $5$ elektron sesuai kaidah Hund: tiga panah ke atas ($m = -1, 0, +1$), lalu dua panah ke bawah pada $m = -1$ (ke-4) dan <strong>$m = 0$ (ke-5) dengan spin $s = -\\frac{1}{2}$</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A adalah elektron ke-1 pada $3p$; Opsi C adalah elektron ke-6 ($3p^6$); Opsi D salah bilangan kuantum azimut ($l = 2$ adalah subkulit $d$)."
-    },
-    {
-        id: "KIM-8",
-        no: 8,
-        topic: "Penentuan Golongan dan Periode dalam SPU",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan konfigurasi elektron ion positif atau negatif suatu unsur, peserta didik dapat menentukan letak golongan dan periode unsur netralnya dalam Sistem Periodik Unsur.",
-        stimulus: "<p>Ion $Y^{2+}$ dari suatu unsur logam memiliki konfigurasi elektron $[\\text{Ar}]\\ 3d^6$.</p>",
-        question: "Letak unsur netral $Y$ dalam Sistem Periodik Unsur modern berada pada ....",
-        options: [
-            "Golongan VIB, Periode 4",
-            "Golongan VIIIB, Periode 4",
-            "Golongan VIIIA, Periode 3",
-            "Golongan IIB, Periode 4",
-            "Golongan VIIB, Periode 4"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Ion $Y^{2+}$ telah melepaskan $2$ elektron terluar dari kulit ke-4 ($4s^2$), sehingga konfigurasi atom netral $Y$ adalah $[\\text{Ar}]\\ 4s^2\\ 3d^6$ (nomor atom $Z = 18 + 2 + 6 = 26$, yaitu unsur Besi / $\\text{Fe}$).<br>• Kulit terbesar $n = 4 \\implies \\text{Periode 4}$.<br>• Elektron valensi $ns^2 (n-1)d^6$ berjumlah $2 + 6 = 8$ pada blok $d \\implies \\text{Golongan VIIIB}$.<br><strong>Audit Pengecoh:</strong> Opsi A hanya menghitung elektron $3d^6$ tanpa mengembalikan $4s^2$; Opsi C salah mengira golongan utama gas mulia."
-    },
-    {
-        id: "KIM-9",
-        no: 9,
-        topic: "Sifat Keperiodikan Unsur",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan empat unsur dengan nomor atom tertentu dalam satu golongan atau satu periode, peserta didik dapat membandingkan jari-jari atom, energi ionisasi, dan keelektronegatifannya.",
-        stimulus: "<p>Diketahui empat buah unsur dalam sistem periodik masing-masing memiliki nomor atom: ${}_{11}\\text{Na}$, ${}_{12}\\text{Mg}$, ${}_{17}\\text{Cl}$, dan ${}_{19}\\text{K}$.</p>",
-        question: "Urutan keempat unsur tersebut dari yang memiliki <strong>jari-jari atom terbesar</strong> ke terkecil serta unsur yang memiliki <strong>energi ionisasi pertama tertinggi</strong> secara berturut-turut adalah ....",
-        options: [
-            "$\\text{Cl} > \\text{Mg} > \\text{Na} > \\text{K}$; unsur $\\text{K}$",
-            "$\\text{K} > \\text{Na} > \\text{Mg} > \\text{Cl}$; unsur $\\text{Cl}$",
-            "$\\text{Na} > \\text{K} > \\text{Mg} > \\text{Cl}$; unsur $\\text{Na}$",
-            "$\\text{K} > \\text{Mg} > \\text{Na} > \\text{Cl}$; unsur $\\text{Mg}$",
-            "$\\text{Cl} > \\text{Na} > \\text{Mg} > \\text{K}$; unsur $\\text{Cl}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• ${}_{19}\\text{K}$ berada pada Periode 4 Golongan IA (memiliki $4$ kulit atom), sehingga jari-jarinya paling besar.<br>• ${}_{11}\\text{Na}$, ${}_{12}\\text{Mg}$, dan ${}_{17}\\text{Cl}$ semuanya berada pada Periode 3 ($3$ kulit atom). Dalam satu periode dari kiri ke kanan, muatan inti efektif meningkat sehingga tarikan inti makin kuat dan jari-jari menyusut: $\\text{Na} > \\text{Mg} > \\text{Cl}$.<br>• Jadi urutan jari-jari terbesar ke terkecil: <strong>$\\text{K} > \\text{Na} > \\text{Mg} > \\text{Cl}$</strong>, sedangkan energi ionisasi tertinggi dimiliki unsur berjari-jari terkecil di kanan atas yaitu <strong>$\\text{Cl}$</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E membalik tren keperiodikan dalam satu golongan maupun satu periode."
-    },
-    {
-        id: "KIM-10",
-        no: 10,
-        topic: "Ikatan Ion & Rumus Senyawa Ionik",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan nomor atom dua unsur logam dan nonlogam, peserta didik dapat meramalkan jenis ikatan dan rumus kimia senyawa yang terbentuk.",
-        stimulus: "<p>Unsur $P$ dengan nomor atom $Z = 13$ bereaksi dengan unsur $Q$ yang memiliki nomor atom $Z = 8$ membentuk senyawa stabil sesuai kaidah oktet.</p>",
-        question: "Jenis ikatan kimia yang terbentuk beserta rumus kimia senyawa yang dihasilkan adalah ....",
-        options: [
-            "Ikatan kovalen dengan rumus $PQ_2$",
-            "Ikatan ion dengan rumus $P_2Q_3$",
-            "Ikatan ion dengan rumus $P_3Q_2$",
-            "Ikatan kovalen koordinasi dengan rumus $PQ$",
-            "Ikatan logam dengan rumus $P_2Q$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Konfigurasi ${}_{13}P$: $2, 8, 3$ (logam golongan IIIA, cenderung melepas $3\\text{ elektron}$ membentuk kation $P^{3+}$).<br>• Konfigurasi ${}_{8}Q$: $2, 6$ (nonlogam golongan VIA, cenderung menangkap $2\\text{ elektron}$ membentuk anion $Q^{2-}$).<br>• Serah terima elektron antara logam dan nonlogam menghasilkan <strong>ikatan ion</strong> dengan muatan netral $2(P^{3+}) + 3(Q^{2-}) \\rightarrow \\mathbf{P_2Q_3}$.<br><strong>Audit Pengecoh:</strong> Opsi A dan D salah mengklasifikasikan ikatan kovalen; Opsi C menukar indeks muatan."
-    },
-    {
-        id: "KIM-11",
-        no: 11,
-        topic: "Ikatan Kovalen Tunggal, Rangkap & Koordinasi",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan struktur Lewis suatu molekul atau ion poliatomik (seperti $\\text{HNO}_3$, $\\text{NH}_4^+$, atau $\\text{SO}_3$), peserta didik dapat mengidentifikasi jumlah ikatan kovalen koordinasi.",
-        stimulus: "<p>Asam nitrat ($\\text{HNO}_3$) merupakan bahan baku penting industri pupuk dan peledak. Dalam struktur Lewis molekul $\\text{HNO}_3$ (nomor atom $\\text{H}=1, \\text{N}=7, \\text{O}=8$), atom $\\text{N}$ pusat berikatan dengan gugus $-\\text{OH}$, satu atom $\\text{O}$ lain secara rangkap dua ($=\\text{O}$), dan satu atom $\\text{O}$ ketiga untuk mencapai kestabilan oktet.</p>",
-        question: "Jumlah ikatan kovalen tunggal, kovalen rangkap dua, dan kovalen koordinasi di dalam satu molekul $\\text{HNO}_3$ secara berturut-turut adalah ....",
-        options: [
-            "$3$, $1$, dan $0$",
-            "$2$, $1$, dan $1$",
-            "$1$, $2$, dan $1$",
-            "$2$, $0$, dan $2$",
-            "$3$, $0$, dan $1$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Atom $\\text{N}$ memiliki $5$ elektron valensi: $1$ elektron dipakai berikatan kovalen tunggal dengan atom $\\text{O}$ dari gugus $-\\text{OH}$ (yang juga berikatan kovalen tunggal dengan $\\text{H}$, total <strong>$2$ ikatan kovalen tunggal</strong>); $2$ elektron dipakai berikatan <strong>kovalen rangkap dua ($1$ ikatan)</strong> dengan atom $\\text{O}$ kedua; dan sisa $1$ pasangan elektron bebas (PEB) pada $\\text{N}$ disumbangkan sepihak kepada atom $\\text{O}$ ketiga membentuk <strong>$1$ ikatan kovalen koordinasi</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A mengabaikan ikatan kovalen koordinasi; Opsi C dan D salah menghitung elektron valensi nitrogen."
-    },
-    {
-        id: "KIM-12",
-        no: 12,
-        topic: "Bentuk Molekul (Teori VSEPR) & Kepolaran Senyawa",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan nomor atom pusat dan atom terikat suatu senyawa kovalen, peserta didik dapat menentukan tipe molekul, geometri ruang, dan sifat kepolarannya.",
-        stimulus: "<p>Gas amonia ($\\text{NH}_3$) banyak digunakan dalam sistem pendingin industri dan produksi pupuk urea (nomor atom $\\text{N} = 7$, $\\text{H} = 1$).</p>",
-        question: "Notasi tipe VSEPR, bentuk geometri molekul, dan sifat kepolaran senyawa $\\text{NH}_3$ secara berturut-turut adalah ....",
-        options: [
-            "$\\text{AX}_3$, segitiga datar (trigonal planar), dan nonpolar",
-            "$\\text{AX}_3\\text{E}$, piramida trigonal, dan polar",
-            "$\\text{AX}_4$, tetrahedral, dan nonpolar",
-            "$\\text{AX}_2\\text{E}_2$, bentuk V (bengkok), dan polar",
-            "$\\text{AX}_3\\text{E}_2$, bentuk T, dan polar"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Atom pusat $\\text{N}$ ($Z = 7$: $2, 5$) memiliki $5$ elektron valensi. Sebanyak $3$ elektron membentuk pasangan elektron ikatan (PEI) dengan $3$ atom $\\text{H}$, menyisakan $1$ pasang elektron bebas (PEB).<br>Notasi tipe molekulnya adalah <strong>$\\text{AX}_3\\text{E}$</strong> dengan geometri <strong>piramida trigonal</strong>. Karena distribusi elektron tidak simetris akibat adanya PEB pada atom pusat, momen dipol tidak saling meniadakan sehingga bersifat <strong>polar</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A mengabaikan keberadaan $1$ PEB pada nitrogen; Opsi C dan D merupakan geometri $\\text{CH}_4$ dan $\\text{H}_2\\text{O}$."
-    },
-    {
-        id: "KIM-13",
-        no: 13,
-        topic: "Gaya Antarmolekul & Titik Didih Senyawa",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan data perbandingan titik didih senyawa hidrida golongan IVA dan VIA, peserta didik dapat menjelaskan anomali tingginya titik didih air ($\\text{H}_2\\text{O}$) akibat ikatan hidrogen.",
-        stimulus: "<p>Meskipun massa molekul relatif air ($M_r\\ \\text{H}_2\\text{O} = 18$) jauh lebih kecil dibandingkan hidrogen sulfida ($M_r\\ \\text{H}_2\\text{S} = 34$), pada tekanan $1\\text{ atm}$ air mendidih pada suhu $100^\\circ\\text{C}$ sedangkan $\\text{H}_2\\text{S}$ berwujud gas dan mendidih pada suhu $-60^\\circ\\text{C}$.</p>",
-        question: "Faktor utama gaya antarmolekul yang menyebabkan titik didih $\\text{H}_2\\text{O}$ jauh lebih tinggi daripada $\\text{H}_2\\text{S}$ adalah ....",
-        options: [
-            "Gaya dispersi London pada molekul $\\text{H}_2\\text{O}$ lebih besar karena jumlah elektron totalnya lebih banyak daripada $\\text{H}_2\\text{S}$",
-            "Adanya ikatan hidrogen antarmolekul $\\text{H}_2\\text{O}$ akibat perbedaan keelektronegatifan yang sangat besar antara atom $\\text{H}$ dan atom $\\text{O}$",
-            "Ikatan kovalen intramolekul $\\text{O}-\\text{H}$ di dalam air lebih mudah terputus saat dipanaskan daripada ikatan $\\text{S}-\\text{H}$",
-            "Molekul $\\text{H}_2\\text{O}$ berbentuk linear simetris sehingga gaya tarik dipol-dipolnya bernilai nol",
-            "Senyawa $\\text{H}_2\\text{S}$ membentuk jaringan kristal ionik raksasa pada suhu kamar"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Atom $\\text{H}$ yang terikat langsung pada atom sangat elektronegatif berukuran kecil ($\\text{F}$, $\\text{O}$, atau $\\text{N}$) membentuk <strong>ikatan hidrogen</strong> antarmolekul yang jauh lebih kuat daripada gaya dipol-dipol maupun gaya London pada $\\text{H}_2\\text{S}$, sehingga dibutuhkan energi kalor jauh lebih besar untuk memisahkan molekul $\\text{H}_2\\text{O}$ menjadi fase gas.<br><strong>Audit Pengecoh:</strong> Opsi A salah karena $M_r$ dan jumlah elektron $\\text{H}_2\\text{S}$ justru lebih besar; Opsi C salah karena pendidihan memutus gaya antarmolekul, bukan ikatan kovalen dalam molekul."
-    },
-    {
-        id: "KIM-14",
-        no: 14,
-        topic: "Perbandingan Sifat Fisis Senyawa Ion dan Kovalen",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan tabel hasil uji titik leleh, kelarutan dalam air, dan daya hantar listrik dua zat padat, peserta didik dapat mengidentifikasi jenis ikatan kimianya.",
-        stimulus: "<p>Hasil pengujian sifat fisis dua padatan murni $X$ dan $Y$ di laboratorium disajikan dalam tabel berikut:</p><table><thead><tr><th>Zat</th><th>Titik Leleh</th><th>Daya Hantar Padatan</th><th>Daya Hantar Lelehan</th><th>Daya Hantar Larutan Air</th></tr></thead><tbody><tr><td><strong>Zat $X$</strong></td><td>$801^\\circ\\text{C}$</td><td>Tidak menghantarkan</td><td>Menghantarkan kuat</td><td>Menghantarkan kuat</td></tr><tr><td><strong>Zat $Y$</strong></td><td>$115^\\circ\\text{C}$</td><td>Tidak menghantarkan</td><td>Tidak menghantarkan</td><td>Tidak menghantarkan</td></tr></tbody></table>",
-        question: "Jenis ikatan kimia yang dimiliki oleh Zat $X$ dan Zat $Y$ secara berturut-turut adalah ....",
-        options: [
-            "Ikatan kovalen nonpolar dan ikatan ion",
-            "Ikatan ion dan ikatan kovalen nonpolar",
-            "Ikatan logam dan ikatan kovalen polar terionisasi",
-            "Ikatan kovalen koordinasi dan ikatan logam",
-            "Ikatan hidrogen dan ikatan ion"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• <strong>Zat $X$</strong> bertitik leleh tinggi, isolator saat padat (ion-ion terkunci dalam kisi kristal), tetapi konduktor kuat saat meleleh maupun dilarutkan dalam air (ion-ion bergerak bebas) $\\rightarrow$ <strong>Senyawa Ion</strong>.<br>• <strong>Zat $Y$</strong> bertitik leleh rendah dan tidak menghantarkan listrik pada semua wujud $\\rightarrow$ <strong>Senyawa Kovalen Nonpolar</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A membalik urutan; Opsi C salah karena logam menghantarkan listrik dalam wujud padat."
-    },
-    {
-        id: "KIM-15",
-        no: 15,
-        topic: "Tata Nama Senyawa Anorganik (IUPAC)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan tiga rumus kimia senyawa ionik logam transisi, senyawa kovalen biner, dan garam poliatomik, peserta didik dapat menentukan nama IUPAC yang tepat.",
-        stimulus: "<p>Dalam gudang penyimpanan bahan kimia sekolah ditemukan tiga botol berlabel rumus kimia berikut: $\\text{Fe}_2(\\text{SO}_4)_3$, $\\text{PCl}_5$, dan $\\text{CuO}$.</p>",
-        question: "Nama kimia yang sesuai dengan aturan tata nama IUPAC untuk ketiga senyawa tersebut secara berurutan adalah ....",
-        options: [
-            "Besi(II) sulfat, fosforus klorida, dan tembaga(II) oksida",
-            "Besi(III) sulfat, fosforus pentaklorida, dan tembaga(II) oksida",
-            "Dibesi trisulfat, monofosforus pentaklorida, dan tembaga(I) oksida",
-            "Besi(III) sulfit, fosforus triklorida, dan tembaga(II) oksida",
-            "Besi(II) sulfida, fosforus pentaklorida, dan dikuprum monoksida"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>1. $\\text{Fe}_2(\\text{SO}_4)_3$: ion sulfat $\\text{SO}_4^{2-}$ bermuatan $-2$ (total $-6$), sehingga dua ion $\\text{Fe}$ bermuatan $+3$ $\\rightarrow$ <strong>besi(III) sulfat</strong> (senyawa ion tidak memakai awalan di-/tri-).<br>2. $\\text{PCl}_5$: senyawa kovalen biner nonlogam-nonlogam memakai awalan Yunani $\\rightarrow$ <strong>fosforus pentaklorida</strong>.<br>3. $\\text{CuO}$: ion $\\text{O}^{2-}$ bermuatan $-2$, sehingga ion $\\text{Cu}$ bermuatan $+2$ $\\rightarrow$ <strong>tembaga(II) oksida</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A salah biloks besi; Opsi C memakai awalan Yunani pada senyawa ionik; Opsi D salah nama anion sulfit ($\\text{SO}_3^{2-}$)."
-    },
-    {
-        id: "KIM-16",
-        no: 16,
-        topic: "Penulisan & Penyetaraan Persamaan Reaksi Kimia",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan persamaan reaksi pembakaran sempurna senyawa hidrokarbon atau alkohol yang belum setara, peserta didik dapat menentukan koefisien reaksi paling sederhana.",
-        stimulus: "<p>Gas propana ($\\text{C}_3\\text{H}_8$) yang merupakan komponen utama bahan bakar LPG mengalami pembakaran sempurna dengan gas oksigen menghasilkan gas karbon dioksida dan uap air menurut persamaan belum setara berikut:</p><p>$$a\\,\\text{C}_3\\text{H}_8(g) + b\\,\\text{O}_2(g) \\rightarrow c\\,\\text{CO}_2(g) + d\\,\\text{H}_2\\text{O}(g)$$</p>",
-        question: "Perbandingan koefisien reaksi bilangan bulat terkecil $a : b : c : d$ agar persamaan reaksi tersebut setara adalah ....",
-        options: [
-            "$1 : 3 : 3 : 4$",
-            "$1 : 5 : 3 : 4$",
-            "$1 : 7 : 3 : 4$",
-            "$2 : 5 : 6 : 8$",
-            "$1 : 4 : 3 : 4$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Tetapkan $a = 1$ untuk $\\text{C}_3\\text{H}_8$:<br>• Setarakan atom $\\text{C}$: ruas kiri $3$, maka $c = 3$.<br>• Setarakan atom $\\text{H}$: ruas kiri $8$, maka $2d = 8 \\implies d = 4$.<br>• Setarakan atom $\\text{O}$: ruas kanan $= 3(2) + 4(1) = 10\\text{ atom O}$, maka $2b = 10 \\implies b = 5$.<br>Jadi perbandingan koefisien setaranya adalah <strong>$1 : 5 : 3 : 4$</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A dan E salah menjumlahkan atom oksigen pada $\\text{CO}_2$ dan $\\text{H}_2\\text{O}$."
-    },
-    {
-        id: "KIM-17",
-        no: 17,
-        topic: "Hukum Kekekalan Massa (Lavoisier)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan percobaan reaksi pembentukan senyawa dalam wadah tertutup, peserta didik dapat menerapkan Hukum Lavoisier untuk menentukan massa zat pereaksi atau hasil reaksi.",
-        stimulus: "<p>Dalam suatu tabung reaksi tertutup rapat, sebanyak $14\\text{ gram}$ serbuk besi ($\\text{Fe}$) direaksikan dengan $10\\text{ gram}$ serbuk belerang ($\\text{S}$) membentuk senyawa besi(II) sulfida ($\\text{FeS}$). Setelah reaksi selesai, di dalam tabung ditemukan $22\\text{ gram}$ senyawa $\\text{FeS}$ dan masih tersisa serbuk belerang yang tidak bereaksi.</p>",
-        question: "Massa serbuk belerang yang tersisa di dalam tabung tertutup tersebut adalah ....",
-        options: [
-            "$1\\text{ gram}$",
-            "$2\\text{ gram}$",
-            "$4\\text{ gram}$",
-            "$6\\text{ gram}$",
-            "$8\\text{ gram}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Menurut <strong>Hukum Kekekalan Massa (Lavoisier)</strong>, massa total zat sebelum reaksi sama dengan massa total zat sesudah reaksi dalam sistem tertutup:<br>$$\\text{Massa Fe} + \\text{Massa S awal} = \\text{Massa FeS terbentuk} + \\text{Massa S sisa}$$<br>$$14\\text{ g} + 10\\text{ g} = 22\\text{ g} + \\text{Massa S sisa} \\implies \\text{Massa S sisa} = 24 - 22 = 2\\text{ gram}.$$<br><strong>Audit Pengecoh:</strong> Opsi C dan D salah mengurangkan massa awal."
-    },
-    {
-        id: "KIM-18",
-        no: 18,
-        topic: "Hukum Perbandingan Tetap (Proust)",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan perbandingan massa unsur pembentuk senyawa dan massa kedua reaktan yang dicampurkan, peserta didik dapat menentukan massa senyawa terbentuk dan pereaksi yang tersisa.",
-        stimulus: "<p>Perbandingan massa unsur magnesium ($\\text{Mg}$) dan oksigen ($\\text{O}$) dalam membentuk senyawa magnesium oksida ($\\text{MgO}$) adalah tetap sebesar $3 : 2$. Di laboratorium, sebanyak $18\\text{ gram}$ pita magnesium dibakar dengan $10\\text{ gram}$ gas oksigen.</p>",
-        question: "Massa senyawa magnesium oksida ($\\text{MgO}$) yang dihasilkan beserta massa pereaksi yang bersisa secara berturut-turut adalah ....",
-        options: [
-            "$28\\text{ gram}$ dan tidak ada sisa",
-            "$25\\text{ gram}$ dan tersisa $3\\text{ gram}$ magnesium",
-            "$25\\text{ gram}$ dan tersisa $3\\text{ gram}$ oksigen",
-            "$30\\text{ gram}$ dan tersisa $2\\text{ gram}$ oksigen",
-            "$20\\text{ gram}$ dan tersisa $8\\text{ gram}$ magnesium"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Uji pereaksi pembatas berdasarkan rasio massa $\\text{Mg} : \\text{O} = 3 : 2$:<br>• Untuk $18\\text{ g Mg}$ diperlukan $\\frac{2}{3} \\times 18 = 12\\text{ g O}_2$ (tidak cukup karena hanya tersedia $10\\text{ g O}_2$).<br>• Berarti $10\\text{ g O}_2$ habis bereaksi terlebih dahulu dan mengikat $\\text{Mg}$ sebanyak $\\frac{3}{2} \\times 10 = 15\\text{ gram Mg}$.<br>• Massa $\\text{MgO}$ terbentuk $= 15\\text{ g} + 10\\text{ g} = 25\\text{ gram}$, sedangkan massa $\\text{Mg}$ yang bersisa $= 18 - 15 = 3\\text{ gram}$.<br><strong>Audit Pengecoh:</strong> Opsi A menjumlahkan seluruh massa tanpa hukum perbandingan tetap; Opsi C salah menentukan zat yang bersisa."
-    },
-    {
-        id: "KIM-19",
-        no: 19,
-        topic: "Hukum Kelipatan Perbandingan (Dalton)",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan data komposisi persentase massa dua unsur yang membentuk dua jenis senyawa berbeda, peserta didik dapat membuktikan berlakunya Hukum Dalton.",
-        stimulus: "<p>Unsur belerang ($\\text{S}$) dan oksigen ($\\text{O}$) dapat membentuk dua jenis senyawa oksida. Senyawa I mengandung $50\\%$ massa belerang, sedangkan Senyawa II mengandung $40\\%$ massa belerang.</p>",
-        question: "Jika massa belerang dalam kedua senyawa tersebut dibuat tetap sama, perbandingan massa oksigen dalam Senyawa I terhadap Senyawa II adalah ....",
-        options: [
-            "$1 : 2$",
-            "$2 : 3$",
-            "$3 : 2$",
-            "$3 : 4$",
-            "$4 : 5$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Senyawa I: $\\text{S} = 50\\%, \\text{O} = 50\\% \\implies \\text{rasio } \\text{S} : \\text{O} = 1 : 1$.<br>• Senyawa II: $\\text{S} = 40\\%, \\text{O} = 60\\% \\implies \\text{rasio } \\text{S} : \\text{O} = 2 : 3 = 1 : 1,5$.<br>Untuk massa $\\text{S}$ yang sama ($1\\text{ bagian}$), perbandingan massa $\\text{O}$ pada Senyawa I dan Senyawa II adalah $1 : 1,5 = \\mathbf{2 : 3}$ (sesuai pasangan $\\text{SO}_2$ dan $\\text{SO}_3$).<br><strong>Audit Pengecoh:</strong> Opsi C membalik urutan Senyawa I dan II; Opsi E membandingkan langsung $40 : 50$."
-    },
-    {
-        id: "KIM-20",
-        no: 20,
-        topic: "Hukum Perbandingan Volume (Gay-Lussac) & Hipotesis Avogadro",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan persamaan reaksi fasa gas dan volume salah satu gas pereaksi pada suhu dan tekanan yang sama, peserta didik dapat menghitung volume gas pereaksi dan hasil reaksi.",
-        stimulus: "<p>Pada suhu dan tekanan tertentu ($T, P$), sebanyak $6\\text{ liter}$ gas etana ($\\text{C}_2\\text{H}_6$) dibakar sempurna dengan gas oksigen berlebih menurut persamaan reaksi setara berikut:</p><p>$$2\\,\\text{C}_2\\text{H}_6(g) + 7\\,\\text{O}_2(g) \\rightarrow 4\\,\\text{CO}_2(g) + 6\\,\\text{H}_2\\text{O}(g)$$</p>",
-        question: "Volume gas oksigen yang diperlukan dan volume gas karbon dioksida yang dihasilkan pada suhu dan tekanan yang sama secara berturut-turut adalah ....",
-        options: [
-            "$7\\text{ liter}$ dan $4\\text{ liter}$",
-            "$21\\text{ liter}$ dan $12\\text{ liter}$",
-            "$14\\text{ liter}$ dan $8\\text{ liter}$",
-            "$21\\text{ liter}$ dan $18\\text{ liter}$",
-            "$12\\text{ liter}$ dan $21\\text{ liter}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Menurut <strong>Hukum Gay-Lussac</strong> dan <strong>Hipotesis Avogadro</strong>, pada $T$ dan $P$ yang sama perbandingan volume gas sama dengan perbandingan koefisien reaksi:<br>• Volume $\\text{O}_2 = \\frac{7}{2} \\times 6\\text{ L} = 21\\text{ liter}$.<br>• Volume $\\text{CO}_2 = \\frac{4}{2} \\times 6\\text{ L} = 12\\text{ liter}$.<br><strong>Audit Pengecoh:</strong> Opsi A langsung menyalin angka koefisien; Opsi D menghitung volume uap air ($18\\text{ L}$); Opsi E menukar urutan jawaban."
-    },
-    {
-        id: "KIM-21",
-        no: 21,
-        topic: "Konsep Mol, Massa Molar & Jumlah Partikel",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan massa suatu sampel senyawa molekuler beserta massa atom relatif ($A_r$), peserta didik dapat menentukan jumlah mol dan jumlah molekulnya.",
-        stimulus: "<p>Seorang siswa menimbang tepat $9\\text{ gram}$ kristal glukosa murni ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) untuk membuat larutan standar (diketahui $A_r\\ \\text{C} = 12, \\text{H} = 1, \\text{O} = 16$, dan tetapan Avogadro $L = 6,02 \\times 10^{23}\\text{ partikel/mol}$).</p>",
-        question: "Jumlah mol dan jumlah molekul glukosa yang terdapat di dalam sampel tersebut secara berturut-turut adalah ....",
-        options: [
-            "$0,05\\text{ mol}$ dan $3,01 \\times 10^{22}\\text{ molekul}$",
-            "$0,50\\text{ mol}$ dan $3,01 \\times 10^{23}\\text{ molekul}$",
-            "$0,05\\text{ mol}$ dan $1,204 \\times 10^{24}\\text{ molekul}$",
-            "$0,20\\text{ mol}$ dan $1,204 \\times 10^{23}\\text{ molekul}$",
-            "$0,05\\text{ mol}$ dan $6,02 \\times 10^{23}\\text{ molekul}$"
-        ],
-        answer: "A",
-        explanation: "<strong>Analisis Kunci (A):</strong><br>• Hitung $M_r\\ \\text{C}_6\\text{H}_{12}\\text{O}_6 = 6(12) + 12(1) + 6(16) = 72 + 12 + 96 = 180\\text{ g/mol}$.<br>• Jumlah mol $n = \\frac{m}{M_r} = \\frac{9}{180} = 0,05\\text{ mol}$.<br>• Jumlah molekul $N = n \\times L = 0,05 \\times 6,02 \\times 10^{23} = 3,01 \\times 10^{22}\\text{ molekul}$.<br><strong>Audit Pengecoh:</strong> Opsi B salah geser desimal ($90/180$); Opsi C mengalikan dengan $20$."
-    },
-    {
-        id: "KIM-22",
-        no: 22,
-        topic: "Volume Molar Gas pada Keadaan Standar (STP)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan massa suatu gas pada kondisi STP ($0^\\circ\\text{C}, 1\\text{ atm}$), peserta didik dapat menghitung volume gas tersebut.",
-        stimulus: "<p>Sebanyak $8,8\\text{ gram}$ gas karbon dioksida ($\\text{CO}_2$, $M_r = 44$) ditampung di dalam tabung pada kondisi standar STP ($0^\\circ\\text{C}$, tekanan $1\\text{ atm}$, volume molar $V_m = 22,4\\text{ L/mol}$).</p>",
-        question: "Volume gas karbon dioksida tersebut pada keadaan STP adalah ....",
-        options: [
-            "$2,24\\text{ liter}$",
-            "$4,48\\text{ liter}$",
-            "$4,88\\text{ liter}$",
-            "$11,20\\text{ liter}$",
-            "$44,80\\text{ liter}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Jumlah mol $\\text{CO}_2$: $n = \\frac{8,8}{44} = 0,2\\text{ mol}$.<br>• Volume pada STP: $V = n \\times 22,4\\text{ L/mol} = 0,2 \\times 22,4 = 4,48\\text{ liter}$.<br><strong>Audit Pengecoh:</strong> Opsi C menggunakan volume molar keadaan kamar RTP ($24,4\\text{ L/mol}$); Opsi E memakai $2\\text{ mol}$."
-    },
-    {
-        id: "KIM-23",
-        no: 23,
-        topic: "Molaritas Larutan & Pengenceran",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan volume dan konsentrasi larutan stok pekat, peserta didik dapat menghitung volume air yang harus ditambahkan untuk mencapai konsentrasi encer yang diinginkan.",
-        stimulus: "<p>Di laboratorium kimia tersedia $100\\text{ mL}$ larutan asam klorida ($\\text{HCl}$) dengan konsentrasi $0,5\\text{ M}$. Guru meminta laboran mengencerkan seluruh larutan tersebut agar konsentrasinya tepat menjadi $0,1\\text{ M}$.</p>",
-        question: "Volume aquades (air suling) yang harus ditambahkan ke dalam larutan awal tersebut adalah ....",
-        options: [
-            "$100\\text{ mL}$",
-            "$200\\text{ mL}$",
-            "$400\\text{ mL}$",
-            "$500\\text{ mL}$",
-            "$600\\text{ mL}$"
-        ],
-        answer: "C",
-        explanation: "<strong>Analisis Kunci (C):</strong><br>Gunakan rumus pengenceran $M_1 \\cdot V_1 = M_2 \\cdot V_2$:<br>$$0,5 \\times 100 = 0,1 \\times V_2 \\implies V_2 = \\frac{50}{0,1} = 500\\text{ mL (volume akhir larutan)}.$$<br>Volume aquades yang ditambahkan $= V_2 - V_1 = 500\\text{ mL} - 100\\text{ mL} = 400\\text{ mL}$.<br><strong>Audit Pengecoh:</strong> Opsi D adalah jebakan klasik: $500\\text{ mL}$ merupakan volume total akhir, bukan volume air yang ditambahkan."
-    },
-    {
-        id: "KIM-24",
-        no: 24,
-        topic: "Penentuan Rumus Empiris dan Rumus Molekul",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan persentase komposisi unsur penyusun senyawa organik beserta massa molekul relatifnya ($M_r$), peserta didik dapat menentukan rumus molekul senyawa tersebut.",
-        stimulus: "<p>Suatu senyawa organik penyedap aroma tersusun atas $40\\%$ karbon ($A_r\\ \\text{C} = 12$), $6,67\\%$ hidrogen ($A_r\\ \\text{H} = 1$), dan $53,33\\%$ oksigen ($A_r\\ \\text{O} = 16$). Hasil analisis spektrometer massa menunjukkan massa molekul relatif senyawa tersebut adalah $M_r = 60$.</p>",
-        question: "Rumus empiris dan rumus molekul senyawa organik tersebut secara berturut-turut adalah ....",
-        options: [
-            "$\\text{CHO}$ dan $\\text{C}_2\\text{H}_2\\text{O}_2$",
-            "$\\text{CH}_2\\text{O}$ dan $\\text{C}_2\\text{H}_4\\text{O}_2$",
-            "$\\text{CH}_2\\text{O}$ dan $\\text{C}_3\\text{H}_6\\text{O}_3$",
-            "$\\text{C}_2\\text{H}_4\\text{O}$ dan $\\text{C}_2\\text{H}_4\\text{O}$",
-            "$\\text{CH}_3\\text{O}$ dan $\\text{C}_2\\text{H}_6\\text{O}_2$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Hitung perbandingan mol unsur dalam $100\\text{ g}$ senyawa:<br>$$\\text{mol C} : \\text{mol H} : \\text{mol O} = \\frac{40}{12} : \\frac{6,67}{1} : \\frac{53,33}{16} = 3,33 : 6,67 : 3,33 = 1 : 2 : 1.$$<br>Diperoleh rumus empiris <strong>$\\text{CH}_2\\text{O}$</strong> ($M_r\\ \\text{RE} = 12 + 2 + 16 = 30$).<br>Faktor pengali $n = \\frac{M_r\\ \\text{RM}}{M_r\\ \\text{RE}} = \\frac{60}{30} = 2$, sehingga rumus molekulnya $(\\text{CH}_2\\text{O})_2 = \\mathbf{C_2H_4O_2}$ (asam asetat/metil format).<br><strong>Audit Pengecoh:</strong> Opsi C adalah rumus molekul gliseraldehida ($M_r = 90$)."
-    },
-    {
-        id: "KIM-25",
-        no: 25,
-        topic: "Kadar Zat dalam Campuran & Kemurnian Bijih",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan massa batuan bijih logam dan massa logam murni yang berhasil diekstraksi, peserta didik dapat menentukan kadar kemurnian zat dalam campuran.",
-        stimulus: "<p>Sebanyak $250\\text{ gram}$ sampel bijih hematit ($\\text{Fe}_2\\text{O}_3$) diolah melalui proses reduksi tanur tinggi dan menghasilkan $140\\text{ gram}$ logam besi murni ($A_r\\ \\text{Fe} = 56, \\text{O} = 16$).</p>",
-        question: "Persentase kadar senyawa $\\text{Fe}_2\\text{O}_3$ murni di dalam sampel bijih hematit tersebut adalah ....",
-        options: [
-            "$56\\%$",
-            "$70\\%$",
-            "$80\\%$",
-            "$85\\%$",
-            "$90\\%$"
-        ],
-        answer: "C",
-        explanation: "<strong>Analisis Kunci (C):</strong><br>Hitung $M_r\\ \\text{Fe}_2\\text{O}_3 = 2(56) + 3(16) = 112 + 48 = 160$.<br>Massa $\\text{Fe}_2\\text{O}_3$ yang mengandung $140\\text{ g Fe}$: $\\text{Massa } \\text{Fe}_2\\text{O}_3 = \\frac{160}{2 \\times 56} \\times 140 = \\frac{160}{112} \\times 140 = 200\\text{ gram}$.<br>Kadar kemurnian $= \\frac{200\\text{ g}}{250\\text{ g}} \\times 100\\% = 80\\%$.<br><strong>Audit Pengecoh:</strong> Opsi A langsung membagi $140 / 250 = 56\\%$ tanpa memperhitungkan massa oksigen dalam $\\text{Fe}_2\\text{O}_3$."
-    },
-    {
-        id: "KIM-26",
-        no: 26,
-        topic: "Stoikiometri Reaksi & Pereaksi Pembatas",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan massa dua pereaksi berbeda yang direaksikan dalam persamaan kimia setara, peserta didik dapat menentukan pereaksi pembatas dan massa endapan atau gas yang terbentuk.",
-        stimulus: "<p>Sebanyak $5,4\\text{ gram}$ logam aluminium ($A_r\\ \\text{Al} = 27$) dimasukkan ke dalam $200\\text{ mL}$ larutan asam klorida ($\\text{HCl}$) $2\\text{ M}$ menurut persamaan reaksi setara:</p><p>$$2\\,\\text{Al}(s) + 6\\,\\text{HCl}(aq) \\rightarrow 2\\,\\text{AlCl}_3(aq) + 3\\,\\text{H}_2(g)$$</p>",
-        question: "Pereaksi pembatas dalam reaksi tersebut serta volume gas hidrogen ($\\text{H}_2$) yang dihasilkan pada keadaan STP ($22,4\\text{ L/mol}$) secara berturut-turut adalah ....",
-        options: [
-            "Logam $\\text{Al}$ habis bereaksi; menghasilkan $6,72\\text{ liter}$ gas $\\text{H}_2$",
-            "Larutan $\\text{HCl}$ habis bereaksi; menghasilkan $4,48\\text{ liter}$ gas $\\text{H}_2$",
-            "Logam $\\text{Al}$ habis bereaksi; menghasilkan $4,48\\text{ liter}$ gas $\\text{H}_2$",
-            "Larutan $\\text{HCl}$ habis bereaksi; menghasilkan $6,72\\text{ liter}$ gas $\\text{H}_2$",
-            "Kedua pereaksi tepat habis bereaksi; menghasilkan $8,96\\text{ liter}$ gas $\\text{H}_2$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Mol mula-mula: $n(\\text{Al}) = \\frac{5,4}{27} = 0,2\\text{ mol}$; $n(\\text{HCl}) = M \\times V = 2\\text{ M} \\times 0,2\\text{ L} = 0,4\\text{ mol}$.<br>• Uji hasil bagi mol dengan koefisien: $\\text{Al} = \\frac{0,2}{2} = 0,10$, sedangkan $\\text{HCl} = \\frac{0,4}{6} = 0,067$ (lebih kecil). Jadi <strong>$\\text{HCl}$ adalah pereaksi pembatas</strong> dan habis bereaksi ($0,4\\text{ mol}$).<br>• Mol $\\text{H}_2$ terbentuk $= \\frac{3}{6} \\times 0,4\\text{ mol} = 0,2\\text{ mol}$.<br>• Volume $\\text{H}_2$ (STP) $= 0,2 \\times 22,4 = 4,48\\text{ liter}$.<br><strong>Audit Pengecoh:</strong> Opsi A menghitung dari mol $\\text{Al}$ tanpa memeriksa $\\text{HCl}$ sebagai pereaksi pembatas."
-    },
-    {
-        id: "KIM-27",
-        no: 27,
-        topic: "Senyawa Hidrat (Air Kristal)",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan data penimbangan kristal garam berhidrat sebelum dan sesudah pemanasan hingga massa konstan, peserta didik dapat menentukan rumus senyawa hidrat tersebut.",
-        stimulus: "<p>Sebanyak $24,6\\text{ gram}$ kristal garam inggris terhidrat ($\\text{MgSO}_4 \\cdot x\\text{H}_2\\text{O}$) dipanaskan dalam cawan porselen hingga seluruh air kristalnya menguap dan menyisakan $12,0\\text{ gram}$ garam anhidrat $\\text{MgSO}_4$ (diketahui $M_r\\ \\text{MgSO}_4 = 120$, $M_r\\ \\text{H}_2\\text{O} = 18$).</p>",
-        question: "Rumus kimia senyawa kristal hidrat tersebut adalah ....",
-        options: [
-            "$\\text{MgSO}_4 \\cdot 2\\text{H}_2\\text{O}$",
-            "$\\text{MgSO}_4 \\cdot 5\\text{H}_2\\text{O}$",
-            "$\\text{MgSO}_4 \\cdot 6\\text{H}_2\\text{O}$",
-            "$\\text{MgSO}_4 \\cdot 7\\text{H}_2\\text{O}$",
-            "$\\text{MgSO}_4 \\cdot 10\\text{H}_2\\text{O}$"
-        ],
-        answer: "D",
-        explanation: "<strong>Analisis Kunci (D):</strong><br>• Massa air kristal $\\text{H}_2\\text{O} = 24,6\\text{ g} - 12,0\\text{ g} = 12,6\\text{ gram}$.<br>• Perbandingan mol $\\text{MgSO}_4 : \\text{H}_2\\text{O} = \\frac{12,0}{120} : \\frac{12,6}{18} = 0,1\\text{ mol} : 0,7\\text{ mol} = 1 : 7$.<br>Jadi nilai $x = 7$ dan rumus hidratnya adalah <strong>$\\text{MgSO}_4 \\cdot 7\\text{H}_2\\text{O}$</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A, B, C, dan E merupakan hasil kesalahan pengurangan massa atau pembagian $M_r$."
-    },
-    {
-        id: "KIM-28",
-        no: 28,
-        topic: "Analisis Multi-Konsep Struktur Atom & SPU",
-        level: "C4",
-        type: "PGX",
-        indicator: "Diberikan lima pernyataan mengenai konfigurasi elektron, bilangan kuantum, dan sifat keperiodikan unsur, peserta didik dapat memilih tiga pernyataan yang bernilai benar.",
-        stimulus: "<p>Dalam pendalaman materi struktur atom dan sistem periodik unsur, disajikan lima pernyataan konseptual berikut:</p>",
-        question: "Pilih <strong>TIGA</strong> pernyataan yang bernilai benar!",
-        options: [
-            "Dalam satu golongan dari atas ke bawah, jari-jari atom bertambah besar karena jumlah kulit elektron bertambah",
-            "Kation ${}_{11}\\text{Na}^+$, atom netral ${}_{10}\\text{Ne}$, dan anion ${}_{9}\\text{F}^-$ merupakan spesi isoelektron karena ketiganya memiliki $10$ elektron",
-            "Unsur dengan konfigurasi elektron $[\\text{Ne}]\\ 3s^2\\ 3p^4$ terletak pada Golongan VIA dan Periode 3 dalam Sistem Periodik Unsur",
-            "Menurut larangan Pauli, dalam satu orbital atom maksimum dapat ditempati oleh tiga elektron dengan spin searah",
-            "Keelektronegatifan gas mulia golongan VIIIA merupakan yang paling tinggi di setiap periode karena kulit valensinya penuh"
-        ],
-        answers: ["A", "B", "C"],
-        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Penambahan kulit atom dari atas ke bawah memperbesar jarak elektron terluar dari inti.<br>• <strong>Opsi B Benar:</strong> $\\text{Na}^+$ ($11-1=10$), $\\text{Ne}$ ($10$), dan $\\text{F}^-$ ($9+1=10$) memiliki konfigurasi elektron identik $1s^2\\ 2s^2\\ 2p^6$.<br>• <strong>Opsi C Benar:</strong> Kulit terbesar $3$ (Periode 3) dan elektron valensi $3s^2 3p^4 = 6$ pada blok $p$ (Golongan VIA).<br><strong>Audit Pengecoh:</strong> Opsi D salah karena maksimum $2$ elektron dengan spin berlawanan; Opsi E salah karena gas mulia stabil sehingga skala keelektronegatifannya tidak didefinisikan/sangat rendah (tertinggi adalah golongan halogen VIIA)."
-    },
-    {
-        id: "KIM-29",
-        no: 29,
-        topic: "Analisis Multi-Konsep Ikatan Kimia & Stoikiometri",
-        level: "C4",
-        type: "PGX",
-        indicator: "Diberikan lima pernyataan mengenai jenis ikatan kimia, kepolaran, dan hukum dasar kimia, peserta didik dapat memilih tiga pernyataan yang bernilai benar.",
-        stimulus: "<p>Perhatikan lima pernyataan mengenai ikatan kimia dan hukum dasar stoikiometri berikut:</p>",
-        question: "Pilih <strong>TIGA</strong> pernyataan yang bernilai benar!",
-        options: [
-            "Molekul karbon dioksida ($\\text{CO}_2$) bersifat nonpolar meskipun ikatan $\\text{C}=\\text{O}$ bersifat polar, karena bentuk molekulnya linear simetris sehingga momen dipol saling meniadakan",
-            "Ikatan hidrogen dapat terbentuk antarmolekul $\\text{HF}$, $\\text{H}_2\\text{O}$, dan $\\text{NH}_3$, tetapi tidak terbentuk antarmolekul $\\text{CH}_4$",
-            "Pada kondisi suhu dan tekanan yang sama ($T, P$), $1\\text{ liter}$ gas $\\text{O}_2$ dan $1\\text{ liter}$ gas $\\text{N}_2$ mengandung jumlah molekul yang sama banyak sesuai Hipotesis Avogadro",
-            "Senyawa natrium klorida ($\\text{NaCl}$) terbentuk melalui pemakaian bersama pasangan elektron oleh atom $\\text{Na}$ dan atom $\\text{Cl}$",
-            "Volume molar gas ideal pada keadaan standar STP ($0^\\circ\\text{C}, 1\\text{ atm}$) adalah $24,4\\text{ liter/mol}$"
-        ],
-        answers: ["A", "B", "C"],
-        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Geometri linear simetris membuat resultan vektor momen dipol $\\text{CO}_2$ sama dengan nol (nonpolar).<br>• <strong>Opsi B Benar:</strong> Ikatan hidrogen hanya terjadi apabila $\\text{H}$ terikat pada $\\text{F}$, $\\text{O}$, atau $\\text{N}$.<br>• <strong>Opsi C Benar:</strong> Hipotesis Avogadro menyatakan gas-gas bervolume sama pada $T$ dan $P$ yang sama memiliki jumlah molekul yang sama.<br><strong>Audit Pengecoh:</strong> Opsi D salah karena $\\text{NaCl}$ berikatan ion (serah terima elektron); Opsi E salah karena $24,4\\text{ L/mol}$ adalah kondisi RTP ($25^\\circ\\text{C}, 1\\text{ atm}$), sedangkan STP adalah $22,4\\text{ L/mol}$."
-    },
-    {
-        id: "KIM-30",
-        no: 30,
-        topic: "Evaluasi Terpadu Konsep Kimia Kelas X",
-        level: "C5",
-        type: "BS",
-        indicator: "Diberikan empat pernyataan konseptual dan hitungan mengenai atom, ikatan kimia, dan stoikiometri, peserta didik dapat mengevaluasi nilai kebenarannya.",
-        stimulus: "<p>Evaluasi akhir semester mata pelajaran Kimia Kelas X memuat empat pernyataan verifikasi konsep di bawah ini.</p>",
-        question: "Tentukan nilai Benar (B) atau Salah (S) untuk setiap pernyataan kimia berikut!",
-        statements: [
-            { text: "Atom ${}^{31}_{15}\\text{P}$ dan atom ${}^{32}_{16}\\text{S}$ merupakan pasangan isoton karena keduanya sama-sama memiliki $16$ buah neutron di dalam intinya.", answer: true },
-            { text: "Semua senyawa yang memiliki ikatan kovalen antaratomnya pasti bersifat polar dan larut sempurna di dalam air.", answer: false },
-            { text: "Massa molekul relatif ($M_r$) dari senyawa kalsium karbonat ($\\text{CaCO}_3$) dengan $A_r\\ \\text{Ca} = 40, \\text{C} = 12, \\text{O} = 16$ adalah $100$.", answer: true },
-            { text: "Dalam persamaan reaksi kimia yang sudah setara, jumlah molekul di ruas kiri harus selalu sama dengan jumlah molekul di ruas kanan.", answer: false }
-        ],
-        explanation: "<strong>Audit Pernyataan:</strong><br>• <strong>Pernyataan 1 (Benar):</strong> Neutron ${}^{31}_{15}\\text{P} = 31 - 15 = 16$, dan neutron ${}^{32}_{16}\\text{S} = 32 - 16 = 16$ (isoton).<br>• <strong>Pernyataan 2 (Salah):</strong> Banyak senyawa kovalen yang simetris sehingga bersifat nonpolar (misalnya $\\text{CH}_4, \\text{CCl}_4, \\text{CO}_2$) dan sukar larut dalam air.<br>• <strong>Pernyataan 3 (Benar):</strong> $M_r\\ \\text{CaCO}_3 = 40 + 12 + 3(16) = 100$.<br>• <strong>Pernyataan 4 (Salah):</strong> Yang wajib sama pada reaksi setara adalah <strong>jumlah atom setiap unsur</strong> dan muatan totalnya, bukan jumlah molekul/koefisien."
-    }
+  // ================= PILIHAN GANDA (1 - 21) =================
+  {
+    "id": "KIM-1",
+    "no": 1,
+    "topic": "Hakikat Ilmu Kimia: Tahapan Metode Ilmiah",
+    "level": "C1",
+    "type": "PG",
+    "indicator": "Disajikan tahapan-tahapan yang sudah dikerjakan peneliti, siswa dapat menentukan jenis tahapan dalam laporan ilmiah.",
+    "stimulus": "<p>Seorang siswa meneliti pengaruh konsentrasi larutan asam cuka terhadap laju pelarutan cangkang telur. Setelah merumuskan dugaan sementara bahwa semakin pekat konsentrasi cuka maka semakin cepat gelembung gas terbentuk, ia menyiapkan tiga gelas kimia berisi cuka 5%, 10%, dan 15%, lalu mencatat waktu habisnya cangkang telur menggunakan stopwatch.</p>",
+    "question": "Kegiatan menyiapkan tiga variasi konsentrasi larutan cuka dan mencatat waktu reaksi menggunakan stopwatch dalam laporan ilmiah termasuk tahapan ....",
+    "options": [
+      "Merumuskan masalah penelitian",
+      "Menyusun kerangka hipotesis awal",
+      "Melakukan eksperimen dan pengumpulan data",
+      "Menarik kesimpulan umum penelitian",
+      "Mengomunikasikan hasil karya ilmiah"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Menguji variabel bebas (konsentrasi cuka 5%, 10%, 15%) dan mengukur variabel terikat (waktu reaksi dengan stopwatch) merupakan tahapan <strong>melakukan eksperimen dan pengumpulan data</strong> untuk menguji hipotesis."
+  },
+  {
+    "id": "KIM-2",
+    "no": 2,
+    "topic": "Keselamatan Kerja Laboratorium: Simbol Bahaya Bahan Kimia",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan gambar kemasan bahan kimia, siswa dapat menentukan dan menjelaskan sifat bahan kimia dan tanda peringatan dalam kemasan.",
+    "stimulus": "<div style='display:flex;align-items:center;gap:16px;padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#fff8f6;'><svg width='72' height='72' viewBox='0 0 100 100' aria-label='Simbol Korosif'><polygon points='50,5 95,50 50,95 5,50' fill='#ffffff' stroke='#dc2626' stroke-width='7'/><rect x='24' y='58' width='22' height='6' fill='#1e293b'/><path d='M30,30 L38,24 L42,30 L34,36 Z' fill='#1e293b'/><path d='M35,38 L35,54' stroke='#1e293b' stroke-width='3' stroke-dasharray='3,3'/><path d='M56,58 C62,55 72,56 76,61 L74,65 C68,62 60,62 56,64 Z' fill='#1e293b'/><path d='M62,30 L70,24 L74,30 L66,36 Z' fill='#1e293b'/><path d='M67,38 L67,53' stroke='#1e293b' stroke-width='3' stroke-dasharray='3,3'/></svg><div><strong>Label Kemasan:</strong> Botol reagen berisi larutan asam sulfat pekat ($\\text{H}_2\\text{SO}_4$) dan natrium hidroksida pekat ($\\text{NaOH}$) dilengkapi piktogram tetesan cairan yang mengikis permukaan logam dan telapak tangan di samping.</div></div>",
+    "question": "Sifat bahan kimia yang ditunjukkan oleh simbol peringatan pada kemasan botol reagen tersebut adalah ....",
+    "options": [
+      "<em>Flammable</em> (mudah menyala dan terbakar bila terkena percikan api)",
+      "<em>Oxidizing</em> (mudah melepaskan oksigen yang memperhebat kebakaran)",
+      "<em>Corrosive</em> (bersifat korosif, dapat merusak jaringan hidup dan mengikis logam)",
+      "<em>Explosive</em> (mudah meledak akibat benturan, gesekan, atau pemanasan)",
+      "<em>Radioactive</em> (memancarkan radiasi pengion berenergi tinggi secara spontan)"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Piktogram GHS berupa dua tabung reaksi yang meneteskan cairan hingga mengikis batang logam dan tangan melambangkan sifat <strong>korosif (<em>corrosive</em>)</strong>, seperti pada asam kuat pekat ($\\text{H}_2\\text{SO}_4$, $\\text{HCl}$) dan basa kuat pekat ($\\text{NaOH}$)."
+  },
+  {
+    "id": "KIM-3",
+    "no": 3,
+    "topic": "Keselamatan Kerja Laboratorium: Piktogram Oksidator dan Mudah Terbakar",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan gambar kemasan bahan kimia, siswa dapat menentukan dan menjelaskan sifat bahan kimia serta cara penyimpanan yang aman.",
+    "stimulus": "<div style='display:flex;align-items:center;gap:16px;padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#fffbeb;'><svg width='72' height='72' viewBox='0 0 100 100' aria-label='Simbol Oksidator'><polygon points='50,5 95,50 50,95 5,50' fill='#ffffff' stroke='#dc2626' stroke-width='7'/><circle cx='50' cy='58' r='12' fill='none' stroke='#1e293b' stroke-width='4'/><path d='M50,24 C56,34 62,38 58,46 C55,42 52,43 50,47 C48,43 45,42 42,46 C38,38 44,34 50,24 Z' fill='#1e293b'/></svg><div><strong>Label Kemasan:</strong> Wadah padatan kalium permanganat ($\\text{KMnO}_4$) dan larutan hidrogen peroksida pekat ($\\text{H}_2\\text{O}_2$) menampilkan simbol nyala api di atas lingkaran huruf O.</div></div>",
+    "question": "Makna simbol peringatan pada kemasan tersebut beserta prosedur penyimpanan yang tepat di laboratorium adalah ....",
+    "options": [
+      "Bahan bersifat oksidator (<em>oxidizing</em>); wajib disimpan terpisah dari bahan mudah terbakar (<em>flammable</em>) dan reduktor",
+      "Bahan bersifat iritan ringan; boleh dicampur langsung dengan serbuk logam alkali dan alkohol",
+      "Bahan bersifat beracun akut; harus disimpan di atas pemanas listrik agar tetap kering",
+      "Bahan bersifat gas bertekanan; harus dikocok kuat sebelum tutup botol dibuka",
+      "Bahan berbahaya bagi lingkungan perairan; aman dibuang langsung ke saluran wastafel"
+    ],
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> Simbol nyala api di atas lingkaran merupakan tanda bahan <strong>oksidator (<em>oxidizing</em>)</strong> yang dapat menyuplai oksigen dan memicu nyala hebat jika bersentuhan dengan bahan mudah terbakar (<em>flammable</em>), sehingga penyimpanannya wajib dipisahkan."
+  },
+  {
+    "id": "KIM-4",
+    "no": 4,
+    "topic": "Keselamatan Kerja Laboratorium: Cara Penggunaan Bahan Kimia Aman",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan situasi penggunaan bahan kimia di laboratorium, siswa dapat menentukan cara penggunaan bahan kimia yang aman.",
+    "stimulus": "<p>Dalam praktikum kimia larutan, guru meminta kelompok siswa membuat larutan asam sulfat ($\\text{H}_2\\text{SO}_4$) encer dari larutan asam sulfat pekat di dalam lemari asam.</p>",
+    "question": "Prosedur kerja yang paling aman dan sesuai standar keselamatan laboratorium saat mengencerkan asam sulfat pekat adalah ....",
+    "options": [
+      "Menuangkan air suling secara cepat ke dalam gelas kimia yang sudah berisi asam sulfat pekat",
+      "Menuangkan asam sulfat pekat secara perlahan melalui dinding gelas kimia yang sudah berisi air suling sambil diaduk perlahan",
+      "Mengisap asam sulfat pekat menggunakan pipet gondok dengan mulut tanpa memakai <em>rubber bulb</em>",
+      "Mencampurkan asam sulfat pekat dan air di dalam botol tertutup rapat lalu mengocoknya dengan kuat",
+      "Memanaskan asam sulfat pekat terlebih dahulu di atas pembakar spiritus sebelum ditambahkan air dingin"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Pelarutan asam sulfat pekat bersifat sangat eksotermis. Jika air dituangkan ke asam pekat, air berdensitas lebih rendah akan mendidih seketika di permukaan dan memercikkan asam. Oleh karena itu, wajib <strong>menuangkan asam pekat perlahan ke dalam air</strong> (ingat prinsip: <em>tuang asam ke air</em>)."
+  },
+  {
+    "id": "KIM-5",
+    "no": 5,
+    "topic": "Keselamatan Kerja Laboratorium: Tindakan Pertolongan Kecelakaan",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan peristiwa kecelakaan kerja di laboratorium, siswa dapat menentukan tindakan pertolongan pertama yang tepat.",
+    "stimulus": "<p>Saat menuangkan larutan asam klorida ($\\text{HCl}$) pekat, tangan seorang praktikan tidak sengaja terkena percikan larutan tersebut sehingga terasa perih dan memerah.</p>",
+    "question": "Tindakan pertolongan pertama yang paling tepat segera dilakukan pada bagian kulit yang terkena percikan asam pekat tersebut adalah ....",
+    "options": [
+      "Mengoleskan larutan basa kuat $\\text{NaOH}$ pekat secara langsung untuk menetralkan asam",
+      "Membilas bagian kulit yang terkena dengan air bersih mengalir selama minimal 15–20 menit lalu melapor kepada guru/laboran",
+      "Menggosok kulit menggunakan kain lap kering kasar hingga percikan cairan hilang",
+      "Menutup luka dengan plester kedap udara tanpa membilasnya terlebih dahulu",
+      "Membalurkan alkohol 96% pada kulit yang terkena percikan asam"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Pertolongan pertama paling aman pada paparan bahan kimia korosif di kulit adalah segera <strong>membilasnya dengan air mengalir sebanyak-banyaknya selama 15–20 menit</strong> untuk mengencerkan dan menghilangkan zat kimia tanpa menimbulkan reaksi eksotermis baru."
+  },
+  {
+    "id": "KIM-6",
+    "no": 6,
+    "topic": "Struktur Atom: Perkembangan Model Atom (Rutherford)",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan gambar-gambar sketsa hasil penelitian, siswa dapat menyimpulkan gambar-gambar berkait dengan perkembangan model atom.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><svg width='100%' height='115' viewBox='0 0 360 115' aria-label='Sketsa Hamburan Sinar Alfa'><rect x='10' y='38' width='55' height='38' rx='4' fill='#334155'/><text x='37' y='61' fill='#fff' font-size='10' text-anchor='middle'>Sumber α</text><line x1='65' y1='46' x2='275' y2='46' stroke='#2563eb' stroke-width='2'/><polygon points='275,46 268,42 268,50' fill='#2563eb'/><line x1='65' y1='68' x2='275' y2='68' stroke='#2563eb' stroke-width='2'/><polygon points='275,68 268,64 268,72' fill='#2563eb'/><polyline points='65,57 180,57 255,22' fill='none' stroke='#d97706' stroke-width='2'/><polyline points='65,57 176,57 115,24' fill='none' stroke='#dc2626' stroke-width='2' stroke-dasharray='4,2'/><line x1='180' y1='15' x2='180' y2='100' stroke='#eab308' stroke-width='4'/><circle cx='180' cy='57' r='4' fill='#dc2626'/><text x='180' y='111' fill='#334155' font-size='10' text-anchor='middle'>Lempeng Emas Tipis</text><path d='M255,15 A55,55 0 0,1 255,99' fill='none' stroke='#64748b' stroke-width='3'/><text x='305' y='60' fill='#334155' font-size='10'>Layar ZnS</text></svg><p style='margin-top:6px;margin-bottom:0;'><strong>Hasil Pengamatan:</strong> Sebagian besar sinar alfa menembus lurus lempeng emas tipis, sebagian kecil dibelokkan, dan sangat sedikit dipantulkan kembali.</p></div>",
+    "question": "Kesimpulan struktur atom yang dirumuskan berdasarkan sketsa hasil percobaan hamburan sinar alfa tersebut adalah ....",
+    "options": [
+      "Atom merupakan bola pejal bermuatan positif yang di dalamnya tersebar elektron seperti kismis",
+      "Sebagian besar ruang dalam atom merupakan ruang hampa dan seluruh massa serta muatan positif terpusat pada inti atom yang sangat kecil",
+      "Elektron beredar mengelilingi inti pada lintasan stasioner dengan tingkat energi terkuantisasi tanpa memancarkan radiasi",
+      "Atom adalah bagian terkecil suatu unsur yang tidak dapat dibagi-bagi lagi melalui reaksi kimia",
+      "Keberadaan elektron hanya dapat ditentukan melalui kebolehjadian menemukan elektron dalam orbital"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Sketsa tersebut adalah percobaan hamburan sinar alfa <strong>Ernest Rutherford</strong>. Sinar alfa yang menembus lurus membuktikan sebagian besar atom adalah ruang hampa, sedangkan pembelokan dan pemantulan membuktikan adanya inti atom bermuatan positif yang padat dan sangat kecil."
+  },
+  {
+    "id": "KIM-7",
+    "no": 7,
+    "topic": "Notasi Atom: Isotop, Isoton, dan Isobar",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan data notasi atom, siswa dapat menentukan jenis isotop, isoton sesuai dengan jumlah elektron, proton dan neutronnya.",
+    "stimulus": "<p>Diketahui lima notasi atom unsur sebagai berikut:<br>$$^{14}_{6}\\text{C}, \\quad ^{14}_{7}\\text{N}, \\quad ^{15}_{7}\\text{N}, \\quad ^{16}_{8}\\text{O}, \\quad ^{19}_{9}\\text{F}$$</p>",
+    "question": "Pasangan atom yang merupakan <strong>isoton</strong> berdasarkan kesamaan jumlah partikel penyusun intinya adalah ....",
+    "options": [
+      "$^{14}_{6}\\text{C}$ dan $^{14}_{7}\\text{N}$",
+      "$^{14}_{7}\\text{N}$ dan $^{15}_{7}\\text{N}$",
+      "$^{14}_{6}\\text{C}$ dan $^{16}_{8}\\text{O}$",
+      "$^{15}_{7}\\text{N}$ dan $^{19}_{9}\\text{F}$",
+      "$^{16}_{8}\\text{O}$ dan $^{19}_{9}\\text{F}$"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> <strong>Isoton</strong> adalah atom-atom dari unsur berbeda yang memiliki <strong>jumlah neutron sama</strong> ($n = A - Z$). Pada $^{14}_{6}\\text{C}$, $n = 14 - 6 = 8$; dan pada $^{16}_{8}\\text{O}$, $n = 16 - 8 = 8$. Adapun $^{14}_{7}\\text{N}$ dan $^{15}_{7}\\text{N}$ adalah isotop, sedangkan $^{14}_{6}\\text{C}$ dan $^{14}_{7}\\text{N}$ adalah isobar."
+  },
+  {
+    "id": "KIM-8",
+    "no": 8,
+    "topic": "Konfigurasi Elektron Atom Netral",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan data nomor atom, siswa dapat menentukan konfigurasi elektron atom ataupun ion.",
+    "stimulus": "<p>Unsur kromium ($\\text{Cr}$) merupakan salah satu logam transisi yang memiliki nomor atom $Z = 24$ dan mengalami pengecualian aturan Aufbau demi mencapai kestabilan subkulit setengah penuh.</p>",
+    "question": "Konfigurasi elektron yang paling stabil dan tepat untuk atom netral $_{24}\\text{Cr}$ adalah ....",
+    "options": [
+      "$[\\text{Ar}]\\ 4s^2\\ 3d^4$",
+      "$[\\text{Ar}]\\ 4s^1\\ 3d^5$",
+      "$[\\text{Ar}]\\ 4s^0\\ 3d^6$",
+      "$[\\text{Ne}]\\ 3s^2\\ 3p^6\\ 3d^6$",
+      "$[\\text{Ar}]\\ 4s^2\\ 4p^4$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Subkulit $d$ mencapai kestabilan ekstra apabila terisi penuh ($d^{10}$) atau setengah penuh ($d^5$). Oleh karena itu, satu elektron pada $4s$ berpindah ke $3d$ sehingga konfigurasi stabil $_{24}\\text{Cr}$ adalah $[\\text{Ar}]\\ 4s^1\\ 3d^5$."
+  },
+  {
+    "id": "KIM-9",
+    "no": 9,
+    "topic": "Konfigurasi Elektron Ion Kation dan Anion",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan data nomor atom, siswa dapat menentukan konfigurasi elektron atom ataupun ion.",
+    "stimulus": "<p>Atom besi ($\\text{Fe}$) memiliki nomor atom $Z = 26$. Dalam senyawa garam besi(III) klorida ($\\text{FeCl}_3$), besi membentuk ion bermuatan $+3$ ($\\text{Fe}^{3+}$).</p>",
+    "question": "Konfigurasi elektron untuk ion $_{26}\\text{Fe}^{3+}$ yang benar adalah ....",
+    "options": [
+      "$[\\text{Ar}]\\ 4s^2\\ 3d^6$",
+      "$[\\text{Ar}]\\ 4s^2\\ 3d^3$",
+      "$[\\text{Ar}]\\ 4s^1\\ 3d^4$",
+      "$[\\text{Ar}]\\ 3d^5$",
+      "$[\\text{Ar}]\\ 4s^2\\ 3d^9$"
+    ],
+    "answer": "D",
+    "explanation": "<strong>Analisis Kunci:</strong> Atom netral $_{26}\\text{Fe}$ memiliki konfigurasi $[\\text{Ar}]\\ 4s^2\\ 3d^6$. Saat membentuk kation $\\text{Fe}^{3+}$ (melepas 3 elektron), elektron dilepaskan terlebih dahulu dari kulit terluar ($4s^2$), kemudian 1 elektron dari $3d^6$, menghasilkan konfigurasi $[\\text{Ar}]\\ 3d^5$."
+  },
+  {
+    "id": "KIM-10",
+    "no": 10,
+    "topic": "Sistem Periodik Unsur: Penentuan Golongan dan Periode",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik / konfigurasi, siswa dapat menentukan golongan dan perioda dan sifat-sifat unsurnya.",
+    "stimulus": "<p>Suatu unsur X dalam keadaan netral memiliki konfigurasi elektron: $$1s^2\\ 2s^2\\ 2p^6\\ 3s^2\\ 3p^6\\ 4s^2\\ 3d^7$$</p>",
+    "question": "Letak golongan dan periode unsur X dalam Sistem Periodik Unsur modern secara berturut-turut adalah ....",
+    "options": [
+      "Golongan VIIA, periode 4",
+      "Golongan VIIB, periode 4",
+      "Golongan VIIIB, periode 4",
+      "Golongan IIB, periode 3",
+      "Golongan IXA, periode 4"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Kulit terbesar adalah $n = 4$ sehingga unsur terletak pada <strong>periode 4</strong>. Elektron valensi berakhir pada $4s^2\\ 3d^7$ dengan jumlah elektron $(2 + 7 = 9)$ pada blok-$d$, yang dalam sistem golongan klasik termasuk <strong>Golongan VIIIB</strong>."
+  },
+  {
+    "id": "KIM-11",
+    "no": 11,
+    "topic": "Bilangan Kuantum dan Penentuan Letak Unsur",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data orbital sub kulit, siswa dapat menentukan nilai bilangan kuantum elektron tertentu yang ada di sub kulit, dan menentukan golongan dan perioda.",
+    "stimulus": "<p>Elektron terakhir suatu atom netral Y menempati diagram orbital subkulit terluar berikut (mengikuti aturan Hund dengan arah spin atas diisi lebih dahulu):<br>$$3p:\\ [\\uparrow\\downarrow]\\ [\\uparrow\\downarrow]\\ [\\uparrow\\ ]$$</p>",
+    "question": "Keempat bilangan kuantum elektron terakhir atom Y serta letak golongan dan periodenya dalam tabel periodik adalah ....",
+    "options": [
+      "$n=3,\\ l=1,\\ m=+1,\\ s=-\\frac{1}{2}$ ; Golongan VA, periode 3",
+      "$n=3,\\ l=1,\\ m=0,\\ s=-\\frac{1}{2}$ ; Golongan VIIA, periode 3",
+      "$n=3,\\ l=2,\\ m=0,\\ s=+\\frac{1}{2}$ ; Golongan VIIB, periode 3",
+      "$n=3,\\ l=1,\\ m=-1,\\ s=-\\frac{1}{2}$ ; Golongan VIA, periode 3",
+      "$n=3,\\ l=0,\\ m=0,\\ s=-\\frac{1}{2}$ ; Golongan IIA, periode 3"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Subkulit $3p^5$ ($n=3,\\ l=1$) memiliki kotak $m = -1, 0, +1$. Pengisian 5 elektron: tiga elektron spin atas ($+1/2$) di $-1, 0, +1$, lalu dua elektron berpasangan spin bawah ($-1/2$) di $m = -1$ dan terakhir di $m = 0$. Konfigurasi valensi $3s^2\\ 3p^5$ menempati <strong>Golongan VIIA, periode 3</strong>."
+  },
+  {
+    "id": "KIM-12",
+    "no": 12,
+    "topic": "Notasi Atom dan Ion: Penentuan Proton, Elektron, dan Neutron",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Disajikan data notasi atom, siswa dapat menentukan jenis isotop, isoton sesuai dengan jumlah elektron, proton dan neutronnya.",
+    "stimulus": "<p>Perhatikan notasi ion berikut ini: $$^{32}_{16}\\text{S}^{2-}$$</p>",
+    "question": "Jumlah partikel dasar proton, elektron, dan neutron yang terdapat dalam ion $^{32}_{16}\\text{S}^{2-}$ berturut-turut adalah ....",
+    "options": [
+      "16, 16, dan 16",
+      "16, 14, dan 16",
+      "16, 18, dan 16",
+      "18, 16, dan 14",
+      "16, 18, dan 32"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Nomor atom $Z = 16$ menunjukkan jumlah <strong>proton = 16</strong>. Karena bermuatan $-2$ (menangkap 2 elektron), jumlah <strong>elektron</strong> $= 16 + 2 = 18$. Jumlah <strong>neutron</strong> $= A - Z = 32 - 16 = 16$."
+  },
+  {
+    "id": "KIM-13",
+    "no": 13,
+    "topic": "Sistem Periodik Unsur: Sifat Logam Alkali dan Alkali Tanah",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan golongan dan perioda dan sifat-sifat unsurnya.",
+    "stimulus": "<p>Perhatikan penggalan data konfigurasi elektron beberapa unsur golongan utama berikut:<br>• Unsur P: $[\\text{Ne}]\\ 3s^1$<br>• Unsur Q: $[\\text{Ne}]\\ 3s^2$<br>• Unsur R: $[\\text{Ne}]\\ 3s^2\\ 3p^5$<br>• Unsur S: $[\\text{Ne}]\\ 3s^2\\ 3p^6$</p>",
+    "question": "Pernyataan yang paling tepat mengenai letak golongan dan sifat kimia unsur-unsur tersebut adalah ....",
+    "options": [
+      "Unsur P terletak pada Golongan IA (alkali) dan sangat reaktif bereaksi dengan air menghasilkan gas hidrogen serta larutan basa",
+      "Unsur Q terletak pada Golongan IIB dan bersifat gas mulia yang sangat sukar bereaksi",
+      "Unsur R terletak pada Golongan VA dan bersifat logam penghantar listrik paling baik",
+      "Unsur S terletak pada Golongan VIIA dan mudah menangkap satu elektron membentuk ion negatif",
+      "Keempat unsur tersebut terletak pada periode yang berbeda-beda dari periode 1 hingga periode 4"
+    ],
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> Unsur P ($[\\text{Ne}]\\ 3s^1$, Natrium) berada di Golongan IA periode 3 dan merupakan logam alkali yang sangat reaktif terhadap air membentuk basa kuat ($\\text{NaOH}$) dan gas $\\text{H}_2$."
+  },
+  {
+    "id": "KIM-14",
+    "no": 14,
+    "topic": "Sistem Periodik Unsur: Identifikasi Letak Unsur dari Nomor Atom",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan golongan dan perioda dan sifat-sifat unsurnya.",
+    "stimulus": "<p>Ion $\\text{X}^{2+}$ memiliki konfigurasi elektron yang isoelektronik (memiliki jumlah elektron sama) dengan gas mulia Argon ($_{18}\\text{Ar}$).</p>",
+    "question": "Letak atom netral X dalam Sistem Periodik Unsur beserta kecenderungan sifatnya adalah ....",
+    "options": [
+      "Golongan VIIIA periode 3, bersifat gas inert tidak reaktif",
+      "Golongan IIA periode 4, bersifat logam alkali tanah yang mudah melepas 2 elektron valensi",
+      "Golongan VIA periode 3, bersifat nonlogam yang mudah menarik 2 elektron",
+      "Golongan IIB periode 4, bersifat logam transisi yang membentuk ion berwarna",
+      "Golongan IA periode 4, bersifat logam lunak yang melepas 1 elektron"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Ion $\\text{X}^{2+}$ memiliki 18 elektron, sehingga atom netral X memiliki $18 + 2 = 20$ elektron ($_{20}\\text{Ca}$). Konfigurasinya $[\\text{Ar}]\\ 4s^2$, terletak pada <strong>Golongan IIA periode 4</strong> (alkali tanah)."
+  },
+  {
+    "id": "KIM-15",
+    "no": 15,
+    "topic": "Sistem Periodik Unsur: Klasifikasi Blok s, p, d, dan f",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan golongan dan perioda dan sifat-sifat unsurnya.",
+    "stimulus": "<p>Dalam tabel periodik unsur modern, unsur-unsur dikelompokkan ke dalam blok $s$, blok $p$, blok $d$, dan blok $f$ berdasarkan subkulit terakhir yang terisi elektron.</p>",
+    "question": "Unsur dengan nomor atom $Z = 35$ termasuk ke dalam kelompok blok, golongan, dan wujud pada suhu kamar berupa ....",
+    "options": [
+      "Blok $s$, Golongan IA, padatan logam lunak mengilap",
+      "Blok $d$, Golongan VIIB, padatan logam bertitik leleh tinggi",
+      "Blok $p$, Golongan VIIA (halogen), unsur nonlogam berwujud cair cokelat kemerahan pada suhu kamar",
+      "Blok $p$, Golongan VIIIA (gas mulia), gas monoatomik tak berwarna",
+      "Blok $f$, deret Lantanida, unsur logam tanah jarang"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Nomor atom $Z = 35$ adalah Bromin ($\\text{Br}$) dengan konfigurasi $[\\text{Ar}]\\ 4s^2\\ 3d^{10}\\ 4p^5$. Terletak di <strong>blok $p$, Golongan VIIA (halogen), periode 4</strong>, dan merupakan satu-satunya unsur nonlogam yang berwujud cair pada suhu kamar."
+  },
+  {
+    "id": "KIM-16",
+    "no": 16,
+    "topic": "Sifat Keperiodikan Unsur: Jari-Jari Atom",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan kecenderungan sifat dalam satu golongan dan satu perioda.",
+    "stimulus": "<p>Diketahui empat unsur berada dalam satu periode yang sama pada Sistem Periodik Unsur dengan nomor atom masing-masing: $_{11}\\text{Na}$, $_{12}\\text{Mg}$, $_{15}\\text{P}$, dan $_{17}\\text{Cl}$.</p>",
+    "question": "Urutan keempat unsur tersebut dari yang memiliki <strong>jari-jari atom terkecil ke terbesar</strong> adalah ....",
+    "options": [
+      "$_{11}\\text{Na} < {}_{12}\\text{Mg} < {}_{15}\\text{P} < {}_{17}\\text{Cl}$",
+      "$_{17}\\text{Cl} < {}_{15}\\text{P} < {}_{12}\\text{Mg} < {}_{11}\\text{Na}$",
+      "$_{12}\\text{Mg} < {}_{11}\\text{Na} < {}_{17}\\text{Cl} < {}_{15}\\text{P}$",
+      "$_{15}\\text{P} < {}_{17}\\text{Cl} < {}_{11}\\text{Na} < {}_{12}\\text{Mg}$",
+      "$_{11}\\text{Na} < {}_{17}\\text{Cl} < {}_{12}\\text{Mg} < {}_{15}\\text{P}$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Dalam satu periode (dari kiri ke kanan), jumlah kulit atom tetap sama (3 kulit), tetapi muatan inti efektif bertambah sehingga tarikan inti terhadap kulit terluar semakin kuat dan <strong>jari-jari atom semakin kecil</strong>. Jadi urutannya: $\\text{Cl} < \\text{P} < \\text{Mg} < \\text{Na}$."
+  },
+  {
+    "id": "KIM-17",
+    "no": 17,
+    "topic": "Sistem Periodik Unsur: Hubungan Sifat Kimia Unsur Segolongan",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan golongan dan perioda dan sifat-sifat unsurnya.",
+    "stimulus": "<p>Perhatikan daftar nomor atom lima unsur berikut: $A = 9$, $B = 12$, $C = 17$, $D = 19$, dan $E = 20$.</p>",
+    "question": "Pasangan unsur yang memiliki kemiripan sifat kimia karena terletak pada golongan yang sama adalah ....",
+    "options": [
+      "Unsur A dan unsur B",
+      "Unsur B dan unsur D",
+      "Unsur A dan unsur C",
+      "Unsur C dan unsur E",
+      "Unsur D dan unsur E"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Unsur dengan jumlah elektron valensi sama menempati golongan yang sama dan memiliki kemiripan sifat kimia. $_9\\text{A}$ ($2, 7$) dan $_{17}\\text{C}$ ($2, 8, 7$) sama-sama memiliki 7 elektron valensi (Golongan VIIA/Halogen). Begitu pula $_{12}\\text{B}$ dan $_{20}\\text{E}$ (Golongan IIA)."
+  },
+  {
+    "id": "KIM-18",
+    "no": 18,
+    "topic": "Sistem Periodik Unsur: Identifikasi Sifat Unsur Gas Mulia",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan golongan dan perioda dan sifat-sifat unsurnya.",
+    "stimulus": "<p>Dalam pengisian lampu penerangan reklame dan atmosfer pelindung pengelasan logam titanium digunakan unsur-unsur yang berasal dari Golongan VIIIA pada tabel periodik.</p>",
+    "question": "Alasan utama unsur-unsur Golongan VIIIA (seperti Neon dan Argon) bersifat sangat stabil dan sukar membentuk senyawa dengan unsur lain adalah ....",
+    "options": [
+      "Memiliki jari-jari atom paling besar di setiap periodenya sehingga elektron mudah lepas",
+      "Konfigurasi elektron kulit terluarnya sudah terisi penuh (duplet untuk $\\text{He}$ dan oktet untuk gas mulia lainnya)",
+      "Memiliki nilai keelektronegatifan paling tinggi di antara seluruh unsur nonlogam",
+      "Berwujud logam padat dengan titik didih sangat tinggi pada suhu kamar",
+      "Memiliki jumlah neutron yang selalu dua kali lipat dari jumlah protonnya"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Gas mulia (Golongan VIIIA) memiliki konfigurasi elektron kulit valensi penuh ($1s^2$ pada Helium dan $ns^2\\ np^6$ pada Neon hingga Radon) sehingga sangat stabil dan memiliki energi ionisasi sangat tinggi."
+  },
+  {
+    "id": "KIM-19",
+    "no": 19,
+    "topic": "Sifat Keperiodikan Unsur: Energi Ionisasi Pertama",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan kecenderungan sifat dalam satu golongan dan satu perioda.",
+    "stimulus": "<p>Perhatikan data unsur-unsur Golongan IA (alkali) dari atas ke bawah dalam Sistem Periodik Unsur: Litium ($_{3}\\text{Li}$), Natrium ($_{11}\\text{Na}$), Kalium ($_{19}\\text{K}$), Rubidium ($_{37}\\text{Rb}$), dan Sesium ($_{55}\\text{Cs}$).</p>",
+    "question": "Kecenderungan nilai <strong>energi ionisasi pertama</strong> dari $\\text{Li}$ menuju $\\text{Cs}$ beserta alasan fisisnya adalah ....",
+    "options": [
+      "Semakin besar karena jumlah proton di inti bertambah sehingga elektron valensi sulit dilepas",
+      "Semakin kecil karena jumlah kulit atom bertambah sehingga jarak inti ke elektron terluar makin jauh dan gaya tarik inti melemah",
+      "Tetap konstan dari atas ke bawah karena seluruhnya memiliki satu elektron valensi",
+      "Meningkat tajam pada $\\text{K}$ lalu turun kembali pada $\\text{Rb}$",
+      "Tidak dipengaruhi oleh ukuran jari-jari atom maupun efek perisai elektron dalam"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Dalam satu golongan dari atas ke bawah, pertambahan jumlah kulit atom memperbesar jari-jari atom dan memperlemah tarikan inti terhadap elektron valensi, sehingga <strong>energi ionisasi semakin kecil</strong> (elektron semakin mudah dilepas)."
+  },
+  {
+    "id": "KIM-20",
+    "no": 20,
+    "topic": "Sifat Keperiodikan Unsur: Keelektronegatifan dan Afinitas Elektron",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan kecenderungan sifat dalam satu golongan dan satu perioda.",
+    "stimulus": "<p>Dalam satu periode dari kiri ke kanan (misalnya periode 2 dari $\\text{Li}$ hingga $\\text{F}$), muatan inti efektif meningkat sementara jumlah kulit utama tetap sama.</p>",
+    "question": "Unsur yang memiliki <strong>skala keelektronegatifan tertinggi</strong> dalam Sistem Periodik Unsur berdasarkan kecenderungan sifat keperiodikan adalah ....",
+    "options": [
+      "Fransium ($_{87}\\text{Fr}$) di pojok kiri bawah tabel periodik",
+      "Helium ($_{2}\\text{He}$) di pojok kanan atas tabel periodik",
+      "Fluorin ($_{9}\\text{F}$) pada Golongan VIIA periode 2",
+      "Natrium ($_{11}\\text{Na}$) pada Golongan IA periode 3",
+      "Besi ($_{26}\\text{Fe}$) pada blok transisi periode 4"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Keelektronegatifan (kecenderungan menarik pasangan elektron ikatan) meningkat dari kiri ke kanan dalam satu periode dan dari bawah ke atas dalam satu golongan (kecuali gas mulia yang cenderung tidak berikatan), sehingga puncaknya berada pada <strong>Fluorin ($_{9}\\text{F}$)</strong>."
+  },
+  {
+    "id": "KIM-21",
+    "no": 21,
+    "topic": "Struktur Atom: Perkembangan Model Atom (Thomson & Bohr)",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Disajikan gambar-gambar sketsa hasil penelitian, siswa dapat menyimpulkan gambar-gambar berkait dengan perkembangan model atom.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><svg width='100%' height='100' viewBox='0 0 360 100' aria-label='Sketsa Tabung Sinar Katode'><rect x='25' y='30' width='290' height='40' rx='18' fill='#e2e8f0' stroke='#475569' stroke-width='2'/><rect x='45' y='40' width='8' height='20' fill='#1e293b'/><text x='49' y='24' font-size='9' text-anchor='middle'>Katode (-)</text><rect x='95' y='38' width='8' height='24' fill='#1e293b'/><text x='99' y='24' font-size='9' text-anchor='middle'>Anode (+)</text><rect x='170' y='32' width='36' height='6' fill='#dc2626'/><text x='225' y='24' font-size='9' fill='#dc2626'>Pelat (+)</text><rect x='170' y='62' width='36' height='6' fill='#2563eb'/><text x='225' y='83' font-size='9' fill='#2563eb'>Pelat (-)</text><path d='M53,50 L155,50 Q195,50 285,36' fill='none' stroke='#16a34a' stroke-width='2.5'/><polygon points='285,36 277,34 279,41' fill='#16a34a'/></svg><p style='margin-top:6px;margin-bottom:0;'><strong>Hasil Pengamatan:</strong> Berkas sinar yang keluar dari katode di dalam tabung vakum bertegangan tinggi dibelokkan mendekati pelat bermuatan positif.</p></div>",
+    "question": "Kesimpulan yang tepat berdasarkan sketsa percobaan tabung sinar katode di atas adalah ....",
+    "options": [
+      "Sinar katode merupakan gelombang elektromagnetik netral yang tidak memiliki massa",
+      "Di dalam setiap atom terdapat partikel subatomik bermuatan negatif yang disebut <strong>elektron</strong> (penemuan J.J. Thomson)",
+      "Inti atom tersusun atas proton dan neutron yang bermuatan netral",
+      "Elektron hanya dapat berpindah lintasan jika menyerap atau memancarkan foton cahaya",
+      "Atom tidak memiliki partikel bermuatan listrik apa pun di dalamnya"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Pembelokan sinar katode menuju pelat bermuatan positif dalam percobaan tabung vakum <strong>J.J. Thomson</strong> membuktikan bahwa sinar katode tersusun atas partikel bermuatan negatif yang kemudian dinamai <strong>elektron</strong>."
+  },
+
+  // ================= BENAR / SALAH (22) =================
+  {
+    "id": "KIM-22",
+    "no": 22,
+    "topic": "Notasi Atom: Analisis Jumlah Proton, Elektron, dan Neutron",
+    "level": "C2",
+    "type": "BS",
+    "indicator": "Disajikan data notasi atom, siswa dapat menentukan jenis jumlah elektron, proton dan neutronnya.",
+    "stimulus": "<p>Perhatikan empat notasi atom dan ion berikut:<br>$$^{27}_{13}\\text{Al}^{3+}, \\quad ^{31}_{15}\\text{P}, \\quad ^{32}_{16}\\text{S}, \\quad ^{40}_{20}\\text{Ca}^{2+}$$</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai jumlah partikel penyusun atom dan ion di atas!",
+    "statements": [
+      {
+        "text": "Ion $^{27}_{13}\\text{Al}^{3+}$ memiliki 13 proton, 10 elektron, dan 14 neutron.",
+        "answer": true
+      },
+      {
+        "text": "Atom $^{31}_{15}\\text{P}$ dan atom $^{32}_{16}\\text{S}$ merupakan pasangan isoton karena sama-sama memiliki 16 neutron.",
+        "answer": true
+      },
+      {
+        "text": "Ion $^{40}_{20}\\text{Ca}^{2+}$ memiliki jumlah elektron sebanyak 22 elektron karena muatannya $+2$.",
+        "answer": false
+      },
+      {
+        "text": "Pada atom netral $^{31}_{15}\\text{P}$, jumlah proton selalu sama dengan jumlah elektron yaitu 15 partikel.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar ($^{31}_{15}\\text{P}$ memiliki $31-15=16$ neutron dan $^{32}_{16}\\text{S}$ memiliki $32-16=16$ neutron). Pernyataan 3 Salah karena ion $\\text{Ca}^{2+}$ melepas 2 elektron sehingga jumlah elektronnya $20 - 2 = 18$."
+  },
+
+  // ================= PILIHAN GANDA KOMPLEKS (23) =================
+  {
+    "id": "KIM-23",
+    "no": 23,
+    "topic": "Konfigurasi Elektron Atom Netral dan Ion",
+    "level": "C2",
+    "type": "PGK",
+    "indicator": "Disajikan data nomor atom, siswa dapat menentukan konfigurasi elektron atom ataupun ion.",
+    "stimulus": "<p>Diketahui nomor atom beberapa unsur berikut: $_{8}\\text{O}$, $_{13}\\text{Al}$, $_{19}\\text{K}$, $_{25}\\text{Mn}$, dan $_{29}\\text{Cu}$.</p>",
+    "question": "Pilih <strong>TIGA</strong> penulisan konfigurasi elektron atom atau ion yang benar sesuai aturan Aufbau, Hund, dan kestabilan subkulit!",
+    "options": [
+      "Ion $_{8}\\text{O}^{2-}$ memiliki konfigurasi elektron $1s^2\\ 2s^2\\ 2p^6$",
+      "Atom netral $_{29}\\text{Cu}$ memiliki konfigurasi stabil $[\\text{Ar}]\\ 4s^1\\ 3d^{10}$ (penuh pada subkulit $3d$)",
+      "Ion $_{25}\\text{Mn}^{2+}$ memiliki konfigurasi elektron $[\\text{Ar}]\\ 3d^5$ karena 2 elektron dilepas dari subkulit $4s^2$",
+      "Ion $_{13}\\text{Al}^{3+}$ memiliki konfigurasi elektron $1s^2\\ 2s^2\\ 2p^6\\ 3s^2\\ 3p^4$",
+      "Atom netral $_{19}\\text{K}$ memiliki konfigurasi elektron $[\\text{Ar}]\\ 3d^1$"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> $_{8}\\text{O}^{2-}$ menangkap 2 elektron menjadi 10 elektron ($1s^2\\ 2s^2\\ 2p^6$, A benar); $_{29}\\text{Cu}$ mengalami promosi $4s^1\\ 3d^{10}$ demi kestabilan subkulit penuh (B benar); $_{25}\\text{Mn}^{2+}$ melepas 2 elektron dari $4s^2$ menyisakan $[\\text{Ar}]\\ 3d^5$ (C benar). Adapun $_{13}\\text{Al}^{3+}$ berkonfigurasi $1s^2\\ 2s^2\\ 2p^6$, dan $_{19}\\text{K}$ adalah $[\\text{Ar}]\\ 4s^1$."
+  },
+
+  // ================= BENAR / SALAH (24 - 25) =================
+  {
+    "id": "KIM-24",
+    "no": 24,
+    "topic": "Analisis Kecenderungan Sifat Keperiodikan dalam Satu Periode",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan kecenderungan sifat dalam satu golongan dan satu perioda.",
+    "stimulus": "<p>Perhatikan unsur-unsur pada <strong>Periode 3</strong> Sistem Periodik Unsur dari kiri ke kanan: $_{11}\\text{Na}$, $_{12}\\text{Mg}$, $_{13}\\text{Al}$, $_{14}\\text{Si}$, $_{15}\\text{P}$, $_{16}\\text{S}$, $_{17}\\text{Cl}$, dan $_{18}\\text{Ar}$.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai kecenderungan sifat keperiodikan unsur-unsur Periode 3 tersebut!",
+    "statements": [
+      {
+        "text": "Sifat kelogaman berkurang dari kiri ke kanan, dimulai dari logam reaktif ($\\text{Na}, \\text{Mg}, \\text{Al}$), metaloid ($\\text{Si}$), hingga nonlogam ($\\text{P}, \\text{S}, \\text{Cl}$) dan gas mulia ($\\text{Ar}$).",
+        "answer": true
+      },
+      {
+        "text": "Secara umum dari kiri ke kanan dalam satu periode, energi ionisasi pertama cenderung meningkat karena muatan inti efektif bertambah kuat menarik elektron valensi.",
+        "answer": true
+      },
+      {
+        "text": "Jari-jari atom $_{17}\\text{Cl}$ lebih besar daripada jari-jari atom $_{11}\\text{Na}$ karena jumlah elektron $\\text{Cl}$ lebih banyak.",
+        "answer": false
+      },
+      {
+        "text": "Unsur $_{17}\\text{Cl}$ memiliki afinitas elektron negatif yang besar karena sangat mudah menarik satu elektron untuk mencapai konfigurasi oktet yang stabil.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena dalam satu periode jumlah kulit tetap 3, sehingga bertambahnya muatan inti pada $\\text{Cl}$ justru menarik kulit elektron lebih rapat dan membuat jari-jari atom $\\text{Cl}$ jauh lebih kecil daripada $\\text{Na}$."
+  },
+  {
+    "id": "KIM-25",
+    "no": 25,
+    "topic": "Analisis Kecenderungan Sifat Keperiodikan dalam Satu Golongan",
+    "level": "C3",
+    "type": "BS",
+    "indicator": "Disajikan data tabel periodik, siswa dapat menentukan kecenderungan sifat dalam satu golongan dan satu perioda.",
+    "stimulus": "<p>Perhatikan unsur-unsur <strong>Golongan VIIA (Halogen)</strong> dari atas ke bawah: Fluorin ($_{9}\\text{F}$), Klorin ($_{17}\\text{Cl}$), Bromin ($_{35}\\text{Br}$), dan Iodin ($_{53}\\text{I}$).</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai kecenderungan sifat unsur-unsur Golongan VIIA dari atas ke bawah berikut!",
+    "statements": [
+      {
+        "text": "Jari-jari atom bertambah besar dari $\\text{F}$ menuju $\\text{I}$ seiring bertambahnya jumlah kulit elektron yang dimiliki masing-masing atom.",
+        "answer": true
+      },
+      {
+        "text": "Keelektronegatifan dan kereaktifan unsur nonlogam halogen meningkat tajam dari $\\text{F}$ menuju $\\text{I}$.",
+        "answer": false
+      },
+      {
+        "text": "Energi ionisasi pertama menurun dari $\\text{F}$ ke $\\text{I}$ karena jarak elektron terluar terhadap inti atom semakin jauh.",
+        "answer": true
+      },
+      {
+        "text": "Wujud molekul diatomik halogen pada suhu kamar berubah secara teratur dari gas ($\\text{F}_2, \\text{Cl}_2$), cair ($\\text{Br}_2$), hingga padat ($\\text{I}_2$) akibat meningkatnya gaya dispersi London.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 3, dan 4 Benar. Pernyataan 2 Salah karena dalam satu golongan nonlogam (VIIA) dari atas ke bawah, jari-jari membesar sehingga daya tarik inti terhadap elektron luar melemah—akibatnya keelektronegatifan dan kereaktifan nonlogam justru <strong>menurun</strong> dari $\\text{F}$ ke $\\text{I}$."
+  }
 ];
 
 /* ==========================================================================

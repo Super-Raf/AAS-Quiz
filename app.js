@@ -10,7 +10,7 @@
     const SUBJECT_CATALOG = [
         // Cluster SAINTEK & MTK (92 Indikator — SUDAH DI-UPGRADE KLOTER 1)
         { code: 'FIS', name: 'Fisika', cluster: 'SAINTEK', clusterLabel: 'Saintek & Mtk', expectedCount: 23, desc: 'Pengukuran, Vektor, Kinematika Lurus, Parabola & Melingkar' },
-        { code: 'KIM', name: 'Kimia', cluster: 'SAINTEK', clusterLabel: 'Saintek & Mtk', expectedCount: 25, desc: 'Metode Ilmiah, Struktur Atom, SPU, Ikatan Kimia & Stoikiometri' },
+        { code: 'KIM', name: 'Kimia', cluster: 'SAINTEK', clusterLabel: 'Saintek & Mtk', expectedCount: 25, desc: 'Hakikat Ilmu Kimia, Keselamatan Lab, Struktur Atom, Bilangan Kuantum & SPU' },
         { code: 'BIO', name: 'Biologi', cluster: 'SAINTEK', clusterLabel: 'Saintek & Mtk', expectedCount: 24, desc: 'Keanekaragaman Hayati, Virus, Bakteri & Ekosistem' },
         { code: 'MTK', name: 'Matematika', cluster: 'SAINTEK', clusterLabel: 'Saintek & Mtk', expectedCount: 20, desc: 'Eksponen, Logaritma, Pertumbuhan/Peluruhan & Trigonometri' },
 
