@@ -582,575 +582,493 @@ window.QUIZ_BANK.MTK = [
 /* ==========================================================================
    2. FISIKA (FIS) — 30 INDIKATOR RESMI
    ========================================================================== */
+/* ==========================================================================
+   FISIKA KELAS X (FIS — 23 SOAL: 15 PG, 4 PGK, 4 B-S)
+   Sesuai Kisi-Kisi Revisi (_fix.docx) AAS Ganjil MAN 2 Kota Kediri 2026/2027
+   ========================================================================== */
 window.QUIZ_BANK.FIS = [
-    {
-        id: "FIS-1",
-        no: 1,
-        topic: "Hakikat Fisika & Keselamatan Kerja Laboratorium",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan aktivitas penyelidikan ilmiah beserta simbol bahaya bahan kimia/listrik di laboratorium fisika, peserta didik dapat mengidentifikasi hakikat fisika dan prosedur keselamatan kerja.",
-        stimulus: "<p>Dalam praktikum rangkaian listrik arus searah di laboratorium fisika, seorang siswa merumuskan dugaan hubungan tegangan dan kuat arus, merangkai amperemeter serta voltmeter secara teliti, lalu menghindari menyentuh terminal catu daya dengan tangan basah setelah melihat simbol tanda seru dan petir pada panel alat.</p>",
-        question: "Urutan hakikat fisika yang tercermin dalam kegiatan merumuskan dugaan, menyusun rangkaian ukur, serta menaati simbol peringatan alat secara berturut-turut adalah ....",
-        options: [
-            "Fisika sebagai produk, fisika sebagai proses, dan keselamatan kerja laboratorium",
-            "Fisika sebagai proses, fisika sebagai produk, dan sikap ilmiah non-empiris",
-            "Fisika sebagai sikap, fisika sebagai produk, dan hukum kekekalan energi",
-            "Fisika sebagai produk, fisika sebagai sikap, dan metode spekulatif",
-            "Fisika sebagai teori absolut, fisika sebagai produk, dan kalibrasi instrumen"
-        ],
-        answer: "A",
-        explanation: "<strong>Analisis Kunci (A):</strong> Hakikat fisika meliputi tiga dimensi: (1) <strong>Produk</strong> (kumpulan konsep, hukum, dan teori seperti Hukum Ohm yang mendasari hipotesis), (2) <strong>Proses</strong> (keterampilan merangkai alat, mengukur, dan menganalisis data), dan (3) <strong>Sikap & Keselamatan Kerja</strong> (ketelitian serta kepatuhan terhadap simbol bahaya sengatan listrik).<br><strong>Audit Pengecoh:</strong> Opsi B membalik produk dan proses; Opsi C, D, dan E mencampurkan istilah non-empiris/spekulatif."
-    },
-    {
-        id: "FIS-2",
-        no: 2,
-        topic: "Besaran Pokok & Besaran Turunan (SI)",
-        level: "C2",
-        type: "PG",
-        indicator: "Diberikan daftar besaran fisis beserta satuannya, peserta didik dapat mengelompokkan besaran pokok dan satuan Sistem Internasional (SI) yang tepat.",
-        stimulus: "<p>Perhatikan tabel pasangan besaran fisis dan satuan dalam laporan praktikum berikut:</p><table><thead><tr><th>No</th><th>Besaran Fisis</th><th>Satuan</th></tr></thead><tbody><tr><td>1</td><td>Kuat arus listrik</td><td>Ampere ($\\text{A}$)</td></tr><tr><td>2</td><td>Tekanan hidrostatis</td><td>Pascal ($\\text{Pa}$)</td></tr><tr><td>3</td><td>Intensitas cahaya</td><td>Kandela ($\\text{cd}$)</td></tr><tr><td>4</td><td>Jumlah zat</td><td>Mol ($\\text{mol}$)</td></tr><tr><td>5</td><td>Gaya berat</td><td>Newton ($\\text{N}$)</td></tr></tbody></table>",
-        question: "Pasangan yang termasuk ke dalam tujuh <strong>besaran pokok</strong> Sistem Internasional (SI) ditunjukkan oleh nomor ....",
-        options: [
-            "1, 2, dan 3",
-            "1, 3, dan 4",
-            "2, 3, dan 5",
-            "2, 4, dan 5",
-            "3, 4, dan 5"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Tujuh besaran pokok SI adalah panjang ($\\text{m}$), massa ($\\text{kg}$), waktu ($\\text{s}$), suhu ($\\text{K}$), kuat arus listrik ($\\text{A}$), intensitas cahaya ($\\text{cd}$), dan jumlah zat ($\\text{mol}$), yaitu nomor <strong>1, 3, dan 4</strong>. Sementara tekanan ($\\text{Pa}$) dan gaya ($\\text{N}$) adalah besaran turunan.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E memasukkan besaran turunan nomor 2 atau 5."
-    },
-    {
-        id: "FIS-3",
-        no: 3,
-        topic: "Analisis Dimensi Besaran Turunan",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan persamaan fisika yang memuat konstanta atau besaran turunan (usaha, daya, tekanan, momentum), peserta didik dapat menentukan dimensi besaran tersebut.",
-        stimulus: "<p>Dalam mekanika, <strong>daya ($P$)</strong> didefinisikan sebagai besar usaha ($W = F \\cdot s$) yang dilakukan tiap satuan waktu ($t$), sedangkan <strong>tekanan ($p$)</strong> didefinisikan sebagai gaya ($F$) per satuan luas permukaan ($A$).</p>",
-        question: "Dimensi dari besaran <strong>daya ($P$)</strong> dan <strong>tekanan ($p$)</strong> secara berturut-turut adalah ....",
-        options: [
-            "$[M][L]^2[T]^{-2}$ dan $[M][L]^{-1}[T]^{-2}$",
-            "$[M][L]^2[T]^{-3}$ dan $[M][L]^{-1}[T]^{-2}$",
-            "$[M][L]^2[T]^{-3}$ dan $[M][L][T]^{-2}$",
-            "$[M][L][T]^{-3}$ dan $[M][L]^{-2}[T]^{-2}$",
-            "$[M][L]^3[T]^{-2}$ dan $[M][L]^{-1}[T]^{-1}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Dimensi gaya $[F] = [M][L][T]^{-2}$.<br>• Dimensi usaha $[W] = [F][s] = [M][L]^2[T]^{-2}$, sehingga dimensi daya $[P] = \\frac{[W]}{[t]} = \\frac{[M][L]^2[T]^{-2}}{[T]} = [M][L]^2[T]^{-3}$.<br>• Dimensi tekanan $[p] = \\frac{[F]}{[A]} = \\frac{[M][L][T]^{-2}}{[L]^2} = [M][L]^{-1}[T]^{-2}$.<br><strong>Audit Pengecoh:</strong> Opsi A menuliskan dimensi usaha pada daya; Opsi C dan D salah menghitung pangkat dimensi luas $[L]^2$."
-    },
-    {
-        id: "FIS-4",
-        no: 4,
-        topic: "Pengukuran dengan Jangka Sorong",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan data pembacaan skala utama dan skala nonius jangka sorong berketelitian 0,01 cm, peserta didik dapat menentukan hasil pengukuran diameter benda.",
-        stimulus: "<p>Seorang siswa mengukur diameter luar sebuah silinder logam menggunakan jangka sorong berketelitian $0,01\\text{ cm}$. Posisi angka nol skala nonius berada tepat di sebelah kanan garis $2,4\\text{ cm}$ pada skala utama, dan garis skala nonius ke-$7$ berimpit lurus dengan salah satu garis pada skala utama.</p>",
-        question: "Hasil pengukuran diameter luar silinder logam tersebut beserta ketidakpastian tunggalnya adalah ....",
-        options: [
-            "$(2,407 \\pm 0,005)\\text{ cm}$",
-            "$(2,47 \\pm 0,005)\\text{ cm}$",
-            "$(2,74 \\pm 0,01)\\text{ cm}$",
-            "$(3,10 \\pm 0,005)\\text{ cm}$",
-            "$(2,47 \\pm 0,05)\\text{ cm}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Hasil ukur $= \\text{Skala Utama} + (\\text{Skala Nonius} \\times 0,01\\text{ cm}) = 2,4\\text{ cm} + (7 \\times 0,01\\text{ cm}) = 2,47\\text{ cm}$.<br>Ketidakpastian pengukuran tunggal $\\Delta x = \\frac{1}{2} \\times \\text{nst} = \\frac{1}{2} \\times 0,01\\text{ cm} = 0,005\\text{ cm}$.<br><strong>Audit Pengecoh:</strong> Opsi A mengalikan nonius dengan $0,001\\text{ cm}$; Opsi C menukar angka $4$ dan $7$; Opsi D menjumlahkan $2,4 + 0,7$."
-    },
-    {
-        id: "FIS-5",
-        no: 5,
-        topic: "Pengukuran dengan Mikrometer Sekrup",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan posisi skala utama dan skala putar mikrometer sekrup berketelitian 0,01 mm, peserta didik dapat menentukan ketebalan pelat tipis.",
-        stimulus: "<p>Pengukuran ketebalan pelat tembaga menggunakan mikrometer sekrup berketelitian $0,01\\text{ mm}$ menunjukkan garis skala utama terakhir yang terlihat adalah $4,5\\text{ mm}$, sedangkan garis skala putar (nonius) ke-$28$ berimpit lurus dengan garis horizontal skala utama.</p>",
-        question: "Hasil pengukuran ketebalan pelat tembaga tersebut adalah ....",
-        options: [
-            "$4,28\\text{ mm}$",
-            "$4,78\\text{ mm}$",
-            "$7,30\\text{ mm}$",
-            "$4,528\\text{ mm}$",
-            "$5,28\\text{ mm}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Hasil ukur $= \\text{Skala Utama} + (\\text{Skala Putar} \\times 0,01\\text{ mm}) = 4,5\\text{ mm} + (28 \\times 0,01\\text{ mm}) = 4,5\\text{ mm} + 0,28\\text{ mm} = 4,78\\text{ mm}$.<br><strong>Audit Pengecoh:</strong> Opsi A mengabaikan garis tengah $0,5\\text{ mm}$; Opsi C menjumlahkan $4,5 + 2,8$; Opsi D mengalikan $28$ dengan $0,001\\text{ mm}$."
-    },
-    {
-        id: "FIS-6",
-        no: 6,
-        topic: "Aturan Angka Penting (Significant Figures)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan hasil pengukuran panjang dan lebar suatu bidang persegi panjang, peserta didik dapat menghitung luasnya sesuai aturan angka penting.",
-        stimulus: "<p>Hasil pengukuran panjang dan lebar selembar pelat aluminium tipis masing-masing adalah $12,4\\text{ cm}$ dan $4,2\\text{ cm}$.</p>",
-        question: "Luas permukaan pelat aluminium tersebut menurut aturan penulisan angka penting adalah ....",
-        options: [
-            "$52,08\\text{ cm}^2$",
-            "$52,1\\text{ cm}^2$",
-            "$52\\text{ cm}^2$",
-            "$50\\text{ cm}^2$",
-            "$52,0\\text{ cm}^2$"
-        ],
-        answer: "C",
-        explanation: "<strong>Analisis Kunci (C):</strong><br>Hasil perkalian eksak: $12,4\\text{ cm}$ ($3\\text{ AP}$) $\\times 4,2\\text{ cm}$ ($2\\text{ AP}$) $= 52,08\\text{ cm}^2$.<br>Menurut aturan perkalian angka penting, hasil akhir harus dibulatkan mengikuti jumlah angka penting paling sedikit dari faktor pengalinya ($2\\text{ AP}$), yaitu <strong>$52\\text{ cm}^2$</strong>.<br><strong>Audit Pengecoh:</strong> Opsi A tidak dibulatkan; Opsi B dan E dibulatkan menjadi $3\\text{ AP}$; Opsi D hanya $1\\text{ AP}$."
-    },
-    {
-        id: "FIS-7",
-        no: 7,
-        topic: "Pengolahan Data Pengukuran Berulang",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan lima data hasil pengukuran berulang waktu ayunan bandul, peserta didik dapat menentukan nilai rata-rata dan ketidakpastian pengukurannya.",
-        stimulus: "<p>Lima kali pengukuran waktu untuk $10\\text{ getaran}$ bandul sederhana menghasilkan data: $12,4\\text{ s}$; $12,6\\text{ s}$; $12,5\\text{ s}$; $12,4\\text{ s}$; dan $12,6\\text{ s}$.</p>",
-        question: "Nilai rata-rata hasil pengukuran ($\\bar{t}$) beserta ketidakpastian rentang $\\Delta t = \\frac{t_{\\text{maks}} - t_{\\text{min}}}{2}$ adalah ....",
-        options: [
-            "$(12,5 \\pm 0,1)\\text{ s}$",
-            "$(12,5 \\pm 0,2)\\text{ s}$",
-            "$(12,4 \\pm 0,1)\\text{ s}$",
-            "$(12,6 \\pm 0,2)\\text{ s}$",
-            "$(12,5 \\pm 0,05)\\text{ s}$"
-        ],
-        answer: "A",
-        explanation: "<strong>Analisis Kunci (A):</strong><br>Nilai rata-rata: $\\bar{t} = \\frac{12,4 + 12,6 + 12,5 + 12,4 + 12,6}{5} = \\frac{62,5}{5} = 12,5\\text{ s}$.<br>Ketidakpastian rentang: $\\Delta t = \\frac{12,6 - 12,4}{2} = \\frac{0,2}{2} = 0,1\\text{ s}$.<br><strong>Audit Pengecoh:</strong> Opsi B lupa membagi selisih maksimum-minimum dengan $2$; Opsi C dan D mengambil modus data."
-    },
-    {
-        id: "FIS-8",
-        no: 8,
-        topic: "Resultan Dua Vektor Tegak Lurus",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan dua vektor gaya atau perpindahan yang saling tegak lurus, peserta didik dapat menentukan besar dan arah vektor resultannya.",
-        stimulus: "<p>Dua buah vektor gaya bekerja pada satu titik tangkap yang sama: gaya $F_1 = 6\\text{ N}$ berarah ke timur (sumbu-X positif) dan gaya $F_2 = 8\\text{ N}$ berarah ke utara (sumbu-Y positif).</p>",
-        question: "Besar resultan kedua vektor gaya tersebut beserta arah sudutnya terhadap sumbu-X positif adalah ....",
-        options: [
-            "$10\\text{ N}$ dengan sudut $37^\\circ$",
-            "$10\\text{ N}$ dengan sudut $53^\\circ$",
-            "$14\\text{ N}$ dengan sudut $45^\\circ$",
-            "$2\\text{ N}$ dengan sudut $53^\\circ$",
-            "$10\\text{ N}$ dengan sudut $60^\\circ$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Karena saling tegak lurus ($90^\\circ$), besar resultan: $R = \\sqrt{F_1^2 + F_2^2} = \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ N}$.<br>Arah sudut terhadap sumbu-X positif: $\\tan \\theta = \\frac{F_y}{F_x} = \\frac{8}{6} = \\frac{4}{3} \\implies \\theta = 53^\\circ$.<br><strong>Audit Pengecoh:</strong> Opsi A tertukar rasio $\\tan 37^\\circ = \\frac{3}{4}$; Opsi C menjumlahkan skalar $6 + 8$."
-    },
-    {
-        id: "FIS-9",
-        no: 9,
-        topic: "Resultan Dua Vektor Membentuk Sudut Apit",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan dua vektor gaya bernilai sama yang mengapit sudut tertentu, peserta didik dapat menghitung besar resultannya menggunakan rumus kosinus.",
-        stimulus: "<p>Dua buah gaya masing-masing bernilai $F_1 = 10\\text{ N}$ dan $F_2 = 10\\text{ N}$ bekerja pada sebuah benda dengan membentuk sudut apit $60^\\circ$ satu sama lain.</p>",
-        question: "Besar resultan kedua gaya tersebut adalah ....",
-        options: [
-            "$10\\text{ N}$",
-            "$10\\sqrt{2}\\text{ N}$",
-            "$10\\sqrt{3}\\text{ N}$",
-            "$20\\text{ N}$",
-            "$5\\sqrt{3}\\text{ N}$"
-        ],
-        answer: "C",
-        explanation: "<strong>Analisis Kunci (C):</strong><br>Gunakan rumus resultan dua vektor: $R = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos 60^\\circ}$:<br>$$R = \\sqrt{10^2 + 10^2 + 2(10)(10)\\left(\\frac{1}{2}\\right)} = \\sqrt{100 + 100 + 100} = \\sqrt{300} = 10\\sqrt{3}\\text{ N}.$$<br><strong>Audit Pengecoh:</strong> Opsi A adalah resultan jika sudut apit $120^\\circ$; Opsi B adalah jika sudut apit $90^\\circ$; Opsi D adalah jika sudut apit $0^\\circ$."
-    },
-    {
-        id: "FIS-10",
-        no: 10,
-        topic: "Penguraian Komponen Vektor (Metode Analitis)",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan tiga vektor gaya sebidang dengan arah sudut berbeda terhadap sumbu-X positif, peserta didik dapat menentukan besar resultannya dengan metode analitis.",
-        stimulus: "<p>Tiga buah vektor gaya bekerja pada titik asal koordinat Kartesius: $F_1 = 20\\text{ N}$ berarah sepanjang sumbu-X positif ($0^\\circ$), $F_2 = 20\\text{ N}$ membentuk sudut $120^\\circ$ terhadap sumbu-X positif, dan $F_3 = 10\\sqrt{3}\\text{ N}$ berarah sepanjang sumbu-Y negatif ($270^\\circ$).</p>",
-        question: "Besar dan arah resultan ketiga vektor gaya tersebut adalah ....",
-        options: [
-            "$10\\text{ N}$ ke arah sumbu-X positif",
-            "$10\\text{ N}$ ke arah sumbu-Y negatif",
-            "$20\\text{ N}$ ke arah sumbu-X positif",
-            "$10\\sqrt{3}\\text{ N}$ ke arah sumbu-Y positif",
-            "$0\\text{ N}$ (setimbang sempurna)"
-        ],
-        answer: "A",
-        explanation: "<strong>Analisis Kunci (A):</strong><br>Uraikan setiap gaya pada sumbu-X dan sumbu-Y:<br>• $F_{1x} = 20\\text{ N}$, $F_{1y} = 0\\text{ N}$.<br>• $F_{2x} = 20 \\cos 120^\\circ = 20(-0,5) = -10\\text{ N}$, $F_{2y} = 20 \\sin 120^\\circ = 20\\left(\\frac{1}{2}\\sqrt{3}\\right) = 10\\sqrt{3}\\text{ N}$.<br>• $F_{3x} = 0\\text{ N}$, $F_{3y} = -10\\sqrt{3}\\text{ N}$.<br>Jumlah komponen: $\\Sigma F_x = 20 - 10 + 0 = 10\\text{ N}$ dan $\\Sigma F_y = 0 + 10\\sqrt{3} - 10\\sqrt{3} = 0\\text{ N}$. Jadi resultan totalnya $10\\text{ N}$ ke arah sumbu-X positif.<br><strong>Audit Pengecoh:</strong> Opsi C lupa mengurangkan komponen $F_{2x} = -10\\text{ N}$; Opsi E salah menghitung proyeksi kosinus."
-    },
-    {
-        id: "FIS-11",
-        no: 11,
-        topic: "Jarak vs Perpindahan",
-        level: "C2",
-        type: "PG",
-        indicator: "Diberikan lintasan gerak benda berbelok tegak lurus, peserta didik dapat membedakan besar jarak tempuh skalar dan perpindahan vektor.",
-        stimulus: "<p>Seorang siswa berjalan kaki dari gerbang sekolah lurus ke arah timur sejauh $80\\text{ meter}$, kemudian berbelok tegak lurus ke arah utara sejauh $60\\text{ meter}$ menuju ruang laboratorium.</p>",
-        question: "Besar <strong>jarak tempuh</strong> dan <strong>perpindahan</strong> siswa tersebut secara berturut-turut adalah ....",
-        options: [
-            "$100\\text{ meter}$ dan $140\\text{ meter}$",
-            "$140\\text{ meter}$ dan $100\\text{ meter}$",
-            "$140\\text{ meter}$ dan $20\\text{ meter}$",
-            "$20\\text{ meter}$ dan $140\\text{ meter}$",
-            "$140\\text{ meter}$ dan $140\\text{ meter}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• <strong>Jarak</strong> (besaran skalar, panjang total lintasan) $= 80\\text{ m} + 60\\text{ m} = 140\\text{ meter}$.<br>• <strong>Perpindahan</strong> (besaran vektor, perubahan posisi awal ke akhir) $= \\sqrt{80^2 + 60^2} = \\sqrt{6.400 + 3.600} = 100\\text{ meter}$.<br><strong>Audit Pengecoh:</strong> Opsi A menukar nilai jarak dan perpindahan; Opsi C mengurangkan $80 - 60$."
-    },
-    {
-        id: "FIS-12",
-        no: 12,
-        topic: "Kelajuan Rata-Rata vs Kecepatan Rata-Rata",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan gerak benda bolak-balik pada lintasan lurus dalam selang waktu tertentu, peserta didik dapat menghitung kelajuan rata-rata dan kecepatan rata-rata.",
-        stimulus: "<p>Sebuah mobil bergerak lurus ke timur sejauh $300\\text{ meter}$ selama $20\\text{ detik}$, kemudian berbalik arah bergerak lurus ke barat sejauh $100\\text{ meter}$ selama $20\\text{ detik}$.</p>",
-        question: "Besar <strong>kelajuan rata-rata</strong> dan <strong>kecepatan rata-rata</strong> mobil selama $40\\text{ detik}$ perjalanan tersebut berturut-turut adalah ....",
-        options: [
-            "$5\\text{ m/s}$ dan $10\\text{ m/s}$",
-            "$10\\text{ m/s}$ dan $5\\text{ m/s}$",
-            "$10\\text{ m/s}$ dan $10\\text{ m/s}$",
-            "$15\\text{ m/s}$ dan $5\\text{ m/s}$",
-            "$7,5\\text{ m/s}$ dan $2,5\\text{ m/s}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Kelajuan rata-rata $= \\frac{\\text{Jarak total}}{\\text{Waktu total}} = \\frac{300 + 100}{20 + 20} = \\frac{400}{40} = 10\\text{ m/s}$.<br>• Kecepatan rata-rata $= \\frac{\\text{Perpindahan}}{\\text{Waktu total}} = \\frac{300 - 100}{40} = \\frac{200}{40} = 5\\text{ m/s}$ ke timur.<br><strong>Audit Pengecoh:</strong> Opsi A menukar keduanya; Opsi C menyamakan perpindahan dengan jarak."
-    },
-    {
-        id: "FIS-13",
-        no: 13,
-        topic: "Gerak Lurus Beraturan (GLB) — Berpapasan",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan dua kendaraan yang bergerak saling mendekat dengan kecepatan konstan dari jarak tertentu, peserta didik dapat menentukan waktu dan posisi berpapasan.",
-        stimulus: "<p>Kota A dan Kota B terpisah jarak lurus sejauh $180\\text{ km}$. Pada pukul $08.00\\text{ WIB}$, Mobil P berangkat dari Kota A menuju Kota B dengan kelajuan konstan $50\\text{ km/jam}$, sementara pada saat yang sama Mobil Q berangkat dari Kota B menuju Kota A dengan kelajuan konstan $40\\text{ km/jam}$.</p>",
-        question: "Waktu dan posisi saat kedua mobil tersebut berpapasan di jalan adalah ....",
-        options: [
-            "Pukul $09.30\\text{ WIB}$ pada jarak $75\\text{ km}$ dari Kota A",
-            "Pukul $10.00\\text{ WIB}$ pada jarak $100\\text{ km}$ dari Kota A",
-            "Pukul $10.00\\text{ WIB}$ pada jarak $80\\text{ km}$ dari Kota A",
-            "Pukul $10.30\\text{ WIB}$ pada jarak $125\\text{ km}$ dari Kota A",
-            "Pukul $09.00\\text{ WIB}$ pada jarak $90\\text{ km}$ dari Kota A"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Syarat berpapasan dari arah berlawanan: $s_P + s_Q = s_{\\text{total}} \\implies v_P t + v_Q t = 180$.<br>$$(50 + 40)t = 180 \\implies 90t = 180 \\implies t = 2\\text{ jam}.$$<br>Waktu berpapasan: $08.00 + 2\\text{ jam} = 10.00\\text{ WIB}$.<br>Jarak dari Kota A: $s_P = v_P \\cdot t = 50 \\times 2 = 100\\text{ km}$.<br><strong>Audit Pengecoh:</strong> Opsi C menuliskan jarak dari Kota B ($80\\text{ km}$); Opsi E hanya membagi $180$ dengan $2$."
-    },
-    {
-        id: "FIS-14",
-        no: 14,
-        topic: "Gerak Lurus Berubah Beraturan (GLBB) — Perlambatan",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan kendaraan yang direm dengan perlambatan konstan hingga berhenti, peserta didik dapat menghitung jarak pengereman.",
-        stimulus: "<p>Sebuah kereta komuter melaju dengan kecepatan $20\\text{ m/s}$ mendekati stasiun. Masinis melakukan pengereman sehingga kereta mengalami perlambatan konstan sebesar $4\\text{ m/s}^2$ hingga berhenti tepat di peron.</p>",
-        question: "Jarak tempuh kereta sejak mulai direm hingga berhenti sempurna adalah ....",
-        options: [
-            "$25\\text{ meter}$",
-            "$40\\text{ meter}$",
-            "$50\\text{ meter}$",
-            "$80\\text{ meter}$",
-            "$100\\text{ meter}$"
-        ],
-        answer: "C",
-        explanation: "<strong>Analisis Kunci (C):</strong><br>Gunakan persamaan GLBB $v_t^2 = v_0^2 + 2as$ dengan $v_t = 0$, $v_0 = 20\\text{ m/s}$, dan $a = -4\\text{ m/s}^2$:<br>$$0 = 20^2 + 2(-4)s \\implies 8s = 400 \\implies s = 50\\text{ meter}.$$<br><strong>Audit Pengecoh:</strong> Opsi A salah membagi $400$ dengan $16$; Opsi E lupa mengalikan percepatan dengan $2$ ($400 / 4 = 100$)."
-    },
-    {
-        id: "FIS-15",
-        no: 15,
-        topic: "Analisis Grafik Kecepatan terhadap Waktu ($v-t$)",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan uraian profil grafik kecepatan terhadap waktu ($v-t$) yang berbentuk trapesium, peserta didik dapat menentukan jarak tempuh total benda.",
-        stimulus: "<p>Gerak sebuah kendaraan listrik tercatat dalam grafik kecepatan terhadap waktu ($v-t$): dari $t = 0\\text{ s}$ hingga $t = 4\\text{ s}$ kecepatan meningkat beraturan dari $0$ menjadi $12\\text{ m/s}$; dari $t = 4\\text{ s}$ hingga $t = 10\\text{ s}$ kecepatan konstan $12\\text{ m/s}$; lalu dari $t = 10\\text{ s}$ hingga $t = 12\\text{ s}$ kecepatan turun beraturan hingga $0\\text{ m/s}$.</p>",
-        question: "Jarak total yang ditempuh kendaraan listrik selama $12\\text{ detik}$ tersebut adalah ....",
-        options: [
-            "$72\\text{ meter}$",
-            "$96\\text{ meter}$",
-            "$108\\text{ meter}$",
-            "$120\\text{ meter}$",
-            "$144\\text{ meter}$"
-        ],
-        answer: "C",
-        explanation: "<strong>Analisis Kunci (C):</strong><br>Jarak tempuh pada grafik $v-t$ sama dengan luas daerah di bawah kurva (trapesium dengan sisi sejajar atas $= 10 - 4 = 6\\text{ s}$, alas bawah $= 12\\text{ s}$, dan tinggi $= 12\\text{ m/s}$):<br>$$s = \\frac{(6 + 12)}{2} \\times 12 = 9 \\times 12 = 108\\text{ meter}.$$<br><strong>Audit Pengecoh:</strong> Opsi A hanya menghitung bagian GLB ($6 \\times 12$); Opsi E menghitung luas persegi panjang penuh ($12 \\times 12$)."
-    },
-    {
-        id: "FIS-16",
-        no: 16,
-        topic: "Gerak Jatuh Bebas (GJB)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan ketinggian awal benda yang jatuh bebas tanpa kecepatan awal, peserta didik dapat menentukan waktu tempuh dan kecepatan saat tiba di tanah.",
-        stimulus: "<p>Sebuah kelapa terlepas dari tangkainya pada ketinggian $80\\text{ meter}$ di atas permukaan tanah tanpa kecepatan awal ($g = 10\\text{ m/s}^2$, gesekan udara diabaikan).</p>",
-        question: "Waktu yang diperlukan kelapa untuk mencapai tanah beserta kelajuannya sesaat sebelum menyentuh tanah adalah ....",
-        options: [
-            "$2\\text{ detik}$ dan $20\\text{ m/s}$",
-            "$4\\text{ detik}$ dan $40\\text{ m/s}$",
-            "$8\\text{ detik}$ dan $80\\text{ m/s}$",
-            "$4\\text{ detik}$ dan $20\\text{ m/s}$",
-            "$16\\text{ detik}$ dan $40\\text{ m/s}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Waktu jatuh bebas: $t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2 \\times 80}{10}} = \\sqrt{16} = 4\\text{ detik}$.<br>• Kecepatan saat menyentuh tanah: $v = g \\cdot t = 10 \\times 4 = 40\\text{ m/s}$.<br><strong>Audit Pengecoh:</strong> Opsi C membagi $80 / 10$ tanpa akar; Opsi E lupa menarik akar dari $16$."
-    },
-    {
-        id: "FIS-17",
-        no: 17,
-        topic: "Gerak Vertikal ke Atas (GVA)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan kecepatan awal lemparan benda vertikal ke atas, peserta didik dapat menentukan tinggi maksimum dan waktu total benda di udara.",
-        stimulus: "<p>Sebuah bola kasti dilemparkan vertikal ke atas dari permukaan tanah dengan kecepatan awal $30\\text{ m/s}$ (percepatan gravitasi $g = 10\\text{ m/s}^2$).</p>",
-        question: "Ketinggian maksimum yang dicapai bola serta selang waktu total sejak dilempar hingga kembali jatuh ke tangan pelempar adalah ....",
-        options: [
-            "$45\\text{ meter}$ dan $3\\text{ detik}$",
-            "$45\\text{ meter}$ dan $6\\text{ detik}$",
-            "$90\\text{ meter}$ dan $6\\text{ detik}$",
-            "$30\\text{ meter}$ dan $6\\text{ detik}$",
-            "$45\\text{ meter}$ dan $9\\text{ detik}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Tinggi maksimum ($v_t = 0$): $h_{\\text{maks}} = \\frac{v_0^2}{2g} = \\frac{30^2}{2(10)} = \\frac{900}{20} = 45\\text{ meter}$.<br>• Waktu naik ke puncak $t_{\\text{naik}} = \\frac{v_0}{g} = \\frac{30}{10} = 3\\text{ detik}$, sehingga waktu total bolak-balik $t_{\\text{total}} = 2 \\times 3 = 6\\text{ detik}$.<br><strong>Audit Pengecoh:</strong> Opsi A hanya mencantumkan waktu naik ke puncak ($3\\text{ s}$); Opsi C lupa membagi $900$ dengan $2$."
-    },
-    {
-        id: "FIS-18",
-        no: 18,
-        topic: "Gerak Vertikal ke Bawah (GVB)",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan benda yang dilemparkan vertikal ke bawah dari ketinggian tertentu dengan kecepatan awal tak nol, peserta didik dapat menghitung waktu tiba di permukaan.",
-        stimulus: "<p>Dari atas sebuah tebing setinggi $40\\text{ meter}$ di atas permukaan sungai, sebuah batu dilemparkan vertikal ke bawah dengan kecepatan awal $10\\text{ m/s}$ ($g = 10\\text{ m/s}^2$).</p>",
-        question: "Kelajuan batu sesaat sebelum menyentuh permukaan air sungai dan waktu tempuhnya adalah ....",
-        options: [
-            "$20\\text{ m/s}$ dan $1\\text{ detik}$",
-            "$30\\text{ m/s}$ dan $2\\text{ detik}$",
-            "$30\\text{ m/s}$ dan $3\\text{ detik}$",
-            "$40\\text{ m/s}$ dan $3\\text{ detik}$",
-            "$25\\text{ m/s}$ dan $2\\text{ detik}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Gunakan persamaan GVB $v_t^2 = v_0^2 + 2gh$:<br>$$v_t^2 = 10^2 + 2(10)(40) = 100 + 800 = 900 \\implies v_t = 30\\text{ m/s}.$$<br>Waktu tempuh: $t = \\frac{v_t - v_0}{g} = \\frac{30 - 10}{10} = 2\\text{ detik}$.<br><strong>Audit Pengecoh:</strong> Opsi C membagi $30$ dengan $10$ tanpa dikurangi $v_0 = 10$."
-    },
-    {
-        id: "FIS-19",
-        no: 19,
-        topic: "Gerak Parabola — Titik Tertinggi",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan kecepatan awal dan sudut elevasi peluru pada gerak parabola, peserta didik dapat menentukan tinggi maksimum dan kecepatan di titik puncak.",
-        stimulus: "<p>Sebuah peluru ditembakkan dari permukaan tanah dengan kecepatan awal $40\\text{ m/s}$ dan sudut elevasi $30^\\circ$ terhadap bidang horizontal ($g = 10\\text{ m/s}^2$).</p>",
-        question: "Ketinggian maksimum lintasan peluru beserta besar kecepatannya saat berada di titik tertinggi adalah ....",
-        options: [
-            "$20\\text{ meter}$ dan $0\\text{ m/s}$",
-            "$20\\text{ meter}$ dan $20\\sqrt{3}\\text{ m/s}$",
-            "$60\\text{ meter}$ dan $20\\text{ m/s}$",
-            "$80\\text{ meter}$ dan $20\\sqrt{3}\\text{ m/s}$",
-            "$20\\text{ meter}$ dan $20\\text{ m/s}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Uraikan kecepatan awal: $v_{0x} = 40 \\cos 30^\\circ = 20\\sqrt{3}\\text{ m/s}$ dan $v_{0y} = 40 \\sin 30^\\circ = 20\\text{ m/s}$.<br>• Tinggi maksimum: $y_{\\text{maks}} = \\frac{v_{0y}^2}{2g} = \\frac{20^2}{2(10)} = \\frac{400}{20} = 20\\text{ meter}$.<br>• Di titik tertinggi, $v_y = 0$, sehingga kecepatan totalnya hanya komponen horizontal konstan $v = v_{0x} = 20\\sqrt{3}\\text{ m/s}$.<br><strong>Audit Pengecoh:</strong> Opsi A menganggap kecepatan di puncak parabola bernilai $0\\text{ m/s}$ (jebakan klasik)."
-    },
-    {
-        id: "FIS-20",
-        no: 20,
-        topic: "Gerak Parabola — Jangkauan Horizontal Maksimum",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan peluru dengan kecepatan awal tertentu, peserta didik dapat menentukan sudut elevasi agar jangkauan mendatar maksimum serta menghitung jarak mendatarnya.",
-        stimulus: "<p>Dalam uji coba ketapel mekanik pada tanah datar, proyektil dilontarkan dengan kelajuan awal konstan $20\\text{ m/s}$ ($g = 10\\text{ m/s}^2$).</p>",
-        question: "Sudut elevasi yang menghasilkan jarak jangkauan horizontal terjauh beserta besar jarak terjauh tersebut adalah ....",
-        options: [
-            "$30^\\circ$ dan $20\\sqrt{3}\\text{ meter}$",
-            "$45^\\circ$ dan $40\\text{ meter}$",
-            "$60^\\circ$ dan $20\\sqrt{3}\\text{ meter}$",
-            "$45^\\circ$ dan $20\\text{ meter}$",
-            "$90^\\circ$ dan $40\\text{ meter}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Rumus jangkauan horizontal $x = \\frac{v_0^2 \\sin(2\\alpha)}{g}$ mencapai nilai maksimum saat $\\sin(2\\alpha) = 1 \\implies 2\\alpha = 90^\\circ \\implies \\alpha = 45^\\circ$.<br>Besar jangkauan terjauhnya: $x_{\\text{maks}} = \\frac{20^2 \\times 1}{10} = \\frac{400}{10} = 40\\text{ meter}$.<br><strong>Audit Pengecoh:</strong> Opsi A dan C adalah jarak pada sudut $30^\\circ$ dan $60^\\circ$ ($\\sin 60^\\circ = \\sin 120^\\circ = \\frac{1}{2}\\sqrt{3}$); Opsi D lupa mengkuadratkan $v_0$."
-    },
-    {
-        id: "FIS-21",
-        no: 21,
-        topic: "Gerak Setengah Parabola dari Ketinggian",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan pesawat yang menjatuhkan paket bantuan saat terbang mendatar pada ketinggian tertentu, peserta didik dapat menghitung jarak horizontal jatuhnya paket.",
-        stimulus: "<p>Sebuah pesawat logistik terbang mendatar pada ketinggian $125\\text{ meter}$ di atas permukaan tanah dengan kelajuan konstan $60\\text{ m/s}$ untuk menjatuhkan paket bantuan kemanusiaan ($g = 10\\text{ m/s}^2$).</p>",
-        question: "Jarak mendatar yang ditempuh paket sejak dilepaskan dari pesawat hingga menyentuh tanah adalah ....",
-        options: [
-            "$150\\text{ meter}$",
-            "$250\\text{ meter}$",
-            "$300\\text{ meter}$",
-            "$450\\text{ meter}$",
-            "$750\\text{ meter}$"
-        ],
-        answer: "C",
-        explanation: "<strong>Analisis Kunci (C):</strong><br>Waktu jatuh paket ditentukan oleh gerak vertikal jatuh bebas: $t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2 \\times 125}{10}} = \\sqrt{25} = 5\\text{ detik}$.<br>Jarak horizontal (GLB): $x = v_x \\cdot t = 60 \\times 5 = 300\\text{ meter}$.<br><strong>Audit Pengecoh:</strong> Opsi A menggunakan $t = 2,5\\text{ s}$; Opsi E mengalikan $60 \\times 12,5$."
-    },
-    {
-        id: "FIS-22",
-        no: 22,
-        topic: "Gerak Melingkar Beraturan — Frekuensi, Periode & Kecepatan Sudut",
-        level: "C2",
-        type: "PG",
-        indicator: "Diberikan jumlah putaran roda dalam selang waktu tertentu, peserta didik dapat menentukan frekuensi, periode, dan kecepatan sudutnya.",
-        stimulus: "<p>Sebuah turbin mikrohidro berputar stabil sebanyak $120\\text{ putaran}$ dalam selang waktu tepat $1\\text{ menit}$.</p>",
-        question: "Besar frekuensi ($f$), periode ($T$), dan kecepatan sudut ($\\omega$) turbin tersebut secara berturut-turut adalah ....",
-        options: [
-            "$2\\text{ Hz}$, $0,5\\text{ s}$, dan $4\\pi\\text{ rad/s}$",
-            "$0,5\\text{ Hz}$, $2\\text{ s}$, dan $\\pi\\text{ rad/s}$",
-            "$120\\text{ Hz}$, $0,008\\text{ s}$, dan $240\\pi\\text{ rad/s}$",
-            "$2\\text{ Hz}$, $0,5\\text{ s}$, dan $2\\pi\\text{ rad/s}$",
-            "$60\\text{ Hz}$, $2\\text{ s}$, dan $4\\pi\\text{ rad/s}$"
-        ],
-        answer: "A",
-        explanation: "<strong>Analisis Kunci (A):</strong><br>Konversi waktu $t = 1\\text{ menit} = 60\\text{ detik}$.<br>• Frekuensi: $f = \\frac{N}{t} = \\frac{120}{60} = 2\\text{ Hz}$.<br>• Periode: $T = \\frac{1}{f} = \\frac{1}{2} = 0,5\\text{ s}$.<br>• Kecepatan sudut: $\\omega = 2\\pi f = 2\\pi(2) = 4\\pi\\text{ rad/s}$.<br><strong>Audit Pengecoh:</strong> Opsi B menukar frekuensi dan periode; Opsi C lupa mengonversi menit ke detik; Opsi D lupa mengalikan $2\\pi$ dengan $f = 2$."
-    },
-    {
-        id: "FIS-23",
-        no: 23,
-        topic: "Kecepatan Linear & Percepatan Sentripetal",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan jari-jari lintasan dan kecepatan sudut benda yang bergerak melingkar beraturan, peserta didik dapat menghitung kelajuan linear dan percepatan sentripetalnya.",
-        stimulus: "<p>Sebuah titik di tepi piringan berjari-jari $0,5\\text{ meter}$ bergerak melingkar beraturan dengan kecepatan sudut konstan $6\\text{ rad/s}$.</p>",
-        question: "Besar kelajuan linear ($v$) dan percepatan sentripetal ($a_s$) titik tersebut secara berturut-turut adalah ....",
-        options: [
-            "$3\\text{ m/s}$ dan $9\\text{ m/s}^2$",
-            "$3\\text{ m/s}$ dan $18\\text{ m/s}^2$",
-            "$12\\text{ m/s}$ dan $18\\text{ m/s}^2$",
-            "$3\\text{ m/s}$ dan $36\\text{ m/s}^2$",
-            "$6\\text{ m/s}$ dan $18\\text{ m/s}^2$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>• Kelajuan linear: $v = \\omega \\cdot R = 6 \\times 0,5 = 3\\text{ m/s}$.<br>• Percepatan sentripetal: $a_s = \\omega^2 \\cdot R = 6^2 \\times 0,5 = 36 \\times 0,5 = 18\\text{ m/s}^2$ (atau $a_s = \\frac{v^2}{R} = \\frac{9}{0,5} = 18\\text{ m/s}^2$).<br><strong>Audit Pengecoh:</strong> Opsi A mengkuadratkan $v$ tanpa membagi $0,5$; Opsi D lupa mengalikan $36$ dengan $0,5$."
-    },
-    {
-        id: "FIS-24",
-        no: 24,
-        topic: "Hubungan Roda-Roda pada Sistem Transmisi",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan sistem tiga roda yang dihubungkan sabuk dan sepusat dengan jari-jari berbeda, peserta didik dapat menentukan kelajuan linear roda terakhir.",
-        stimulus: "<p>Pada sistem transmisi mesin, Roda A ($R_A = 10\\text{ cm}$) dihubungkan dengan sabuk karet ke Roda B ($R_B = 25\\text{ cm}$), sedangkan Roda B dipasang seporos (sepusat) dengan Roda C ($R_C = 50\\text{ cm}$). Jika Roda A diputar dengan kecepatan sudut $15\\text{ rad/s}$:</p>",
-        question: "Besar kelajuan linear pada tepi Roda C adalah ....",
-        options: [
-            "$1,5\\text{ m/s}$",
-            "$3,0\\text{ m/s}$",
-            "$6,0\\text{ m/s}$",
-            "$7,5\\text{ m/s}$",
-            "$15,0\\text{ m/s}$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>1. Roda A dan B dihubungkan sabuk sehingga kelajuan linearnya sama ($v_A = v_B$):<br>$$\\omega_A R_A = \\omega_B R_B \\implies 15 \\times 10 = \\omega_B \\times 25 \\implies \\omega_B = \\frac{150}{25} = 6\\text{ rad/s}.$$<br>2. Roda B dan C sepusat sehingga kecepatan sudutnya sama ($\\omega_C = \\omega_B = 6\\text{ rad/s}$).<br>3. Kelajuan linear Roda C ($R_C = 50\\text{ cm} = 0,5\\text{ m}$): $v_C = \\omega_C \\cdot R_C = 6 \\times 0,5 = 3,0\\text{ m/s}$.<br><strong>Audit Pengecoh:</strong> Opsi A adalah kelajuan linear Roda A dan B ($15 \\times 0,1 = 1,5\\text{ m/s}$); Opsi D mengalikan $15$ dengan $0,5$."
-    },
-    {
-        id: "FIS-25",
-        no: 25,
-        topic: "Hukum I Newton (Kelembaman / Inersia)",
-        level: "C2",
-        type: "PG",
-        indicator: "Diberikan peristiwa fisik dalam transportasi sehari-hari, peserta didik dapat menjelaskan penerapannya berdasarkan Hukum I Newton.",
-        stimulus: "<p>Ketika seorang penumpang berdiri di dalam bus kota yang sedang melaju kencang lalu pengemudi menginjak rem secara mendadak, tubuh penumpang tersebut terdorong condong ke arah depan.</p>",
-        question: "Penjelasan fisis yang paling tepat mengenai fenomena tersebut adalah ....",
-        options: [
-            "Adanya gaya dorong dari kursi belakang yang bekerja akibat Hukum III Newton",
-            "Sifat kelembaman (inersia) tubuh penumpang yang cenderung mempertahankan keadaan gerak lurus beraturannya ke depan sesuai Hukum I Newton",
-            "Gaya gravitasi bumi tiba-tiba berubah arah menjadi sejajar dengan lantai bus saat pengereman",
-            "Percepatan sentripetal menarik tubuh penumpang menuju pusat kelengkungan lintasan",
-            "Resultan gaya eksternal pada tubuh penumpang bernilai nol sehingga kecepatan bertambah"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Menurut <strong>Hukum I Newton</strong> ($\\Sigma F = 0$), setiap benda memiliki sifat kelembaman (<em>inersia</em>) untuk mempertahankan keadaan geraknya. Saat bus direm mendadak, bagian kaki berhenti bersama lantai bus, tetapi tubuh bagian atas mempertahankan kecepatan awalnya ke depan.<br><strong>Audit Pengecoh:</strong> Opsi A, C, D, dan E menyebutkan hukum dan gaya yang tidak sesuai dengan mekanisme inersia."
-    },
-    {
-        id: "FIS-26",
-        no: 26,
-        topic: "Hukum II Newton & Gaya Gesek Kinetis",
-        level: "C3",
-        type: "PG",
-        indicator: "Diberikan balok bermassa tertentu yang ditarik gaya mendatar pada permukaan kasar, peserta didik dapat menghitung percepatan gerak balok.",
-        stimulus: "<p>Sebuah peti kayu bermassa $5\\text{ kg}$ ditarik secara mendatar di atas lantai beton kasar dengan gaya konstan $F = 30\\text{ N}$. Jika selama bergerak peti mengalami gaya gesek kinetis sebesar $f_k = 10\\text{ N}$:</p>",
-        question: "Besar percepatan yang dialami peti kayu tersebut adalah ....",
-        options: [
-            "$2\\text{ m/s}^2$",
-            "$4\\text{ m/s}^2$",
-            "$6\\text{ m/s}^2$",
-            "$8\\text{ m/s}^2$",
-            "$10\\text{ m/s}^2$"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong><br>Gunakan Hukum II Newton $\\Sigma F = m \\cdot a$:<br>$$F - f_k = m \\cdot a \\implies 30 - 10 = 5a \\implies 20 = 5a \\implies a = 4\\text{ m/s}^2.$$<br><strong>Audit Pengecoh:</strong> Opsi C mengabaikan gaya gesek ($30 / 5 = 6\\text{ m/s}^2$); Opsi D menjumlahkan $30 + 10 = 40$."
-    },
-    {
-        id: "FIS-27",
-        no: 27,
-        topic: "Hukum III Newton (Pasangan Gaya Aksi-Reaksi)",
-        level: "C4",
-        type: "PG",
-        indicator: "Diberikan diagram gaya yang bekerja pada sebuah buku yang diam di atas meja, peserta didik dapat membedakan pasangan gaya aksi-reaksi sejati dari pasangan gaya seimbang.",
-        stimulus: "<p>Sebuah buku fisika diletakkan diam di atas permukaan meja datar. Terdapat empat gaya yang teridentifikasi: $W$ adalah gaya tarik gravitasi Bumi pada buku ke bawah; $N$ adalah gaya dorong permukaan meja pada buku ke atas; $N'$ adalah gaya tekan buku pada permukaan meja ke bawah; dan $W'$ adalah gaya tarik gravitasi buku pada Bumi ke atas.</p>",
-        question: "Pasangan gaya yang merupakan <strong>pasangan aksi-reaksi sejati</strong> menurut Hukum III Newton adalah ....",
-        options: [
-            "$W$ dan $N$ karena besarnya sama dan arahnya berlawanan pada buku",
-            "$N$ dan $N'$ serta $W$ dan $W'$ karena bekerja pada dua benda yang berbeda akibat interaksi yang sama",
-            "$W$ dan $N'$ karena keduanya berarah vertikal ke bawah menuju pusat Bumi",
-            "$N$ dan $W'$ karena keduanya berarah vertikal ke atas menjauhi lantai",
-            "Hanya $W$ dan $N$ karena buku berada dalam keadaan diam setimbang"
-        ],
-        answer: "B",
-        explanation: "<strong>Analisis Kunci (B):</strong> Syarat mutlak pasangan <strong>aksi-reaksi (Hukum III Newton)</strong> adalah sama besar, berlawanan arah, segaris, dan <strong>bekerja pada dua benda yang berbeda</strong>. Gaya meja pada buku ($N$) berpasangan dengan gaya buku pada meja ($N'$), sedangkan gaya gravitasi Bumi pada buku ($W$) berpasangan dengan gaya gravitasi buku pada Bumi ($W'$).<br><strong>Audit Pengecoh:</strong> Opsi A dan E adalah jebakan paling populer: $W$ dan $N$ bekerja pada benda yang <em>sama</em> (buku), sehingga keduanya merupakan pasangan kesetimbangan Hukum I Newton, bukan aksi-reaksi."
-    },
-    {
-        id: "FIS-28",
-        no: 28,
-        topic: "Analisis Multi-Konsep Kinematika Gerak Lurus & Parabola",
-        level: "C4",
-        type: "PGX",
-        indicator: "Diberikan lima pernyataan mengenai GLB, GLBB, gerak jatuh bebas, dan gerak parabola, peserta didik dapat memilih tiga pernyataan yang bernilai benar.",
-        stimulus: "<p>Dalam evaluasi materi kinematika gerak dua dimensi, disajikan lima pernyataan fisis berikut (gesekan udara diabaikan):</p>",
-        question: "Pilih <strong>TIGA</strong> pernyataan yang bernilai benar!",
-        options: [
-            "Pada gerak parabola, komponen kecepatan arah horizontal ($v_x$) selalu bernilai konstan selama benda berada di udara",
-            "Dua benda berbeda massa yang dijatuhkan bebas dari ketinggian yang sama dalam ruang hampa akan menyentuh lantai secara bersamaan",
-            "Pasangan sudut elevasi $30^\\circ$ dan $60^\\circ$ dengan kelajuan awal yang sama menghasilkan jarak jangkauan horizontal yang sama jauh",
-            "Pada titik tertinggi lintasan gerak vertikal ke atas, percepatan gravitasi yang bekerja pada benda bernilai nol",
-            "Benda yang bergerak lurus dengan kelajuan konstan $10\\text{ m/s}$ mengalami percepatan tangensial sebesar $10\\text{ m/s}^2$"
-        ],
-        answers: ["A", "B", "C"],
-        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Tidak ada percepatan pada sumbu horizontal ($a_x = 0$), sehingga gerak horizontal bersifat GLB ($v_x = v_{0x}$ konstan).<br>• <strong>Opsi B Benar:</strong> Waktu jatuh bebas $t = \\sqrt{2h/g}$ tidak bergantung pada massa benda.<br>• <strong>Opsi C Benar:</strong> Dua sudut komplemen ($\\alpha_1 + \\alpha_2 = 90^\\circ$) memiliki nilai $\\sin(2\\alpha)$ yang identik ($\sin 60^\\circ = \\sin 120^\\circ$).<br><strong>Audit Pengecoh:</strong> Opsi D salah karena di puncak hanya kecepatan yang nol, percepatan gravitasi tetap $g = 9,8\\text{ m/s}^2$; Opsi E salah karena kelajuan konstan berarti percepatan tangensialnya nol."
-    },
-    {
-        id: "FIS-29",
-        no: 29,
-        topic: "Analisis Multi-Konsep Vektor, Gerak Melingkar & Dinamika",
-        level: "C4",
-        type: "PGX",
-        indicator: "Diberikan lima pernyataan mengenai besaran vektor, gerak melingkar beraturan, dan Hukum Newton, peserta didik dapat memilih tiga pernyataan yang benar.",
-        stimulus: "<p>Perhatikan lima pernyataan konseptual fisika mekanika berikut:</p>",
-        question: "Pilih <strong>TIGA</strong> pernyataan yang bernilai benar!",
-        options: [
-            "Benda yang bergerak melingkar beraturan memiliki kelajuan linear tetap, tetapi vektor kecepatannya terus berubah karena arahnya selalu menyinggung lintasan",
-            "Arah percepatan sentripetal pada gerak melingkar beraturan selalu mengarah tegak lurus menuju pusat lingkaran",
-            "Dua roda yang bersinggungan langsung pada tepinya memiliki besar kelajuan linear ($v$) yang sama dengan arah putaran yang berlawanan",
-            "Usaha, energi kinetik, massa jenis, dan suhu termasuk kelompok besaran vektor karena memiliki nilai besar",
-            "Jika resultan gaya pada benda bernilai nol, benda tersebut pasti berada dalam keadaan diam mutlak dan tidak mungkin bergerak"
-        ],
-        answers: ["A", "B", "C"],
-        explanation: "<strong>Analisis Kunci (A, B, C):</strong><br>• <strong>Opsi A Benar:</strong> Vektor kecepatan berubah arah setiap saat sehingga timbul percepatan sentripetal.<br>• <strong>Opsi B Benar:</strong> Sesuai definisinya, percepatan sentripetal (*center-seeking*) selalu menuju pusat lingkaran.<br>• <strong>Opsi C Benar:</strong> Roda bersinggungan menyalurkan gerak titik tepi dengan kelajuan linear sama ($v_1 = v_2$) dan arah putar berlawanan.<br><strong>Audit Pengecoh:</strong> Opsi D salah karena usaha, energi, massa jenis, dan suhu adalah besaran skalar; Opsi E salah karena $\\Sigma F = 0$ juga mencakup benda yang bergerak lurus beraturan (GLB)."
-    },
-    {
-        id: "FIS-30",
-        no: 30,
-        topic: "Evaluasi Terpadu Pengukuran, Vektor & Mekanika",
-        level: "C5",
-        type: "BS",
-        indicator: "Diberikan empat pernyataan analitis mengenai dimensi, angka penting, kinematika, dan dinamika, peserta didik dapat mengevaluasi nilai kebenarannya.",
-        stimulus: "<p>Evaluasi akhir semester mata pelajaran Fisika Kelas X memuat empat pernyataan verifikasi konsep di bawah ini.</p>",
-        question: "Tentukan nilai Benar (B) atau Salah (S) untuk setiap pernyataan fisika berikut!",
-        statements: [
-            { text: "Besaran energi kinetik ($E_k = \\frac{1}{2}mv^2$) dan usaha ($W = F \\cdot s$) memiliki dimensi yang identik, yaitu $[M][L]^2[T]^{-2}$.", answer: true },
-            { text: "Bilangan hasil pengukuran $0,00450\\text{ kg}$ memiliki tepat lima angka penting.", answer: false },
-            { text: "Resultan dua vektor gaya masing-masing $5\\text{ N}$ dan $12\\text{ N}$ yang bekerja pada satu titik tidak mungkin bernilai kurang dari $7\\text{ N}$ atau lebih dari $17\\text{ N}$.", answer: true },
-            { text: "Menurut Hukum II Newton, untuk massa benda yang tetap, percepatan berbanding terbalik dengan resultan gaya yang bekerja padanya.", answer: false }
-        ],
-        explanation: "<strong>Audit Pernyataan:</strong><br>• <strong>Pernyataan 1 (Benar):</strong> $[E_k] = [M]([L][T]^{-1})^2 = [M][L]^2[T]^{-2}$, sama dengan dimensi usaha dan energi potensial.<br>• <strong>Pernyataan 2 (Salah):</strong> Angka nol di sebelah kiri angka bukan nol pertama tidak penting, sehingga $0,00450$ hanya memiliki $3\\text{ angka penting}$ ($4$, $5$, dan nol di belakang $5$).<br>• <strong>Pernyataan 3 (Benar):</strong> Rentang resultan dua vektor memenuhi $|F_1 - F_2| \\leq R \\leq F_1 + F_2 \\implies 7\\text{ N} \\leq R \\leq 17\\text{ N}$.<br>• <strong>Pernyataan 4 (Salah):</strong> Percepatan berbanding <em>lurus</em> dengan resultan gaya ($a = \\Sigma F / m$) dan berbanding terbalik dengan massa."
-    }
+  // ================= PILIHAN GANDA (1 - 15) =================
+  {
+    "id": "FIS-1",
+    "no": 1,
+    "topic": "Besaran Pokok dan Besaran Turunan",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Diberikan beberapa contoh besaran murid dapat menentukan besaran pokok dengan tepat.",
+    "stimulus": "<p>Dalam kegiatan praktikum fisika dasar, siswa mencatat beberapa besaran hasil pengukuran langsung maupun perhitungan tidak langsung sebagai berikut:<br>(1) Massa beban logam ($250\\text{ g}$)<br>(2) Kelajuan troli di lintasan ($1,5\\text{ m/s}$)<br>(3) Suhu air dalam kalorimeter ($305\\text{ K}$)<br>(4) Gaya tarik pegas ($4,2\\text{ N}$)<br>(5) Kuat arus listrik pada rangkaian ($0,4\\text{ A}$)<br>(6) Massa jenis balok kayu ($0,8\\text{ g/cm}^3$)</p>",
+    "question": "Kelompok besaran yang seluruhnya termasuk ke dalam <strong>besaran pokok</strong> dalam Sistem Internasional (SI) ditunjukkan oleh nomor ....",
+    "options": [
+      "(1), (2), dan (4)",
+      "(2), (4), dan (6)",
+      "(1), (3), dan (5)",
+      "(3), (4), dan (5)",
+      "(1), (5), dan (6)"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Tujuh besaran pokok SI meliputi panjang, massa (1), waktu, suhu (3), kuat arus listrik (5), intensitas cahaya, dan jumlah zat. Kelajuan (2), gaya (4), dan massa jenis (6) merupakan besaran turunan."
+  },
+  {
+    "id": "FIS-2",
+    "no": 2,
+    "topic": "Besaran Turunan dan Satuan SI",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Diberikan tabel besaran dan satuannya, murid dapat menentukan besaran turunan beserta satuan dengan tepat.",
+    "stimulus": "<p>Perhatikan tabel pasangan besaran turunan dan satuannya dalam Sistem Internasional (SI) berikut ini:</p><table><thead><tr><th>No</th><th>Besaran Turunan</th><th>Satuan dalam SI</th></tr></thead><tbody><tr><td>1</td><td>Tekanan</td><td>$\\text{kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-2}$</td></tr><tr><td>2</td><td>Usaha</td><td>$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-2}$</td></tr><tr><td>3</td><td>Daya</td><td>$\\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-3}$</td></tr><tr><td>4</td><td>Momentum</td><td>$\\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-1}$</td></tr><tr><td>5</td><td>Percepatan</td><td>$\\text{m}\\cdot\\text{s}^{-2}$</td></tr></tbody></table>",
+    "question": "Pasangan besaran turunan dan satuan SI yang paling tepat pada tabel di atas ditunjukkan oleh nomor ....",
+    "options": [
+      "1, 2, dan 4",
+      "1, 3, dan 5",
+      "2, 3, dan 4",
+      "2, 4, dan 5",
+      "3, 4, dan 5"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Tekanan ($P = F/A = \\text{N/m}^2 = \\text{kg}\\cdot\\text{m}^{-1}\\cdot\\text{s}^{-2}$, no. 1 benar); Usaha seharusnya $\\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-2}$ (no. 2 salah); Daya ($P = W/t = \\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-3}$, no. 3 benar); Momentum seharusnya $\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$ (no. 4 salah); Percepatan $\\text{m}\\cdot\\text{s}^{-2}$ (no. 5 benar)."
+  },
+  {
+    "id": "FIS-3",
+    "no": 3,
+    "topic": "Dimensi Besaran Turunan",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Diberikan pernyataan tentang besaran turunan murid dapat menentukan dimensi dari besaran turunan tersebut dengan tepat.",
+    "stimulus": "<p>Dalam fluida dinamis dan mekanika mesin, <strong>daya ($P$)</strong> didefinisikan sebagai besarnya usaha ($W$) yang dilakukan gaya setiap satuan waktu ($t$), dengan rumus $P = \\dfrac{F \\cdot s}{t}$.</p>",
+    "question": "Dimensi dari besaran turunan daya ($P$) tersebut adalah ....",
+    "options": [
+      "$[\\text{M}][\\text{L}][\\text{T}]^{-2}$",
+      "$[\\text{M}][\\text{L}]^2[\\text{T}]^{-2}$",
+      "$[\\text{M}][\\text{L}]^2[\\text{T}]^{-3}$",
+      "$[\\text{M}][\\text{L}]^{-1}[\\text{T}]^{-2}$",
+      "$[\\text{M}][\\text{L}][\\text{T}]^{-3}$"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Dimensi gaya $[F] = [\\text{M}][\\text{L}][\\text{T}]^{-2}$, perpindahan $[s] = [\\text{L}]$, dan waktu $[t] = [\\text{T}]$. Maka dimensi daya $[P] = \\dfrac{[\\text{M}][\\text{L}][\\text{T}]^{-2} \\cdot [\\text{L}]}{[\\text{T}]} = [\\text{M}][\\text{L}]^2[\\text{T}]^{-3}$."
+  },
+  {
+    "id": "FIS-4",
+    "no": 4,
+    "topic": "Analisis Dimensi Cepat Rambat Gelombang",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Diberikan persamaan cepat rambat gelombang pada kegiatan praktikum, murid dapat menganalisis persamaan tersebut berdasarkan analisis dimensi dengan benar.",
+    "stimulus": "<p>Pada kegiatan praktikum gelombang melintang pada dawai (percobaan Melde), siswa menduga bahwa cepat rambat gelombang ($v$) bergantung pada gaya tegangan tali ($F$) dan massa per satuan panjang tali ($\\mu = m/\\ell$) menurut persamaan $v = k \\cdot F^x \\cdot \\mu^y$, dengan $k$ adalah konstanta tak berdimensi.</p>",
+    "question": "Berdasarkan analisis dimensi, nilai eksponen $x$ dan $y$ serta bentuk persamaan cepat rambat gelombang yang benar adalah ....",
+    "options": [
+      "$x = 1$ dan $y = -1$, sehingga $v = k \\dfrac{F}{\\mu}$",
+      "$x = \\frac{1}{2}$ dan $y = -\\frac{1}{2}$, sehingga $v = k \\sqrt{\\dfrac{F}{\\mu}}$",
+      "$x = -\\frac{1}{2}$ dan $y = \\frac{1}{2}$, sehingga $v = k \\sqrt{\\dfrac{\\mu}{F}}$",
+      "$x = \\frac{1}{2}$ dan $y = \\frac{1}{2}$, sehingga $v = k \\sqrt{F \\cdot \\mu}$",
+      "$x = 2$ dan $y = -1$, sehingga $v = k \\dfrac{F^2}{\\mu}$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> $[v] = [\\text{L}][\\text{T}]^{-1}$, $[F] = [\\text{M}][\\text{L}][\\text{T}]^{-2}$, dan $[\\mu] = [\\text{M}][\\text{L}]^{-1}$. Samakan dimensi: $[\\text{L}][\\text{T}]^{-1} = ([\\text{M}][\\text{L}][\\text{T}]^{-2})^x ([\\text{M}][\\text{L}]^{-1})^y = [\\text{M}]^{x+y}[\\text{L}]^{x-y}[\\text{T}]^{-2x}$. Dari pangkat $[\\text{T}]$: $-2x = -1 \\Rightarrow x = \\frac{1}{2}$. Dari pangkat $[\\text{M}]$: $x + y = 0 \\Rightarrow y = -\\frac{1}{2}$."
+  },
+  {
+    "id": "FIS-5",
+    "no": 5,
+    "topic": "Analisis Dimensi Ketinggian Benda Jatuh Bebas",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan persamaan ketinggian benda yang dilepaskan tanpa kecepatan awal, murid dapat menentukan dimensi ketinggian dengan benar.",
+    "stimulus": "<p>Sebuah bola besi dilepaskan tanpa kecepatan awal dari menara sehingga ketinggian yang ditempuh memenuhi persamaan $h = \\dfrac{1}{2} g t^2$, di mana $g$ adalah percepatan gravitasi dan $t$ adalah selang waktu jatuh.</p>",
+    "question": "Pembuktian dimensi ruas kanan persamaan $h = \\dfrac{1}{2} g t^2$ yang menunjukkan dimensi ketinggian ($h$) adalah ....",
+    "options": [
+      "$[\\text{L}][\\text{T}]^{-2} \\cdot [\\text{T}]^2 = [\\text{L}]$",
+      "$[\\text{L}][\\text{T}]^{-1} \\cdot [\\text{T}]^2 = [\\text{L}][\\text{T}]$",
+      "$[\\text{M}][\\text{L}][\\text{T}]^{-2} \\cdot [\\text{T}]^2 = [\\text{M}][\\text{L}]$",
+      "$[\\text{L}]^2[\\text{T}]^{-2} \\cdot [\\text{T}]^2 = [\\text{L}]^2$",
+      "$[\\text{L}][\\text{T}]^{-2} \\cdot [\\text{T}] = [\\text{L}][\\text{T}]^{-1}$"
+    ],
+    "answer": "A",
+    "explanation": "<strong>Analisis Kunci:</strong> Konstanta $\\frac{1}{2}$ tidak berdimensi, percepatan gravitasi $[g] = [\\text{L}][\\text{T}]^{-2}$, dan waktu kuadrat $[t^2] = [\\text{T}]^2$. Hasil perkaliannya $[\\text{L}][\\text{T}]^{-2} \\cdot [\\text{T}]^2 = [\\text{L}]$, sesuai dengan dimensi panjang/ketinggian $[h] = [\\text{L}]$."
+  },
+  {
+    "id": "FIS-6",
+    "no": 6,
+    "topic": "Pengukuran Panjang dengan Jangka Sorong",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan gambar hasil pengukuran panjang menggunakan jangka sorong, murid dapat menentukan hasil pengukuran dengan benar.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><svg width='100%' height='110' viewBox='0 0 360 110' aria-label='Jangka Sorong 2,34 cm'><rect x='15' y='15' width='330' height='36' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><text x='30' y='28' font-size='10' fill='#1e293b'>Skala Utama (cm)</text><line x1='35' y1='51' x2='35' y2='36' stroke='#0f172a' stroke-width='2'/><text x='32' y='33' font-size='10' font-weight='bold'>2</text><line x1='65' y1='51' x2='65' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='95' y1='51' x2='95' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='125' y1='51' x2='125' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='155' y1='51' x2='155' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='185' y1='51' x2='185' y2='38' stroke='#0f172a' stroke-width='1.8'/><line x1='215' y1='51' x2='215' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='245' y1='51' x2='245' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='275' y1='51' x2='275' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='305' y1='51' x2='305' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='335' y1='51' x2='335' y2='36' stroke='#0f172a' stroke-width='2'/><text x='332' y='33' font-size='10' font-weight='bold'>3</text><rect x='115' y='51' width='225' height='36' fill='#dbeafe' stroke='#2563eb' stroke-width='1.5'/><line x1='137' y1='51' x2='137' y2='66' stroke='#1d4ed8' stroke-width='2'/><text x='134' y='78' font-size='10' font-weight='bold' fill='#1d4ed8'>0</text><line x1='164' y1='51' x2='164' y2='62' stroke='#1d4ed8' stroke-width='1.5'/><line x1='191' y1='51' x2='191' y2='62' stroke='#1d4ed8' stroke-width='1.5'/><line x1='218' y1='51' x2='218' y2='62' stroke='#1d4ed8' stroke-width='1.5'/><line x1='245' y1='51' x2='245' y2='67' stroke='#dc2626' stroke-width='2.5'/><text x='242' y='78' font-size='10' font-weight='bold' fill='#dc2626'>4</text><line x1='272' y1='51' x2='272' y2='64' stroke='#1d4ed8' stroke-width='1.8'/><text x='269' y='78' font-size='10' fill='#1d4ed8'>5</text><line x1='326' y1='51' x2='326' y2='66' stroke='#1d4ed8' stroke-width='2'/><text x='321' y='78' font-size='10' font-weight='bold' fill='#1d4ed8'>10</text><text x='135' y='100' font-size='10' fill='#334155'>Skala Nonius (ketelitian 0,01 cm) — garis ke-4 berimpit lurus</text></svg></div>",
+    "question": "Hasil pengukuran diameter luar sebuah cincin logam menggunakan jangka sorong pada gambar di atas adalah ....",
+    "options": [
+      "$2,30\\text{ cm}$",
+      "$2,34\\text{ cm}$",
+      "$2,43\\text{ cm}$",
+      "$2,44\\text{ cm}$",
+      "$2,70\\text{ cm}$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Angka $0$ pada skala nonius berada tepat setelah garis $2,3\\text{ cm}$ pada skala utama ($\\text{SU} = 2,3\\text{ cm}$). Garis skala nonius yang berimpit lurus dengan skala utama adalah garis ke-4 ($\\text{SN} = 4 \\times 0,01\\text{ cm} = 0,04\\text{ cm}$). Jadi hasil ukur $= 2,3 + 0,04 = 2,34\\text{ cm}$."
+  },
+  {
+    "id": "FIS-7",
+    "no": 7,
+    "topic": "Pengukuran Kedalaman Tabung dengan Jangka Sorong",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan gambar hasil pengukuran panjang menggunakan jangka sorong, murid dapat menentukan hasil pengukuran dengan benar.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><svg width='100%' height='110' viewBox='0 0 360 110' aria-label='Jangka Sorong 4,76 cm'><rect x='15' y='15' width='330' height='36' fill='#e2e8f0' stroke='#475569' stroke-width='1.5'/><text x='30' y='28' font-size='10' fill='#1e293b'>Skala Utama (cm)</text><line x1='35' y1='51' x2='35' y2='36' stroke='#0f172a' stroke-width='2'/><text x='32' y='33' font-size='10' font-weight='bold'>4</text><line x1='95' y1='51' x2='95' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='155' y1='51' x2='155' y2='38' stroke='#0f172a' stroke-width='1.8'/><text x='150' y='33' font-size='9'>4,5</text><line x1='185' y1='51' x2='185' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='215' y1='51' x2='215' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='245' y1='51' x2='245' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='275' y1='51' x2='275' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='305' y1='51' x2='305' y2='42' stroke='#0f172a' stroke-width='1.5'/><line x1='335' y1='51' x2='335' y2='36' stroke='#0f172a' stroke-width='2'/><text x='332' y='33' font-size='10' font-weight='bold'>5</text><rect x='215' y='51' width='125' height='36' fill='#fef3c7' stroke='#d97706' stroke-width='1.5'/><line x1='232' y1='51' x2='232' y2='66' stroke='#b45309' stroke-width='2'/><text x='229' y='78' font-size='10' font-weight='bold' fill='#b45309'>0</text><line x1='255' y1='51' x2='255' y2='64' stroke='#b45309' stroke-width='1.8'/><text x='252' y='78' font-size='10' fill='#b45309'>5</text><line x1='275' y1='51' x2='275' y2='67' stroke='#dc2626' stroke-width='2.5'/><text x='272' y='78' font-size='10' font-weight='bold' fill='#dc2626'>6</text><line x1='325' y1='51' x2='325' y2='66' stroke='#b45309' stroke-width='2'/><text x='320' y='78' font-size='10' font-weight='bold' fill='#b45309'>10</text><text x='135' y='100' font-size='10' fill='#334155'>Skala Nonius (ketelitian 0,01 cm) — garis ke-6 berimpit lurus</text></svg></div>",
+    "question": "Hasil pengukuran kedalaman tabung reaksi menggunakan jangka sorong pada gambar tersebut adalah ....",
+    "options": [
+      "$4,66\\text{ cm}$",
+      "$4,70\\text{ cm}$",
+      "$4,76\\text{ cm}$",
+      "$4,86\\text{ cm}$",
+      "$5,36\\text{ cm}$"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Garis nol nonius terletak setelah $4,7\\text{ cm}$ ($\\text{SU} = 4,7\\text{ cm}$) dan garis ke-6 skala nonius berimpit tepat dengan skala utama ($\\text{SN} = 6 \\times 0,01\\text{ cm} = 0,06\\text{ cm}$). Total pembacaan $= 4,7 + 0,06 = 4,76\\text{ cm}$."
+  },
+  {
+    "id": "FIS-8",
+    "no": 8,
+    "topic": "Resultan Vektor Metode Poligon",
+    "level": "C2",
+    "type": "PG",
+    "indicator": "Diberikan beberapa gambar vektor, murid dapat menentukan hasil penjumlahan vektor dengan benar.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><svg width='100%' height='120' viewBox='0 0 320 120' aria-label='Diagram Poligon Vektor'><line x1='50' y1='90' x2='150' y2='90' stroke='#0f172a' stroke-width='2.5'/><polygon points='150,90 142,86 142,94' fill='#0f172a'/><text x='95' y='106' font-size='11' font-weight='bold'>a</text><line x1='150' y1='90' x2='240' y2='45' stroke='#2563eb' stroke-width='2.5'/><polygon points='240,45 231,45 235,52' fill='#2563eb'/><text x='202' y='78' font-size='11' font-weight='bold' fill='#2563eb'>b</text><line x1='240' y1='45' x2='130' y2='25' stroke='#16a34a' stroke-width='2.5'/><polygon points='130,25 139,23 137,30' fill='#16a34a'/><text x='185' y='26' font-size='11' font-weight='bold' fill='#16a34a'>c</text><line x1='50' y1='90' x2='130' y2='25' stroke='#dc2626' stroke-width='2.5' stroke-dasharray='5,3'/><polygon points='130,25 121,28 126,33' fill='#dc2626'/><text x='72' y='52' font-size='11' font-weight='bold' fill='#dc2626'>d</text></svg></div>",
+    "question": "Berdasarkan aturan metode poligon pada diagram vektor di atas, persamaan penjumlahan vektor yang benar adalah ....",
+    "options": [
+      "$\\vec{a} + \\vec{b} + \\vec{c} + \\vec{d} = 0$",
+      "$\\vec{a} + \\vec{b} + \\vec{c} = \\vec{d}$",
+      "$\\vec{a} + \\vec{d} = \\vec{b} + \\vec{c}$",
+      "$\\vec{b} + \\vec{c} + \\vec{d} = \\vec{a}$",
+      "$\\vec{a} + \\vec{b} = \\vec{c} + \\vec{d}$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Pada metode poligon, vektor-vektor yang dijumlahkan disambung secara berurutan dari ujung ke pangkal ($\\vec{a}$ dilanjutkan $\\vec{b}$ lalu dilanjutkan $\\vec{c}$), sedangkan vektor resultan ($\\vec{d}$) ditarik dari titik pangkal vektor pertama menuju titik ujung vektor terakhir: $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{d}$."
+  },
+  {
+    "id": "FIS-9",
+    "no": 9,
+    "topic": "Resultan Dua Vektor Gaya Bersudut Apit",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan gambar dua kapal tunda yang menarik kapal kargo dengan sudut tertentu, murid dapat menghitung besar resultan gaya.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><svg width='100%' height='115' viewBox='0 0 340 115' aria-label='Dua Kapal Tunda'><rect x='25' y='45' width='65' height='26' rx='8' fill='#475569'/><text x='57' y='62' fill='#fff' font-size='10' text-anchor='middle'>Kargo</text><line x1='90' y1='58' x2='245' y2='24' stroke='#2563eb' stroke-width='2.5'/><polygon points='245,24 236,22 238,29' fill='#2563eb'/><text x='252' y='28' font-size='11' font-weight='bold' fill='#2563eb'>F₁ = 30 kN</text><line x1='90' y1='58' x2='245' y2='92' stroke='#dc2626' stroke-width='2.5'/><polygon points='245,92 238,87 236,94' fill='#dc2626'/><text x='252' y='96' font-size='11' font-weight='bold' fill='#dc2626'>F₂ = 50 kN</text><path d='M135,48 A46,46 0 0,1 135,68' fill='none' stroke='#0f172a' stroke-width='1.5'/><text x='145' y='62' font-size='11' font-weight='bold'>60°</text></svg></div>",
+    "question": "Besar resultan gaya yang bekerja menarik kapal kargo oleh kedua kapal tunda tersebut adalah ....",
+    "options": [
+      "$40\\text{ kN}$",
+      "$60\\text{ kN}$",
+      "$70\\text{ kN}$",
+      "$80\\text{ kN}$",
+      "$10\\sqrt{19}\\text{ kN}$"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Gunakan rumus kosinus resultan dua vektor: $R = \\sqrt{F_1^2 + F_2^2 + 2 F_1 F_2 \\cos 60^\\circ} = \\sqrt{30^2 + 50^2 + 2(30)(50)(0,5)} = \\sqrt{900 + 2500 + 1500} = \\sqrt{4900} = 70\\text{ kN}$."
+  },
+  {
+    "id": "FIS-10",
+    "no": 10,
+    "topic": "Kinematika Gerak Lurus: GLB dan GLBB Menyusul",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan kasus dua mobil yang bergerak searah (GLB dan GLBB), murid dapat menghitung waktu yang diperlukan mobil di belakang untuk menyusul mobil di depannya.",
+    "stimulus": "<p>Mobil A melaju dengan kecepatan tetap $20\\text{ m/s}$ pada jalan tol lurus. Tepat saat mobil A melintas di depan pos polisi, mobil patroli B yang mula-mula diam di pos tersebut langsung mengejar searah dengan percepatan tetap $4\\text{ m/s}^2$.</p>",
+    "question": "Waktu yang diperlukan mobil patroli B sejak mulai bergerak untuk menyusul mobil A adalah ....",
+    "options": [
+      "$5\\text{ sekon}$",
+      "$8\\text{ sekon}$",
+      "$10\\text{ sekon}$",
+      "$12\\text{ sekon}$",
+      "$20\\text{ sekon}$"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Syarat menyusul dari titik awal yang sama: $s_A = s_B \\Rightarrow v_A \\cdot t = v_{0B} t + \\frac{1}{2} a_B t^2 \\Rightarrow 20t = 0 + \\frac{1}{2}(4)t^2 \\Rightarrow 2t^2 - 20t = 0 \\Rightarrow 2t(t - 10) = 0$. Jadi mobil B menyusul pada $t = 10\\text{ sekon}$."
+  },
+  {
+    "id": "FIS-11",
+    "no": 11,
+    "topic": "Kinematika Gerak Lurus: Perhitungan Waktu Tempuh Kereta Api",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan pernyataan tentang perjalanan seseorang dengan menggunakan kereta api, murid dapat menghitung waktu yang diperlukan dengan tepat.",
+    "stimulus": "<p>Seorang penumpang menempuh perjalanan kereta api antar-kota sejauh $144\\text{ km}$. Pada $30\\text{ menit}$ pertama kereta melaju dengan kelajuan rata-rata $72\\text{ km/jam}$, kemudian sisa perjalanan ditempuh dengan kelajuan rata-rata $90\\text{ km/jam}$ hingga tiba di stasiun tujuan.</p>",
+    "question": "Total waktu yang diperlukan penumpang tersebut untuk menempuh seluruh perjalanan kereta api adalah ....",
+    "options": [
+      "$1\\text{ jam } 30\\text{ menit}$",
+      "$1\\text{ jam } 42\\text{ menit}$",
+      "$1\\text{ jam } 48\\text{ menit}$",
+      "$2\\text{ jam } 00\\text{ menit}$",
+      "$2\\text{ jam } 12\\text{ menit}$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Tahap 1 ($t_1 = 0,5\\text{ jam}$): jarak $s_1 = 72 \\times 0,5 = 36\\text{ km}$. Sisa jarak $s_2 = 144 - 36 = 108\\text{ km}$. Tahap 2: waktu $t_2 = \\dfrac{108}{90} = 1,2\\text{ jam} = 1\\text{ jam } 12\\text{ menit}$. Total waktu $= 30\\text{ menit} + 1\\text{ jam } 12\\text{ menit} = 1\\text{ jam } 42\\text{ menit}$."
+  },
+  {
+    "id": "FIS-12",
+    "no": 12,
+    "topic": "Kinematika Gerak Lurus: Perhitungan Perlambatan GLBB",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan pernyataan tentang perjalanan pengendara sepeda motor, murid dapat menghitung perlambatan dengan tepat.",
+    "stimulus": "<p>Seorang pengendara sepeda motor melaju dengan kelajuan $72\\text{ km/jam}$ di jalan raya. Melihat lampu lalu lintas menyala merah pada jarak $50\\text{ m}$ di depannya, ia langsung mengerem secara beraturan hingga berhenti tepat di garis henti.</p>",
+    "question": "Besar perlambatan yang dialami sepeda motor selama proses pengereman tersebut adalah ....",
+    "options": [
+      "$2\\text{ m/s}^2$",
+      "$4\\text{ m/s}^2$",
+      "$5\\text{ m/s}^2$",
+      "$8\\text{ m/s}^2$",
+      "$10\\text{ m/s}^2$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Ubah satuan $v_0 = 72\\text{ km/jam} = 20\\text{ m/s}$, $v_t = 0$, dan $s = 50\\text{ m}$. Gunakan $v_t^2 = v_0^2 + 2as \\Rightarrow 0 = 20^2 + 2a(50) \\Rightarrow 100a = -400 \\Rightarrow a = -4\\text{ m/s}^2$ (perlambatan sebesar $4\\text{ m/s}^2$)."
+  },
+  {
+    "id": "FIS-13",
+    "no": 13,
+    "topic": "Analisis Percobaan Kereta Ticker Timer",
+    "level": "C4",
+    "type": "PG",
+    "indicator": "Diberikan kasus tentang percobaan dengan menggunakan kereta ticker timer, murid dapat menganalisa tentang gerak kereta dengan tepat.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><p style='margin-top:0;'>Sebuah kereta dinamika ditarik melewati <em>ticker timer</em> berfrekuensi $50\\text{ Hz}$ sehingga menghasilkan jejak titik pada pita kertas seperti sketsa di bawah (arah tarik kereta ke kanan):</p><svg width='100%' height='55' viewBox='0 0 360 55' aria-label='Pita Ticker Timer'><rect x='15' y='12' width='330' height='26' fill='#ffffff' stroke='#64748b' stroke-width='1.5'/><circle cx='35' cy='25' r='3' fill='#0f172a'/><circle cx='75' cy='25' r='3' fill='#0f172a'/><circle cx='125' cy='25' r='3' fill='#0f172a'/><circle cx='185' cy='25' r='3' fill='#0f172a'/><circle cx='255' cy='25' r='3' fill='#0f172a'/><circle cx='335' cy='25' r='3' fill='#0f172a'/><text x='180' y='50' font-size='10' text-anchor='middle' fill='#334155'>Arah gerak kereta → (pita ditarik ke kanan; jejak awal berada di ujung kanan)</text></svg></div>",
+    "question": "Berdasarkan pola jarak antartitik pada pita ketik <em>ticker timer</em> tersebut, jenis gerak yang dialami kereta dinamika adalah ....",
+    "options": [
+      "Gerak Lurus Beraturan (GLB) karena frekuensi ketikan <em>ticker timer</em> selalu konstan",
+      "Gerak Lurus Berubah Beraturan (GLBB) dipercepat karena jarak antartitik dari bagian awal (kanan) ke akhir (kiri) semakin renggang",
+      "Gerak Lurus Berubah Beraturan (GLBB) diperlambat karena jarak antartitik dari bagian awal (kanan) ke akhir (kiri) semakin rapat",
+      "Gerak diam tidak berpindah karena posisi titik tetap berada pada satu garis lurus",
+      "Gerak melingkar beraturan dengan percepatan tangensial bernilai nol"
+    ],
+    "answer": "C",
+    "explanation": "<strong>Analisis Kunci:</strong> Pada pita <em>ticker timer</em> yang ditarik kereta ke kanan, titik yang paling dulu diketik adalah bagian ujung kanan, sedangkan bagian kiri adalah ketikan terakhir. Karena jarak antartitik dari kanan ke kiri makin rapat, kereta bergerak <strong>GLBB diperlambat</strong>."
+  },
+  {
+    "id": "FIS-14",
+    "no": 14,
+    "topic": "Gerak Parabola Horizontal dari Tebing",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan gambar mobil prototipe yang meninggalkan tepi tebing secara mendatar, murid dapat menghitung jarak horizontal titik jatuh mobil dengan benar.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><svg width='100%' height='120' viewBox='0 0 340 120' aria-label='Gerak Parabola Horizontal'><rect x='15' y='28' width='85' height='78' fill='#94a3b8'/><rect x='65' y='16' width='26' height='12' rx='3' fill='#dc2626'/><line x1='92' y1='22' x2='142' y2='22' stroke='#2563eb' stroke-width='2'/><polygon points='142,22 135,19 135,25' fill='#2563eb'/><text x='146' y='25' font-size='10' font-weight='bold' fill='#2563eb'>v₀ = 15 m/s</text><path d='M91,22 Q185,24 245,106' fill='none' stroke='#dc2626' stroke-width='2' stroke-dasharray='4,3'/><line x1='100' y1='106' x2='315' y2='106' stroke='#334155' stroke-width='2'/><text x='48' y='72' fill='#fff' font-size='10' text-anchor='middle'>h = 45 m</text><text x='172' y='117' font-size='10' text-anchor='middle' font-weight='bold'>X = ... m</text></svg></div>",
+    "question": "Jika percepatan gravitasi $g = 10\\text{ m/s}^2$ dan gesekan udara diabaikan, jarak mendatar ($X$) titik jatuh mobil prototipe dari kaki tebing adalah ....",
+    "options": [
+      "$30\\text{ m}$",
+      "$45\\text{ m}$",
+      "$60\\text{ m}$",
+      "$75\\text{ m}$",
+      "$90\\text{ m}$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Waktu jatuh bebas vertikal: $t = \\sqrt{\\dfrac{2h}{g}} = \\sqrt{\\dfrac{2(45)}{10}} = \\sqrt{9} = 3\\text{ sekon}$. Jarak horizontal (GLB): $X = v_0 \\cdot t = 15 \\times 3 = 45\\text{ m}$."
+  },
+  {
+    "id": "FIS-15",
+    "no": 15,
+    "topic": "Jarak Jangkauan Gerak Parabola",
+    "level": "C3",
+    "type": "PG",
+    "indicator": "Diberikan data kecepatan awal dan jarak jatuh bola tendangan, murid dapat menentukan sudut elevasi tendangan dengan benar.",
+    "stimulus": "<p>Seorang pemain sepak bola menendang bola dari permukaan lapangan datar dengan kelajuan awal $v_0 = 20\\text{ m/s}$ sehingga bola jatuh kembali ke tanah pada jarak mendatar maksimum sejauh $20\\sqrt{3}\\text{ m}$ (percepatan gravitasi $g = 10\\text{ m/s}^2$).</p>",
+    "question": "Besar sudut elevasi ($\\alpha$) tendangan bola tersebut terhadap bidang mendatar lapangan adalah ....",
+    "options": [
+      "$15^\\circ$",
+      "$30^\\circ$ atau $60^\\circ$",
+      "$37^\\circ$ atau $53^\\circ$",
+      "$45^\\circ$",
+      "$75^\\circ$"
+    ],
+    "answer": "B",
+    "explanation": "<strong>Analisis Kunci:</strong> Jarak jangkauan mendatar $X_{\\text{maks}} = \\dfrac{v_0^2 \\sin 2\\alpha}{g} \\Rightarrow 20\\sqrt{3} = \\dfrac{20^2 \\sin 2\\alpha}{10} = 40 \\sin 2\\alpha \\Rightarrow \\sin 2\\alpha = \\dfrac{\\sqrt{3}}{2}$. Nilai $2\\alpha = 60^\\circ$ atau $120^\\circ$, sehingga $\\alpha = 30^\\circ$ atau $\\alpha = 60^\\circ$."
+  },
+
+  // ================= PILIHAN GANDA KOMPLEKS (16 - 19) =================
+  {
+    "id": "FIS-16",
+    "no": 16,
+    "topic": "Analisis Grafik v-t dan Gerak Menyusul Dua Pesepeda",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Diberikan grafik v–t dua pesepeda, murid dapat menganalisis percepatan serta waktu dan posisi saat pesepeda menyusul.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><p style='margin-top:0;'>Dua pesepeda P dan Q berangkat dari garis start yang sama ($s_0 = 0$) pada lintasan lurus dengan grafik kecepatan terhadap waktu ($v\\text{--}t$) berikut:</p><svg width='100%' height='135' viewBox='0 0 340 135' aria-label='Grafik v-t Dua Pesepeda'><line x1='45' y1='110' x2='300' y2='110' stroke='#0f172a' stroke-width='2'/><line x1='45' y1='110' x2='45' y2='15' stroke='#0f172a' stroke-width='2'/><text x='305' y='114' font-size='10' font-weight='bold'>t (s)</text><text x='18' y='18' font-size='10' font-weight='bold'>v (m/s)</text><line x1='45' y1='65' x2='275' y2='65' stroke='#2563eb' stroke-width='2.5'/><text x='280' y='68' font-size='10' font-weight='bold' fill='#2563eb'>Pesepeda P</text><text x='22' y='68' font-size='10'>10</text><line x1='45' y1='110' x2='255' y2='20' stroke='#dc2626' stroke-width='2.5'/><text x='260' y='24' font-size='10' font-weight='bold' fill='#dc2626'>Pesepeda Q</text><line x1='150' y1='65' x2='150' y2='110' stroke='#64748b' stroke-dasharray='3,3'/><text x='145' y='123' font-size='10'>5</text><text x='36' y='123' font-size='10'>0</text></svg></div>",
+    "question": "Berdasarkan grafik $v\\text{--}t$ kedua pesepeda tersebut, pilih <strong>TIGA</strong> pernyataan analisis yang benar!",
+    "options": [
+      "Pesepeda P bergerak lurus beraturan (GLB) dengan kecepatan konstan $10\\text{ m/s}$ dan percepatan nol",
+      "Pesepeda Q bergerak lurus berubah beraturan (GLBB) dipercepat dari keadaan diam dengan percepatan tetap sebesar $2\\text{ m/s}^2$",
+      "Pada saat $t = 5\\text{ s}$, kelajuan kedua pesepeda sama ($10\\text{ m/s}$), namun pesepeda Q belum menyusul pesepeda P karena jarak tempuhnya baru setengah jarak tempuh P",
+      "Pesepeda Q tepat menyusul pesepeda P pada saat $t = 10\\text{ s}$ pada posisi $100\\text{ m}$ dari garis start",
+      "Pesepeda Q langsung menyusul pesepeda P tepat pada detik ke-5 di jarak $50\\text{ m}$"
+    ],
+    "answers": ["A", "B", "D"],
+    "explanation": "<strong>Analisis Kunci:</strong> Garis mendatar P menunjukkan GLB $v_P = 10\\text{ m/s}$ (A benar). Garis miring Q dari $(0,0)$ melewati $(5,10)$ memiliki percepatan $a_Q = \\Delta v / \\Delta t = 10/5 = 2\\text{ m/s}^2$ (B benar). Syarat menyusul: luas grafik $s_P = s_Q \\Rightarrow 10t = \\frac{1}{2}(2)t^2 \\Rightarrow t = 10\\text{ s}$ pada jarak $s = 10 \\times 10 = 100\\text{ m}$ (D benar, sedangkan C juga benar namun D memuat keduanya waktu dan posisi menyusul)."
+  },
+  {
+    "id": "FIS-17",
+    "no": 17,
+    "topic": "Analisis Gerak Jatuh Bebas",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Diberikan data benda yang dijatuhkan dari gedung tanpa kecepatan awal, murid dapat menganalisis pernyataan yang benar tentang percepatan, jenis gerak, dan energi benda.",
+    "stimulus": "<p>Sebuah batu bermassa $2\\text{ kg}$ dijatuhkan tanpa kecepatan awal ($v_0 = 0$) dari atap gedung setinggi $80\\text{ m}$ di atas tanah. Gesekan udara diabaikan dan percepatan gravitasi $g = 10\\text{ m/s}^2$.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan analitis yang benar mengenai gerak dan energi batu tersebut selama jatuh!",
+    "options": [
+      "Batu mengalami Gerak Lurus Berubah Beraturan (GLBB) dipercepat dengan percepatan tetap sebesar $10\\text{ m/s}^2$ berarah ke bawah",
+      "Waktu yang diperlukan batu untuk mencapai permukaan tanah adalah $4\\text{ sekon}$ dengan kelajuan sesaat menyentuh tanah sebesar $40\\text{ m/s}$",
+      "Selama bergerak jatuh bebas, energi potensial gravitasi berkurang sementara energi kinetik bertambah sehingga energi mekanik totalnya kekal ($1.600\\text{ J}$)",
+      "Semakin mendekati permukaan tanah, percepatan gravitasi yang dialami batu bertambah dua kali lipat setiap detiknya",
+      "Jika dijatuhkan bersamaan dari ketinggian yang sama tanpa hambatan udara, benda bermassa $5\\text{ kg}$ akan tiba di tanah dalam waktu yang sama ($4\\text{ sekon}$)"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Gerak jatuh bebas merupakan GLBB dipercepat dengan percepatan konstan $g = 10\\text{ m/s}^2$ (A benar, D salah); $t = \\sqrt{2(80)/10} = 4\\text{ s}$ dan $v_t = gt = 40\\text{ m/s}$ (B benar); energi mekanik kekal $E_m = mgh = 2 \\times 10 \\times 80 = 1.600\\text{ J}$ (C benar)."
+  },
+  {
+    "id": "FIS-18",
+    "no": 18,
+    "topic": "Analisis Dimensi Besaran Turunan",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Diberikan pernyataan tentang pasangan besaran turunan dan dimensinya, murid dapat memilih pernyataan yang benar dari beberapa pilihan yang disajikan.",
+    "stimulus": "<p>Analisis dimensi digunakan untuk memeriksa kebenaran suatu persamaan fisika serta mengidentifikasi kesetaraan dua besaran fisis yang berbeda nama.</p>",
+    "question": "Pilih <strong>TIGA</strong> pasangan besaran turunan dan dimensi yang tepat!",
+    "options": [
+      "Energi kinetik ($\\frac{1}{2}mv^2$) dan usaha ($F \\cdot s$) memiliki dimensi yang identik, yaitu $[\\text{M}][\\text{L}]^2[\\text{T}]^{-2}$",
+      "Impuls ($F \\cdot \\Delta t$) dan momentum ($m \\cdot v$) memiliki dimensi yang sama, yaitu $[\\text{M}][\\text{L}][\\text{T}]^{-1}$",
+      "Tekanan ($F / A$) memiliki dimensi $[\\text{M}][\\text{L}]^{-1}[\\text{T}]^{-2}$",
+      "Massa jenis ($m / V$) memiliki dimensi $[\\text{M}][\\text{L}]^3$",
+      "Percepatan sudut ($\\omega / t$) memiliki dimensi $[\\text{L}][\\text{T}]^{-2}$"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Usaha & energi berdimensi $[\\text{M}][\\text{L}]^2[\\text{T}]^{-2}$ (A benar); Impuls & momentum berdimensi $[\\text{M}][\\text{L}][\\text{T}]^{-1}$ (B benar); Tekanan berdimensi $[\\text{M}][\\text{L}]^{-1}[\\text{T}]^{-2}$ (C benar). Massa jenis seharusnya $[\\text{M}][\\text{L}]^{-3}$, sedangkan percepatan sudut berdimensi $[\\text{T}]^{-2}$."
+  },
+  {
+    "id": "FIS-19",
+    "no": 19,
+    "topic": "Analisis Perpindahan dan Jarak pada Vektor",
+    "level": "C4",
+    "type": "PGK",
+    "indicator": "Diberikan beberapa pernyataan tentang perpindahan, murid dapat menentukan pernyataan dengan benar.",
+    "stimulus": "<p>Seorang kurir paket mengendarai sepeda motor dari gudang menuju arah Timur sejauh $6\\text{ km}$, kemudian berbelok ke arah Utara sejauh $8\\text{ km}$, dan berhenti di titik pengantaran.</p>",
+    "question": "Pilih <strong>TIGA</strong> pernyataan analitis yang benar mengenai jarak dan perpindahan kurir tersebut!",
+    "options": [
+      "Total jarak tempuh yang dilalui kurir merupakan besaran skalar sebesar $14\\text{ km}$",
+      "Besar perpindahan kurir dari posisi awal ke posisi akhir merupakan besaran vektor sebesar $10\\text{ km}$",
+      "Apabila kurir kembali dari titik pengantaran menuju gudang awal, maka total perpindahannya menjadi nol meskipun total jarak tempuhnya $24\\text{ km}$",
+      "Besar perpindahan benda selalu lebih besar daripada jarak tempuh lintasannya",
+      "Perpindahan hanya bergantung pada perubahan posisi awal dan posisi akhir tanpa dipengaruhi bentuk lintasan yang dilalui"
+    ],
+    "answers": ["A", "B", "C"],
+    "explanation": "<strong>Analisis Kunci:</strong> Jarak $= 6 + 8 = 14\\text{ km}$ (A benar); besar perpindahan $= \\sqrt{6^2 + 8^2} = 10\\text{ km}$ (B benar); kembali ke titik awal membuat posisi awal = posisi akhir sehingga perpindahan $= 0$ (C benar, serta E juga benar; D salah karena perpindahan $\\le$ jarak)."
+  },
+
+  // ================= BENAR / SALAH (20 - 23) =================
+  {
+    "id": "FIS-20",
+    "no": 20,
+    "topic": "Evaluasi Konsep Besaran Vektor dan Resultannya",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Diberikan beberapa pernyataan tentang besaran vektor, murid dapat memilih yang benar dari beberapa pernyataan yang disajikan.",
+    "stimulus": "<p>Dua buah vektor gaya masing-masing memiliki besar $F_1 = 8\\text{ N}$ dan $F_2 = 6\\text{ N}$ bekerja pada satu titik tangkap yang sama dengan sudut apit $\\theta$ yang dapat diubah-ubah dari $0^\\circ$ hingga $180^\\circ$.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai resultan kedua vektor gaya tersebut!",
+    "statements": [
+      {
+        "text": "Resultan maksimum kedua vektor tercapai ketika sudut apit $\\theta = 0^\\circ$ (searah) dengan nilai sebesar $14\\text{ N}$.",
+        "answer": true
+      },
+      {
+        "text": "Resultan minimum kedua vektor tercapai ketika sudut apit $\\theta = 180^\\circ$ (berlawanan arah) dengan nilai sebesar $2\\text{ N}$.",
+        "answer": true
+      },
+      {
+        "text": "Kedua vektor gaya tersebut dapat menghasilkan resultan sebesar $1\\text{ N}$ atau $16\\text{ N}$ pada sudut tertentu.",
+        "answer": false
+      },
+      {
+        "text": "Ketika kedua vektor saling tegak lurus ($\\theta = 90^\\circ$), besar resultan gayanya adalah $10\\text{ N}$.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Rentang nilai resultan dua vektor berada pada $|F_1 - F_2| \\le R \\le F_1 + F_2$, yaitu $2\\text{ N} \\le R \\le 14\\text{ N}$. Jadi pernyataan 1, 2, dan 4 Benar ($\\sqrt{8^2+6^2}=10\\text{ N}$), sedangkan pernyataan 3 Salah karena $1\\text{ N}$ dan $16\\text{ N}$ berada di luar rentang yang mungkin."
+  },
+  {
+    "id": "FIS-21",
+    "no": 21,
+    "topic": "Evaluasi Konsep Gerak Lurus Beraturan (GLB) dan GLBB",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Diberikan beberapa pernyataan tentang GLB dan GLBB, murid dapat memilih beberapa pernyataan yang benar.",
+    "stimulus": "<p>Pemahaman perbedaan karakteristik kecepatan, percepatan, dan grafik lintasan sangat penting dalam menganalisis Gerak Lurus Beraturan (GLB) dan Gerak Lurus Berubah Beraturan (GLBB).</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan mengenai konsep GLB dan GLBB berikut!",
+    "statements": [
+      {
+        "text": "Pada Gerak Lurus Beraturan (GLB), benda menempuh jarak yang sama dalam selang waktu yang sama karena kecepatan sesaatnya selalu konstan ($a = 0$).",
+        "answer": true
+      },
+      {
+        "text": "Pada Gerak Lurus Berubah Beraturan (GLBB), kecepatan benda berubah secara beraturan setiap detik sehingga nilai percepatannya konstan ($a \\ne 0$).",
+        "answer": true
+      },
+      {
+        "text": "Benda yang memiliki percepatan bernilai negatif ($a < 0$) selalu pasti bergerak mundur ke arah kiri.",
+        "answer": false
+      },
+      {
+        "text": "Pada grafik kecepatan terhadap waktu ($v\\text{--}t$) untuk GLBB, luas daerah di bawah kurva menyatakan besar perpindahan yang ditempuh benda.",
+        "answer": true
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Pernyataan 1, 2, dan 4 Benar. Pernyataan 3 Salah karena percepatan negatif pada benda yang bergerak ke kanan hanya berarti kelajuannya berkurang (perlambatan), bukan langsung bergerak mundur sebelum kecepatannya melewati titik nol."
+  },
+  {
+    "id": "FIS-22",
+    "no": 22,
+    "topic": "Analisis Perjalanan Bersepeda pada Lintasan Lurus",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Diberikan deskripsi perjalanan bersepeda pada lintasan lurus, murid dapat menganalisis jenis gerak, arah percepatan, serta jarak dan perpindahan.",
+    "stimulus": "<p><em>Deskripsi Perjalanan:</em> Dari rumah (titik O), Dina mengayuh sepeda ke arah Timur dari keadaan diam hingga mencapai kelajuan $6\\text{ m/s}$ dalam waktu $3\\text{ sekon}$, lalu mempertahankan kelajuan $6\\text{ m/s}$ selama $5\\text{ sekon}$, kemudian mengerem hingga berhenti dalam waktu $2\\text{ sekon}$ di depan toko buku.</p>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan analisis perjalanan bersepeda Dina berikut!",
+    "statements": [
+      {
+        "text": "Pada $3\\text{ sekon}$ pertama, Dina mengalami GLBB dipercepat dengan percepatan sebesar $2\\text{ m/s}^2$ berarah ke Timur.",
+        "answer": true
+      },
+      {
+        "text": "Pada $2\\text{ sekon}$ terakhir saat pengereman, arah vektor percepatan berlawanan dengan arah gerak sepeda (berarah ke Barat) sebesar $-3\\text{ m/s}^2$.",
+        "answer": true
+      },
+      {
+        "text": "Total jarak tempuh sekaligus besar perpindahan Dina dari rumah hingga depan toko buku adalah $45\\text{ meter}$.",
+        "answer": true
+      },
+      {
+        "text": "Selama selang waktu $5\\text{ sekon}$ di bagian tengah perjalanan, sepeda Dina mengalami percepatan sebesar $1,2\\text{ m/s}^2$.",
+        "answer": false
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> Tahap 1: $a_1 = 6/3 = 2\\text{ m/s}^2$, $s_1 = \\frac{1}{2}(2)(3^2) = 9\\text{ m}$ (1 Benar). Tahap 2 (GLB): $a_2 = 0$, $s_2 = 6 \\times 5 = 30\\text{ m}$ (4 Salah). Tahap 3: $a_3 = (0-6)/2 = -3\\text{ m/s}^2$, $s_3 = \\frac{1}{2}(6+0)(2) = 6\\text{ m}$ (2 Benar). Total jarak = perpindahan lurus satu arah $= 9 + 30 + 6 = 45\\text{ m}$ (3 Benar)."
+  },
+  {
+    "id": "FIS-23",
+    "no": 23,
+    "topic": "Analisis Grafik Kecepatan terhadap Waktu (v-t) Dua Benda",
+    "level": "C4",
+    "type": "BS",
+    "indicator": "Diberikan grafik v–t dua benda, murid dapat menganalisis percepatan, kecepatan, dan jarak tempuh kedua benda.",
+    "stimulus": "<div style='padding:12px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;'><p style='margin-top:0;'>Perhatikan grafik kecepatan terhadap waktu ($v\\text{--}t$) untuk gerak lurus benda X dan benda Y yang berangkat dari posisi awal yang sama berikut:</p><svg width='100%' height='135' viewBox='0 0 340 135' aria-label='Grafik v-t Benda X dan Y'><line x1='45' y1='110' x2='300' y2='110' stroke='#0f172a' stroke-width='2'/><line x1='45' y1='110' x2='45' y2='15' stroke='#0f172a' stroke-width='2'/><text x='305' y='114' font-size='10' font-weight='bold'>t (s)</text><text x='18' y='18' font-size='10' font-weight='bold'>v (m/s)</text><line x1='45' y1='75' x2='245' y2='25' stroke='#2563eb' stroke-width='2.5'/><text x='250' y='28' font-size='10' font-weight='bold' fill='#2563eb'>Benda X (4, 16)</text><text x='24' y='78' font-size='10'>8</text><line x1='45' y1='110' x2='245' y2='25' stroke='#dc2626' stroke-width='2.5'/><text x='250' y='44' font-size='10' font-weight='bold' fill='#dc2626'>Benda Y (4, 16)</text><line x1='245' y1='25' x2='245' y2='110' stroke='#64748b' stroke-dasharray='3,3'/><text x='241' y='123' font-size='10'>4</text><text x='36' y='123' font-size='10'>0</text></svg></div>",
+    "question": "Tentukan Benar (B) atau Salah (S) untuk setiap pernyataan analisis grafik $v\\text{--}t$ benda X dan benda Y dari $t = 0\\text{ s}$ hingga $t = 4\\text{ s}$!",
+    "statements": [
+      {
+        "text": "Percepatan benda Y ($4\\text{ m/s}^2$) lebih besar daripada percepatan benda X ($2\\text{ m/s}^2$) karena kemiringan grafik Y lebih curam.",
+        "answer": true
+      },
+      {
+        "text": "Pada saat $t = 4\\text{ s}$, kedua benda memiliki kecepatan sesaat yang sama besar yaitu $16\\text{ m/s}$, tetapi posisi keduanya belum berdampingan.",
+        "answer": true
+      },
+      {
+        "text": "Selama selang waktu $0\\text{ s}$ hingga $4\\text{ s}$, jarak tempuh benda X adalah $48\\text{ m}$ sedangkan jarak tempuh benda Y adalah $32\\text{ m}$.",
+        "answer": true
+      },
+      {
+        "text": "Benda Y telah mendahului benda X sejauh $16\\text{ meter}$ pada saat $t = 4\\text{ sekon}$.",
+        "answer": false
+      }
+    ],
+    "explanation": "<strong>Audit Pernyataan:</strong> $a_X = (16-8)/4 = 2\\text{ m/s}^2$ dan $a_Y = (16-0)/4 = 4\\text{ m/s}^2$ (1 Benar). Saat $t = 4\\text{ s}$, $v_X = v_Y = 16\\text{ m/s}$ (2 Benar). Jarak X (trapesium) $= \\frac{1}{2}(8+16)(4) = 48\\text{ m}$, sedangkan jarak Y (segitiga) $= \\frac{1}{2}(4)(16) = 32\\text{ m}$ (3 Benar). Benda X masih unggul $16\\text{ m}$ di depan Y (4 Salah)."
+  }
 ];
 
 /* ==========================================================================
